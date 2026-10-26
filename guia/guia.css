@@ -87,6 +87,9 @@ h5 { font-family: var(--condensada); font-weight: 600; font-size: 17px; color: v
 .banda-foto { align-items: stretch; }
 .bf-foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 .bf-foto figcaption { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; font-family: var(--titulo); font-size: clamp(40px, 6vw, 108px); line-height: 0.92; text-transform: uppercase; color: var(--texto); letter-spacing: 0.01em; text-shadow: 0 0 2px rgba(0,0,0,.7); text-wrap: balance; }
+/* Retratos y Credos: el nombre abajo, que la cara quede libre. */
+.bf-foto.alta figcaption, .credo-foto figcaption { place-items: end center; padding-bottom: 7%; }
+.bf-foto.alta figcaption { font-size: clamp(36px, 4.6vw, 84px); }
 .bf-foto figcaption b { display: block; font-size: 0.55em; color: var(--naranja); font-weight: 400; margin-bottom: 0.1em; }
 .bf-texto { padding: clamp(32px, 5vw, 72px) var(--margen); display: flex; flex-direction: column; justify-content: center; }
 .bf-texto p, .bf-texto ul, .bf-texto ol, .bf-texto table, .bf-texto h3, .bf-texto h4, .bf-texto blockquote { max-width: var(--medida); }
@@ -329,6 +332,7 @@ h5 { font-family: var(--condensada); font-weight: 600; font-size: 17px; color: v
   .bf-foto.alta { aspect-ratio: 4 / 3; }
   .hero-foto .grande { font-size: 18vw; }
   .bf-foto figcaption, .credo-foto figcaption { font-size: 13vw; }
+  .bf-foto.alta figcaption { font-size: 11vw; padding-bottom: 5%; }
   .hero-texto, .bf-texto, .credo-texto { padding: 28px 16px; }
   .seccion-cab, .pagina { padding: 56px 16px 32px; }
   .agenda { padding: 56px 0 32px; }
@@ -355,3 +359,6 @@ h5 { font-family: var(--condensada); font-weight: 600; font-size: 17px; color: v
   .banda { page-break-inside: avoid; }
 }
 .veh > div { min-width: 0; overflow-wrap: anywhere; }
+
+/* Credos: el nombre abajo (esta regla va al final para ganar a la del bloque de Credos). */
+.credo-foto figcaption { place-items: end center; padding-bottom: 7%; }
