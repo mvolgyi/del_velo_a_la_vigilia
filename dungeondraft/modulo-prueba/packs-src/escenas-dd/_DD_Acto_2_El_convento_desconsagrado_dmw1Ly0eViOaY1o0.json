@@ -1,0 +1,1370 @@
+{
+  "playlist": "RREVIAminsF37jT3",
+  "playlistSound": "OfroDRj1ZgqdUKTx",
+  "_id": "dmw1Ly0eViOaY1o0",
+  "_key": "!scenes!dmw1Ly0eViOaY1o0",
+  "name": "[DD] Acto 2 · El convento desconsagrado",
+  "folder": "AbeA5RDwYQ09enAR",
+  "navigation": false,
+  "navOrder": 30,
+  "width": 2250,
+  "height": 1650,
+  "padding": 0,
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.1,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "levels": [
+    {
+      "_id": "xWsjegtfTeGJsFZQ",
+      "name": "Suelo",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/dvv-mapas-dd/assets/mapas/convento-planta.webp",
+        "color": "#000000"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!dmw1Ly0eViOaY1o0.xWsjegtfTeGJsFZQ"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "bRkHcKDO2t7anIol",
+      "c": [
+        150,
+        150,
+        1800,
+        150
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.bRkHcKDO2t7anIol"
+    },
+    {
+      "_id": "9dAYFnuw7GRMbpFU",
+      "c": [
+        150,
+        1350,
+        375,
+        1350
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.9dAYFnuw7GRMbpFU"
+    },
+    {
+      "_id": "7AWgiKc3Tb9rn5fG",
+      "c": [
+        525,
+        1350,
+        1200,
+        1350
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.7AWgiKc3Tb9rn5fG"
+    },
+    {
+      "_id": "TspEEAuiJ3HN8vgn",
+      "c": [
+        1350,
+        1350,
+        2100,
+        1350
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.TspEEAuiJ3HN8vgn"
+    },
+    {
+      "_id": "LKi1pQZOmjCgElxr",
+      "c": [
+        150,
+        150,
+        150,
+        1350
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.LKi1pQZOmjCgElxr"
+    },
+    {
+      "_id": "NUYqALHMhqUPinZv",
+      "c": [
+        750,
+        150,
+        750,
+        240
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.NUYqALHMhqUPinZv"
+    },
+    {
+      "_id": "Tq8XAMLUPFzs99bx",
+      "c": [
+        750,
+        360,
+        750,
+        1125
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.Tq8XAMLUPFzs99bx"
+    },
+    {
+      "_id": "a1tN3n542YzUPAcX",
+      "c": [
+        750,
+        1275,
+        750,
+        1350
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.a1tN3n542YzUPAcX"
+    },
+    {
+      "_id": "ZHYwb9hcsXECtKWt",
+      "c": [
+        750,
+        450,
+        780,
+        450
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.ZHYwb9hcsXECtKWt"
+    },
+    {
+      "_id": "rAhVfSYGzFFeDEXR",
+      "c": [
+        870,
+        450,
+        1425,
+        450
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.rAhVfSYGzFFeDEXR"
+    },
+    {
+      "_id": "GBwLx3aHxvJuLu0z",
+      "c": [
+        1575,
+        450,
+        2100,
+        450
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.GBwLx3aHxvJuLu0z"
+    },
+    {
+      "_id": "SRskMfBcBQJVVUti",
+      "c": [
+        1050,
+        150,
+        1050,
+        240
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.SRskMfBcBQJVVUti"
+    },
+    {
+      "_id": "1ez4evD0S39VjJJO",
+      "c": [
+        1050,
+        360,
+        1050,
+        450
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.1ez4evD0S39VjJJO"
+    },
+    {
+      "_id": "3mUZq7uvKYeSp9Ye",
+      "c": [
+        1200,
+        150,
+        1200,
+        450
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.3mUZq7uvKYeSp9Ye"
+    },
+    {
+      "_id": "q0U5ss7LucrsCgGO",
+      "c": [
+        1800,
+        150,
+        1800,
+        525
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.q0U5ss7LucrsCgGO"
+    },
+    {
+      "_id": "Xr9jNeuu1lSds9IH",
+      "c": [
+        1800,
+        615,
+        1800,
+        750
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.Xr9jNeuu1lSds9IH"
+    },
+    {
+      "_id": "c3ZvnhhWcYKksStn",
+      "c": [
+        1800,
+        840,
+        1800,
+        975
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.c3ZvnhhWcYKksStn"
+    },
+    {
+      "_id": "8GrMghxjNcRG0n9V",
+      "c": [
+        1800,
+        1065,
+        1800,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.8GrMghxjNcRG0n9V"
+    },
+    {
+      "_id": "IVZASmzZHO98bEeF",
+      "c": [
+        1800,
+        1290,
+        1800,
+        1350
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.IVZASmzZHO98bEeF"
+    },
+    {
+      "_id": "qyPvmEgTQckVwqNz",
+      "c": [
+        900,
+        600,
+        900,
+        615
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.qyPvmEgTQckVwqNz"
+    },
+    {
+      "_id": "PMdxLWHyqreArV0y",
+      "c": [
+        900,
+        735,
+        900,
+        765
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.PMdxLWHyqreArV0y"
+    },
+    {
+      "_id": "fRZQiW5xmh0OAoSv",
+      "c": [
+        900,
+        885,
+        900,
+        915
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.fRZQiW5xmh0OAoSv"
+    },
+    {
+      "_id": "qXuyi5ASmjGvaNaq",
+      "c": [
+        900,
+        1035,
+        900,
+        1065
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.qXuyi5ASmjGvaNaq"
+    },
+    {
+      "_id": "zi5vIecQWSCb3CkD",
+      "c": [
+        900,
+        1185,
+        900,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.zi5vIecQWSCb3CkD"
+    },
+    {
+      "_id": "mLPVkMhpr3f8hNex",
+      "c": [
+        900,
+        600,
+        915,
+        600
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.mLPVkMhpr3f8hNex"
+    },
+    {
+      "_id": "eC5OF0zqaw3TYlim",
+      "c": [
+        1035,
+        600,
+        1065,
+        600
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.eC5OF0zqaw3TYlim"
+    },
+    {
+      "_id": "CON80J30bBxiW7E7",
+      "c": [
+        1185,
+        600,
+        1215,
+        600
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.CON80J30bBxiW7E7"
+    },
+    {
+      "_id": "nYErJNc8mipoodOr",
+      "c": [
+        1335,
+        600,
+        1365,
+        600
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.nYErJNc8mipoodOr"
+    },
+    {
+      "_id": "DmEoHnmBfV96bP5E",
+      "c": [
+        1485,
+        600,
+        1515,
+        600
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.DmEoHnmBfV96bP5E"
+    },
+    {
+      "_id": "UrvBBZKcaleklNDO",
+      "c": [
+        1635,
+        600,
+        1650,
+        600
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.UrvBBZKcaleklNDO"
+    },
+    {
+      "_id": "5xRieXVROapQKCEV",
+      "c": [
+        1650,
+        600,
+        1650,
+        615
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.5xRieXVROapQKCEV"
+    },
+    {
+      "_id": "vqyfISYMuk0hiEno",
+      "c": [
+        1650,
+        735,
+        1650,
+        765
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.vqyfISYMuk0hiEno"
+    },
+    {
+      "_id": "sGRZoOhgmJaWZW4A",
+      "c": [
+        1650,
+        885,
+        1650,
+        915
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.sGRZoOhgmJaWZW4A"
+    },
+    {
+      "_id": "USJLzRsI8NkwiDMp",
+      "c": [
+        1650,
+        1035,
+        1650,
+        1065
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.USJLzRsI8NkwiDMp"
+    },
+    {
+      "_id": "50BSSyvy7OnY5sW6",
+      "c": [
+        1650,
+        1185,
+        1650,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.50BSSyvy7OnY5sW6"
+    },
+    {
+      "_id": "TUoGVjCIYTx32MaO",
+      "c": [
+        900,
+        1200,
+        915,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.TUoGVjCIYTx32MaO"
+    },
+    {
+      "_id": "LpI8mh9dcMoHoZyM",
+      "c": [
+        1035,
+        1200,
+        1065,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.LpI8mh9dcMoHoZyM"
+    },
+    {
+      "_id": "gIo32aZmb3ihQl7c",
+      "c": [
+        1185,
+        1200,
+        1215,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.gIo32aZmb3ihQl7c"
+    },
+    {
+      "_id": "A7IWQmtSZJZWyj2m",
+      "c": [
+        1335,
+        1200,
+        1365,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.A7IWQmtSZJZWyj2m"
+    },
+    {
+      "_id": "pz3S1EwqBIhr7Xho",
+      "c": [
+        1485,
+        1200,
+        1515,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.pz3S1EwqBIhr7Xho"
+    },
+    {
+      "_id": "k2KpTrei9XktJBvp",
+      "c": [
+        1635,
+        1200,
+        1650,
+        1200
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.k2KpTrei9XktJBvp"
+    },
+    {
+      "_id": "tmtmictHb9wWwElA",
+      "c": [
+        1800,
+        675,
+        2100,
+        675
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.tmtmictHb9wWwElA"
+    },
+    {
+      "_id": "vwNf1ET0mpl0F2JG",
+      "c": [
+        2100,
+        450,
+        2100,
+        1350
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.vwNf1ET0mpl0F2JG"
+    },
+    {
+      "_id": "rjQ7mJesooDHBO6e",
+      "c": [
+        1800,
+        900,
+        2100,
+        900
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.rjQ7mJesooDHBO6e"
+    },
+    {
+      "_id": "FrigKnKupSxWMS0W",
+      "c": [
+        1800,
+        1125,
+        2100,
+        1125
+      ],
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.FrigKnKupSxWMS0W"
+    },
+    {
+      "_id": "2myAni1N8LpTZYf8",
+      "c": [
+        375,
+        1350,
+        525,
+        1350
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.2myAni1N8LpTZYf8"
+    },
+    {
+      "_id": "ZLLgrhaJ8yB25sTI",
+      "c": [
+        750,
+        240,
+        750,
+        360
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.ZLLgrhaJ8yB25sTI"
+    },
+    {
+      "_id": "3vjKl5OKWqYehZQc",
+      "c": [
+        750,
+        1125,
+        750,
+        1275
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.3vjKl5OKWqYehZQc"
+    },
+    {
+      "_id": "4LDj3mgXrYcK6ckG",
+      "c": [
+        1050,
+        240,
+        1050,
+        360
+      ],
+      "door": 1,
+      "ds": 2,
+      "doorSound": "stoneBasic",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.4LDj3mgXrYcK6ckG"
+    },
+    {
+      "_id": "yObtxMbuRsFvz90s",
+      "c": [
+        780,
+        450,
+        870,
+        450
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.yObtxMbuRsFvz90s"
+    },
+    {
+      "_id": "vmlhIli9rooGPRw6",
+      "c": [
+        1425,
+        450,
+        1575,
+        450
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.vmlhIli9rooGPRw6"
+    },
+    {
+      "_id": "3mU2R7vfaPc85D0j",
+      "c": [
+        1200,
+        1350,
+        1350,
+        1350
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.3mU2R7vfaPc85D0j"
+    },
+    {
+      "_id": "3joWlVrgPv6ClEKn",
+      "c": [
+        1800,
+        525,
+        1800,
+        615
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.3joWlVrgPv6ClEKn"
+    },
+    {
+      "_id": "ShkVuq3UDwnM9Lkz",
+      "c": [
+        1800,
+        750,
+        1800,
+        840
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.ShkVuq3UDwnM9Lkz"
+    },
+    {
+      "_id": "czhTF290fPzhUdCC",
+      "c": [
+        1800,
+        975,
+        1800,
+        1065
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.czhTF290fPzhUdCC"
+    },
+    {
+      "_id": "bFuEkbj100az2CGZ",
+      "c": [
+        1800,
+        1200,
+        1800,
+        1290
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!dmw1Ly0eViOaY1o0.bFuEkbj100az2CGZ"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "ManBH4IsHKiXwmfO",
+      "name": "Escalera a la cripta",
+      "color": "#7b1c1c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1050,
+          "y": 150,
+          "width": 150,
+          "height": 300,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [
+        {
+          "_id": "4miKukbBSIiwTaeb",
+          "name": "Escalera a la cripta",
+          "type": "teleportToken",
+          "system": {
+            "destinations": [
+              "Scene.8d8WUcwp8IMuQ2DI.Region.ocgW1TTz335qkyEJ"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!dmw1Ly0eViOaY1o0.ManBH4IsHKiXwmfO.4miKukbBSIiwTaeb"
+        }
+      ],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!dmw1Ly0eViOaY1o0.ManBH4IsHKiXwmfO"
+    },
+    {
+      "_id": "BH9cbqVkwtoWSuyl",
+      "name": "Llegada desde la calle (Gaona · el convento desconsagrado)",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 375,
+          "y": 1020,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!dmw1Ly0eViOaY1o0.BH9cbqVkwtoWSuyl"
+    },
+    {
+      "_id": "JzI20fzFpsHEqGD6",
+      "name": "Salir a la calle (Gaona · el convento desconsagrado)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 375,
+          "y": 1200,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [
+        {
+          "_id": "ivBoNGfQJPHGm8F6",
+          "name": "Salir a la calle (Gaona · el convento desconsagrado)",
+          "type": "teleportToken",
+          "system": {
+            "destinations": [
+              "Scene.TVMwLIrg4x0Xqq6O.Region.bPKHBjWVehAn4y6z"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!dmw1Ly0eViOaY1o0.JzI20fzFpsHEqGD6.ivBoNGfQJPHGm8F6"
+        }
+      ],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!dmw1Ly0eViOaY1o0.JzI20fzFpsHEqGD6"
+    }
+  ],
+  "lights": [],
+  "tokens": [
+    {
+      "_id": "eeQnpIApXi7rASy2",
+      "name": "Durmiente",
+      "displayName": 30,
+      "actorId": "62xFjZPXiec7OFTE",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 400,
+      "y": 600,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "xWsjegtfTeGJsFZQ",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "convento-planta",
+          "sala": "Capilla",
+          "pnj": "durmiente"
+        }
+      },
+      "_key": "!scenes.tokens!dmw1Ly0eViOaY1o0.eeQnpIApXi7rASy2"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "NqWKO73cZdb0TmuS",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "yIC0FjDx9Raipd5t",
+      "x": 450,
+      "y": 750,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D1",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Capilla"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.NqWKO73cZdb0TmuS"
+    },
+    {
+      "_id": "JEq4bB6MnLa9Ul3d",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "9usELBMSXR4Kb0gN",
+      "x": 900,
+      "y": 300,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D2",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Sacristía"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.JEq4bB6MnLa9Ul3d"
+    },
+    {
+      "_id": "gdZpXsiYe8y0dqoH",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "KejZdDT03ftLXx1V",
+      "x": 1125,
+      "y": 300,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D3",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Bajada a la cripta"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.gdZpXsiYe8y0dqoH"
+    },
+    {
+      "_id": "CGq8d47yotQwhIGy",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "My39GWvIh2HvmD72",
+      "x": 825,
+      "y": 900,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D4",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Galería oeste"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.CGq8d47yotQwhIGy"
+    },
+    {
+      "_id": "vsnMqdb5DMaEpuZo",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "vvzeWqpgdzVjlDay",
+      "x": 1368,
+      "y": 903,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D5",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Patio del claustro"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.vsnMqdb5DMaEpuZo"
+    },
+    {
+      "_id": "z3nC7eWjVLH0R818",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "HYwOlBTh4GymiHHT",
+      "x": 1275,
+      "y": 525,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D6",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Galería norte"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.z3nC7eWjVLH0R818"
+    },
+    {
+      "_id": "RGs3OZRhNB0B0C48",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "2NAWxkT32BgvMDnu",
+      "x": 1500,
+      "y": 300,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D7",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Refectorio"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.RGs3OZRhNB0B0C48"
+    },
+    {
+      "_id": "IPKDFL3UZDdhy78k",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "SeusfyP26gwetzE5",
+      "x": 1725,
+      "y": 900,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D8",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Galería este"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.IPKDFL3UZDdhy78k"
+    },
+    {
+      "_id": "9u8GhIJDJfUuGF9h",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "58VvcGma3Xz4bb2a",
+      "x": 1863,
+      "y": 558,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D9",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Celda 1"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.9u8GhIJDJfUuGF9h"
+    },
+    {
+      "_id": "JWG5vGorbU8ImB9S",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "dLTM6xjzyhXBA6md",
+      "x": 1863,
+      "y": 783,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D10",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Celda 2"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.JWG5vGorbU8ImB9S"
+    },
+    {
+      "_id": "kSGqVMVoGLF5I4NT",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "FuWzsvUCYLqqMHLy",
+      "x": 1863,
+      "y": 1008,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D11",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Celda 3"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.kSGqVMVoGLF5I4NT"
+    },
+    {
+      "_id": "1tPRCpRXLqJV7zhc",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "896Hca0NSCZSdGRh",
+      "x": 1863,
+      "y": 1233,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D12",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Celda 4"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.1tPRCpRXLqJV7zhc"
+    },
+    {
+      "_id": "ILBfuLk3YiSKG7XP",
+      "entryId": "gIJSfLZzRRTHd6rO",
+      "pageId": "iE92eiBeyAyg8Ew1",
+      "x": 1275,
+      "y": 1275,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "D13",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "convento-planta",
+          "sala": "Galería sur"
+        }
+      },
+      "_key": "!scenes.notes!dmw1Ly0eViOaY1o0.ILBfuLk3YiSKG7XP"
+    }
+  ],
+  "sounds": [],
+  "tiles": [
+    {
+      "_id": "2JsTCnCWjcJGaiSn",
+      "name": "mesa sacristia",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-mesa-sacristia.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 915,
+      "y": 323,
+      "width": 120,
+      "height": 75,
+      "elevation": 0,
+      "levels": [
+        "xWsjegtfTeGJsFZQ"
+      ],
+      "sort": 0,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "convento-planta",
+          "tipo": "mesa"
+        }
+      },
+      "_key": "!scenes.tiles!dmw1Ly0eViOaY1o0.2JsTCnCWjcJGaiSn"
+    }
+  ],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "convento-planta",
+      "nota": "De día, sin culto: una visita legal. El Limpiador siente el peso del lugar. Quien se quede a solas en el altar puede rezar (Acto 2, Resolución + Convicción dif. 2). La puerta de piedra de la sacristía está cerrada con llave; detrás, la escalera baja a la cripta (región). El claustro rodea un patio de grava con un pozo seco; las celdas dan a la galería este. Los muebles móviles (1) son tiles desbloqueados: se pueden mover, tirar o usar de barricada.",
+      "plano": "convento-planta",
+      "provisional": false
+    },
+    "dvv-mapas-dd": {
+      "origen": "dungeondraft",
+      "mejoras": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  },
+  "thumb": null
+}

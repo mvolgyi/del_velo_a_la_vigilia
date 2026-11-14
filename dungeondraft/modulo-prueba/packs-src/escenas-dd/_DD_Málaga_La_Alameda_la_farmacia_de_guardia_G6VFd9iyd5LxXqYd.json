@@ -1,0 +1,1493 @@
+{
+  "_id": "G6VFd9iyd5LxXqYd",
+  "_key": "!scenes!G6VFd9iyd5LxXqYd",
+  "name": "[DD] Málaga · La Alameda · la farmacia de guardia",
+  "folder": "AbeA5RDwYQ09enAR",
+  "navigation": false,
+  "navOrder": 270,
+  "width": 4000,
+  "height": 3000,
+  "padding": 0,
+  "playlist": "snnFlU2hqHvbR946",
+  "playlistSound": "EPFOsEqgJv50zHw9",
+  "grid": {
+    "type": 1,
+    "size": 50,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.8,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "levels": [
+    {
+      "_id": "NkLBnS4N0V4L0ZzQ",
+      "name": "Calle",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/dvv-mapas-dd/assets/mapas/sectores/alameda-farmacia.webp",
+        "color": "#0b0d10"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!G6VFd9iyd5LxXqYd.NkLBnS4N0V4L0ZzQ"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "3G9gic94zETmuR18",
+      "c": [
+        1236,
+        0,
+        1223,
+        34
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.3G9gic94zETmuR18"
+    },
+    {
+      "_id": "iW6OgHkdF4cXutNe",
+      "c": [
+        1223,
+        34,
+        1215,
+        49
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.iW6OgHkdF4cXutNe"
+    },
+    {
+      "_id": "awDOWWPnSB18WrE7",
+      "c": [
+        1215,
+        49,
+        1207,
+        42
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.awDOWWPnSB18WrE7"
+    },
+    {
+      "_id": "rTHLDrMfkAEqZsih",
+      "c": [
+        1207,
+        42,
+        1138,
+        108
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.rTHLDrMfkAEqZsih"
+    },
+    {
+      "_id": "obEoX74CqcllumUG",
+      "c": [
+        1138,
+        108,
+        1144,
+        116
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.obEoX74CqcllumUG"
+    },
+    {
+      "_id": "muYdBV4hCY7TT579",
+      "c": [
+        1144,
+        116,
+        1109,
+        131
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.muYdBV4hCY7TT579"
+    },
+    {
+      "_id": "5XcBuLwJMXs9jNs8",
+      "c": [
+        1109,
+        131,
+        1092,
+        135
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.5XcBuLwJMXs9jNs8"
+    },
+    {
+      "_id": "zryRc3sVNDP2a9Xh",
+      "c": [
+        1092,
+        135,
+        1091,
+        142
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.zryRc3sVNDP2a9Xh"
+    },
+    {
+      "_id": "LGLTEyGZ6DKNzwcG",
+      "c": [
+        1091,
+        142,
+        0,
+        65
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.LGLTEyGZ6DKNzwcG"
+    },
+    {
+      "_id": "0gV5TKRG3NUJHorF",
+      "c": [
+        992,
+        1481,
+        1142,
+        1427
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.0gV5TKRG3NUJHorF"
+    },
+    {
+      "_id": "m4pd1AcOESpF0j7F",
+      "c": [
+        1142,
+        1427,
+        1320,
+        1332
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.m4pd1AcOESpF0j7F"
+    },
+    {
+      "_id": "kzELfkTvaklSIuxf",
+      "c": [
+        1320,
+        1332,
+        1347,
+        1253
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.kzELfkTvaklSIuxf"
+    },
+    {
+      "_id": "F0WQEDjtbxVd7RBQ",
+      "c": [
+        1347,
+        1253,
+        1327,
+        1029
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.F0WQEDjtbxVd7RBQ"
+    },
+    {
+      "_id": "iZwXwftglT5FGmKD",
+      "c": [
+        1327,
+        1029,
+        1304,
+        766
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.iZwXwftglT5FGmKD"
+    },
+    {
+      "_id": "biMDCNC9EWjldiMZ",
+      "c": [
+        1304,
+        766,
+        1275,
+        700
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.biMDCNC9EWjldiMZ"
+    },
+    {
+      "_id": "5wWT8sQheVCi8pOo",
+      "c": [
+        1275,
+        700,
+        1202,
+        665
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.5wWT8sQheVCi8pOo"
+    },
+    {
+      "_id": "0ExidvIB0helzzJI",
+      "c": [
+        1202,
+        665,
+        1007,
+        655
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.0ExidvIB0helzzJI"
+    },
+    {
+      "_id": "xlivWtxW65HPRYxc",
+      "c": [
+        1007,
+        655,
+        835,
+        645
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.xlivWtxW65HPRYxc"
+    },
+    {
+      "_id": "JumAVDpVLorqI55C",
+      "c": [
+        0,
+        1819,
+        389,
+        1683
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.JumAVDpVLorqI55C"
+    },
+    {
+      "_id": "mwZlDKPxWXMikvzI",
+      "c": [
+        389,
+        1683,
+        483,
+        1650
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.mwZlDKPxWXMikvzI"
+    },
+    {
+      "_id": "JTPcs3OM2IRxk3y9",
+      "c": [
+        483,
+        1650,
+        562,
+        1622
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.JTPcs3OM2IRxk3y9"
+    },
+    {
+      "_id": "zqZFNFpW8rzbYusU",
+      "c": [
+        419,
+        626,
+        0,
+        599
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.zqZFNFpW8rzbYusU"
+    },
+    {
+      "_id": "fidUxOk8gGRaqOZY",
+      "c": [
+        562,
+        1622,
+        686,
+        1582
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.fidUxOk8gGRaqOZY"
+    },
+    {
+      "_id": "1YvvEWXmdJQsugZD",
+      "c": [
+        686,
+        1582,
+        992,
+        1481
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.1YvvEWXmdJQsugZD"
+    },
+    {
+      "_id": "t2xgboMzBm1Bpi3e",
+      "c": [
+        835,
+        645,
+        574,
+        633
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.t2xgboMzBm1Bpi3e"
+    },
+    {
+      "_id": "z3jAI6jbylc3jCqF",
+      "c": [
+        574,
+        633,
+        419,
+        626
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.z3jAI6jbylc3jCqF"
+    },
+    {
+      "_id": "F4QSvWSJk9sQtaxY",
+      "c": [
+        2794,
+        0,
+        2505,
+        292
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.F4QSvWSJk9sQtaxY"
+    },
+    {
+      "_id": "zk8u22r1N5mZFImz",
+      "c": [
+        2505,
+        292,
+        2760,
+        517
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.zk8u22r1N5mZFImz"
+    },
+    {
+      "_id": "3EdjxBuepRdlHgxf",
+      "c": [
+        2760,
+        517,
+        2878,
+        620
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.3EdjxBuepRdlHgxf"
+    },
+    {
+      "_id": "AdXPufEK0EE8Z1lG",
+      "c": [
+        2878,
+        620,
+        3052,
+        773
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.AdXPufEK0EE8Z1lG"
+    },
+    {
+      "_id": "kz40qg1DqKScBb7T",
+      "c": [
+        3052,
+        773,
+        3257,
+        702
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.kz40qg1DqKScBb7T"
+    },
+    {
+      "_id": "5sQs8rxcnSEbMtjb",
+      "c": [
+        3257,
+        702,
+        3621,
+        576
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.5sQs8rxcnSEbMtjb"
+    },
+    {
+      "_id": "qXmdxZePhmbThSsi",
+      "c": [
+        3621,
+        576,
+        3799,
+        514
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.qXmdxZePhmbThSsi"
+    },
+    {
+      "_id": "gO2WkYqmkjCNY3vi",
+      "c": [
+        4000,
+        442,
+        3799,
+        514
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.gO2WkYqmkjCNY3vi"
+    },
+    {
+      "_id": "A3k6n9fHcEwuamqQ",
+      "c": [
+        2269,
+        0,
+        2249,
+        8
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.A3k6n9fHcEwuamqQ"
+    },
+    {
+      "_id": "pIr9R7od3JLp3Ton",
+      "c": [
+        2249,
+        8,
+        2204,
+        8
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.pIr9R7od3JLp3Ton"
+    },
+    {
+      "_id": "yWhFu13yhYVOidz8",
+      "c": [
+        2204,
+        8,
+        2154,
+        0
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!G6VFd9iyd5LxXqYd.yWhFu13yhYVOidz8"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "eZLEVYf8s3GAtTvy",
+      "x": 3349,
+      "y": 2069,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.eZLEVYf8s3GAtTvy"
+    },
+    {
+      "_id": "h3g9pprTqXP8h15b",
+      "x": 1347,
+      "y": 2774,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.h3g9pprTqXP8h15b"
+    },
+    {
+      "_id": "a2q8YtPO1pEcTdg4",
+      "x": 2403,
+      "y": 2402,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.a2q8YtPO1pEcTdg4"
+    },
+    {
+      "_id": "asyrgLOqEHAMAipn",
+      "x": 29,
+      "y": 228,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.asyrgLOqEHAMAipn"
+    },
+    {
+      "_id": "o4FbUsQSoYl8zRbd",
+      "x": 1260,
+      "y": 553,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.o4FbUsQSoYl8zRbd"
+    },
+    {
+      "_id": "sWhSiiuQ5pfFiCPl",
+      "x": 1918,
+      "y": 543,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.sWhSiiuQ5pfFiCPl"
+    },
+    {
+      "_id": "BrUf7kthW0LYQ6JZ",
+      "x": 3591,
+      "y": 1028,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.BrUf7kthW0LYQ6JZ"
+    },
+    {
+      "_id": "tTjPHKAYvwbkPNfF",
+      "x": 2367,
+      "y": 1359,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.tTjPHKAYvwbkPNfF"
+    },
+    {
+      "_id": "doOJmteDSofZhh7C",
+      "x": 49,
+      "y": 2500,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.doOJmteDSofZhh7C"
+    },
+    {
+      "_id": "6X8KCRtlc6FYsris",
+      "x": 1140,
+      "y": 1845,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.6X8KCRtlc6FYsris"
+    },
+    {
+      "_id": "uiNPCu12nZXzCi2W",
+      "x": 1465,
+      "y": 1583,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!G6VFd9iyd5LxXqYd.uiNPCu12nZXzCi2W"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "LrbxDNDEJM2nK8jN",
+      "name": "Volver a la ciudad (norte)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "borde-n"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "NgXiAcLJZwOprMmI",
+          "name": "Volver a la ciudad (norte)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.AfjtlNq0ruqsO1zl.Region.vdglIQK24os9BiTL"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!G6VFd9iyd5LxXqYd.LrbxDNDEJM2nK8jN.NgXiAcLJZwOprMmI"
+        }
+      ],
+      "_key": "!scenes.regions!G6VFd9iyd5LxXqYd.LrbxDNDEJM2nK8jN"
+    },
+    {
+      "_id": "cE2wqRlLZ568iK4t",
+      "name": "Volver a la ciudad (sur)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 2850,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "borde-s"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "SqeEHLPwKH98ypBt",
+          "name": "Volver a la ciudad (sur)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.AfjtlNq0ruqsO1zl.Region.vdglIQK24os9BiTL"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!G6VFd9iyd5LxXqYd.cE2wqRlLZ568iK4t.SqeEHLPwKH98ypBt"
+        }
+      ],
+      "_key": "!scenes.regions!G6VFd9iyd5LxXqYd.cE2wqRlLZ568iK4t"
+    },
+    {
+      "_id": "9L8uveAVuzG4bj02",
+      "name": "Volver a la ciudad (oeste)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "borde-o"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "VpLFhR5WcDcuJvsd",
+          "name": "Volver a la ciudad (oeste)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.AfjtlNq0ruqsO1zl.Region.vdglIQK24os9BiTL"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!G6VFd9iyd5LxXqYd.9L8uveAVuzG4bj02.VpLFhR5WcDcuJvsd"
+        }
+      ],
+      "_key": "!scenes.regions!G6VFd9iyd5LxXqYd.9L8uveAVuzG4bj02"
+    },
+    {
+      "_id": "df3XuwxbT8JSvynp",
+      "name": "Volver a la ciudad (este)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3850,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "borde-e"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "Lh5VF38VTMx701mF",
+          "name": "Volver a la ciudad (este)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.AfjtlNq0ruqsO1zl.Region.vdglIQK24os9BiTL"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!G6VFd9iyd5LxXqYd.df3XuwxbT8JSvynp.Lh5VF38VTMx701mF"
+        }
+      ],
+      "_key": "!scenes.regions!G6VFd9iyd5LxXqYd.df3XuwxbT8JSvynp"
+    },
+    {
+      "_id": "zkwCEgWNFrWSm9dE",
+      "name": "Llegada desde la ciudad",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2355,
+          "y": 2642,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "llegada"
+        }
+      },
+      "behaviors": [],
+      "_key": "!scenes.regions!G6VFd9iyd5LxXqYd.zkwCEgWNFrWSm9dE"
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "L3cbviHp0XnMuEuc",
+      "name": "Quimera suelta",
+      "displayName": 30,
+      "actorId": "UpZ0DCdeSgMIlyXC",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/quimera-suelta.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1450,
+      "y": 1800,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "NkLBnS4N0V4L0ZzQ",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": true,
+      "disposition": -1,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "alameda-farmacia",
+          "pnj": "quimera-suelta"
+        }
+      },
+      "_key": "!scenes.tokens!G6VFd9iyd5LxXqYd.L3cbviHp0XnMuEuc"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "sWnMhNOkKec62onw",
+      "entryId": "hoj1rJUeaTvA06gq",
+      "pageId": "r1N5PDVgmp5EGVVW",
+      "x": 2000,
+      "y": 120,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "La Alameda · la farmacia de guardia",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "alameda-farmacia"
+        }
+      },
+      "_key": "!scenes.notes!G6VFd9iyd5LxXqYd.sWnMhNOkKec62onw"
+    },
+    {
+      "_id": "hfDUd2F0OxxRVyLb",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "6To8Yw00K4z0Y2ac",
+      "x": 1554,
+      "y": 1639,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/light.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Farmacia de guardia de la Alameda",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "alameda-farmacia",
+          "poi": "farmacia-guardia"
+        }
+      },
+      "_key": "!scenes.notes!G6VFd9iyd5LxXqYd.hfDUd2F0OxxRVyLb"
+    }
+  ],
+  "sounds": [],
+  "tiles": [],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "sector:alameda-farmacia",
+      "sector": "alameda-farmacia",
+      "nota": "La Alameda Principal y la esquina de Larios de madrugada: la farmacia 24 h, borrachos, un coche patrulla. Datos de OpenStreetMap (© OpenStreetMap contributors, ODbL).",
+      "provisional": false
+    },
+    "dvv-mapas-dd": {
+      "origen": "dungeondraft",
+      "mejoras": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  },
+  "thumb": null
+}

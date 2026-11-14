@@ -1,0 +1,861 @@
+{
+  "_id": "XgYq6ffoIXF7owm3",
+  "_key": "!scenes!XgYq6ffoIXF7owm3",
+  "name": "[DD] Málaga · El Perchel · la estación y el hostal",
+  "folder": "AbeA5RDwYQ09enAR",
+  "navigation": false,
+  "navOrder": 260,
+  "width": 4000,
+  "height": 3000,
+  "padding": 0,
+  "playlist": "snnFlU2hqHvbR946",
+  "playlistSound": "FF022xF8wznFgSm4",
+  "grid": {
+    "type": 1,
+    "size": 50,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.8,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "levels": [
+    {
+      "_id": "GzuCWhdKZ19qpKLm",
+      "name": "Calle",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/dvv-mapas-dd/assets/mapas/sectores/perchel-estacion.webp",
+        "color": "#0b0d10"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!XgYq6ffoIXF7owm3.GzuCWhdKZ19qpKLm"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "ObZ9gWn28VOzSV2N",
+      "c": [
+        3860,
+        1039,
+        3748,
+        845
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.ObZ9gWn28VOzSV2N"
+    },
+    {
+      "_id": "jncomh8zXBGZvmfm",
+      "c": [
+        3748,
+        845,
+        3657,
+        897
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.jncomh8zXBGZvmfm"
+    },
+    {
+      "_id": "y2yLeLeNIDJFfI0j",
+      "c": [
+        3657,
+        897,
+        3690,
+        954
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.y2yLeLeNIDJFfI0j"
+    },
+    {
+      "_id": "0veWPd85ktQHXH80",
+      "c": [
+        3690,
+        954,
+        3769,
+        1091
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.0veWPd85ktQHXH80"
+    },
+    {
+      "_id": "mU00zkfXTrzBjnXZ",
+      "c": [
+        3769,
+        1091,
+        3860,
+        1039
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.mU00zkfXTrzBjnXZ"
+    },
+    {
+      "_id": "wkAHb05n4cvSPGwg",
+      "c": [
+        0,
+        606,
+        51,
+        687
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.wkAHb05n4cvSPGwg"
+    },
+    {
+      "_id": "ccx3eI5hUGbw86UK",
+      "c": [
+        51,
+        687,
+        396,
+        1294
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.ccx3eI5hUGbw86UK"
+    },
+    {
+      "_id": "3HxnEQKCgcRD6JsO",
+      "c": [
+        396,
+        1294,
+        728,
+        1875
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.3HxnEQKCgcRD6JsO"
+    },
+    {
+      "_id": "jJmd7YJMJWAJbQUB",
+      "c": [
+        728,
+        1875,
+        773,
+        1949
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.jJmd7YJMJWAJbQUB"
+    },
+    {
+      "_id": "cxwGFQCM4GHnMYys",
+      "c": [
+        773,
+        1949,
+        1022,
+        2383
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.cxwGFQCM4GHnMYys"
+    },
+    {
+      "_id": "NWpTTjiTy1yRx4OY",
+      "c": [
+        1022,
+        2383,
+        1072,
+        2470
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.NWpTTjiTy1yRx4OY"
+    },
+    {
+      "_id": "xAFEy7ZDrbTCuzCM",
+      "c": [
+        1072,
+        2470,
+        1376,
+        3000
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.xAFEy7ZDrbTCuzCM"
+    },
+    {
+      "_id": "d63FAXHOyuv5bzNu",
+      "c": [
+        2081,
+        1214,
+        2366,
+        1706
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.d63FAXHOyuv5bzNu"
+    },
+    {
+      "_id": "Dvuy2grzUPlRH3S9",
+      "c": [
+        2366,
+        1706,
+        2613,
+        2130
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.Dvuy2grzUPlRH3S9"
+    },
+    {
+      "_id": "2lClJwsG2XfDEtPs",
+      "c": [
+        2613,
+        2130,
+        3180,
+        1785
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.2lClJwsG2XfDEtPs"
+    },
+    {
+      "_id": "XsmLf8NCOzfjBfMX",
+      "c": [
+        3180,
+        1785,
+        2916,
+        1332
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.XsmLf8NCOzfjBfMX"
+    },
+    {
+      "_id": "dPcsbVdjlTpf30Jt",
+      "c": [
+        2916,
+        1332,
+        2651,
+        881
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.dPcsbVdjlTpf30Jt"
+    },
+    {
+      "_id": "BCgeaquYyxiDmJRy",
+      "c": [
+        2651,
+        881,
+        2081,
+        1214
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!XgYq6ffoIXF7owm3.BCgeaquYyxiDmJRy"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "v1IxsbcH9WIrw3Av",
+      "x": 2939,
+      "y": 1126,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!XgYq6ffoIXF7owm3.v1IxsbcH9WIrw3Av"
+    },
+    {
+      "_id": "pNA6xhkWlXc5K5XB",
+      "x": 3559,
+      "y": 2220,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!XgYq6ffoIXF7owm3.pNA6xhkWlXc5K5XB"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "eAPcQ16rFkyCGGEO",
+      "name": "Volver a la ciudad (norte)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "perchel-estacion",
+          "region": "borde-n"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "bub9IoOsICAy3cxI",
+          "name": "Volver a la ciudad (norte)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.AfjtlNq0ruqsO1zl.Region.yzZ87THND7tehChW"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!XgYq6ffoIXF7owm3.eAPcQ16rFkyCGGEO.bub9IoOsICAy3cxI"
+        }
+      ],
+      "_key": "!scenes.regions!XgYq6ffoIXF7owm3.eAPcQ16rFkyCGGEO"
+    },
+    {
+      "_id": "slBWBHSrrfNQzgdc",
+      "name": "Volver a la ciudad (sur)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 2850,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "perchel-estacion",
+          "region": "borde-s"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "nJQlV9vGfy0SLt6m",
+          "name": "Volver a la ciudad (sur)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.AfjtlNq0ruqsO1zl.Region.yzZ87THND7tehChW"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!XgYq6ffoIXF7owm3.slBWBHSrrfNQzgdc.nJQlV9vGfy0SLt6m"
+        }
+      ],
+      "_key": "!scenes.regions!XgYq6ffoIXF7owm3.slBWBHSrrfNQzgdc"
+    },
+    {
+      "_id": "3xbs5ttcYzfgCWch",
+      "name": "Volver a la ciudad (oeste)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "perchel-estacion",
+          "region": "borde-o"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "TexkTsbZXYO8gxEV",
+          "name": "Volver a la ciudad (oeste)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.AfjtlNq0ruqsO1zl.Region.yzZ87THND7tehChW"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!XgYq6ffoIXF7owm3.3xbs5ttcYzfgCWch.TexkTsbZXYO8gxEV"
+        }
+      ],
+      "_key": "!scenes.regions!XgYq6ffoIXF7owm3.3xbs5ttcYzfgCWch"
+    },
+    {
+      "_id": "peCOV3Ej7xFwQccV",
+      "name": "Volver a la ciudad (este)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3850,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "perchel-estacion",
+          "region": "borde-e"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "JDx3mwJMU8lyUm64",
+          "name": "Volver a la ciudad (este)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.AfjtlNq0ruqsO1zl.Region.yzZ87THND7tehChW"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!XgYq6ffoIXF7owm3.peCOV3Ej7xFwQccV.JDx3mwJMU8lyUm64"
+        }
+      ],
+      "_key": "!scenes.regions!XgYq6ffoIXF7owm3.peCOV3Ej7xFwQccV"
+    },
+    {
+      "_id": "REMkoL7tPMSvL2q8",
+      "name": "Llegada desde la ciudad",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3193,
+          "y": 709,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "perchel-estacion",
+          "region": "llegada"
+        }
+      },
+      "behaviors": [],
+      "_key": "!scenes.regions!XgYq6ffoIXF7owm3.REMkoL7tPMSvL2q8"
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "O9TMk86amxKaq6A4",
+      "name": "Durmiente",
+      "displayName": 30,
+      "actorId": "62xFjZPXiec7OFTE",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1900,
+      "y": 1650,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "GzuCWhdKZ19qpKLm",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": true,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "perchel-estacion",
+          "pnj": "durmiente"
+        }
+      },
+      "_key": "!scenes.tokens!XgYq6ffoIXF7owm3.O9TMk86amxKaq6A4"
+    },
+    {
+      "_id": "8mT8Ort8Bz1pW3sk",
+      "name": "Taxi de la estación",
+      "displayName": 30,
+      "actorId": "SBxFIEpmtSIIXHdA",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/taxi-malaga.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 3539,
+      "y": 519,
+      "width": 2,
+      "height": 4,
+      "elevation": 0,
+      "level": "GzuCWhdKZ19qpKLm",
+      "rotation": 331,
+      "alpha": 1,
+      "lockRotation": false,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "perchel-estacion",
+          "vehiculo": "taxi-malaga",
+          "nombreBase": "Taxi de la estación",
+          "pasajeros": []
+        }
+      },
+      "_key": "!scenes.tokens!XgYq6ffoIXF7owm3.8mT8Ort8Bz1pW3sk"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "u7e0eQ620MrqrzCR",
+      "entryId": "hoj1rJUeaTvA06gq",
+      "pageId": "WYLDNb1VE30ljnNC",
+      "x": 2000,
+      "y": 120,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "El Perchel · la estación y el hostal",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "perchel-estacion"
+        }
+      },
+      "_key": "!scenes.notes!XgYq6ffoIXF7owm3.u7e0eQ620MrqrzCR"
+    },
+    {
+      "_id": "BxxkEEVYpsBET5Y7",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "pv4EdjdoMhyMhbPi",
+      "x": 2669,
+      "y": 1500,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/door-exit.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Hostal Andalucía y locutorio",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "perchel-estacion",
+          "poi": "hostal-perchel"
+        }
+      },
+      "_key": "!scenes.notes!XgYq6ffoIXF7owm3.BxxkEEVYpsBET5Y7"
+    }
+  ],
+  "sounds": [],
+  "tiles": [],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "sector:perchel-estacion",
+      "sector": "perchel-estacion",
+      "nota": "Frente a María Zambrano: hostal barato, locutorio, taxis, cámaras de la estación. Datos de OpenStreetMap (© OpenStreetMap contributors, ODbL).",
+      "provisional": false
+    },
+    "dvv-mapas-dd": {
+      "origen": "dungeondraft",
+      "mejoras": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  },
+  "thumb": null
+}

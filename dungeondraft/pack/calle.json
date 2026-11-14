@@ -1,0 +1,224 @@
+{
+ "arbol-cementerio-ingles-00": {
+  "tipo": "arbol",
+  "sector": "cementerio-ingles",
+  "radio_m": 3.4976294044405223
+ },
+ "arbol-cementerio-ingles-02": {
+  "tipo": "arbol",
+  "sector": "cementerio-ingles",
+  "radio_m": 3.321936667710543
+ },
+ "arbol-cementerio-ingles-03": {
+  "tipo": "arbol",
+  "sector": "cementerio-ingles",
+  "radio_m": 2.982471415027976
+ },
+ "arbol-cementerio-ingles-04": {
+  "tipo": "arbol",
+  "sector": "cementerio-ingles",
+  "radio_m": 2.7056054186075924
+ },
+ "arbol-cementerio-ingles-05": {
+  "tipo": "arbol",
+  "sector": "cementerio-ingles",
+  "radio_m": 2.3255119021981954
+ },
+ "arbol-comisaria-02": {
+  "tipo": "arbol",
+  "sector": "comisaria",
+  "radio_m": 3.351081706956029
+ },
+ "arbol-comisaria-03": {
+  "tipo": "arbol",
+  "sector": "comisaria",
+  "radio_m": 3.2414759356528524
+ },
+ "arbol-comisaria-05": {
+  "tipo": "arbol",
+  "sector": "comisaria",
+  "radio_m": 3.106243609637022
+ },
+ "arbol-martiricos-laboratorio-02": {
+  "tipo": "arbol",
+  "sector": "martiricos-laboratorio",
+  "radio_m": 3.4888483442366125
+ },
+ "arbol-martiricos-laboratorio-03": {
+  "tipo": "arbol",
+  "sector": "martiricos-laboratorio",
+  "radio_m": 3.47774216234684
+ },
+ "arbol-martiricos-laboratorio-11": {
+  "tipo": "arbol",
+  "sector": "martiricos-laboratorio",
+  "radio_m": 2.5738303933292626
+ },
+ "arbol-martiricos-laboratorio-14": {
+  "tipo": "arbol",
+  "sector": "martiricos-laboratorio",
+  "radio_m": 2.0411206897348166
+ },
+ "farola-martiricos-laboratorio-00": {
+  "tipo": "farola",
+  "sector": "martiricos-laboratorio",
+  "brazo_grados": 180
+ },
+ "farola-martiricos-laboratorio-01": {
+  "tipo": "farola",
+  "sector": "martiricos-laboratorio",
+  "brazo_grados": 180
+ },
+ "azotea-comisaria-07": {
+  "tipo": "azotea",
+  "sector": "comisaria",
+  "w_m": 2.52,
+  "h_m": 1.4
+ },
+ "azotea-comisaria-09": {
+  "tipo": "azotea",
+  "sector": "comisaria",
+  "w_m": 2.7,
+  "h_m": 2.76
+ },
+ "azotea-huelin-garaje-01": {
+  "tipo": "azotea",
+  "sector": "huelin-garaje",
+  "w_m": 1.92,
+  "h_m": 1.08
+ },
+ "azotea-huelin-garaje-02": {
+  "tipo": "azotea",
+  "sector": "huelin-garaje",
+  "w_m": 0.98,
+  "h_m": 0.86
+ },
+ "azotea-huelin-garaje-03": {
+  "tipo": "azotea",
+  "sector": "huelin-garaje",
+  "w_m": 2.16,
+  "h_m": 2.08
+ },
+ "azotea-huelin-garaje-04": {
+  "tipo": "azotea",
+  "sector": "huelin-garaje",
+  "w_m": 1.54,
+  "h_m": 1.04
+ },
+ "azotea-huelin-garaje-05": {
+  "tipo": "azotea",
+  "sector": "huelin-garaje",
+  "w_m": 1.6,
+  "h_m": 1.18
+ },
+ "azotea-martiricos-laboratorio-01": {
+  "tipo": "azotea",
+  "sector": "martiricos-laboratorio",
+  "w_m": 1.3,
+  "h_m": 1.2
+ },
+ "azotea-martiricos-laboratorio-03": {
+  "tipo": "azotea",
+  "sector": "martiricos-laboratorio",
+  "w_m": 2.72,
+  "h_m": 3.0
+ },
+ "azotea-martiricos-laboratorio-04": {
+  "tipo": "azotea",
+  "sector": "martiricos-laboratorio",
+  "w_m": 1.24,
+  "h_m": 0.84
+ },
+ "azotea-martiricos-laboratorio-05": {
+  "tipo": "azotea",
+  "sector": "martiricos-laboratorio",
+  "w_m": 1.64,
+  "h_m": 1.64
+ },
+ "azotea-martiricos-laboratorio-06": {
+  "tipo": "azotea",
+  "sector": "martiricos-laboratorio",
+  "w_m": 1.0,
+  "h_m": 0.72
+ },
+ "azotea-huelin-plaza-01": {
+  "tipo": "azotea",
+  "sector": "huelin-plaza",
+  "w_m": 1.06,
+  "h_m": 0.76
+ },
+ "azotea-huelin-plaza-02": {
+  "tipo": "azotea",
+  "sector": "huelin-plaza",
+  "w_m": 1.24,
+  "h_m": 0.8
+ },
+ "azotea-huelin-plaza-03": {
+  "tipo": "azotea",
+  "sector": "huelin-plaza",
+  "w_m": 1.56,
+  "h_m": 1.58
+ },
+ "azotea-huelin-plaza-04": {
+  "tipo": "azotea",
+  "sector": "huelin-plaza",
+  "w_m": 3.38,
+  "h_m": 2.3
+ },
+ "azotea-convento-gaona-15": {
+  "tipo": "azotea",
+  "sector": "convento-gaona",
+  "w_m": 1.94,
+  "h_m": 1.96
+ },
+ "tumba-00": {
+  "tipo": "tumba",
+  "w_m": 1.84375,
+  "h_m": 3.640625
+ },
+ "tumba-01": {
+  "tipo": "tumba",
+  "w_m": 1.84375,
+  "h_m": 3.7421875
+ },
+ "tumba-02": {
+  "tipo": "tumba",
+  "w_m": 1.859375,
+  "h_m": 3.65625
+ },
+ "tumba-04": {
+  "tipo": "tumba",
+  "w_m": 1.8984375,
+  "h_m": 3.65625
+ },
+ "tumba-05": {
+  "tipo": "tumba",
+  "w_m": 1.84375,
+  "h_m": 3.65625
+ },
+ "tumba-07": {
+  "tipo": "tumba",
+  "w_m": 1.921875,
+  "h_m": 3.703125
+ },
+ "tumba-08": {
+  "tipo": "tumba",
+  "w_m": 1.859375,
+  "h_m": 3.71875
+ },
+ "tumba-09": {
+  "tipo": "tumba",
+  "w_m": 1.84375,
+  "h_m": 3.65625
+ },
+ "tumba-10": {
+  "tipo": "tumba",
+  "w_m": 1.859375,
+  "h_m": 3.6796875
+ },
+ "tumba-11": {
+  "tipo": "tumba",
+  "w_m": 1.84375,
+  "h_m": 3.6796875
+ }
+}

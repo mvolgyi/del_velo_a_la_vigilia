@@ -1,0 +1,59 @@
+{
+  "id": "dvv-mapas-dd",
+  "title": "Del Velo a la Vigilia — mapas Dungeondraft (prueba)",
+  "description": "Módulo de prueba: las escenas de la crónica Somnia Biotech con los mapas rehechos en Dungeondraft (interiores y sectores de Málaga). Requiere el módulo principal y la crónica importada en el mundo (journals, actores y tiles). No reemplaza nada: agrega un compendio de escenas «[DD] …».",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "mvolgyi",
+      "url": "https://github.com/mvolgyi"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.365"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "del-velo-a-la-vigilia",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.6.5"
+        }
+      }
+    ],
+    "systems": [
+      {
+        "id": "wod5e",
+        "type": "system",
+        "manifest": "https://github.com/WoD5E-Developers/wod5e/releases/latest/download/system.json",
+        "compatibility": {
+          "minimum": "5.3.0"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "escenas-dd",
+      "label": "Escenas — mapas Dungeondraft (prueba)",
+      "path": "packs/escenas-dd",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Del Velo a la Vigilia — prueba DD",
+      "sorting": "a",
+      "color": "#2f5f6c",
+      "packs": [
+        "escenas-dd"
+      ]
+    }
+  ]
+}

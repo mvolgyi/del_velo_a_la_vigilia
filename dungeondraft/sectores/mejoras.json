@@ -1,0 +1,26 @@
+{
+ "huelin-garaje": {
+  "centro": {
+   "lat": 36.6985,
+   "lon": -4.4464
+  },
+  "_mejoras": "El original caía en un parque con canchas (el POI quedaba en un lugar abierto): se mueve 300 m al sur, al grupo de naves y talleres pegado a la Avenida de Velázquez (la antigua Carretera de Cádiz), como lo describe la sala.",
+  "ubicaciones": {
+   "garaje-huelin": {
+    "lat": 36.69853,
+    "lon": -4.44628
+   }
+  }
+ },
+ "convento-gaona": {
+  "dd": {
+   "tejado": [
+    13078143
+   ],
+   "claustro": [
+    13078143
+   ]
+  },
+  "_mejoras": "El convento no se distinguía entre las azoteas: tejado de tejas y patio de claustro en su edificio."
+ }
+}

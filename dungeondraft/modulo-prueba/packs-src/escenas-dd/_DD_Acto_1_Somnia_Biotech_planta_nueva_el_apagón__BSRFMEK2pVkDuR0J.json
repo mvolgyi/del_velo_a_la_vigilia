@@ -1,0 +1,2277 @@
+{
+  "playlist": "RREVIAminsF37jT3",
+  "playlistSound": "zl4QyC5jr06y0na6",
+  "_id": "BSRFMEK2pVkDuR0J",
+  "_key": "!scenes!BSRFMEK2pVkDuR0J",
+  "name": "[DD] Acto 1 · Somnia Biotech — planta nueva (el apagón)",
+  "folder": "AbeA5RDwYQ09enAR",
+  "navigation": false,
+  "navOrder": 10,
+  "width": 2400,
+  "height": 1800,
+  "padding": 0,
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.9,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "levels": [
+    {
+      "_id": "RScdXbOBxUhtSnOe",
+      "name": "Suelo",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/dvv-mapas-dd/assets/mapas/somnia-planta-nueva.webp",
+        "color": "#000000"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!BSRFMEK2pVkDuR0J.RScdXbOBxUhtSnOe"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "wlAj1d2GDs2GScaP",
+      "c": [
+        150,
+        150,
+        2250,
+        150
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.wlAj1d2GDs2GScaP"
+    },
+    {
+      "_id": "9YAowDGTCtTczgcE",
+      "c": [
+        150,
+        600,
+        300,
+        600
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.9YAowDGTCtTczgcE"
+    },
+    {
+      "_id": "d3yW9E2iXopkJWPL",
+      "c": [
+        450,
+        600,
+        750,
+        600
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.d3yW9E2iXopkJWPL"
+    },
+    {
+      "_id": "lhq3MKnaXri8mBje",
+      "c": [
+        900,
+        600,
+        1125,
+        600
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.lhq3MKnaXri8mBje"
+    },
+    {
+      "_id": "6XYD7OMN3LhjKN8L",
+      "c": [
+        1275,
+        600,
+        1350,
+        600
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.6XYD7OMN3LhjKN8L"
+    },
+    {
+      "_id": "rBVGVQ9MD0BvgS9G",
+      "c": [
+        150,
+        150,
+        150,
+        1650
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.rBVGVQ9MD0BvgS9G"
+    },
+    {
+      "_id": "V4VDtc50XQxVYfIH",
+      "c": [
+        600,
+        150,
+        600,
+        600
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.V4VDtc50XQxVYfIH"
+    },
+    {
+      "_id": "j3tpS7qTViYpTrnK",
+      "c": [
+        1050,
+        150,
+        1050,
+        600
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.j3tpS7qTViYpTrnK"
+    },
+    {
+      "_id": "MGnkG9QvKMdaDMJi",
+      "c": [
+        1050,
+        750,
+        1050,
+        1050
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.MGnkG9QvKMdaDMJi"
+    },
+    {
+      "_id": "BgXSbuegwUR0FwNL",
+      "c": [
+        1350,
+        150,
+        1350,
+        600
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.BgXSbuegwUR0FwNL"
+    },
+    {
+      "_id": "FRbJE7w1FdjjohaD",
+      "c": [
+        1350,
+        750,
+        1350,
+        1050
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.FRbJE7w1FdjjohaD"
+    },
+    {
+      "_id": "CCpasnnltEduPaWE",
+      "c": [
+        1350,
+        1200,
+        1350,
+        1350
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.CCpasnnltEduPaWE"
+    },
+    {
+      "_id": "sddUTd0Ws2ucG8go",
+      "c": [
+        1350,
+        1500,
+        1350,
+        1650
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.sddUTd0Ws2ucG8go"
+    },
+    {
+      "_id": "V5NG4rtpEUdvgrl6",
+      "c": [
+        150,
+        750,
+        375,
+        750
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.V5NG4rtpEUdvgrl6"
+    },
+    {
+      "_id": "nFRYEmvjiXahoPF6",
+      "c": [
+        525,
+        750,
+        825,
+        750
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.nFRYEmvjiXahoPF6"
+    },
+    {
+      "_id": "2rMiuCyv6JtUTCJU",
+      "c": [
+        975,
+        750,
+        1125,
+        750
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.2rMiuCyv6JtUTCJU"
+    },
+    {
+      "_id": "5i0WduYfFbcoXP5X",
+      "c": [
+        1275,
+        750,
+        1350,
+        750
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.5i0WduYfFbcoXP5X"
+    },
+    {
+      "_id": "UUlTBRc5pnrnzu5X",
+      "c": [
+        150,
+        1200,
+        225,
+        1200
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.UUlTBRc5pnrnzu5X"
+    },
+    {
+      "_id": "KOkUzMp0k7KgFHIC",
+      "c": [
+        675,
+        1200,
+        1350,
+        1200
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.KOkUzMp0k7KgFHIC"
+    },
+    {
+      "_id": "mmMX1KSBqCxidOPT",
+      "c": [
+        2250,
+        1200,
+        2400,
+        1200
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.mmMX1KSBqCxidOPT"
+    },
+    {
+      "_id": "RgJvsMFpSNSNneTR",
+      "c": [
+        750,
+        750,
+        750,
+        1050
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.RgJvsMFpSNSNneTR"
+    },
+    {
+      "_id": "EpgUXhX8huPe9zdn",
+      "c": [
+        750,
+        1200,
+        750,
+        1650
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.EpgUXhX8huPe9zdn"
+    },
+    {
+      "_id": "wa9xF8mLJ8xn9Om7",
+      "c": [
+        150,
+        1650,
+        300,
+        1650
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.wa9xF8mLJ8xn9Om7"
+    },
+    {
+      "_id": "2zJWGOEXwL2tp9eJ",
+      "c": [
+        600,
+        1650,
+        1650,
+        1650
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.2zJWGOEXwL2tp9eJ"
+    },
+    {
+      "_id": "EQdBJ1XZ3z6DqUrL",
+      "c": [
+        1800,
+        1650,
+        1950,
+        1650
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.EQdBJ1XZ3z6DqUrL"
+    },
+    {
+      "_id": "ifv26GP6I4CQJRJF",
+      "c": [
+        750,
+        1050,
+        1350,
+        1050
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.ifv26GP6I4CQJRJF"
+    },
+    {
+      "_id": "og6QLgKy7HmTAjBN",
+      "c": [
+        1500,
+        1050,
+        2250,
+        1050
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.og6QLgKy7HmTAjBN"
+    },
+    {
+      "_id": "tUKd043iolBHAaGu",
+      "c": [
+        1500,
+        750,
+        1500,
+        825
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.tUKd043iolBHAaGu"
+    },
+    {
+      "_id": "H6uAwhQgrdODL3LA",
+      "c": [
+        1500,
+        975,
+        1500,
+        1050
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.H6uAwhQgrdODL3LA"
+    },
+    {
+      "_id": "tP3vvTQmhFUrAeaC",
+      "c": [
+        2250,
+        150,
+        2250,
+        1275
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.tP3vvTQmhFUrAeaC"
+    },
+    {
+      "_id": "fPfuCZs4KI8SeWF5",
+      "c": [
+        2250,
+        1425,
+        2250,
+        1650
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.fPfuCZs4KI8SeWF5"
+    },
+    {
+      "_id": "PjrI0Fn8ybzd4V2q",
+      "c": [
+        2250,
+        1500,
+        2400,
+        1500
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.PjrI0Fn8ybzd4V2q"
+    },
+    {
+      "_id": "TIuEpzdbiPzdqfNK",
+      "c": [
+        2400,
+        1200,
+        2400,
+        1500
+      ],
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.TIuEpzdbiPzdqfNK"
+    },
+    {
+      "_id": "nX02mMvv0U9qiz8m",
+      "c": [
+        300,
+        600,
+        450,
+        600
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.nX02mMvv0U9qiz8m"
+    },
+    {
+      "_id": "rbEyDBcILi1SFhq8",
+      "c": [
+        750,
+        600,
+        900,
+        600
+      ],
+      "door": 1,
+      "ds": 2,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.rbEyDBcILi1SFhq8"
+    },
+    {
+      "_id": "5M8gUBofWQLYmF4e",
+      "c": [
+        1125,
+        600,
+        1275,
+        600
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.5M8gUBofWQLYmF4e"
+    },
+    {
+      "_id": "8SXNAe3Ky18DiLHf",
+      "c": [
+        375,
+        750,
+        525,
+        750
+      ],
+      "door": 1,
+      "ds": 2,
+      "doorSound": "slidingModern",
+      "sight": 0,
+      "light": 0,
+      "sound": 10,
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.8SXNAe3Ky18DiLHf"
+    },
+    {
+      "_id": "E8xY67G1k7MWuVUj",
+      "c": [
+        825,
+        750,
+        975,
+        750
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.E8xY67G1k7MWuVUj"
+    },
+    {
+      "_id": "7gqM4dKrwQw1rtNg",
+      "c": [
+        1125,
+        750,
+        1275,
+        750
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.7gqM4dKrwQw1rtNg"
+    },
+    {
+      "_id": "QZNHnoeoo0L3dk38",
+      "c": [
+        300,
+        1650,
+        600,
+        1650
+      ],
+      "door": 1,
+      "ds": 2,
+      "doorSound": "slidingModern",
+      "sight": 0,
+      "light": 0,
+      "sound": 10,
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.QZNHnoeoo0L3dk38"
+    },
+    {
+      "_id": "gemLno2FmzfF0Rcq",
+      "c": [
+        750,
+        1050,
+        750,
+        1200
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.gemLno2FmzfF0Rcq"
+    },
+    {
+      "_id": "abOq9Nanyg1kTxt9",
+      "c": [
+        1350,
+        1050,
+        1350,
+        1200
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.abOq9Nanyg1kTxt9"
+    },
+    {
+      "_id": "D4v5znM2qXVcbb8S",
+      "c": [
+        1350,
+        600,
+        1350,
+        750
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "slidingModern",
+      "sight": 0,
+      "light": 0,
+      "sound": 10,
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.D4v5znM2qXVcbb8S"
+    },
+    {
+      "_id": "aLShrOnwyfcUsTY8",
+      "c": [
+        1500,
+        150,
+        1500,
+        750
+      ],
+      "move": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 20,
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.aLShrOnwyfcUsTY8"
+    },
+    {
+      "_id": "qPUwQdl0eoTLnmTQ",
+      "c": [
+        1500,
+        825,
+        1500,
+        975
+      ],
+      "door": 1,
+      "ds": 2,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.qPUwQdl0eoTLnmTQ"
+    },
+    {
+      "_id": "DUfGjCXJKrbQCdAn",
+      "c": [
+        1350,
+        1050,
+        1500,
+        1050
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.DUfGjCXJKrbQCdAn"
+    },
+    {
+      "_id": "WT8UcvXa9fCVChLx",
+      "c": [
+        1650,
+        1650,
+        1800,
+        1650
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "metal",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.WT8UcvXa9fCVChLx"
+    },
+    {
+      "_id": "RZ2J5XbKF3zpg5FZ",
+      "c": [
+        1950,
+        1650,
+        2250,
+        1650
+      ],
+      "door": 1,
+      "ds": 2,
+      "doorSound": "slidingMetalHeavy",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.RZ2J5XbKF3zpg5FZ"
+    },
+    {
+      "_id": "zVtI2u17ZhdVXt7V",
+      "c": [
+        2250,
+        1275,
+        2250,
+        1425
+      ],
+      "door": 1,
+      "ds": 1,
+      "doorSound": "industrial",
+      "_key": "!scenes.walls!BSRFMEK2pVkDuR0J.zVtI2u17ZhdVXt7V"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "j3e4Y9k1d3pIc7J6",
+      "name": "A la planta vieja",
+      "color": "#7b1c1c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2250,
+          "y": 1200,
+          "width": 150,
+          "height": 300,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [
+        {
+          "_id": "0PPgzq6UpwogYawh",
+          "name": "A la planta vieja",
+          "type": "teleportToken",
+          "system": {
+            "destinations": [
+              "Scene.cHXVbf8jRd4fYWAv.Region.ng0dLuIVPodBvtU4"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BSRFMEK2pVkDuR0J.j3e4Y9k1d3pIc7J6.0PPgzq6UpwogYawh"
+        }
+      ],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BSRFMEK2pVkDuR0J.j3e4Y9k1d3pIc7J6"
+    },
+    {
+      "_id": "v52hOvEW42C37hls",
+      "name": "Llegada desde la calle (Carretería · la fachada de Somnia)",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 375,
+          "y": 1320,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BSRFMEK2pVkDuR0J.v52hOvEW42C37hls"
+    },
+    {
+      "_id": "bTIOiKoKdPKrTz0t",
+      "name": "Salir a la calle (Carretería · la fachada de Somnia)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 375,
+          "y": 1500,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [
+        {
+          "_id": "PYndOLr2084YwNzK",
+          "name": "Salir a la calle (Carretería · la fachada de Somnia)",
+          "type": "teleportToken",
+          "system": {
+            "destinations": [
+              "Scene.O5ptR5bH8yLm2Whc.Region.ZjsaOPgGAa44ABpH"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BSRFMEK2pVkDuR0J.bTIOiKoKdPKrTz0t.PYndOLr2084YwNzK"
+        }
+      ],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BSRFMEK2pVkDuR0J.bTIOiKoKdPKrTz0t"
+    },
+    {
+      "_id": "UVR82Xne6wd5Byzl",
+      "name": "Llegada desde la calle (Carretería · la fachada de Somnia)",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1650,
+          "y": 1320,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BSRFMEK2pVkDuR0J.UVR82Xne6wd5Byzl"
+    },
+    {
+      "_id": "iLGBF4OVIX0BaePK",
+      "name": "Salir a la calle (Carretería · la fachada de Somnia)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1650,
+          "y": 1500,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [
+        {
+          "_id": "6v5O2iwhhdg3otDt",
+          "name": "Salir a la calle (Carretería · la fachada de Somnia)",
+          "type": "teleportToken",
+          "system": {
+            "destinations": [
+              "Scene.O5ptR5bH8yLm2Whc.Region.e0j9ovcrhZNE4sE1"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BSRFMEK2pVkDuR0J.iLGBF4OVIX0BaePK.6v5O2iwhhdg3otDt"
+        }
+      ],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BSRFMEK2pVkDuR0J.iLGBF4OVIX0BaePK"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "M5YE4Bx9nd8HrETm",
+      "name": "Emergencia · pasillo central oeste",
+      "x": 450,
+      "y": 675,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.6,
+        "angle": 360,
+        "bright": 0.91,
+        "dim": 4.57,
+        "color": "#d12a1e",
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "pulse",
+          "speed": 2,
+          "intensity": 3,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!BSRFMEK2pVkDuR0J.M5YE4Bx9nd8HrETm"
+    },
+    {
+      "_id": "Zx96ERSAonJVLSuM",
+      "name": "Emergencia · pasillo central este",
+      "x": 1050,
+      "y": 675,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.6,
+        "angle": 360,
+        "bright": 0.91,
+        "dim": 4.57,
+        "color": "#d12a1e",
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "pulse",
+          "speed": 2,
+          "intensity": 3,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!BSRFMEK2pVkDuR0J.Zx96ERSAonJVLSuM"
+    },
+    {
+      "_id": "fLAcz7tXKiSQFSyz",
+      "name": "Emergencia · pasillo de cristal norte",
+      "x": 1425,
+      "y": 300,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.6,
+        "angle": 360,
+        "bright": 0.91,
+        "dim": 4.57,
+        "color": "#d12a1e",
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "pulse",
+          "speed": 2,
+          "intensity": 3,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!BSRFMEK2pVkDuR0J.fLAcz7tXKiSQFSyz"
+    },
+    {
+      "_id": "hVCjakkWu2RNzPST",
+      "name": "Emergencia · pasillo de cristal sur",
+      "x": 1425,
+      "y": 825,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.6,
+        "angle": 360,
+        "bright": 0.91,
+        "dim": 4.57,
+        "color": "#d12a1e",
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "pulse",
+          "speed": 2,
+          "intensity": 3,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!BSRFMEK2pVkDuR0J.hVCjakkWu2RNzPST"
+    },
+    {
+      "_id": "jpCJA3Q3thn5VUIS",
+      "name": "Emergencia · pasillo de servicio",
+      "x": 1050,
+      "y": 1125,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.6,
+        "angle": 360,
+        "bright": 0.91,
+        "dim": 4.57,
+        "color": "#d12a1e",
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "pulse",
+          "speed": 2,
+          "intensity": 3,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!BSRFMEK2pVkDuR0J.jpCJA3Q3thn5VUIS"
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "F94z80rYSK5cSuCE",
+      "name": "Marcos",
+      "displayName": 30,
+      "actorId": "yWZmWOJ2RbCdY4Dq",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/marcos.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1900,
+      "y": 450,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "RScdXbOBxUhtSnOe",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": -1,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos",
+          "pnj": "marcos"
+        }
+      },
+      "_key": "!scenes.tokens!BSRFMEK2pVkDuR0J.F94z80rYSK5cSuCE"
+    },
+    {
+      "_id": "xgswe71WgAZHcy0v",
+      "name": "Durmiente 1",
+      "displayName": 30,
+      "actorId": "62xFjZPXiec7OFTE",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1735,
+      "y": 220,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "RScdXbOBxUhtSnOe",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos",
+          "pnj": "durmiente"
+        }
+      },
+      "_key": "!scenes.tokens!BSRFMEK2pVkDuR0J.xgswe71WgAZHcy0v"
+    },
+    {
+      "_id": "Vt12g06c4XNmQI5W",
+      "name": "Durmiente 2",
+      "displayName": 30,
+      "actorId": "62xFjZPXiec7OFTE",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2065,
+      "y": 220,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "RScdXbOBxUhtSnOe",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos",
+          "pnj": "durmiente"
+        }
+      },
+      "_key": "!scenes.tokens!BSRFMEK2pVkDuR0J.Vt12g06c4XNmQI5W"
+    },
+    {
+      "_id": "qQ7LSIGQwAaImXwf",
+      "name": "Durmiente 3",
+      "displayName": 30,
+      "actorId": "62xFjZPXiec7OFTE",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1735,
+      "y": 370,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "RScdXbOBxUhtSnOe",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos",
+          "pnj": "durmiente"
+        }
+      },
+      "_key": "!scenes.tokens!BSRFMEK2pVkDuR0J.qQ7LSIGQwAaImXwf"
+    },
+    {
+      "_id": "BFT0BojBy140KKHC",
+      "name": "Durmiente 4",
+      "displayName": 30,
+      "actorId": "62xFjZPXiec7OFTE",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2065,
+      "y": 370,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "RScdXbOBxUhtSnOe",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos",
+          "pnj": "durmiente"
+        }
+      },
+      "_key": "!scenes.tokens!BSRFMEK2pVkDuR0J.BFT0BojBy140KKHC"
+    },
+    {
+      "_id": "XTj65zzkgMCed672",
+      "name": "Durmiente 5",
+      "displayName": 30,
+      "actorId": "62xFjZPXiec7OFTE",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1735,
+      "y": 520,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "RScdXbOBxUhtSnOe",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos",
+          "pnj": "durmiente"
+        }
+      },
+      "_key": "!scenes.tokens!BSRFMEK2pVkDuR0J.XTj65zzkgMCed672"
+    },
+    {
+      "_id": "gWEx9NqEIVvO6szU",
+      "name": "Durmiente 6",
+      "displayName": 30,
+      "actorId": "62xFjZPXiec7OFTE",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2065,
+      "y": 520,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "RScdXbOBxUhtSnOe",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos",
+          "pnj": "durmiente"
+        }
+      },
+      "_key": "!scenes.tokens!BSRFMEK2pVkDuR0J.gWEx9NqEIVvO6szU"
+    },
+    {
+      "_id": "7yo5MPtz3fzx9uKy",
+      "name": "Elías Roca",
+      "displayName": 30,
+      "actorId": "O2GuehcZV88rKsKt",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/elias-roca.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1750,
+      "y": 1200,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "RScdXbOBxUhtSnOe",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": true,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "somnia-planta-nueva",
+          "sala": "Muelle de carga",
+          "pnj": "elias-roca"
+        }
+      },
+      "_key": "!scenes.tokens!BSRFMEK2pVkDuR0J.7yo5MPtz3fzx9uKy"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "aED9NlMIkYPariQ0",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "TkSKdqMg1EpC4wh2",
+      "x": 453,
+      "y": 1353,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A1",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Hall de entrada"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.aED9NlMIkYPariQ0"
+    },
+    {
+      "_id": "A3cQpLeiZPA7Aold",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "YlrMLF254MD1sThJ",
+      "x": 453,
+      "y": 1053,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A2",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Recepción"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.A3cQpLeiZPA7Aold"
+    },
+    {
+      "_id": "X9nSzi4xiKbpHBO5",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "IwPJOagZD4W4zeOf",
+      "x": 903,
+      "y": 828,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A3",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Seguridad"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.X9nSzi4xiKbpHBO5"
+    },
+    {
+      "_id": "z7GpM6j37kieqg37",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "fBpWYwjWlfT9V8y0",
+      "x": 750,
+      "y": 675,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A4",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Pasillo central"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.z7GpM6j37kieqg37"
+    },
+    {
+      "_id": "29FPg3ogHtL59Mwj",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "CHwuHk7HbTIKUdZ9",
+      "x": 378,
+      "y": 483,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A5",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Oficinas"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.29FPg3ogHtL59Mwj"
+    },
+    {
+      "_id": "jqjUlLIQAKNPBjEo",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "L49MNNrdDUq9N9co",
+      "x": 918,
+      "y": 423,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A6",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Sala de servidores"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.jqjUlLIQAKNPBjEo"
+    },
+    {
+      "_id": "cYdMR8ugYURJR3JX",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "vkVO36AWetUq1xf4",
+      "x": 1203,
+      "y": 528,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A7",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Vestuario"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.cYdMR8ugYURJR3JX"
+    },
+    {
+      "_id": "KDMXnxTKmZD1RpJ5",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "K75hytuuiNsAY7Of",
+      "x": 1158,
+      "y": 828,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A8",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Cuarto de limpieza"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.KDMXnxTKmZD1RpJ5"
+    },
+    {
+      "_id": "c0ia0tr9EV4Da5LF",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "9lgl0LKcW5upXPsl",
+      "x": 1050,
+      "y": 1125,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A9",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Pasillo de servicio"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.c0ia0tr9EV4Da5LF"
+    },
+    {
+      "_id": "ryJopTReWix1c0Cs",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "6Tcq01ZQnkkyDm7c",
+      "x": 1218,
+      "y": 1428,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A10",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Depósito"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.ryJopTReWix1c0Cs"
+    },
+    {
+      "_id": "MGs5ZVLeyXXmjAjR",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "bfBx5lsgbBDUCzYA",
+      "x": 1425,
+      "y": 600,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A11",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Pasillo de cristal"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.MGs5ZVLeyXXmjAjR"
+    },
+    {
+      "_id": "7R8nsDb58d477lu2",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "BYLgVBIku61LZDrw",
+      "x": 1953,
+      "y": 603,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A12",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.7R8nsDb58d477lu2"
+    },
+    {
+      "_id": "dElIHNjj0kWBJBLN",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "DcuAVwKUB6Zhtu7o",
+      "x": 1848,
+      "y": 1353,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A13",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Muelle de carga"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.dElIHNjj0kWBJBLN"
+    },
+    {
+      "_id": "tcVm2djBxeZaD6wO",
+      "entryId": "nVrnVWJrdwTKD0X8",
+      "pageId": "GDygwqbVEPnJ6VOt",
+      "x": 2325,
+      "y": 1350,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "A14",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "somnia-planta-nueva",
+          "sala": "Frontera con la planta vieja"
+        }
+      },
+      "_key": "!scenes.notes!BSRFMEK2pVkDuR0J.tcVm2djBxeZaD6wO"
+    }
+  ],
+  "sounds": [],
+  "tiles": [
+    {
+      "_id": "5Nh7d39BeXzZxAM4",
+      "name": "sofa espera",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-sofa-espera.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 219,
+      "y": 1455,
+      "width": 210,
+      "height": 78,
+      "elevation": 0,
+      "levels": [
+        "RScdXbOBxUhtSnOe"
+      ],
+      "sort": 0,
+      "rotation": 270,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "somnia-planta-nueva",
+          "tipo": "sofa"
+        }
+      },
+      "_key": "!scenes.tiles!BSRFMEK2pVkDuR0J.5Nh7d39BeXzZxAM4"
+    },
+    {
+      "_id": "sIpsDSldKgffYidB",
+      "name": "sofa espera",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-sofa-espera.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 681,
+      "y": 1455,
+      "width": 210,
+      "height": 78,
+      "elevation": 0,
+      "levels": [
+        "RScdXbOBxUhtSnOe"
+      ],
+      "sort": 1,
+      "rotation": 90,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "somnia-planta-nueva",
+          "tipo": "sofa"
+        }
+      },
+      "_key": "!scenes.tiles!BSRFMEK2pVkDuR0J.sIpsDSldKgffYidB"
+    },
+    {
+      "_id": "cRcTPVBvhZI0onvG",
+      "name": "mesa espera",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-mesa-espera.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 420,
+      "y": 1448,
+      "width": 120,
+      "height": 75,
+      "elevation": 0,
+      "levels": [
+        "RScdXbOBxUhtSnOe"
+      ],
+      "sort": 2,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "somnia-planta-nueva",
+          "tipo": "mesa"
+        }
+      },
+      "_key": "!scenes.tiles!BSRFMEK2pVkDuR0J.cRcTPVBvhZI0onvG"
+    },
+    {
+      "_id": "2OnNiq6hV25934kS",
+      "name": "silla oficina",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-silla-oficina.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 900,
+      "y": 906,
+      "width": 48,
+      "height": 48,
+      "elevation": 0,
+      "levels": [
+        "RScdXbOBxUhtSnOe"
+      ],
+      "sort": 3,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "somnia-planta-nueva",
+          "tipo": "silla"
+        }
+      },
+      "_key": "!scenes.tiles!BSRFMEK2pVkDuR0J.2OnNiq6hV25934kS"
+    },
+    {
+      "_id": "Ng5tYlWMpflaJVlY",
+      "name": "the cleaner's trolley and mop bucket",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-carro-limpieza.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1245,
+      "y": 863,
+      "width": 105,
+      "height": 60,
+      "elevation": 0,
+      "levels": [
+        "RScdXbOBxUhtSnOe"
+      ],
+      "sort": 4,
+      "rotation": 90,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "somnia-planta-nueva",
+          "tipo": "carro"
+        }
+      },
+      "_key": "!scenes.tiles!BSRFMEK2pVkDuR0J.Ng5tYlWMpflaJVlY"
+    },
+    {
+      "_id": "myUhoS6BSz5nva7a",
+      "name": "palet cajas",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-palet-cajas.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1260,
+      "y": 1560,
+      "width": 120,
+      "height": 120,
+      "elevation": 0,
+      "levels": [
+        "RScdXbOBxUhtSnOe"
+      ],
+      "sort": 5,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "somnia-planta-nueva",
+          "tipo": "palet"
+        }
+      },
+      "_key": "!scenes.tiles!BSRFMEK2pVkDuR0J.myUhoS6BSz5nva7a"
+    },
+    {
+      "_id": "l37BnAls09stjOEo",
+      "name": "palet cajas",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-palet-cajas.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1560,
+      "y": 1320,
+      "width": 120,
+      "height": 120,
+      "elevation": 0,
+      "levels": [
+        "RScdXbOBxUhtSnOe"
+      ],
+      "sort": 6,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "somnia-planta-nueva",
+          "tipo": "palet"
+        }
+      },
+      "_key": "!scenes.tiles!BSRFMEK2pVkDuR0J.l37BnAls09stjOEo"
+    },
+    {
+      "_id": "p0dyveGRzgmRyxFZ",
+      "name": "palet cajas",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-palet-cajas.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1740,
+      "y": 1380,
+      "width": 120,
+      "height": 120,
+      "elevation": 0,
+      "levels": [
+        "RScdXbOBxUhtSnOe"
+      ],
+      "sort": 7,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "somnia-planta-nueva",
+          "tipo": "palet"
+        }
+      },
+      "_key": "!scenes.tiles!BSRFMEK2pVkDuR0J.p0dyveGRzgmRyxFZ"
+    }
+  ],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "somnia-planta-nueva",
+      "nota": "Apagón: solo las luces de emergencia rojas de los pasillos. Las cerraduras magnéticas sin energía dejan TRABADAS la entrada principal, el control de acceso de recepción, la sala de servidores, el ala de ensayos y la persiana del muelle: los lectores solo pitan en rojo; el Narrador las destraba a mano. El vidrio del ala de ensayos es grueso e insonorizado: se ve todo, no se oye nada, no se pasa (muro de vidrio). La pesada puerta de la planta vieja (este del muelle) está abierta de par en par, como la encuentra el Limpiador. Por la puerta de servicio del muelle entra Elías con el bidón y la bengala (preset de luz «bengala» en tools/iluminacion.mjs). Los muebles móviles (8) son tiles desbloqueados: se pueden mover, tirar o usar de barricada.",
+      "plano": "somnia-planta-nueva",
+      "provisional": false
+    },
+    "dvv-mapas-dd": {
+      "origen": "dungeondraft",
+      "mejoras": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  },
+  "thumb": null
+}

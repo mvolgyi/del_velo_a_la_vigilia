@@ -1,0 +1,9 @@
+# Export de DD para VTT: trae la imagen embebida en base64 (~10 MB c/u); los muros salen del plano, no de acá.
+mapas/**/*.dd2vtt
+# Muestras, recortes y máscaras intermedias (se regeneran con tools/)
+pack/crudo/
+# Pack compilado (se arma con empaquetar_pack.py desde pack/DelVeloVigilia)
+pack/*.dungeondraft_pack
+# Módulo de prueba: copia de los mapas y compendio compilado (los arma tools/modulo_prueba.mjs)
+modulo-prueba/assets/
+modulo-prueba/packs/
