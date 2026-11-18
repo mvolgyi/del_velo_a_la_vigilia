@@ -1,0 +1,665 @@
+{
+ "_comentario": "Generado por dungeondraft/sectores-v2 (composición sobre OpenStreetMap, © OpenStreetMap contributors, ODbL). No editar a mano.",
+ "id": "martiricos-laboratorio",
+ "nombre": "Martiricos · el laboratorio satélite",
+ "ancho": 4000,
+ "alto": 3000,
+ "pxPorMetro": 50,
+ "centro": {
+  "lat": 36.73078,
+  "lon": -4.42672
+ },
+ "bbox": {
+  "oeste": -4.4271683,
+  "este": -4.4262717,
+  "sur": 36.7305105,
+  "norte": 36.7310495
+ },
+ "enMalaga": {
+  "region": "malaga:martiricos-laboratorio",
+  "uuid": "Scene.n2z0loJi3vcGR6r7.Region.tvfA78g97VoL5b8n",
+  "x": 2803.7,
+  "y": 498.2,
+  "w": 40,
+  "h": 30
+ },
+ "edificios": 3,
+ "muros": [
+  {
+   "c": [
+    2262,
+    600,
+    2738,
+    600
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2738,
+    600,
+    2738,
+    1213
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2738,
+    1213,
+    3268,
+    1519
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3268,
+    1519,
+    3170,
+    1690
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3170,
+    1690,
+    3130,
+    1760
+   ],
+   "door": 1,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "doorSound": "metal"
+  },
+  {
+   "c": [
+    3130,
+    1760,
+    3031,
+    1931
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3031,
+    1931,
+    2500,
+    1624
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2500,
+    1624,
+    1969,
+    1931
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1969,
+    1931,
+    1888,
+    1790
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1888,
+    1790,
+    1813,
+    1660
+   ],
+   "door": 1,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "doorSound": "metal"
+  },
+  {
+   "c": [
+    1813,
+    1660,
+    1732,
+    1519
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1732,
+    1519,
+    2262,
+    1213
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2262,
+    1213,
+    2262,
+    600
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2900,
+    0,
+    2900,
+    225
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2900,
+    225,
+    1500,
+    225
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1500,
+    225,
+    1500,
+    0
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2350,
+    2425,
+    2600,
+    2425
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2600,
+    2425,
+    2600,
+    2750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2600,
+    2750,
+    2350,
+    2750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2350,
+    2750,
+    2350,
+    2725
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2350,
+    2725,
+    2350,
+    2450
+   ],
+   "door": 1,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 10,
+   "doorSound": "metal"
+  },
+  {
+   "c": [
+    2350,
+    2450,
+    2350,
+    2425
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1500,
+    2425,
+    2350,
+    2425
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  },
+  {
+   "c": [
+    1500,
+    2750,
+    2350,
+    2750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  },
+  {
+   "c": [
+    3560,
+    0,
+    3560,
+    615
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  },
+  {
+   "c": [
+    3560,
+    735,
+    3560,
+    3000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  },
+  {
+   "c": [
+    3725,
+    100,
+    3725,
+    725
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  }
+ ],
+ "puertas": [
+  {
+   "entrada": 1,
+   "poi": "laboratorio-salas",
+   "nombre": "Vestíbulo de la torre",
+   "c": [
+    1888,
+    1790,
+    1813,
+    1660
+   ],
+   "destino": "laboratorio-satelite",
+   "sala": "Vestíbulo",
+   "regionInterior": "desde-martiricos-laboratorio",
+   "regionSalida": "salida-martiricos-laboratorio",
+   "doorSound": "slidingGlass"
+  },
+  {
+   "entrada": 2,
+   "poi": "laboratorio-salas",
+   "nombre": "Puerta de emergencia (al río)",
+   "c": [
+    3170,
+    1690,
+    3130,
+    1760
+   ],
+   "destino": "laboratorio-satelite",
+   "sala": "Escalera de emergencia (planta baja)",
+   "regionInterior": "desde-martiricos-laboratorio-2",
+   "regionSalida": "salida-martiricos-laboratorio-2",
+   "doorSound": "metal"
+  }
+ ],
+ "luces": [
+  {
+   "x": 840,
+   "y": 250,
+   "preset": "farola",
+   "nombre": "Farola del Paseo de Martiricos"
+  },
+  {
+   "x": 840,
+   "y": 1250,
+   "preset": "farola",
+   "nombre": "Farola del Paseo de Martiricos"
+  },
+  {
+   "x": 840,
+   "y": 2250,
+   "preset": "farola",
+   "nombre": "Farola del Paseo de Martiricos"
+  },
+  {
+   "x": 75,
+   "y": 750,
+   "preset": "farola",
+   "nombre": "Farola del Paseo de Martiricos"
+  },
+  {
+   "x": 75,
+   "y": 1750,
+   "preset": "farola",
+   "nombre": "Farola del Paseo de Martiricos"
+  },
+  {
+   "x": 75,
+   "y": 2750,
+   "preset": "farola",
+   "nombre": "Farola del Paseo de Martiricos"
+  },
+  {
+   "x": 1300,
+   "y": 800,
+   "preset": "farola",
+   "nombre": "Farola de la plaza"
+  },
+  {
+   "x": 1300,
+   "y": 1900,
+   "preset": "farola",
+   "nombre": "Farola de la plaza"
+  },
+  {
+   "x": 2850,
+   "y": 2500,
+   "preset": "farola",
+   "nombre": "Farola de la plaza"
+  },
+  {
+   "x": 1700,
+   "y": 2588,
+   "preset": "neon",
+   "nombre": "Foco de la rampa del garaje",
+   "color": "#eaf4ff",
+   "dim": 7,
+   "bright": 4,
+   "alpha": 0.5
+  },
+  {
+   "x": 2000,
+   "y": 2588,
+   "preset": "neon",
+   "nombre": "Foco de la rampa del garaje",
+   "color": "#eaf4ff",
+   "dim": 7,
+   "bright": 4,
+   "alpha": 0.5
+  },
+  {
+   "x": 2300,
+   "y": 2588,
+   "preset": "neon",
+   "nombre": "Foco de la rampa del garaje",
+   "color": "#eaf4ff",
+   "dim": 7,
+   "bright": 4,
+   "alpha": 0.5
+  },
+  {
+   "x": 1781,
+   "y": 1765,
+   "preset": "neon",
+   "nombre": "Marquesina del vestíbulo",
+   "color": "#dff0ff",
+   "dim": 8,
+   "bright": 3
+  },
+  {
+   "x": 3425,
+   "y": 450,
+   "preset": "farola",
+   "nombre": "Farola del paseo del río",
+   "dim": 9,
+   "bright": 2
+  },
+  {
+   "x": 3425,
+   "y": 2000,
+   "preset": "farola",
+   "nombre": "Farola del paseo del río (parpadea)",
+   "dim": 9,
+   "bright": 2
+  }
+ ],
+ "regiones": [
+  {
+   "id": "borde-n",
+   "nombre": "Volver a la ciudad (norte)",
+   "x": 0,
+   "y": 0,
+   "w": 4000,
+   "h": 150,
+   "destino": {
+    "escena": "malaga",
+    "region": "martiricos-laboratorio"
+   },
+   "uuid": "Scene.ZoRbtqbkuxXAjK1C.Region.MbuLdOzT7vCioMoB"
+  },
+  {
+   "id": "borde-s",
+   "nombre": "Volver a la ciudad (sur)",
+   "x": 0,
+   "y": 2850,
+   "w": 4000,
+   "h": 150,
+   "destino": {
+    "escena": "malaga",
+    "region": "martiricos-laboratorio"
+   },
+   "uuid": "Scene.ZoRbtqbkuxXAjK1C.Region.R65lj6hIQPgF4b2o"
+  },
+  {
+   "id": "borde-o",
+   "nombre": "Volver a la ciudad (oeste)",
+   "x": 0,
+   "y": 150,
+   "w": 150,
+   "h": 2700,
+   "destino": {
+    "escena": "malaga",
+    "region": "martiricos-laboratorio"
+   },
+   "uuid": "Scene.ZoRbtqbkuxXAjK1C.Region.6qsl1uA7LZ00rtOs"
+  },
+  {
+   "id": "borde-e",
+   "nombre": "Volver a la ciudad (este)",
+   "x": 3850,
+   "y": 150,
+   "w": 150,
+   "h": 2700,
+   "destino": {
+    "escena": "malaga",
+    "region": "martiricos-laboratorio"
+   },
+   "uuid": "Scene.ZoRbtqbkuxXAjK1C.Region.UePi72PJi1trRGra"
+  },
+  {
+   "id": "llegada",
+   "nombre": "Llegada desde la ciudad",
+   "x": 375,
+   "y": 1425,
+   "w": 150,
+   "h": 150,
+   "destino": null
+  },
+  {
+   "id": "entrada-1",
+   "nombre": "Vestíbulo de la torre → laboratorio-satelite",
+   "x": 1744,
+   "y": 1708,
+   "w": 100,
+   "h": 100,
+   "destino": {
+    "escena": "laboratorio-satelite",
+    "region": "desde-martiricos-laboratorio"
+   }
+  },
+  {
+   "id": "entrada-2",
+   "nombre": "Puerta de emergencia (al río) → laboratorio-satelite",
+   "x": 3156,
+   "y": 1708,
+   "w": 100,
+   "h": 100,
+   "destino": {
+    "escena": "laboratorio-satelite",
+    "region": "desde-martiricos-laboratorio-2"
+   }
+  }
+ ],
+ "aparcamientos": [
+  {
+   "x": 640,
+   "y": 770,
+   "rotacion": 150
+  },
+  {
+   "x": 640,
+   "y": 920,
+   "rotacion": 150
+  }
+ ],
+ "puntos": [
+  {
+   "poi": "laboratorio-salas",
+   "x": 1850,
+   "y": 1725,
+   "edificio": null,
+   "aproximado": false,
+   "puerta": true
+  }
+ ],
+ "avisos": []
+}

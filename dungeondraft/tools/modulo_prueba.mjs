@@ -43,7 +43,13 @@ for (const f of ["malaga.webp", "landing.webp"]) fs.symlinkSync(path.join(RAIZ, 
 const interiores = fs.readdirSync(path.join(DD, "mapas")).filter(f => f.endsWith(".webp")).map(f => f.slice(0, -5));
 const sectores = fs.readdirSync(path.join(DD, "mapas/sectores")).filter(f => f.endsWith(".webp")).map(f => f.slice(0, -5));
 for (const id of interiores) fs.symlinkSync(path.join(DD, "mapas", id + ".webp"), path.join(TMP, "assets/mapas", id + ".webp"));
-for (const id of sectores) fs.symlinkSync(path.join(DD, "mapas/sectores", id + ".webp"), path.join(TMP, "assets/mapas/sectores", id + ".webp"));
+// Sectores v2 (dungeondraft/sectores-v2): mapa compuesto con su propia geometría; reemplazan a los de la v1.
+const v2Sec = id => {
+  const img = path.join(DD, "mapas-v2/sectores", id + "-post.webp"), geo = path.join(DD, "sectores-v2/geo", id + ".json");
+  return fs.existsSync(img) && fs.existsSync(geo) ? { img, geo } : null;
+};
+const fuenteSector = id => v2Sec(id)?.img ?? path.join(DD, "mapas/sectores", id + ".webp");
+for (const id of sectores) fs.symlinkSync(fuenteSector(id), path.join(TMP, "assets/mapas/sectores", id + ".webp"));
 
 // planos mejorados
 const mejorasPlanos = {};
@@ -68,6 +74,25 @@ for (const s of cfg.sectores) {
   if (fs.existsSync(g)) fs.copyFileSync(g, path.join(TMP, "content/sectores/geo", s.id + ".json"));
 }
 escribir(path.join(TMP, "content/sectores.json"), cfg);
+// geometría de los sectores v2; se descartan las entradas que apuntan a una región que los interiores de este build no
+// tienen (p. ej. la puerta de visitas del convento, que solo existe en los planos v2)
+const regionesInterior = {};
+for (const f of fs.readdirSync(path.join(TMP, "content/planos"))) {
+  let d; try { d = leer(path.join(TMP, "content/planos", f)); } catch { continue; }
+  for (const p of d.planos ?? []) regionesInterior[p.id] = new Set((p.regiones ?? []).map(r => r.id));
+}
+const sectoresV2 = [];
+for (const s of cfg.sectores) {
+  const v2 = v2Sec(s.id);
+  if (!v2) continue;
+  const g = leer(v2.geo);
+  const fuera = new Set(g.regiones.filter(r => r.destino?.region && regionesInterior[r.destino.escena] && !regionesInterior[r.destino.escena].has(r.destino.region)).map(r => r.id));
+  g.regiones = g.regiones.filter(r => !fuera.has(r.id));
+  g.puertas = g.puertas.filter(p => !fuera.has(`entrada-${p.entrada}`));
+  if (fuera.size) console.log(`· ${s.id}: sin ${[...fuera].join(", ")} (los interiores de este build no tienen esa región)`);
+  escribir(path.join(TMP, "content/sectores/geo", s.id + ".json"), g);
+  sectoresV2.push(s.id);
+}
 
 // ---------- 2. build de siempre ----------
 console.log(`build aislado en ${TMP}`);
@@ -113,13 +138,14 @@ for (const d of elegidas) {
   n.folder = carpeta._id;
   n.navigation = false;
   n.thumb = null;
-  n.flags[ID] = { origen: rel ? "dungeondraft" : "original", mejoras: (plano && mejorasPlanos[plano]?._mejoras) || (sector && mejorasSec[sector]?._mejoras) || null };
+  n.flags[ID] = { origen: rel ? "dungeondraft" : "original", mejoras: (plano && mejorasPlanos[plano]?._mejoras) || (sector && mejorasSec[sector]?._mejoras) || null,
+    version: sector && sectoresV2.includes(sector) ? "sectores-v2" : "v1" };
   escribir(path.join(out, `${n.name.replace(/[^\p{L}\p{N}]+/gu, "_")}_${n._id}.json`), n);
 }
 // ---------- 4. módulo ----------
 fs.rmSync(path.join(SALIDA, "assets"), { recursive: true, force: true });
 for (const rel of usados) {
-  const src = rel.startsWith("assets/mapas/sectores/") ? path.join(DD, "mapas/sectores", path.basename(rel)) : path.join(DD, "mapas", path.basename(rel));
+  const src = rel.startsWith("assets/mapas/sectores/") ? fuenteSector(path.basename(rel, ".webp")) : path.join(DD, "mapas", path.basename(rel));
   fs.mkdirSync(path.dirname(path.join(SALIDA, rel)), { recursive: true });
   fs.copyFileSync(src, path.join(SALIDA, rel));
 }

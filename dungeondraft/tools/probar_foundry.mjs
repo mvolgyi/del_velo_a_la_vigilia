@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * Prepara el mundo de prueba (dvv-test) para mirar los mapas de Dungeondraft: activa el módulo dvv-mapas-dd,
+ * Prepara un mundo de prueba (dvv-mapas-dd o dvv-test) para mirar los mapas de Dungeondraft: activa el módulo principal y dvv-mapas-dd,
  * importa la crónica del módulo principal (journals, actores) y las escenas «[DD] …» del compendio de prueba
  * conservando sus _id (así las regiones de teletransporte siguen enlazadas). Después:
  *   node tools/e2e/capturas-escenas.mjs --solo "[DD]" --sin-importar
  *
- *   node dungeondraft/tools/probar_foundry.mjs     (Foundry en http://localhost:30099 con --world=dvv-test)
+ *   node dungeondraft/tools/probar_foundry.mjs     (Foundry en http://localhost:30099 con --world=dvv-mapas-dd)
  */
 import { chromium } from "playwright-core";
 import os from "node:os";
@@ -37,13 +37,14 @@ const entrar = async () => {
   await page.waitForFunction(() => globalThis.game?.ready === true, null, { timeout: 120000 });
 };
 await entrar();
-const activo = await page.evaluate(ID => game.modules.get(ID)?.active, ID);
+const MODULOS = ["del-velo-a-la-vigilia", ID];
+const activo = await page.evaluate(ms => ms.every(m => game.modules.get(m)?.active), MODULOS);
 if (!activo) {
-  await page.evaluate(async ID => {
+  await page.evaluate(async ms => {
     const conf = foundry.utils.deepClone(game.settings.get("core", "moduleConfiguration"));
-    conf[ID] = true;
+    for (const m of ms) conf[m] = true;
     await game.settings.set("core", "moduleConfiguration", conf);
-  }, ID);
+  }, MODULOS);
   console.log("· módulo activado; recargo");
   await page.waitForTimeout(1500);
   await entrar();

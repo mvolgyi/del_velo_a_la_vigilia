@@ -1,0 +1,1853 @@
+{
+  "_comentario": "v2 (rediseño, pendiente de aprobación). Somnia Biotech. Todo en PIES (30 px/pie, casilla de 5 pies = 150 px). Norte arriba = norte real: Carretería al sur, Gaona al este. La planta nueva (oficinas reformadas) da a Carretería; la planta vieja es el hospital de las Hermanas de la Anunciación (s. XVII) en la esquina con Gaona; el convento queda al norte, pegado. _exterior y _revision solo los leen la hoja de revisión y el vestido de DD.",
+  "planos": [
+    {
+      "id": "somnia-planta-nueva",
+      "nombre": "Acto 1 · Somnia Biotech — planta nueva (el apagón)",
+      "orden": 10,
+      "ancho": 80,
+      "alto": 60,
+      "paleta": "clinica",
+      "fondo": "asfalto",
+      "oscuridad": 0.9,
+      "exterior": "the wet pavement and asphalt of Calle Carretería at night along the south edge; party walls of neighbouring buildings on the other sides",
+      "nota": "Apagón: solo las luces de emergencia rojas de los pasillos (y la consola del circuito PV-07, que sigue viva). Las cerraduras magnéticas sin energía dejan TRABADAS la entrada principal, el control de acceso de recepción, la sala de servidores, el ala de ensayos y la persiana del muelle: los lectores solo pitan en rojo; el Narrador las destraba a mano. El vidrio del ala de ensayos es grueso e insonorizado (muro de vidrio); la voz de Marcos llega por la rejilla del intercomunicador. La fachada de vidrio da a Carretería: la calle iluminada a dos metros, imposible de alcanzar. El muelle es un andén 1,2 m más alto que el patio de carga, que se cierra a Carretería con un portón de reja y la garita del ghoul. La pesada puerta de la planta vieja (este del muelle) está abierta de par en par. Elías entra por el portón peatonal, se cubre detrás del contenedor (ángulo muerto de la cámara) y patea la puerta de servicio con el bidón y la bengala (preset «bengala»).",
+      "_exterior": [
+        {
+          "tipo": "vecino",
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 5,
+          "nombre": "medianeras"
+        },
+        {
+          "tipo": "vecino",
+          "x": 0,
+          "y": 5,
+          "w": 5,
+          "h": 50
+        },
+        {
+          "tipo": "vecino",
+          "x": 75,
+          "y": 5,
+          "w": 5,
+          "h": 33,
+          "nombre": "hospital"
+        },
+        {
+          "tipo": "vecino",
+          "x": 75,
+          "y": 46,
+          "w": 5,
+          "h": 9
+        },
+        {
+          "tipo": "vereda",
+          "x": 0,
+          "y": 55,
+          "w": 80,
+          "h": 3
+        },
+        {
+          "tipo": "calle",
+          "x": 0,
+          "y": 58,
+          "w": 80,
+          "h": 2,
+          "nombre": "Calle Carretería"
+        }
+      ],
+      "habitaciones": [
+        {
+          "nombre": "Oficinas",
+          "x": 5,
+          "y": 5,
+          "w": 15,
+          "h": 15,
+          "piso": "moqueta"
+        },
+        {
+          "nombre": "Sala de servidores",
+          "x": 20,
+          "y": 5,
+          "w": 15,
+          "h": 15,
+          "piso": "tecnico"
+        },
+        {
+          "nombre": "Vestuario",
+          "x": 35,
+          "y": 5,
+          "w": 10,
+          "h": 15,
+          "piso": "baldosa"
+        },
+        {
+          "nombre": "Pasillo central",
+          "x": 5,
+          "y": 20,
+          "w": 40,
+          "h": 5,
+          "piso": "linoleo"
+        },
+        {
+          "nombre": "Recepción",
+          "x": 5,
+          "y": 25,
+          "w": 20,
+          "h": 15,
+          "piso": "baldosa"
+        },
+        {
+          "nombre": "Hall de entrada",
+          "x": 5,
+          "y": 40,
+          "w": 20,
+          "h": 15,
+          "piso": "baldosa"
+        },
+        {
+          "nombre": "Seguridad",
+          "x": 25,
+          "y": 25,
+          "w": 10,
+          "h": 10,
+          "piso": "linoleo"
+        },
+        {
+          "nombre": "Cuarto de limpieza",
+          "x": 35,
+          "y": 25,
+          "w": 10,
+          "h": 10,
+          "piso": "baldosa"
+        },
+        {
+          "nombre": "Pasillo de servicio",
+          "x": 25,
+          "y": 35,
+          "w": 20,
+          "h": 5,
+          "piso": "linoleo"
+        },
+        {
+          "nombre": "Depósito",
+          "x": 25,
+          "y": 40,
+          "w": 20,
+          "h": 15,
+          "piso": "hormigon"
+        },
+        {
+          "nombre": "Pasillo de cristal",
+          "x": 45,
+          "y": 5,
+          "w": 5,
+          "h": 30,
+          "piso": "linoleo"
+        },
+        {
+          "nombre": "Ala de ensayos clínicos",
+          "x": 50,
+          "y": 5,
+          "w": 25,
+          "h": 30,
+          "piso": "linoleo",
+          "limpio": true
+        },
+        {
+          "nombre": "Muelle de carga",
+          "x": 45,
+          "y": 35,
+          "w": 30,
+          "h": 13,
+          "piso": "hormigon",
+          "nivel": "andén +1,2 m"
+        },
+        {
+          "nombre": "Patio de carga",
+          "x": 45,
+          "y": 48,
+          "w": 25,
+          "h": 7,
+          "piso": "hormigon",
+          "nivel": "nivel de calle"
+        },
+        {
+          "nombre": "Garita",
+          "x": 70,
+          "y": 48,
+          "w": 5,
+          "h": 7,
+          "piso": "linoleo"
+        },
+        {
+          "nombre": "Frontera con la planta vieja",
+          "x": 75,
+          "y": 38,
+          "w": 5,
+          "h": 8,
+          "piso": "terrazo"
+        }
+      ],
+      "vanos": [
+        {
+          "x": 10,
+          "y": 20,
+          "w": 5,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Oficinas"
+        },
+        {
+          "x": 25,
+          "y": 20,
+          "w": 5,
+          "eje": "h",
+          "tipo": "puerta",
+          "estado": "trabada",
+          "nombre": "Sala de servidores (lector)"
+        },
+        {
+          "x": 37.5,
+          "y": 20,
+          "w": 5,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Vestuario"
+        },
+        {
+          "x": 12.5,
+          "y": 25,
+          "w": 5,
+          "eje": "h",
+          "tipo": "puerta-vidrio",
+          "estado": "trabada",
+          "nombre": "Control de acceso de recepción"
+        },
+        {
+          "x": 27.5,
+          "y": 25,
+          "w": 5,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Seguridad"
+        },
+        {
+          "x": 37.5,
+          "y": 25,
+          "w": 5,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Cuarto de limpieza"
+        },
+        {
+          "x": 5,
+          "y": 55,
+          "w": 5,
+          "eje": "h",
+          "tipo": "vidrio",
+          "sonoro": true,
+          "nombre": "Fachada de vidrio (oeste)"
+        },
+        {
+          "x": 10,
+          "y": 55,
+          "w": 10,
+          "eje": "h",
+          "tipo": "puerta-vidrio",
+          "estado": "trabada",
+          "nombre": "Entrada principal"
+        },
+        {
+          "x": 20,
+          "y": 55,
+          "w": 5,
+          "eje": "h",
+          "tipo": "vidrio",
+          "sonoro": true,
+          "nombre": "Fachada de vidrio (este)"
+        },
+        {
+          "x": 7.5,
+          "y": 40,
+          "w": 15,
+          "eje": "h",
+          "tipo": "abierto",
+          "nombre": "Hall → recepción"
+        },
+        {
+          "x": 25,
+          "y": 35,
+          "w": 5,
+          "eje": "v",
+          "tipo": "puerta",
+          "nombre": "Recepción → pasillo de servicio (puerta gris)"
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "w": 5,
+          "eje": "v",
+          "tipo": "puerta",
+          "nombre": "Pasillo de servicio → muelle"
+        },
+        {
+          "x": 45,
+          "y": 42,
+          "w": 5,
+          "eje": "v",
+          "tipo": "abierto",
+          "nombre": "Depósito → muelle"
+        },
+        {
+          "x": 45,
+          "y": 20,
+          "w": 5,
+          "eje": "v",
+          "tipo": "puerta-vidrio",
+          "nombre": "Pasillo central → pasillo de cristal"
+        },
+        {
+          "x": 50,
+          "y": 5,
+          "w": 20,
+          "eje": "v",
+          "tipo": "vidrio",
+          "nombre": "Vidrio insonorizado del ala de ensayos"
+        },
+        {
+          "x": 50,
+          "y": 27.5,
+          "w": 5,
+          "eje": "v",
+          "tipo": "puerta",
+          "estado": "trabada",
+          "nombre": "Puerta del ala de ensayos"
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "w": 5,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Pasillo de cristal → muelle"
+        },
+        {
+          "x": 47.5,
+          "y": 48,
+          "w": 3,
+          "eje": "h",
+          "tipo": "puerta",
+          "sonido": "metal",
+          "nombre": "Puerta de servicio (encadenada; entra Elías)"
+        },
+        {
+          "x": 56,
+          "y": 48,
+          "w": 10,
+          "eje": "h",
+          "tipo": "puerta",
+          "sonido": "slidingMetalHeavy",
+          "estado": "trabada",
+          "nombre": "Persiana del muelle"
+        },
+        {
+          "x": 75,
+          "y": 40,
+          "w": 5,
+          "eje": "v",
+          "tipo": "puerta",
+          "sonido": "industrial",
+          "estado": "abierta",
+          "nombre": "La pesada puerta de la planta vieja"
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "w": 3,
+          "eje": "h",
+          "tipo": "vidrio",
+          "sonoro": true,
+          "nombre": "Reja del patio"
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "w": 15,
+          "eje": "h",
+          "tipo": "puerta-vidrio",
+          "sonido": "slidingMetalHeavy",
+          "nombre": "Portón de reja del patio de carga"
+        },
+        {
+          "x": 63,
+          "y": 55,
+          "w": 3,
+          "eje": "h",
+          "tipo": "puerta-vidrio",
+          "sonido": "metal",
+          "nombre": "Puerta peatonal de la reja"
+        },
+        {
+          "x": 66,
+          "y": 55,
+          "w": 4,
+          "eje": "h",
+          "tipo": "vidrio",
+          "sonoro": true,
+          "nombre": "Reja del patio"
+        },
+        {
+          "x": 70,
+          "y": 50,
+          "w": 3,
+          "eje": "v",
+          "tipo": "puerta",
+          "nombre": "Garita"
+        },
+        {
+          "x": 71,
+          "y": 55,
+          "w": 3,
+          "eje": "h",
+          "tipo": "vidrio",
+          "sonoro": true,
+          "nombre": "Ventanilla de la garita"
+        }
+      ],
+      "muebles": [
+        {
+          "tipo": "escritorio",
+          "x": 6.5,
+          "y": 6.5,
+          "w": 5,
+          "h": 2.5
+        },
+        {
+          "tipo": "escritorio",
+          "x": 13,
+          "y": 6.5,
+          "w": 5,
+          "h": 2.5
+        },
+        {
+          "tipo": "escritorio",
+          "x": 6.5,
+          "y": 12,
+          "w": 5,
+          "h": 2.5
+        },
+        {
+          "tipo": "escritorio",
+          "x": 13,
+          "y": 12,
+          "w": 5,
+          "h": 2.5,
+          "desc": "the doctoral student's desk, buried in printouts"
+        },
+        {
+          "tipo": "estante",
+          "x": 15.5,
+          "y": 17.6,
+          "w": 4,
+          "h": 1.6,
+          "desc": "a low filing cabinet"
+        },
+        {
+          "tipo": "silla",
+          "x": 8.3,
+          "y": 9.3,
+          "w": 1.6,
+          "h": 1.6,
+          "fijo": true
+        },
+        {
+          "tipo": "silla",
+          "x": 14.8,
+          "y": 14.8,
+          "w": 1.6,
+          "h": 1.6,
+          "fijo": true
+        },
+        {
+          "tipo": "rack",
+          "x": 22,
+          "y": 6.5,
+          "w": 10,
+          "h": 2
+        },
+        {
+          "tipo": "rack",
+          "x": 22,
+          "y": 10.5,
+          "w": 10,
+          "h": 2
+        },
+        {
+          "tipo": "rack",
+          "x": 22,
+          "y": 14.5,
+          "w": 7,
+          "h": 2
+        },
+        {
+          "tipo": "escritorio",
+          "x": 30.5,
+          "y": 16.8,
+          "w": 4,
+          "h": 2.6,
+          "frente": "n",
+          "etiqueta": "consola PV-07",
+          "desc": "a monitoring console for the power grid of both wings"
+        },
+        {
+          "tipo": "casillero",
+          "x": 35.6,
+          "y": 5.6,
+          "w": 8.8,
+          "h": 1.6,
+          "desc": "a row of steel staff lockers (Marcos's is the last)"
+        },
+        {
+          "tipo": "casillero",
+          "x": 43,
+          "y": 8,
+          "w": 1.5,
+          "h": 8
+        },
+        {
+          "tipo": "banco",
+          "x": 38,
+          "y": 10,
+          "w": 2,
+          "h": 6
+        },
+        {
+          "tipo": "cartel",
+          "x": 27,
+          "y": 20.2,
+          "w": 3,
+          "h": 0.4,
+          "etiqueta": "plano evac.",
+          "desc": "an evacuation floor plan with the east wing taped over (shapes only, no text)"
+        },
+        {
+          "tipo": "lector",
+          "x": 18.2,
+          "y": 25.6,
+          "w": 0.4,
+          "h": 0.4
+        },
+        {
+          "tipo": "lector",
+          "x": 30.5,
+          "y": 20.6,
+          "w": 0.4,
+          "h": 0.4
+        },
+        {
+          "tipo": "lector",
+          "x": 48.8,
+          "y": 33.4,
+          "w": 0.4,
+          "h": 0.4
+        },
+        {
+          "tipo": "mostrador",
+          "x": 9,
+          "y": 31,
+          "w": 12,
+          "h": 2.5,
+          "desc": "a long reception counter with a dead monitor and the visitor log"
+        },
+        {
+          "tipo": "cartel",
+          "x": 22.5,
+          "y": 25.3,
+          "w": 1.2,
+          "h": 0.4,
+          "etiqueta": "llavero",
+          "desc": "an empty key hook and a ripped-out emergency button"
+        },
+        {
+          "tipo": "sofa",
+          "x": 6,
+          "y": 45,
+          "w": 2.6,
+          "h": 7,
+          "tile": "tile-sofa-espera",
+          "hacia": "e"
+        },
+        {
+          "tipo": "sofa",
+          "x": 21.4,
+          "y": 45,
+          "w": 2.6,
+          "h": 7,
+          "tile": "tile-sofa-espera",
+          "hacia": "o"
+        },
+        {
+          "tipo": "mesa",
+          "x": 12,
+          "y": 43,
+          "w": 4,
+          "h": 2.5,
+          "tile": "tile-mesa-espera"
+        },
+        {
+          "tipo": "paraguero",
+          "x": 6,
+          "y": 53.4,
+          "w": 1.2,
+          "h": 1.2,
+          "etiqueta": "paragüero"
+        },
+        {
+          "tipo": "escritorio",
+          "x": 26,
+          "y": 31.6,
+          "w": 8,
+          "h": 2.6,
+          "frente": "n",
+          "desc": "a security desk with a bank of dead CCTV monitors and a recorder with an orange LED"
+        },
+        {
+          "tipo": "estante",
+          "x": 33,
+          "y": 26,
+          "w": 1.5,
+          "h": 4,
+          "etiqueta": "armario",
+          "desc": "a steel locker with flashlights and a baton"
+        },
+        {
+          "tipo": "silla",
+          "x": 29.2,
+          "y": 29.4,
+          "w": 1.6,
+          "h": 1.6,
+          "tile": "tile-silla-oficina",
+          "hacia": "s"
+        },
+        {
+          "tipo": "estante",
+          "x": 35.6,
+          "y": 29.5,
+          "w": 1.5,
+          "h": 5,
+          "desc": "shelves of cleaning products"
+        },
+        {
+          "tipo": "estante",
+          "x": 39.5,
+          "y": 33,
+          "w": 5,
+          "h": 1.5,
+          "desc": "shelves of cleaning products"
+        },
+        {
+          "tipo": "pila",
+          "x": 41.5,
+          "y": 25.6,
+          "w": 3,
+          "h": 1.6,
+          "desc": "a deep utility sink"
+        },
+        {
+          "tipo": "carro",
+          "x": 37.5,
+          "y": 27,
+          "w": 2,
+          "h": 3.5,
+          "desc": "the cleaner's trolley and mop bucket",
+          "tile": "tile-carro-limpieza"
+        },
+        {
+          "tipo": "extintor",
+          "x": 39,
+          "y": 35.3,
+          "w": 0.8,
+          "h": 0.6,
+          "etiqueta": "extintor"
+        },
+        {
+          "tipo": "estante",
+          "x": 27,
+          "y": 42,
+          "w": 12,
+          "h": 2,
+          "desc": "metal warehouse shelving with sealed boxes and empty transfusion bags"
+        },
+        {
+          "tipo": "estante",
+          "x": 27,
+          "y": 46.5,
+          "w": 12,
+          "h": 2,
+          "desc": "metal warehouse shelving with sealed boxes"
+        },
+        {
+          "tipo": "estante",
+          "x": 27,
+          "y": 51,
+          "w": 12,
+          "h": 2,
+          "desc": "metal warehouse shelving with sealed boxes"
+        },
+        {
+          "tipo": "gabinete",
+          "x": 41,
+          "y": 54.3,
+          "w": 2,
+          "h": 0.6,
+          "etiqueta": "hacha",
+          "desc": "a wall cabinet with a fire axe"
+        },
+        {
+          "tipo": "palet",
+          "x": 40,
+          "y": 48,
+          "w": 4,
+          "h": 4,
+          "tile": "tile-palet-cajas"
+        },
+        {
+          "tipo": "intercomunicador",
+          "x": 49.4,
+          "y": 13,
+          "w": 0.6,
+          "h": 1.4,
+          "etiqueta": "rejilla",
+          "desc": "an intercom grille set into the glass"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 67,
+          "y": 7.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "e"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 67,
+          "y": 12.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "e"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 67,
+          "y": 17.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "e"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 67,
+          "y": 22.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "e"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 67,
+          "y": 27.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "e"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 52.5,
+          "y": 7.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "o",
+          "etiqueta": "Marcos"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 52.5,
+          "y": 12.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "o"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 52.5,
+          "y": 17.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "o"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 52.5,
+          "y": 22.5,
+          "w": 7,
+          "h": 3,
+          "cabecera": "o"
+        },
+        {
+          "tipo": "estante",
+          "x": 57,
+          "y": 32.9,
+          "w": 8,
+          "h": 1.5,
+          "desc": "a sealed medical supply cabinet"
+        },
+        {
+          "tipo": "estante",
+          "x": 60,
+          "y": 35.6,
+          "w": 12,
+          "h": 2,
+          "desc": "heavy metal pallet racking"
+        },
+        {
+          "tipo": "palet",
+          "x": 50,
+          "y": 39,
+          "w": 4,
+          "h": 4,
+          "tile": "tile-palet-cajas"
+        },
+        {
+          "tipo": "palet",
+          "x": 68,
+          "y": 41,
+          "w": 4,
+          "h": 4,
+          "tile": "tile-palet-cajas"
+        },
+        {
+          "tipo": "topes",
+          "x": 55,
+          "y": 47.2,
+          "w": 1,
+          "h": 0.8,
+          "etiqueta": ""
+        },
+        {
+          "tipo": "topes",
+          "x": 66,
+          "y": 47.2,
+          "w": 1,
+          "h": 0.8,
+          "etiqueta": ""
+        },
+        {
+          "tipo": "escalera",
+          "x": 47.5,
+          "y": 48.3,
+          "w": 3,
+          "h": 3,
+          "hacia": "s",
+          "desc": "three concrete steps down from the service door to the yard"
+        },
+        {
+          "tipo": "contenedor",
+          "x": 51,
+          "y": 48.5,
+          "w": 3,
+          "h": 3,
+          "desc": "a green wheelie bin (the camera's blind spot)"
+        },
+        {
+          "tipo": "mostrador",
+          "x": 71,
+          "y": 52.6,
+          "w": 3.5,
+          "h": 1.6,
+          "etiqueta": "garita",
+          "desc": "the guard booth's narrow counter"
+        }
+      ],
+      "luces": [
+        {
+          "x": 15,
+          "y": 22.5,
+          "preset": "emergencia",
+          "nombre": "Emergencia · pasillo central oeste"
+        },
+        {
+          "x": 35,
+          "y": 22.5,
+          "preset": "emergencia",
+          "nombre": "Emergencia · pasillo central este"
+        },
+        {
+          "x": 47.5,
+          "y": 10,
+          "preset": "emergencia",
+          "nombre": "Emergencia · pasillo de cristal norte"
+        },
+        {
+          "x": 47.5,
+          "y": 27.5,
+          "preset": "emergencia",
+          "nombre": "Emergencia · pasillo de cristal sur"
+        },
+        {
+          "x": 35,
+          "y": 37.5,
+          "preset": "emergencia",
+          "nombre": "Emergencia · pasillo de servicio"
+        },
+        {
+          "x": 32.5,
+          "y": 18.5,
+          "preset": "pantalla",
+          "nombre": "Consola del circuito PV-07"
+        },
+        {
+          "x": 15,
+          "y": 59,
+          "preset": "farola",
+          "nombre": "Farola de Carretería (frente al hall)"
+        },
+        {
+          "x": 58,
+          "y": 59,
+          "preset": "farola",
+          "nombre": "Farola de Carretería (frente al portón)"
+        }
+      ],
+      "regiones": [
+        {
+          "id": "a-planta-vieja",
+          "nombre": "A la planta vieja",
+          "x": 75,
+          "y": 38,
+          "w": 5,
+          "h": 8,
+          "destino": "somnia-planta-vieja:desde-planta-nueva",
+          "color": "#7b1c1c"
+        },
+        {
+          "id": "desde-somnia-carreteria",
+          "nombre": "Llegada desde la calle (Carretería · la fachada de Somnia)",
+          "x": 12.5,
+          "y": 44,
+          "w": 5,
+          "h": 5,
+          "destino": "somnia-carreteria:entrada-1",
+          "llegada": true,
+          "color": "#2f7f8c"
+        },
+        {
+          "id": "salida-somnia-carreteria",
+          "nombre": "Salir a la calle (Carretería · la fachada de Somnia)",
+          "x": 12.5,
+          "y": 50,
+          "w": 5,
+          "h": 4,
+          "destino": "somnia-carreteria:entrada-1",
+          "color": "#8c2f5c"
+        },
+        {
+          "id": "desde-somnia-carreteria-2",
+          "nombre": "Llegada desde la calle (Carretería · el portón del patio de carga)",
+          "x": 56,
+          "y": 50.5,
+          "w": 4,
+          "h": 4,
+          "destino": "somnia-carreteria:entrada-2",
+          "llegada": true,
+          "color": "#2f7f8c"
+        },
+        {
+          "id": "salida-somnia-carreteria-2",
+          "nombre": "Salir a la calle (Carretería · el portón del patio de carga)",
+          "x": 61,
+          "y": 50.5,
+          "w": 4,
+          "h": 4,
+          "destino": "somnia-carreteria:entrada-2",
+          "color": "#8c2f5c"
+        }
+      ],
+      "_revision": {
+        "rutas": [
+          {
+            "nombre": "Huida (Acto 1): Marcos corta la bajada al muelle → pasillo central sin salidas → forzar el control de acceso → recepción (hall = trampa) o puerta gris → pasillo de servicio → muelle, acorralados",
+            "color": "#c4122f",
+            "puntos": [
+              [
+                47.5,
+                30
+              ],
+              [
+                47.5,
+                22.5
+              ],
+              [
+                40,
+                22.5
+              ],
+              [
+                15,
+                22.5
+              ],
+              [
+                15,
+                30
+              ],
+              [
+                22,
+                37.5
+              ],
+              [
+                40,
+                37.5
+              ],
+              [
+                52,
+                44
+              ]
+            ]
+          },
+          {
+            "nombre": "Marcos sale del ala por su puerta y corta el paso al muelle; camina, no corre",
+            "color": "#222",
+            "puntos": [
+              [
+                60,
+                30
+              ],
+              [
+                51,
+                30
+              ],
+              [
+                47.5,
+                33
+              ]
+            ]
+          },
+          {
+            "nombre": "Elías: portón peatonal → detrás del contenedor (ángulo muerto) → patea la puerta de servicio",
+            "color": "#0a7d3b",
+            "puntos": [
+              [
+                64.5,
+                59
+              ],
+              [
+                64.5,
+                52.5
+              ],
+              [
+                55,
+                53.5
+              ],
+              [
+                49,
+                53
+              ],
+              [
+                49,
+                46
+              ]
+            ]
+          },
+          {
+            "nombre": "El Limpiador con el carro: marcas de ruedas hacia la frontera",
+            "color": "#1d4ed8",
+            "puntos": [
+              [
+                39,
+                31
+              ],
+              [
+                39,
+                37.5
+              ],
+              [
+                46,
+                37.5
+              ],
+              [
+                72,
+                42
+              ],
+              [
+                77,
+                42
+              ]
+            ]
+          }
+        ],
+        "notas": [
+          {
+            "x": 15,
+            "y": 56.5,
+            "texto": "Fachada de vidrio a Carretería: la calle iluminada por la farola a dos metros, y en el vidrio el reflejo de Marcos que se acerca."
+          },
+          {
+            "x": 48.5,
+            "y": 14,
+            "texto": "Rejilla del intercomunicador en el vidrio: por ahí se oye a Marcos."
+          },
+          {
+            "x": 56,
+            "y": 6,
+            "texto": "La camilla de Marcos: la del oeste más cercana al vidrio (el texto decía «del este»; se corrige)."
+          },
+          {
+            "x": 62,
+            "y": 46.5,
+            "texto": "Andén 1,2 m sobre el patio: la ambulancia recula hasta la persiana; el borde del andén es una caída."
+          },
+          {
+            "x": 72.5,
+            "y": 50,
+            "texto": "Garita del ghoul, con ventanilla a Carretería; controla el portón de reja."
+          },
+          {
+            "x": 29.5,
+            "y": 19.2,
+            "texto": "Plano de evacuación con la planta vieja tapada con cinta (solo formas, sin texto)."
+          },
+          {
+            "x": 32.5,
+            "y": 15.5,
+            "texto": "Consola viva con el circuito PV-07 que «respira»: la única pantalla encendida."
+          },
+          {
+            "x": 42,
+            "y": 53,
+            "texto": "Gabinete con el hacha de incendios; estantes para esconderse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "somnia-planta-vieja",
+      "nombre": "Actos 1 y 3 · Somnia Biotech — la planta vieja",
+      "orden": 15,
+      "ancho": 65,
+      "alto": 55,
+      "paleta": "clinica",
+      "fondo": "asfalto",
+      "oscuridad": 0.9,
+      "exterior": "the wet pavement of Calle Carretería to the south and the narrow Calle Gaona to the east, at night",
+      "nota": "El hospital de las Hermanas de la Anunciación (s. XVII), vaciado en los sesenta: muros de sillería de dos pies con tabiques modernos metidos adentro, ventanas y el portal original tapiados. Entrada por el oeste, desde la pesada puerta de la planta nueva (región). La luz que importa es la del rack prohibido; las de emergencia se apagan desde el tablero de palancas de la sala de máquinas. Dos rutas: la norte (sin cámaras, el zumbido del rack tapa los pasos, atajo por la sala de máquinas) y la sur (charcos, cámara que barre, rastro de cera hasta la bajada). La escalera de piedra baja al pasillo lateral de la cripta (región); la puerta de piedra está abajo. El montacamillas de 1960 baja también a la cripta (región). En la sala de máquinas, una puerta disimulada sube a la celda 4 del convento (región).",
+      "_exterior": [
+        {
+          "tipo": "vecino",
+          "x": 0,
+          "y": 0,
+          "w": 5,
+          "h": 22,
+          "nombre": "planta nueva"
+        },
+        {
+          "tipo": "vecino",
+          "x": 0,
+          "y": 32,
+          "w": 5,
+          "h": 13
+        },
+        {
+          "tipo": "vereda",
+          "x": 0,
+          "y": 45,
+          "w": 61,
+          "h": 3
+        },
+        {
+          "tipo": "calle",
+          "x": 0,
+          "y": 48,
+          "w": 65,
+          "h": 7,
+          "nombre": "Calle Carretería"
+        },
+        {
+          "tipo": "vereda",
+          "x": 58,
+          "y": 0,
+          "w": 3,
+          "h": 48
+        },
+        {
+          "tipo": "calle",
+          "x": 61,
+          "y": 0,
+          "w": 4,
+          "h": 48,
+          "nombre": "Gaona"
+        }
+      ],
+      "habitaciones": [
+        {
+          "nombre": "Umbral",
+          "x": 0,
+          "y": 22,
+          "w": 5,
+          "h": 10,
+          "piso": "terrazo"
+        },
+        {
+          "nombre": "Vestíbulo viejo",
+          "x": 5,
+          "y": 0,
+          "w": 15,
+          "h": 45,
+          "piso": "terrazo"
+        },
+        {
+          "nombre": "Consultorio 1",
+          "x": 20,
+          "y": 0,
+          "w": 12.5,
+          "h": 12,
+          "piso": "terrazo"
+        },
+        {
+          "nombre": "Consultorio 2",
+          "x": 32.5,
+          "y": 0,
+          "w": 12.5,
+          "h": 12,
+          "piso": "terrazo"
+        },
+        {
+          "nombre": "Pasillo de mantenimiento norte",
+          "x": 20,
+          "y": 12,
+          "w": 25,
+          "h": 5,
+          "piso": "terrazo"
+        },
+        {
+          "nombre": "Sala del rack",
+          "x": 20,
+          "y": 17,
+          "w": 12.5,
+          "h": 13,
+          "piso": "tecnico"
+        },
+        {
+          "nombre": "Consultorio 3",
+          "x": 32.5,
+          "y": 17,
+          "w": 12.5,
+          "h": 13,
+          "piso": "terrazo"
+        },
+        {
+          "nombre": "Sala de máquinas",
+          "x": 45,
+          "y": 0,
+          "w": 13,
+          "h": 30,
+          "piso": "hormigon"
+        },
+        {
+          "nombre": "Pasillo de mantenimiento sur",
+          "x": 20,
+          "y": 30,
+          "w": 25,
+          "h": 5,
+          "piso": "terrazo"
+        },
+        {
+          "nombre": "Depósito viejo",
+          "x": 20,
+          "y": 35,
+          "w": 12.5,
+          "h": 10,
+          "piso": "hormigon"
+        },
+        {
+          "nombre": "Archivo",
+          "x": 32.5,
+          "y": 35,
+          "w": 12.5,
+          "h": 10,
+          "piso": "linoleo"
+        },
+        {
+          "nombre": "Bajada de piedra",
+          "x": 45,
+          "y": 30,
+          "w": 13,
+          "h": 15,
+          "piso": "piedra"
+        },
+        {
+          "nombre": "Montacamillas",
+          "x": 45,
+          "y": 38,
+          "w": 5,
+          "h": 7,
+          "piso": "tecnico",
+          "sinRotulo": true
+        }
+      ],
+      "vanos": [
+        {
+          "x": 5,
+          "y": 22,
+          "w": 10,
+          "eje": "v",
+          "tipo": "abierto",
+          "nombre": "Umbral"
+        },
+        {
+          "x": 20,
+          "y": 12,
+          "w": 5,
+          "eje": "v",
+          "tipo": "abierto",
+          "nombre": "Vestíbulo → pasillo norte"
+        },
+        {
+          "x": 20,
+          "y": 30,
+          "w": 5,
+          "eje": "v",
+          "tipo": "abierto",
+          "nombre": "Vestíbulo → pasillo sur"
+        },
+        {
+          "x": 24.5,
+          "y": 12,
+          "w": 3,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Consultorio 1"
+        },
+        {
+          "x": 37,
+          "y": 12,
+          "w": 3,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Consultorio 2"
+        },
+        {
+          "x": 24.5,
+          "y": 17,
+          "w": 3,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Sala del rack prohibido"
+        },
+        {
+          "x": 37,
+          "y": 17,
+          "w": 3,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Consultorio 3"
+        },
+        {
+          "x": 45,
+          "y": 12,
+          "w": 5,
+          "eje": "v",
+          "tipo": "puerta",
+          "nombre": "Sala de máquinas (oeste)"
+        },
+        {
+          "x": 46,
+          "y": 30,
+          "w": 4,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Sala de máquinas (sur, a la bajada)"
+        },
+        {
+          "x": 45,
+          "y": 30,
+          "w": 5,
+          "eje": "v",
+          "tipo": "abierto",
+          "nombre": "Pasillo sur → bajada"
+        },
+        {
+          "x": 24.5,
+          "y": 35,
+          "w": 3,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Depósito viejo"
+        },
+        {
+          "x": 37,
+          "y": 35,
+          "w": 3,
+          "eje": "h",
+          "tipo": "puerta",
+          "nombre": "Archivo"
+        },
+        {
+          "x": 45.5,
+          "y": 38,
+          "w": 4,
+          "eje": "h",
+          "tipo": "puerta",
+          "sonido": "slidingMetalHeavy",
+          "nombre": "Reja plegable del montacamillas"
+        },
+        {
+          "x": 50,
+          "y": 0,
+          "w": 4,
+          "eje": "h",
+          "tipo": "secreta",
+          "nombre": "Puerta disimulada a la celda 4 del convento"
+        }
+      ],
+      "muebles": [
+        {
+          "tipo": "mostrador",
+          "x": 7,
+          "y": 6,
+          "w": 8,
+          "h": 2,
+          "desc": "a swollen, water-damaged wooden reception counter"
+        },
+        {
+          "tipo": "silla",
+          "x": 15.5,
+          "y": 1,
+          "w": 3.5,
+          "h": 3,
+          "fijo": true,
+          "etiqueta": "sillas apiladas",
+          "desc": "a stack of old waiting-room chairs"
+        },
+        {
+          "tipo": "camara",
+          "x": 18.9,
+          "y": 17.6,
+          "w": 0.8,
+          "h": 0.8,
+          "etiqueta": "cám",
+          "desc": "a new CCTV camera aimed at the threshold"
+        },
+        {
+          "tipo": "banco",
+          "x": 6,
+          "y": 32,
+          "w": 2,
+          "h": 8,
+          "desc": "a bolted wooden waiting bench"
+        },
+        {
+          "tipo": "tapiada",
+          "x": 10,
+          "y": 44.2,
+          "w": 5,
+          "h": 0.8,
+          "etiqueta": "portal tapiado",
+          "desc": "the hospital's original street door, bricked up"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 21,
+          "y": 1,
+          "w": 3,
+          "h": 7,
+          "cabecera": "n",
+          "desc": "an old, stripped examination couch"
+        },
+        {
+          "tipo": "estante",
+          "x": 26.5,
+          "y": 0.6,
+          "w": 5,
+          "h": 1.5
+        },
+        {
+          "tipo": "estante",
+          "x": 33.5,
+          "y": 0.6,
+          "w": 8,
+          "h": 1.5,
+          "desc": "empty, rusted medicine shelving"
+        },
+        {
+          "tipo": "rack",
+          "x": 21,
+          "y": 19,
+          "w": 2,
+          "h": 6,
+          "desc": "an old, half-dismantled server rack"
+        },
+        {
+          "tipo": "rack",
+          "x": 24.5,
+          "y": 19,
+          "w": 2,
+          "h": 6,
+          "desc": "an old, half-dismantled server rack"
+        },
+        {
+          "tipo": "rack",
+          "x": 28.5,
+          "y": 19,
+          "w": 2.5,
+          "h": 6,
+          "luz": "pantalla",
+          "etiqueta": "PV-07",
+          "desc": "the forbidden server rack, fully populated, cables snaking from it into a hole in the floor"
+        },
+        {
+          "tipo": "trampilla",
+          "x": 28.5,
+          "y": 26,
+          "w": 2.5,
+          "h": 2,
+          "etiqueta": "agujero",
+          "desc": "a ragged hole in the floor where cables and a medical tube go down"
+        },
+        {
+          "tipo": "camilla-medica",
+          "x": 33.5,
+          "y": 19,
+          "w": 7,
+          "h": 3,
+          "cabecera": "o",
+          "desc": "an examination couch with new restraint straps"
+        },
+        {
+          "tipo": "escritorio",
+          "x": 39.5,
+          "y": 26,
+          "w": 5,
+          "h": 2.5,
+          "desc": "a steel desk with a notepad"
+        },
+        {
+          "tipo": "maquina",
+          "x": 48,
+          "y": 3.5,
+          "w": 6,
+          "h": 6,
+          "desc": "an old cast-iron boiler, warm"
+        },
+        {
+          "tipo": "maquina",
+          "x": 45.4,
+          "y": 19,
+          "w": 1,
+          "h": 5,
+          "etiqueta": "palancas",
+          "desc": "a Bakelite lever panel"
+        },
+        {
+          "tipo": "contenedor",
+          "x": 53,
+          "y": 22,
+          "w": 4,
+          "h": 4,
+          "desc": "a rusted water tank"
+        },
+        {
+          "tipo": "estante",
+          "x": 56,
+          "y": 11,
+          "w": 1.6,
+          "h": 7,
+          "desc": "tool shelving with sacks of coarse salt"
+        },
+        {
+          "tipo": "camara",
+          "x": 43.8,
+          "y": 30.6,
+          "w": 0.8,
+          "h": 0.8,
+          "etiqueta": "cám",
+          "desc": "a sweeping CCTV camera"
+        },
+        {
+          "tipo": "estante",
+          "x": 21,
+          "y": 43,
+          "w": 10,
+          "h": 1.5
+        },
+        {
+          "tipo": "palet",
+          "x": 26,
+          "y": 37.5,
+          "w": 3.5,
+          "h": 3.5,
+          "tile": "tile-palet-vacio"
+        },
+        {
+          "tipo": "estante",
+          "x": 33.5,
+          "y": 38,
+          "w": 10.5,
+          "h": 1.5,
+          "desc": "archive shelving full of yellowed patient files"
+        },
+        {
+          "tipo": "estante",
+          "x": 33.5,
+          "y": 41.5,
+          "w": 10.5,
+          "h": 1.5,
+          "desc": "archive shelving full of yellowed patient files"
+        },
+        {
+          "tipo": "escalera",
+          "x": 51,
+          "y": 34,
+          "w": 5.5,
+          "h": 9,
+          "hacia": "s",
+          "desc": "a flight of worn medieval stone steps descending"
+        },
+        {
+          "tipo": "columna",
+          "x": 48.5,
+          "y": 34,
+          "w": 2,
+          "h": 2,
+          "desc": "a thick stone column"
+        },
+        {
+          "tipo": "silla",
+          "x": 56.5,
+          "y": 31,
+          "w": 1.4,
+          "h": 1.4,
+          "fijo": true,
+          "etiqueta": "",
+          "desc": "a folding chair with a thermos (the ghoul's post)"
+        },
+        {
+          "tipo": "palanca",
+          "x": 57.3,
+          "y": 41,
+          "w": 0.6,
+          "h": 0.8,
+          "etiqueta": "",
+          "desc": "a hidden lever in the ashlar"
+        },
+        {
+          "tipo": "tapiada",
+          "x": 57.2,
+          "y": 36,
+          "w": 0.8,
+          "h": 4,
+          "etiqueta": "",
+          "desc": "a bricked-up door to Calle Gaona, mortar scraped at the bottom"
+        }
+      ],
+      "luces": [
+        {
+          "x": 32.5,
+          "y": 14.5,
+          "preset": "emergencia",
+          "nombre": "Emergencia · pasillo norte"
+        },
+        {
+          "x": 32.5,
+          "y": 32.5,
+          "preset": "emergencia",
+          "nombre": "Emergencia · pasillo sur"
+        },
+        {
+          "x": 12.5,
+          "y": 25,
+          "preset": "emergencia",
+          "nombre": "Emergencia · vestíbulo viejo"
+        }
+      ],
+      "regiones": [
+        {
+          "id": "desde-planta-nueva",
+          "nombre": "A la planta nueva",
+          "x": 0,
+          "y": 22,
+          "w": 5,
+          "h": 10,
+          "destino": "somnia-planta-nueva:a-planta-vieja",
+          "color": "#7b1c1c"
+        },
+        {
+          "id": "escalera-piedra",
+          "nombre": "Escalera de piedra a la cripta",
+          "x": 51.5,
+          "y": 39,
+          "w": 4.5,
+          "h": 4,
+          "destino": "cripta:salida-somnia",
+          "color": "#7b1c1c"
+        },
+        {
+          "id": "montacamillas",
+          "nombre": "Montacamillas a la cripta",
+          "x": 45.5,
+          "y": 39.5,
+          "w": 4,
+          "h": 5,
+          "destino": "cripta:montacamillas",
+          "color": "#7b1c1c"
+        },
+        {
+          "id": "a-convento",
+          "nombre": "A la celda 4 del convento (puerta disimulada)",
+          "x": 50,
+          "y": 0.5,
+          "w": 4,
+          "h": 3,
+          "destino": "convento-planta:desde-planta-vieja",
+          "color": "#7b1c1c"
+        }
+      ],
+      "_revision": {
+        "rutas": [
+          {
+            "nombre": "Ruta norte (el Limpiador): pegados al muro norte del vestíbulo, fuera del cono de la cámara; pasillo sin cámaras con el zumbido del rack; atajo por la sala de máquinas",
+            "color": "#0a7d3b",
+            "puntos": [
+              [
+                2.5,
+                26
+              ],
+              [
+                6.5,
+                21
+              ],
+              [
+                6.5,
+                2.5
+              ],
+              [
+                18,
+                2.5
+              ],
+              [
+                19,
+                10
+              ],
+              [
+                21,
+                14.5
+              ],
+              [
+                44,
+                14.5
+              ],
+              [
+                47,
+                14.5
+              ],
+              [
+                51,
+                18
+              ],
+              [
+                48,
+                28
+              ],
+              [
+                48,
+                32
+              ],
+              [
+                53,
+                38
+              ]
+            ]
+          },
+          {
+            "nombre": "Ruta sur: charcos y cámara que barre; rastro de cera y pétalos hasta la escalera",
+            "color": "#c4122f",
+            "puntos": [
+              [
+                2.5,
+                28
+              ],
+              [
+                12,
+                31
+              ],
+              [
+                20,
+                32.5
+              ],
+              [
+                44,
+                32.5
+              ],
+              [
+                50,
+                32.5
+              ],
+              [
+                53,
+                37
+              ]
+            ]
+          }
+        ],
+        "notas": [
+          {
+            "x": 16.5,
+            "y": 19.5,
+            "texto": "Cámara nueva apuntada al umbral, conectada al rack. Su ángulo muerto es el muro norte del vestíbulo."
+          },
+          {
+            "x": 29.7,
+            "y": 29,
+            "texto": "Agujero en el piso: los cables y el tubo médico bajan a la cripta."
+          },
+          {
+            "x": 55.5,
+            "y": 6.5,
+            "texto": "Detrás de la caldera duerme el ghoul. El muro norte es la celda 4 del convento: tibio."
+          },
+          {
+            "x": 52,
+            "y": 2.5,
+            "texto": "Puerta disimulada a la celda 4: por acá pasan las camillas (marcas de ruedas)."
+          },
+          {
+            "x": 47,
+            "y": 21.5,
+            "texto": "Tablero de palancas: apaga las luces de emergencia del ala."
+          },
+          {
+            "x": 47.5,
+            "y": 41.5,
+            "texto": "Montacamillas de 1960: la segunda bajada a la cripta, lenta y ruidosa. Por acá bajaron las camas."
+          },
+          {
+            "x": 56,
+            "y": 38,
+            "texto": "Puerta tapiada a Gaona, con el mortero rascado abajo; al lado, la palanca escondida."
+          },
+          {
+            "x": 12.5,
+            "y": 43,
+            "texto": "Portal original tapiado sobre Carretería; ventanas tapiadas en las dos fachadas."
+          },
+          {
+            "x": 53.5,
+            "y": 44,
+            "texto": "La escalera baja al pasillo lateral de la cripta. La puerta de piedra está abajo (una sola)."
+          }
+        ]
+      }
+    }
+  ]
+}

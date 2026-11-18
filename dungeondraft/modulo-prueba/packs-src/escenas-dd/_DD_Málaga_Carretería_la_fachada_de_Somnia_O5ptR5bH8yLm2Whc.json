@@ -50,10 +50,10 @@
     {
       "_id": "7TIuv63B6augkis5",
       "c": [
-        2033,
-        2129,
-        2723,
-        2093
+        2252,
+        0,
+        2252,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -68,10 +68,10 @@
     {
       "_id": "oQ6NyloxJ3cKp9ru",
       "c": [
-        2723,
-        2093,
-        2708,
-        2409
+        2252,
+        1500,
+        1566,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -86,10 +86,10 @@
     {
       "_id": "dFcZ7Wcbl5LCjWmb",
       "c": [
-        2708,
-        2409,
-        2701,
-        2559
+        1566,
+        1500,
+        1490,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -104,10 +104,10 @@
     {
       "_id": "bY5MgS1cpmhVqrrD",
       "c": [
-        2701,
-        2559,
-        2681,
-        3000
+        1490,
+        1500,
+        1353,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -122,10 +122,10 @@
     {
       "_id": "31B37HWJACltuPFq",
       "c": [
-        2096,
-        2902,
-        2072,
-        2904
+        1353,
+        1500,
+        1307,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -140,10 +140,10 @@
     {
       "_id": "ezkzhzSlmrRL70ce",
       "c": [
-        2072,
-        2904,
-        2062,
-        2757
+        1307,
+        1500,
+        1292,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -158,17 +158,17 @@
     {
       "_id": "EJNxhSEFF3N3Cj2c",
       "c": [
-        2062,
-        2757,
-        2054,
-        2638
+        1292,
+        1500,
+        1231,
+        1500
       ],
       "door": 0,
       "ds": 0,
       "move": 20,
-      "sight": 20,
-      "light": 20,
-      "sound": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
       "dir": 0,
       "flags": {},
       "_key": "!scenes.walls!O5ptR5bH8yLm2Whc.EJNxhSEFF3N3Cj2c"
@@ -176,12 +176,12 @@
     {
       "_id": "qP8Nf0hJCc8GNrPp",
       "c": [
-        2054,
-        2638,
-        2025,
-        2640
+        1231,
+        1500,
+        1185,
+        1500
       ],
-      "door": 0,
+      "door": 1,
       "ds": 0,
       "move": 20,
       "sight": 20,
@@ -194,17 +194,17 @@
     {
       "_id": "zR8f9JnE6jq6VXze",
       "c": [
-        2025,
-        2640,
-        1981,
-        2610
+        1185,
+        1500,
+        957,
+        1500
       ],
-      "door": 0,
+      "door": 1,
       "ds": 0,
       "move": 20,
-      "sight": 20,
-      "light": 20,
-      "sound": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 10,
       "dir": 0,
       "flags": {},
       "_key": "!scenes.walls!O5ptR5bH8yLm2Whc.zR8f9JnE6jq6VXze"
@@ -212,17 +212,17 @@
     {
       "_id": "ELoY3JF9I3w3liRt",
       "c": [
-        1981,
-        2610,
-        1736,
-        2624
+        957,
+        1500,
+        911,
+        1500
       ],
       "door": 0,
       "ds": 0,
       "move": 20,
-      "sight": 20,
-      "light": 20,
-      "sound": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
       "dir": 0,
       "flags": {},
       "_key": "!scenes.walls!O5ptR5bH8yLm2Whc.ELoY3JF9I3w3liRt"
@@ -230,10 +230,10 @@
     {
       "_id": "DzcRFreSuvl99acn",
       "c": [
-        1711,
-        2146,
-        2033,
-        2129
+        911,
+        1500,
+        606,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -248,17 +248,17 @@
     {
       "_id": "4BCiHf80yZkpR1mT",
       "c": [
-        4000,
-        1730,
-        3855,
-        1738
+        606,
+        1500,
+        530,
+        1500
       ],
       "door": 0,
       "ds": 0,
       "move": 20,
-      "sight": 20,
-      "light": 20,
-      "sound": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
       "dir": 0,
       "flags": {},
       "_key": "!scenes.walls!O5ptR5bH8yLm2Whc.4BCiHf80yZkpR1mT"
@@ -266,12 +266,12 @@
     {
       "_id": "afvcSEFGSo6uEFQ1",
       "c": [
-        3855,
-        1738,
-        3828,
-        1214
+        530,
+        1500,
+        377,
+        1500
       ],
-      "door": 0,
+      "door": 1,
       "ds": 0,
       "move": 20,
       "sight": 20,
@@ -284,17 +284,17 @@
     {
       "_id": "y8Ow3EOD9meLP6H9",
       "c": [
-        3828,
-        1214,
-        3772,
-        144
+        377,
+        1500,
+        301,
+        1500
       ],
       "door": 0,
       "ds": 0,
       "move": 20,
-      "sight": 20,
-      "light": 20,
-      "sound": 20,
+      "sight": 0,
+      "light": 0,
+      "sound": 0,
       "dir": 0,
       "flags": {},
       "_key": "!scenes.walls!O5ptR5bH8yLm2Whc.y8Ow3EOD9meLP6H9"
@@ -302,10 +302,10 @@
     {
       "_id": "wduKczln1KhuaRZQ",
       "c": [
-        3772,
-        144,
-        3844,
-        140
+        301,
+        1500,
+        0,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -320,10 +320,10 @@
     {
       "_id": "e0VAoJKxGMixXusH",
       "c": [
-        3001,
-        3000,
-        3012,
-        2719
+        4000,
+        1500,
+        2627,
+        1500
       ],
       "door": 0,
       "ds": 0,
@@ -338,10 +338,10 @@
     {
       "_id": "E5JBWV3rKm8RV4ed",
       "c": [
-        3012,
-        2719,
-        3032,
-        2197
+        2627,
+        1500,
+        2477,
+        1350
       ],
       "door": 0,
       "ds": 0,
@@ -356,10 +356,10 @@
     {
       "_id": "ueFsQhYWn1RLr5Mr",
       "c": [
-        3032,
-        2197,
-        3151,
-        2072
+        2477,
+        1350,
+        2477,
+        0
       ],
       "door": 0,
       "ds": 0,
@@ -374,10 +374,10 @@
     {
       "_id": "7ww6e0SGzjbPW8us",
       "c": [
-        3151,
-        2072,
-        3956,
-        2027
+        0,
+        2125,
+        200,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -392,10 +392,10 @@
     {
       "_id": "oeaVlPLvIc73j7Tm",
       "c": [
-        3956,
-        2027,
-        4000,
-        2066
+        200,
+        2125,
+        200,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -410,10 +410,10 @@
     {
       "_id": "EBBeGADLxdgZG8jG",
       "c": [
-        4000,
-        2808,
-        3737,
-        2824
+        200,
+        2185,
+        280,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -428,10 +428,10 @@
     {
       "_id": "cKYIfMjlMC878oUa",
       "c": [
-        3737,
-        2824,
-        3738,
-        2885
+        280,
+        2185,
+        280,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -446,10 +446,10 @@
     {
       "_id": "j4E9tdIKUyCDaND6",
       "c": [
-        3738,
-        2885,
-        3733,
-        3000
+        280,
+        2125,
+        300,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -464,10 +464,10 @@
     {
       "_id": "6Dk4MmqUt7EhktI8",
       "c": [
-        3844,
-        140,
-        3839,
-        0
+        300,
+        2125,
+        550,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -482,10 +482,10 @@
     {
       "_id": "AXSjsaYGkpxs9K0v",
       "c": [
-        1212,
-        571,
-        1189,
-        571
+        550,
+        2125,
+        650,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -500,10 +500,10 @@
     {
       "_id": "qh6TRlR8bidDjRCn",
       "c": [
-        1189,
-        571,
-        1188,
-        529
+        650,
+        2125,
+        650,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -518,10 +518,10 @@
     {
       "_id": "Uq18ijOIzVO1cAf5",
       "c": [
-        1188,
-        529,
-        1193,
-        528
+        650,
+        2185,
+        730,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -536,10 +536,10 @@
     {
       "_id": "xg4ppUEXjYbXDIge",
       "c": [
-        1193,
-        528,
-        1189,
-        453
+        730,
+        2185,
+        730,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -554,10 +554,10 @@
     {
       "_id": "6RfFKHGP5S3ce2TH",
       "c": [
-        1189,
-        453,
-        1180,
-        298
+        730,
+        2125,
+        800,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -572,12 +572,12 @@
     {
       "_id": "jjPMcMozzX3AxaVh",
       "c": [
-        1180,
-        298,
-        1175,
-        198
+        800,
+        2125,
+        1050,
+        2125
       ],
-      "door": 1,
+      "door": 0,
       "ds": 0,
       "move": 20,
       "sight": 20,
@@ -590,10 +590,10 @@
     {
       "_id": "2vm1L0sNs3hMW35r",
       "c": [
-        1175,
-        198,
-        1164,
-        0
+        1050,
+        2125,
+        1150,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -608,10 +608,10 @@
     {
       "_id": "YyIyhkNtPQ5b6cfL",
       "c": [
-        3390,
-        0,
-        3488,
-        1807
+        1150,
+        2125,
+        1150,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -626,10 +626,10 @@
     {
       "_id": "FikbdjM2rgoBDB6d",
       "c": [
-        3488,
-        1807,
-        3483,
-        1807
+        1150,
+        2185,
+        1230,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -644,12 +644,12 @@
     {
       "_id": "idkNSBU8OTpLfAPp",
       "c": [
-        3483,
-        1807,
-        3383,
-        1812
+        1230,
+        2185,
+        1230,
+        2125
       ],
-      "door": 1,
+      "door": 0,
       "ds": 0,
       "move": 20,
       "sight": 20,
@@ -662,10 +662,10 @@
     {
       "_id": "G7tcNYWPUv6NnmHZ",
       "c": [
-        3383,
-        1812,
-        1270,
-        1923
+        1230,
+        2125,
+        1300,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -680,10 +680,10 @@
     {
       "_id": "Iiq0J3LTIxSek2Xy",
       "c": [
-        1270,
-        1923,
-        1206,
-        768
+        1300,
+        2125,
+        1550,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -698,10 +698,10 @@
     {
       "_id": "SUfZSdcACesOzLG6",
       "c": [
-        1206,
-        768,
-        1198,
-        765
+        1550,
+        2125,
+        1600,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -716,10 +716,10 @@
     {
       "_id": "I2sbBL0vP2nJNOZO",
       "c": [
-        1198,
-        765,
-        1198,
-        724
+        1600,
+        2125,
+        1600,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -734,10 +734,10 @@
     {
       "_id": "sTbPWkMLgwS1SMP2",
       "c": [
-        1198,
-        724,
-        1215,
-        723
+        1600,
+        2185,
+        1680,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -752,10 +752,10 @@
     {
       "_id": "v09fHIL3pepvr8nB",
       "c": [
-        1215,
-        723,
-        1213,
-        643
+        1680,
+        2185,
+        1680,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -770,10 +770,10 @@
     {
       "_id": "LT2HYHHH3TqrGem1",
       "c": [
-        1213,
-        643,
-        1212,
-        571
+        1680,
+        2125,
+        1750,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -788,10 +788,10 @@
     {
       "_id": "73J2BchyAnY0RS9R",
       "c": [
-        1823,
-        0,
-        1858,
-        616
+        1750,
+        2125,
+        2050,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -806,10 +806,10 @@
     {
       "_id": "4NmEKmSyh2b62Kvd",
       "c": [
-        1858,
-        616,
-        1892,
-        1246
+        2050,
+        2125,
+        2150,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -824,10 +824,10 @@
     {
       "_id": "wmtQBmuxUQWzcHfD",
       "c": [
-        1892,
-        1246,
-        3074,
-        1180
+        2150,
+        2125,
+        2150,
+        2400
       ],
       "door": 0,
       "ds": 0,
@@ -842,10 +842,10 @@
     {
       "_id": "b0k8ahhBDxCGIH3o",
       "c": [
-        3074,
-        1180,
-        3008,
-        0
+        2150,
+        2400,
+        2450,
+        2400
       ],
       "door": 0,
       "ds": 0,
@@ -860,10 +860,10 @@
     {
       "_id": "rvwVqQAZy7zhpoy5",
       "c": [
-        1740,
-        2702,
-        1751,
-        2920
+        2450,
+        2400,
+        2450,
+        3000
       ],
       "door": 0,
       "ds": 0,
@@ -878,10 +878,10 @@
     {
       "_id": "4W0ii7vCm30XRFcx",
       "c": [
-        1751,
-        2920,
-        1839,
-        2915
+        3000,
+        2125,
+        3300,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -896,10 +896,10 @@
     {
       "_id": "zaqYVJ56qCke8mz3",
       "c": [
-        1839,
-        2915,
-        1844,
-        3000
+        3300,
+        2125,
+        3300,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -914,10 +914,10 @@
     {
       "_id": "vysLjjJNfqEcHUkV",
       "c": [
-        2103,
-        3000,
-        2096,
-        2902
+        3300,
+        2185,
+        3380,
+        2185
       ],
       "door": 0,
       "ds": 0,
@@ -932,10 +932,10 @@
     {
       "_id": "idFH9ckoIO83bQYE",
       "c": [
-        1331,
-        3000,
-        1322,
-        2842
+        3380,
+        2185,
+        3380,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -950,10 +950,10 @@
     {
       "_id": "VzmkkMWyTZI9P1la",
       "c": [
-        1322,
-        2842,
-        1285,
-        2168
+        3380,
+        2125,
+        4000,
+        2125
       ],
       "door": 0,
       "ds": 0,
@@ -968,10 +968,10 @@
     {
       "_id": "RooUUk9X1Ryx5jmv",
       "c": [
-        1285,
-        2168,
-        1711,
-        2146
+        2725,
+        3000,
+        2725,
+        2400
       ],
       "door": 0,
       "ds": 0,
@@ -986,10 +986,10 @@
     {
       "_id": "khqhkGtifqNWkvHW",
       "c": [
-        1736,
-        2624,
-        1740,
-        2702
+        2725,
+        2400,
+        3000,
+        2400
       ],
       "door": 0,
       "ds": 0,
@@ -1000,13 +1000,31 @@
       "dir": 0,
       "flags": {},
       "_key": "!scenes.walls!O5ptR5bH8yLm2Whc.khqhkGtifqNWkvHW"
+    },
+    {
+      "_id": "cJbfOFzHIYrk9EIt",
+      "c": [
+        3000,
+        2400,
+        3000,
+        2125
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!O5ptR5bH8yLm2Whc.cJbfOFzHIYrk9EIt"
     }
   ],
   "lights": [
     {
       "_id": "l8JF4BqTnojgMtJI",
-      "x": 346,
-      "y": 2654,
+      "x": 454,
+      "y": 1515,
       "rotation": 0,
       "elevation": 0,
       "walls": true,
@@ -1042,8 +1060,8 @@
     },
     {
       "_id": "9FFwbJCWq83Mqwoq",
-      "x": 1182,
-      "y": 1351,
+      "x": 1110,
+      "y": 1515,
       "rotation": 0,
       "elevation": 0,
       "walls": true,
@@ -1079,8 +1097,8 @@
     },
     {
       "_id": "KrCQsB34o2F9WuLd",
-      "x": 191,
-      "y": 164,
+      "x": 1800,
+      "y": 1515,
       "rotation": 0,
       "elevation": 0,
       "walls": true,
@@ -1116,8 +1134,8 @@
     },
     {
       "_id": "AlzGeQBeTWvFSIaZ",
-      "x": 3932,
-      "y": 1749,
+      "x": 150,
+      "y": 2110,
       "rotation": 0,
       "elevation": 0,
       "walls": true,
@@ -1153,8 +1171,8 @@
     },
     {
       "_id": "ZRI97vd2aROFdk0h",
-      "x": 2688,
-      "y": 1858,
+      "x": 900,
+      "y": 2110,
       "rotation": 0,
       "elevation": 0,
       "walls": true,
@@ -1190,8 +1208,8 @@
     },
     {
       "_id": "WtgXEvP0aK4FEiTj",
-      "x": 1447,
-      "y": 2151,
+      "x": 1650,
+      "y": 2110,
       "rotation": 0,
       "elevation": 0,
       "walls": true,
@@ -1227,8 +1245,8 @@
     },
     {
       "_id": "8lrZxqsNQPXFcgP4",
-      "x": 3789,
-      "y": 600,
+      "x": 3300,
+      "y": 1515,
       "rotation": 0,
       "elevation": 0,
       "walls": true,
@@ -1261,6 +1279,154 @@
       },
       "flags": {},
       "_key": "!scenes.lights!O5ptR5bH8yLm2Whc.8lrZxqsNQPXFcgP4"
+    },
+    {
+      "_id": "OQOLZn13yFh0JL7a",
+      "x": 3700,
+      "y": 2110,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!O5ptR5bH8yLm2Whc.OQOLZn13yFh0JL7a"
+    },
+    {
+      "_id": "HuDC20XdJtl5WwfV",
+      "x": 2267,
+      "y": 800,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!O5ptR5bH8yLm2Whc.HuDC20XdJtl5WwfV"
+    },
+    {
+      "_id": "r3nwXbDJjxSXT7UY",
+      "x": 2462,
+      "y": 250,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!O5ptR5bH8yLm2Whc.r3nwXbDJjxSXT7UY"
+    },
+    {
+      "_id": "Cg8rq31BvcCDOOYo",
+      "x": 2590,
+      "y": 2350,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!O5ptR5bH8yLm2Whc.Cg8rq31BvcCDOOYo"
     }
   ],
   "regions": [
@@ -1463,8 +1629,8 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 666,
-          "y": 1510,
+          "x": 75,
+          "y": 1650,
           "width": 150,
           "height": 150,
           "rotation": 0,
@@ -1494,8 +1660,8 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 3386,
-          "y": 1825,
+          "x": 404,
+          "y": 1515,
           "width": 100,
           "height": 100,
           "rotation": 0,
@@ -1537,13 +1703,13 @@
     },
     {
       "_id": "e0j9ovcrhZNE4sE1",
-      "name": "Muelle de carga → somnia-planta-nueva",
+      "name": "Patio de carga → somnia-planta-nueva",
       "color": "#8c2f5c",
       "shapes": [
         {
           "type": "rectangle",
-          "x": 1063,
-          "y": 202,
+          "x": 1158,
+          "y": 1515,
           "width": 100,
           "height": 100,
           "rotation": 0,
@@ -1566,7 +1732,7 @@
       "behaviors": [
         {
           "_id": "rDI4Fg9MCaulkbRA",
-          "name": "Muelle de carga → somnia-planta-nueva",
+          "name": "Patio de carga → somnia-planta-nueva",
           "type": "teleportToken",
           "disabled": false,
           "flags": {},
@@ -1604,8 +1770,8 @@
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "x": 3300,
-      "y": 1950,
+      "x": 450,
+      "y": 1650,
       "width": 1,
       "height": 1,
       "elevation": 0,
@@ -1645,8 +1811,8 @@
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "x": 3450,
-      "y": 1950,
+      "x": 550,
+      "y": 1650,
       "width": 1,
       "height": 1,
       "elevation": 0,
@@ -1686,8 +1852,8 @@
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "x": 3550,
-      "y": 1950,
+      "x": 700,
+      "y": 1650,
       "width": 1,
       "height": 1,
       "elevation": 0,
@@ -1727,13 +1893,13 @@
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "x": 331,
-      "y": 1486,
+      "x": 650,
+      "y": 1812,
       "width": 2,
       "height": 4,
       "elevation": 0,
       "level": "SG90A0iSVKtDaAFf",
-      "rotation": 176,
+      "rotation": 90,
       "alpha": 1,
       "lockRotation": false,
       "locked": false,
@@ -1770,13 +1936,13 @@
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "x": 1049,
-      "y": 1437,
+      "x": 1115,
+      "y": 1625,
       "width": 2,
       "height": 4,
       "elevation": 0,
       "level": "SG90A0iSVKtDaAFf",
-      "rotation": 176,
+      "rotation": 0,
       "alpha": 1,
       "lockRotation": false,
       "locked": false,
@@ -1837,8 +2003,8 @@
       "_id": "akK3w8oOvlq0WWJA",
       "entryId": "9ypDcVGaJFr0RcLE",
       "pageId": "tYEoGwG4ged58nEq",
-      "x": 3433,
-      "y": 1810,
+      "x": 565,
+      "y": 1500,
       "elevation": 0,
       "sort": 0,
       "locked": false,
@@ -1885,7 +2051,8 @@
     },
     "dvv-mapas-dd": {
       "origen": "dungeondraft",
-      "mejoras": null
+      "mejoras": null,
+      "version": "sectores-v2"
     }
   },
   "_stats": {

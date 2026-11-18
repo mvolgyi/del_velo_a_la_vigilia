@@ -1,0 +1,1005 @@
+{
+ "_comentario": "Generado por dungeondraft/sectores-v2 (composición sobre OpenStreetMap, © OpenStreetMap contributors, ODbL). No editar a mano.",
+ "id": "somnia-carreteria",
+ "nombre": "Carretería · la fachada de Somnia",
+ "ancho": 4000,
+ "alto": 3000,
+ "pxPorMetro": 50,
+ "centro": {
+  "lat": 36.7246,
+  "lon": -4.4252
+ },
+ "bbox": {
+  "oeste": -4.4256483,
+  "este": -4.4247517,
+  "sur": 36.7243305,
+  "norte": 36.7248695
+ },
+ "enMalaga": {
+  "region": "malaga:somnia-carreteria",
+  "uuid": "Scene.n2z0loJi3vcGR6r7.Region.LZKrOlNQxfYAJDEX",
+  "x": 2871.5,
+  "y": 842.2,
+  "w": 40,
+  "h": 30
+ },
+ "edificios": 26,
+ "muros": [
+  {
+   "c": [
+    2252,
+    0,
+    2252,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2252,
+    1500,
+    1566,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1566,
+    1500,
+    1490,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1490,
+    1500,
+    1353,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1353,
+    1500,
+    1307,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1307,
+    1500,
+    1292,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1292,
+    1500,
+    1231,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  },
+  {
+   "c": [
+    1231,
+    1500,
+    1185,
+    1500
+   ],
+   "door": 1,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "doorSound": "metal"
+  },
+  {
+   "c": [
+    1185,
+    1500,
+    957,
+    1500
+   ],
+   "door": 1,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 10,
+   "doorSound": "metal"
+  },
+  {
+   "c": [
+    957,
+    1500,
+    911,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  },
+  {
+   "c": [
+    911,
+    1500,
+    606,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    606,
+    1500,
+    530,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  },
+  {
+   "c": [
+    530,
+    1500,
+    377,
+    1500
+   ],
+   "door": 1,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "doorSound": "metal"
+  },
+  {
+   "c": [
+    377,
+    1500,
+    301,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0
+  },
+  {
+   "c": [
+    301,
+    1500,
+    0,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    4000,
+    1500,
+    2627,
+    1500
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2627,
+    1500,
+    2477,
+    1350
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2477,
+    1350,
+    2477,
+    0
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    0,
+    2125,
+    200,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    200,
+    2125,
+    200,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    200,
+    2185,
+    280,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    280,
+    2185,
+    280,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    280,
+    2125,
+    300,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    300,
+    2125,
+    550,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    550,
+    2125,
+    650,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    650,
+    2125,
+    650,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    650,
+    2185,
+    730,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    730,
+    2185,
+    730,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    730,
+    2125,
+    800,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    800,
+    2125,
+    1050,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1050,
+    2125,
+    1150,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1150,
+    2125,
+    1150,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1150,
+    2185,
+    1230,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1230,
+    2185,
+    1230,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1230,
+    2125,
+    1300,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1300,
+    2125,
+    1550,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1550,
+    2125,
+    1600,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1600,
+    2125,
+    1600,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1600,
+    2185,
+    1680,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1680,
+    2185,
+    1680,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1680,
+    2125,
+    1750,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1750,
+    2125,
+    2050,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2050,
+    2125,
+    2150,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2150,
+    2125,
+    2150,
+    2400
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2150,
+    2400,
+    2450,
+    2400
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2450,
+    2400,
+    2450,
+    3000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3000,
+    2125,
+    3300,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3300,
+    2125,
+    3300,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3300,
+    2185,
+    3380,
+    2185
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3380,
+    2185,
+    3380,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3380,
+    2125,
+    4000,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2725,
+    3000,
+    2725,
+    2400
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2725,
+    2400,
+    3000,
+    2400
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3000,
+    2400,
+    3000,
+    2125
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  }
+ ],
+ "puertas": [
+  {
+   "entrada": 1,
+   "poi": "somnia-biotech",
+   "nombre": "Entrada principal",
+   "c": [
+    377,
+    1500,
+    530,
+    1500
+   ],
+   "destino": "somnia-planta-nueva",
+   "sala": "Hall de entrada",
+   "regionInterior": "desde-somnia-carreteria",
+   "regionSalida": "salida-somnia-carreteria",
+   "doorSound": "metal"
+  },
+  {
+   "entrada": 2,
+   "poi": "somnia-biotech",
+   "nombre": "Patio de carga",
+   "c": [
+    1185,
+    1500,
+    1231,
+    1500
+   ],
+   "destino": "somnia-planta-nueva",
+   "sala": "Muelle de carga",
+   "regionInterior": "desde-somnia-carreteria-2",
+   "regionSalida": "salida-somnia-carreteria-2",
+   "doorSound": "metal"
+  }
+ ],
+ "luces": [
+  {
+   "x": 454,
+   "y": 1515,
+   "preset": "farola",
+   "nombre": "Farola de Carretería (frente al hall)"
+  },
+  {
+   "x": 1110,
+   "y": 1515,
+   "preset": "farola",
+   "nombre": "Farola de Carretería (frente al portón)"
+  },
+  {
+   "x": 1800,
+   "y": 1515,
+   "preset": "farola",
+   "nombre": "Farola de Carretería (hospital)"
+  },
+  {
+   "x": 150,
+   "y": 2110,
+   "preset": "farola",
+   "nombre": "Farola de Carretería (acera de enfrente)"
+  },
+  {
+   "x": 900,
+   "y": 2110,
+   "preset": "farola",
+   "nombre": "Farola de Carretería (acera de enfrente)"
+  },
+  {
+   "x": 1650,
+   "y": 2110,
+   "preset": "farola",
+   "nombre": "Farola de Carretería (acera de enfrente)"
+  },
+  {
+   "x": 3300,
+   "y": 1515,
+   "preset": "farola",
+   "nombre": "Farola de Carretería (este)"
+  },
+  {
+   "x": 3700,
+   "y": 2110,
+   "preset": "farola",
+   "nombre": "Farola de Carretería (este)"
+  },
+  {
+   "x": 2267,
+   "y": 800,
+   "preset": "farola",
+   "nombre": "Farola de Gaona"
+  },
+  {
+   "x": 2462,
+   "y": 250,
+   "preset": "farola",
+   "nombre": "Farola de Gaona"
+  },
+  {
+   "x": 2590,
+   "y": 2350,
+   "preset": "farola",
+   "nombre": "Farola de la plazuela"
+  }
+ ],
+ "regiones": [
+  {
+   "id": "borde-n",
+   "nombre": "Volver a la ciudad (norte)",
+   "x": 0,
+   "y": 0,
+   "w": 4000,
+   "h": 150,
+   "destino": {
+    "escena": "malaga",
+    "region": "somnia-carreteria"
+   },
+   "uuid": "Scene.7tUfy5A2ebpJ94dq.Region.qM11oDuTmSvB8n9W"
+  },
+  {
+   "id": "borde-s",
+   "nombre": "Volver a la ciudad (sur)",
+   "x": 0,
+   "y": 2850,
+   "w": 4000,
+   "h": 150,
+   "destino": {
+    "escena": "malaga",
+    "region": "somnia-carreteria"
+   },
+   "uuid": "Scene.7tUfy5A2ebpJ94dq.Region.srUEKDSUn0rbqgu0"
+  },
+  {
+   "id": "borde-o",
+   "nombre": "Volver a la ciudad (oeste)",
+   "x": 0,
+   "y": 150,
+   "w": 150,
+   "h": 2700,
+   "destino": {
+    "escena": "malaga",
+    "region": "somnia-carreteria"
+   },
+   "uuid": "Scene.7tUfy5A2ebpJ94dq.Region.uixviaSyK21uJHNo"
+  },
+  {
+   "id": "borde-e",
+   "nombre": "Volver a la ciudad (este)",
+   "x": 3850,
+   "y": 150,
+   "w": 150,
+   "h": 2700,
+   "destino": {
+    "escena": "malaga",
+    "region": "somnia-carreteria"
+   },
+   "uuid": "Scene.7tUfy5A2ebpJ94dq.Region.qsdjV3O5IlOJrLSX"
+  },
+  {
+   "id": "llegada",
+   "nombre": "Llegada desde la ciudad",
+   "x": 75,
+   "y": 1650,
+   "w": 150,
+   "h": 150,
+   "destino": null
+  },
+  {
+   "id": "entrada-1",
+   "nombre": "Entrada principal → somnia-planta-nueva",
+   "x": 404,
+   "y": 1515,
+   "w": 100,
+   "h": 100,
+   "destino": {
+    "escena": "somnia-planta-nueva",
+    "region": "desde-somnia-carreteria"
+   }
+  },
+  {
+   "id": "entrada-2",
+   "nombre": "Patio de carga → somnia-planta-nueva",
+   "x": 1158,
+   "y": 1515,
+   "w": 100,
+   "h": 100,
+   "destino": {
+    "escena": "somnia-planta-nueva",
+    "region": "desde-somnia-carreteria-2"
+   }
+  }
+ ],
+ "aparcamientos": [
+  {
+   "x": 700,
+   "y": 1912,
+   "rotacion": 90
+  },
+  {
+   "x": 1165,
+   "y": 1725,
+   "rotacion": 0
+  },
+  {
+   "x": 975,
+   "y": 1912,
+   "rotacion": 90
+  }
+ ],
+ "puntos": [
+  {
+   "poi": "somnia-biotech",
+   "x": 565,
+   "y": 1500,
+   "edificio": null,
+   "aproximado": false,
+   "puerta": true
+  }
+ ],
+ "avisos": []
+}

@@ -1125,7 +1125,8 @@
     },
     "dvv-mapas-dd": {
       "origen": "dungeondraft",
-      "mejoras": null
+      "mejoras": null,
+      "version": "v1"
     }
   },
   "_stats": {

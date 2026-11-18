@@ -1,0 +1,1081 @@
+{
+ "_comentario": "Generado por dungeondraft/sectores-v2 (composición sobre OpenStreetMap, © OpenStreetMap contributors, ODbL). No editar a mano.",
+ "id": "huelin-plaza",
+ "nombre": "Huelin · la plaza y el portal de Elías",
+ "ancho": 4000,
+ "alto": 3000,
+ "pxPorMetro": 50,
+ "centro": {
+  "lat": 36.7028,
+  "lon": -4.44305
+ },
+ "bbox": {
+  "oeste": -4.4434983,
+  "este": -4.4426017,
+  "sur": 36.7025305,
+  "norte": 36.7030695
+ },
+ "enMalaga": {
+  "region": "malaga:huelin-plaza",
+  "uuid": "Scene.n2z0loJi3vcGR6r7.Region.LHXFj8E8u5Jr9zYN",
+  "x": 2075,
+  "y": 2055.6,
+  "w": 40,
+  "h": 30
+ },
+ "edificios": 7,
+ "muros": [
+  {
+   "c": [
+    300,
+    275,
+    1750,
+    275
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1750,
+    275,
+    1750,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1750,
+    750,
+    1430,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1430,
+    750,
+    1430,
+    700
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1430,
+    700,
+    1350,
+    700
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1350,
+    700,
+    1350,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1350,
+    750,
+    780,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    780,
+    750,
+    780,
+    700
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    780,
+    700,
+    700,
+    700
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    700,
+    700,
+    700,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    700,
+    750,
+    300,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    300,
+    750,
+    300,
+    275
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2050,
+    275,
+    3700,
+    275
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3700,
+    275,
+    3700,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3700,
+    750,
+    3230,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3230,
+    750,
+    3230,
+    700
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3230,
+    700,
+    3150,
+    700
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3150,
+    700,
+    3150,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3150,
+    750,
+    2480,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2480,
+    750,
+    2480,
+    700
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2480,
+    700,
+    2400,
+    700
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2400,
+    700,
+    2400,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2400,
+    750,
+    2050,
+    750
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2050,
+    750,
+    2050,
+    275
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    0,
+    850,
+    1000,
+    850
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1000,
+    850,
+    1000,
+    1200
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1000,
+    1200,
+    950,
+    1200
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    950,
+    1200,
+    950,
+    1280
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    950,
+    1280,
+    1000,
+    1280
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1000,
+    1280,
+    1000,
+    1650
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1000,
+    1650,
+    1000,
+    1950
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1000,
+    1950,
+    1000,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1000,
+    2000,
+    800,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    800,
+    2000,
+    725,
+    2000
+   ],
+   "door": 1,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "doorSound": "wood"
+  },
+  {
+   "c": [
+    725,
+    2000,
+    700,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    700,
+    2000,
+    400,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    400,
+    2000,
+    0,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3000,
+    850,
+    4000,
+    850
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    4000,
+    2000,
+    3900,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3900,
+    2000,
+    3500,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3500,
+    2000,
+    3380,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3380,
+    2000,
+    3300,
+    2000
+   ],
+   "door": 1,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "doorSound": "metal"
+  },
+  {
+   "c": [
+    3300,
+    2000,
+    3000,
+    2000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3000,
+    2000,
+    3000,
+    1430
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3000,
+    1430,
+    3050,
+    1430
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3050,
+    1430,
+    3050,
+    1350
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3050,
+    1350,
+    3000,
+    1350
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3000,
+    1350,
+    3000,
+    850
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    0,
+    2525,
+    150,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    150,
+    2525,
+    500,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    500,
+    2525,
+    900,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    900,
+    2525,
+    1200,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1200,
+    2525,
+    1400,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1400,
+    2525,
+    1400,
+    3000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1400,
+    2525,
+    2600,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2600,
+    2525,
+    2600,
+    3000
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    1400,
+    3000,
+    1400,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2600,
+    2525,
+    2750,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2750,
+    2525,
+    3100,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    3100,
+    2525,
+    4000,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "c": [
+    2600,
+    3000,
+    2600,
+    2525
+   ],
+   "door": 0,
+   "ds": 0,
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  }
+ ],
+ "puertas": [
+  {
+   "entrada": 1,
+   "poi": "piso-elias",
+   "nombre": "Portal de Elías",
+   "c": [
+    3300,
+    2000,
+    3380,
+    2000
+   ],
+   "destino": "piso-de-elias",
+   "sala": "Rellano",
+   "regionInterior": "desde-huelin-plaza",
+   "regionSalida": "salida-huelin-plaza",
+   "doorSound": "wood"
+  }
+ ],
+ "luces": [
+  {
+   "x": 1200,
+   "y": 875,
+   "preset": "farola",
+   "nombre": "Farola de la plaza"
+  },
+  {
+   "x": 2800,
+   "y": 875,
+   "preset": "farola",
+   "nombre": "Farola de la plaza"
+  },
+  {
+   "x": 1200,
+   "y": 1875,
+   "preset": "farola",
+   "nombre": "Farola de la plaza"
+  },
+  {
+   "x": 2800,
+   "y": 1875,
+   "preset": "farola",
+   "nombre": "Farola de la plaza"
+  },
+  {
+   "x": 600,
+   "y": 2495,
+   "preset": "farola",
+   "nombre": "Farola de Calle Fontana"
+  },
+  {
+   "x": 1600,
+   "y": 2495,
+   "preset": "farola",
+   "nombre": "Farola de Calle Fontana"
+  },
+  {
+   "x": 2600,
+   "y": 2495,
+   "preset": "farola",
+   "nombre": "Farola de Calle Fontana"
+  },
+  {
+   "x": 3600,
+   "y": 2495,
+   "preset": "farola",
+   "nombre": "Farola de Calle Fontana"
+  },
+  {
+   "x": 1900,
+   "y": 500,
+   "preset": "farola",
+   "nombre": "Farola del pasaje",
+   "dim": 7,
+   "bright": 2
+  },
+  {
+   "x": 1030,
+   "y": 1800,
+   "preset": "farola",
+   "nombre": "Luz de Casa Paco (persiana a medio bajar)",
+   "color": "#ffcc66",
+   "dim": 5,
+   "bright": 1.5,
+   "alpha": 0.5
+  },
+  {
+   "x": 1050,
+   "y": 2500,
+   "preset": "neon",
+   "nombre": "Cajero de la caja de ahorros",
+   "color": "#cfe6ff",
+   "dim": 4,
+   "bright": 1.5
+  }
+ ],
+ "regiones": [
+  {
+   "id": "borde-n",
+   "nombre": "Volver a la ciudad (norte)",
+   "x": 0,
+   "y": 0,
+   "w": 4000,
+   "h": 150,
+   "destino": {
+    "escena": "malaga",
+    "region": "huelin-plaza"
+   },
+   "uuid": "Scene.zvdT27QJkgXIptFe.Region.RLyem2HkQ6QUsHYk"
+  },
+  {
+   "id": "borde-s",
+   "nombre": "Volver a la ciudad (sur)",
+   "x": 0,
+   "y": 2850,
+   "w": 4000,
+   "h": 150,
+   "destino": {
+    "escena": "malaga",
+    "region": "huelin-plaza"
+   },
+   "uuid": "Scene.zvdT27QJkgXIptFe.Region.IOi07tDjywtGr9lp"
+  },
+  {
+   "id": "borde-o",
+   "nombre": "Volver a la ciudad (oeste)",
+   "x": 0,
+   "y": 150,
+   "w": 150,
+   "h": 2700,
+   "destino": {
+    "escena": "malaga",
+    "region": "huelin-plaza"
+   },
+   "uuid": "Scene.zvdT27QJkgXIptFe.Region.UiDy7y1kxWrLzKpo"
+  },
+  {
+   "id": "borde-e",
+   "nombre": "Volver a la ciudad (este)",
+   "x": 3850,
+   "y": 150,
+   "w": 150,
+   "h": 2700,
+   "destino": {
+    "escena": "malaga",
+    "region": "huelin-plaza"
+   },
+   "uuid": "Scene.zvdT27QJkgXIptFe.Region.YYWoCrnlPhP3L0ub"
+  },
+  {
+   "id": "llegada",
+   "nombre": "Llegada desde la ciudad",
+   "x": 125,
+   "y": 2250,
+   "w": 150,
+   "h": 150,
+   "destino": null
+  },
+  {
+   "id": "entrada-1",
+   "nombre": "Portal de Elías → piso-de-elias",
+   "x": 3290,
+   "y": 2015,
+   "w": 100,
+   "h": 100,
+   "destino": {
+    "escena": "piso-de-elias",
+    "region": "desde-huelin-plaza"
+   }
+  }
+ ],
+ "aparcamientos": [
+  {
+   "x": 3340,
+   "y": 2338,
+   "rotacion": 90
+  }
+ ],
+ "puntos": [
+  {
+   "poi": "piso-elias",
+   "x": 3340,
+   "y": 2000,
+   "edificio": null,
+   "aproximado": false,
+   "puerta": true
+  },
+  {
+   "poi": "bar-huelin",
+   "x": 1000,
+   "y": 1800,
+   "edificio": null,
+   "aproximado": false,
+   "puerta": true
+  }
+ ],
+ "avisos": []
+}

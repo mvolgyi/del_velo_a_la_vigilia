@@ -7,3 +7,10 @@ pack/*.dungeondraft_pack
 # Módulo de prueba: copia de los mapas y compendio compilado (los arma tools/modulo_prueba.mjs)
 modulo-prueba/assets/
 modulo-prueba/packs/
+mapas-v2/**/*.dd2vtt
+mapas-v2/**/*-sombra.webp
+sectores-v2/__pycache__/
+tools/__pycache__/
+vestidos/__pycache__/
+mapas-v2/sectores/*.webp
+!mapas-v2/sectores/*-post.webp

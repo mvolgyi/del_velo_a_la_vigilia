@@ -2360,7 +2360,8 @@
     },
     "dvv-mapas-dd": {
       "origen": "dungeondraft",
-      "mejoras": "El original caía en un parque con canchas (el POI quedaba en un lugar abierto): se mueve 300 m al sur, al grupo de naves y talleres pegado a la Avenida de Velázquez (la antigua Carretera de Cádiz), como lo describe la sala."
+      "mejoras": "El original caía en un parque con canchas (el POI quedaba en un lugar abierto): se mueve 300 m al sur, al grupo de naves y talleres pegado a la Avenida de Velázquez (la antigua Carretera de Cádiz), como lo describe la sala.",
+      "version": "v1"
     }
   },
   "_stats": {

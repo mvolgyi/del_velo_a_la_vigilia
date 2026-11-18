@@ -22,5 +22,22 @@
    ]
   },
   "_mejoras": "El convento no se distinguía entre las azoteas: tejado de tejas y patio de claustro en su edificio."
+ },
+ "huelin-plaza": {
+  "centro": {
+   "lat": 36.70293,
+   "lon": -4.44743
+  },
+  "_mejoras": "v2: el sector original caía sobre una manzana cerrada (solo azoteas y dos calles, sin plaza). Se mueve ~350 m al oeste, a los bloques en H de los setenta entre Plaza Comenillas, Calle Fontana y Cueva del Labradillo: espacio abierto entre bloques, sendas peatonales y un cantero redondo.",
+  "ubicaciones": {
+   "piso-elias": {
+    "lat": 36.702894,
+    "lon": -4.447408
+   },
+   "bar-huelin": {
+    "lat": 36.702986,
+    "lon": -4.447677
+   }
+  }
  }
 }

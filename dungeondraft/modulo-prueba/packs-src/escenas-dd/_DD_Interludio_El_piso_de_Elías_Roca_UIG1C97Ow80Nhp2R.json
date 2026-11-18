@@ -1077,7 +1077,8 @@
     },
     "dvv-mapas-dd": {
       "origen": "dungeondraft",
-      "mejoras": "DD: lienzo a 50 pies para que el rellano tenga su muro este; ventanas donde entra el neón; la puerta de la vecina enfrente (sala C1)."
+      "mejoras": "DD: lienzo a 50 pies para que el rellano tenga su muro este; ventanas donde entra el neón; la puerta de la vecina enfrente (sala C1).",
+      "version": "v1"
     }
   },
   "_stats": {

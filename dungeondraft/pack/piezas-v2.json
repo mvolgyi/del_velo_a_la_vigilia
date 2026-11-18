@@ -1,0 +1,615 @@
+{
+ "_comentario": "Piezas nuevas del pack para la v2 (piloto: planta nueva + plaza de Huelin). motor gemini = estilo 'tile' de tools/arte.config.json (fondo chroma, cenital estricto, sin texto); motor zimage = calcomanía local sobre blanco, alfa = oscuridad. largo = lado mayor real en pies (el pack va a 51.2 px/pie = 256 px por casilla de 5 pies; en sectores se usa escala 0.762). carpeta = subcarpeta de textures/objects/v2/.",
+ "piezas": [
+  {
+   "id": "garita-mostrador",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 4.5,
+   "prompt": "a narrow steel guard-booth counter with a small switched-off CCTV monitor, a closed logbook and a steel thermos"
+  },
+  {
+   "id": "mesita-hospital",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 1.8,
+   "prompt": "a hospital bedside cabinet in white laminate with a grey steel top and an empty plastic cup"
+  },
+  {
+   "id": "dispensador-agua",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 1.2,
+   "prompt": "an office water cooler with a pale blue water bottle on top"
+  },
+  {
+   "id": "fotocopiadora",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 3.2,
+   "prompt": "a large grey office photocopier, lid closed, paper trays"
+  },
+  {
+   "id": "planta-seca",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 2.2,
+   "prompt": "a dead potted office ficus in a grey plastic pot, dry brown leaves fallen around the pot"
+  },
+  {
+   "id": "cajas-palet",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 4,
+   "prompt": "a stack of sealed plain brown cardboard boxes on a wooden pallet, wrapped in clear plastic film, no labels"
+  },
+  {
+   "id": "cajas-sueltas",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 2.6,
+   "prompt": "three sealed plain brown cardboard boxes stacked unevenly, no labels"
+  },
+  {
+   "id": "extintor",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 0.9,
+   "prompt": "a red fire extinguisher standing on the floor, seen from above: round top with the black valve and hose"
+  },
+  {
+   "id": "gabinete-hacha",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 2.6,
+   "prompt": "a shallow wall-mounted red fire-axe cabinet seen from above as a thin red box with a glass top edge"
+  },
+  {
+   "id": "paraguero",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 1.1,
+   "prompt": "a cylindrical brushed-steel umbrella stand holding one long black umbrella with a metal tip"
+  },
+  {
+   "id": "topes-goma",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 1.3,
+   "prompt": "a black rubber loading-dock bumper block bolted to concrete"
+  },
+  {
+   "id": "escalones-hormigon",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 3.5,
+   "prompt": "three short concrete steps going down, worn edges, a thin steel handrail along one side"
+  },
+  {
+   "id": "papelera-oficina",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 1.1,
+   "prompt": "a small grey office wastepaper bin full of crumpled blank paper"
+  },
+  {
+   "id": "revistero",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 2.2,
+   "prompt": "a low chrome waiting-room magazine rack with folded blank leaflets"
+  },
+  {
+   "id": "pila-servicio",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 3,
+   "prompt": "a deep stainless-steel utility sink with a mop bucket beside it"
+  },
+  {
+   "id": "papeles",
+   "motor": "gemini",
+   "carpeta": "interior",
+   "largo": 3,
+   "prompt": "a few scattered loose blank sheets of paper and a dropped clipboard, no writing"
+  },
+  {
+   "id": "contenedor-verde",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 4.5,
+   "prompt": "a large dark green municipal wheelie rubbish container with its lid closed, a little dirty"
+  },
+  {
+   "id": "contenedor-amarillo",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 4.5,
+   "prompt": "a large yellow municipal recycling container with its lid closed, a little dirty"
+  },
+  {
+   "id": "contenedor-azul",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 4.5,
+   "prompt": "a large blue municipal paper-recycling container with its lid closed, a little dirty"
+  },
+  {
+   "id": "bolardo",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 0.8,
+   "prompt": "a black cast-iron street bollard, round top"
+  },
+  {
+   "id": "rejilla-desague",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 2.2,
+   "prompt": "a rectangular cast-iron street drain grate set flush in a concrete frame"
+  },
+  {
+   "id": "alcantarilla",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 2.6,
+   "prompt": "a round cast-iron manhole cover with a raised pattern, no lettering"
+  },
+  {
+   "id": "ficus-a",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 26,
+   "prompt": "the dense, dark green, round canopy of a huge old ficus tree seen from directly above, thick clustered leaves, deep shadowed gaps"
+  },
+  {
+   "id": "ficus-b",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 24,
+   "prompt": "the broad, irregular dark green canopy of an old ficus tree seen from directly above, heavy foliage clumps"
+  },
+  {
+   "id": "palmera",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 15,
+   "prompt": "a date palm seen from directly above: a radiating star of long green fronds around a small dark centre"
+  },
+  {
+   "id": "arbol-alcorque",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 8,
+   "prompt": "a young street orange tree seen from above, its round canopy over a square stone tree pit with bare earth"
+  },
+  {
+   "id": "banco-piedra",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 6.5,
+   "prompt": "a long plain granite bench block, weathered"
+  },
+  {
+   "id": "banco-madera",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 6,
+   "prompt": "a municipal park bench with green-painted wooden slats on cast-iron legs, backrest along the top edge"
+  },
+  {
+   "id": "terraza-apilada",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 5,
+   "prompt": "a closed bar terrace at night: folded aluminium tables and a stack of white plastic chairs chained together"
+  },
+  {
+   "id": "toldo-bar",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 12,
+   "prompt": "a rectangular dark green fabric shop awning seen from above, slightly sagging, with a scalloped front edge, no lettering"
+  },
+  {
+   "id": "coche-a",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 13.5,
+   "prompt": "a small dark grey hatchback car parked, seen from directly above: roof, windscreen and bonnet, wet, no number plates visible"
+  },
+  {
+   "id": "coche-b",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 14.5,
+   "prompt": "a white compact saloon car parked, seen from directly above: roof, windscreen and bonnet, wet, no number plates visible"
+  },
+  {
+   "id": "coche-c",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 13.5,
+   "prompt": "an old dark red hatchback car parked, seen from directly above, dusty roof, no number plates visible"
+  },
+  {
+   "id": "furgoneta",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 17,
+   "prompt": "a white delivery van parked, seen from directly above, roof with a ladder rack, no lettering"
+  },
+  {
+   "id": "moto",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 6,
+   "prompt": "a parked black scooter (moped) seen from directly above"
+  },
+  {
+   "id": "tendedero",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 9,
+   "prompt": "a rooftop clothesline frame with laundry hanging: white sheets, shirts and towels"
+  },
+  {
+   "id": "cantero-redondo",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 13,
+   "prompt": "a large round raised brick planter with dry soil, a few shrubs and a small tree in the middle"
+  },
+  {
+   "id": "seto",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 10,
+   "prompt": "a straight trimmed dark green hedge strip, dense"
+  },
+  {
+   "id": "papelera-calle",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 1.6,
+   "prompt": "a municipal street litter bin on a post, dark green"
+  },
+  {
+   "id": "hojas-secas",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 3,
+   "prompt": "a scatter of dry fallen ficus leaves and a crushed paper cup"
+  },
+  {
+   "id": "calco-ruedas",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 8,
+   "prompt": "two faint parallel grey rubber wheel tracks from a trolley, thin and slightly curved, dusty, top-down photo, isolated on a plain white background"
+  },
+  {
+   "id": "calco-rayones",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 4,
+   "prompt": "several short thin black scuff marks from rubber shoe soles, scattered loosely, faint, top-down photo, isolated on a plain white background"
+  },
+  {
+   "id": "calco-agua",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 5,
+   "prompt": "a dried grey water stain with a darker irregular tide-mark edge, top-down photo, isolated on a plain white background",
+   "opacidad": 0.6
+  },
+  {
+   "id": "calco-aceite",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 4,
+   "prompt": "a dark irregular motor oil blot with a few smaller drips, solid dark centre, top-down photo, isolated on a plain white background"
+  },
+  {
+   "id": "calco-mugre",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 6,
+   "prompt": "a soft blotchy patch of grey grime and dust, smudged footprints, top-down photo, isolated on a plain white background",
+   "opacidad": 0.6
+  },
+  {
+   "id": "calco-charco",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 7,
+   "prompt": "an irregular shallow puddle of dirty rainwater, dark grey, soft edges, top-down photo, isolated on a plain white background",
+   "opacidad": 0.55
+  },
+  {
+   "id": "calco-grietas",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 6,
+   "prompt": "thin branching black cracks in concrete, top-down, isolated on a plain white background"
+  },
+  {
+   "id": "calco-humedad",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 7,
+   "prompt": "a large irregular damp stain with dark mould speckles at its edge, top-down, isolated on a plain white background"
+  },
+  {
+   "id": "calco-neumatico",
+   "motor": "zimage",
+   "carpeta": "calcos",
+   "largo": 14,
+   "prompt": "two dark curved tyre skid marks, top-down, isolated on a plain white background"
+  },
+  {
+   "id": "naranjo-alcorque",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 10,
+   "prompt": "a small Spanish street orange tree seen from directly above: a round dense dark green canopy with a few small dull orange fruits, the edge of a square granite tree pit with dark earth visible at the corners",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "naranjo-seco",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 11,
+   "prompt": "a dry, half-dead old orange tree seen from directly above: sparse grey-brown twisted branches with few dull leaves over a round bed of dry earth edged with old bricks",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "pozo",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 6,
+   "prompt": "an old stone well in a cloister seen from directly above: a thick round weathered stone rim, the opening covered by a rusty iron grille, a wrought-iron arch with a pulley crossing over it",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "andamio",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 18,
+   "prompt": "a section of grey steel construction scaffolding seen from directly above: parallel tubes, worn wooden planks on top, a few white sacks of lime and a bucket on the planks",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "claraboya-larga",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 16,
+   "prompt": "a long rooftop skylight seen from directly above: a row of frosted dirty glass panels in a grey aluminium frame on a low concrete upstand",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "enfriadora",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 8,
+   "prompt": "a large rooftop air-conditioning chiller unit seen from directly above: a grey metal box with two big round black fan grilles, pipes at one end",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "conducto",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 10,
+   "prompt": "a straight galvanised steel rooftop ventilation duct seen from directly above, rectangular cross-section, with supports, ending in a bent hood",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "caseton",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 11,
+   "prompt": "a small rooftop stair-access hut seen from directly above: a flat roof of grey cement with a low parapet, a vent pipe and a dark stain, its square concrete box",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "antena",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 6,
+   "prompt": "a rooftop TV antenna seen from directly above: a thin metal mast with crossbars and guy wires, and a small grey satellite dish beside it",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "chimenea",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 3.5,
+   "prompt": "a small square brick chimney stack seen from directly above, with a dark sooty opening and a small cement cap",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "deposito-agua",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 5,
+   "prompt": "a round grey plastic rooftop water tank seen from directly above, with a screw lid and a pipe",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "quiosco",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 10,
+   "prompt": "a closed street newspaper kiosk seen from directly above: a small octagonal dark green metal roof with a little finial, shutters closed",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "cuba-escombros",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 14,
+   "prompt": "a yellow construction skip container full of broken bricks, plaster rubble and a broken board, seen from directly above",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "balcon",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 7,
+   "prompt": "a narrow Spanish wrought-iron balcony seen from directly above: a thin stone slab with a black iron railing along its front edge and two terracotta pots of red geraniums",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "balcon-ropa",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 7,
+   "prompt": "a narrow balcony seen from directly above: a thin stone slab with a black iron railing and a small clothes-drying rack with wet white and blue laundry",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "maceta",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 2.2,
+   "prompt": "a terracotta flower pot with a red geranium seen from directly above",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "marquesina",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 22,
+   "prompt": "a modern flat entrance canopy seen from directly above: a rectangle of frosted glass panels in a slim brushed steel frame",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "barrera",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 13,
+   "prompt": "a car park barrier seen from directly above: a long red-and-white striped arm and its grey steel motor box at one end",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "cabina",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 7,
+   "prompt": "a small parking attendant booth seen from directly above: a flat grey metal roof with a short vent",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "jardinera",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 10,
+   "prompt": "a rectangular raised concrete planter with low dark green shrubs and some dry leaves, seen from directly above",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "bicicletero",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 8,
+   "prompt": "a steel bicycle rack with two parked bicycles, seen from directly above",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "arbol-ribera",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 20,
+   "prompt": "the broad irregular canopy of a riverside plane tree seen from directly above, dark green foliage with gaps showing branches",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "arbol-parque",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 22,
+   "prompt": "the round canopy of a large jacaranda tree seen from directly above, dark green fine foliage with a few dull purple patches",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "canas",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 9,
+   "prompt": "a dense clump of tall pale dry river reeds (giant cane) seen from directly above, with green shoots at the base",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "carro-super",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 4.5,
+   "prompt": "an abandoned rusty supermarket shopping trolley lying on its side, seen from directly above",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "neumatico",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 2.5,
+   "prompt": "an old worn car tyre lying flat, seen from directly above",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "ramas",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 9,
+   "prompt": "a tangle of dry broken branches, a torn plastic bag and a crushed bottle, seen from directly above",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "fuente-beber",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 3,
+   "prompt": "a cast-iron public drinking fountain seen from directly above, round basin on a fluted column",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "farola-plaza",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 3,
+   "prompt": "a classic black cast-iron park lamppost seen from directly above: a round lantern top with a small cap, unlit",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "farola-pared",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 4,
+   "prompt": "a black wrought-iron wall-mounted street lantern seen from directly above: a short curved bracket arm ending in a hexagonal lantern, unlit",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "farola-alta",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 9,
+   "prompt": "a tall modern street light seen from directly above: a grey steel pole base and a long thin arm ending in a flat rectangular LED head, unlit",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "alcorque-seco",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 4,
+   "prompt": "a square granite tree pit with dry cracked earth and a cut-off tree stump, seen from directly above",
+   "sector": "v2-sectores"
+  },
+  {
+   "id": "bancos-corro",
+   "motor": "gemini",
+   "carpeta": "calle",
+   "largo": 14,
+   "prompt": "three long weathered granite benches arranged in a ring around an empty round space, seen from directly above",
+   "sector": "v2-sectores"
+  }
+ ]
+}

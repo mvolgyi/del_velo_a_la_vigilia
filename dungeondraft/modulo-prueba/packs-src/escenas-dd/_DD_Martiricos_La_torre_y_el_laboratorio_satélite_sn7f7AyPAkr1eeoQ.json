@@ -1940,7 +1940,8 @@
     },
     "dvv-mapas-dd": {
       "origen": "dungeondraft",
-      "mejoras": "DD: el ascensor era la ruta entre plantas pero no existía en el mapa; se agregan las dos cabinas con sus puertas."
+      "mejoras": "DD: el ascensor era la ruta entre plantas pero no existía en el mapa; se agregan las dos cabinas con sus puertas.",
+      "version": "v1"
     }
   },
   "_stats": {
