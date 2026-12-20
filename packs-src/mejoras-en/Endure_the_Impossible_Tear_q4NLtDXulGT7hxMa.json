@@ -1,0 +1,39 @@
+{
+  "_id": "q4NLtDXulGT7hxMa",
+  "_key": "!items!q4NLtDXulGT7hxMa",
+  "name": "Endure the Impossible (Tear)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Subdermal Mesh.</em></p><p>By Tearing as a reaction, the first physical or weapon attack that hits them this scene does them no damage. It doesn't work against fire, stakes, or sunlight.</p><p><em>Tear: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-malla-subdermica",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-malla-subdermica",
+      "camino": "gen2",
+      "mejora": "aguantar-lo-imposible",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

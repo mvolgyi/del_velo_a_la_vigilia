@@ -7,7 +7,7 @@
   "folder": "Gnr35UcteA2NXjXj",
   "sort": 0,
   "system": {
-    "description": "<p><em>Mejora de Mimetismo Dérmico.</em></p><p>Desgarrando, durante 1 turno el Modificado inmóvil es efectivamente invisible a la vista casual y a las cámaras: la mirada resbala. Un observador que sepa exactamente dónde mirar tira Resolución + Consciencia enfrentada.</p><p><em>Desgarro: además de incluir los dados de Desesperación, bajá la Desesperación de la Célula en 1.</em></p>",
+    "description": "<p><em>Mejora de Mimetismo Dérmico.</em></p><p>Desgarrando, durante 1 turno el Modificado inmóvil y con ropa oscura que le cubra casi todo el cuerpo es invisible a la vista casual y a las cámaras: la cara y las manos se vuelven fondo y la mirada resbala. Un observador que sepa exactamente dónde mirar tira Resolución + Consciencia enfrentada contra la Destreza + Sigilo del Modificado; si gana, lo ve y el efecto se corta.</p><p><em>Desgarro: además de incluir los dados de Desesperación, bajá la Desesperación de la Célula en 1.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

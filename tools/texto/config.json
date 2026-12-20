@@ -1,0 +1,400 @@
+{
+  "_comentario": "Configuración del revisor de texto (tools/texto/revisar.mjs). La vara es docs/guia-de-estilo.md; el canon, historia/canon.md. Para silenciar una regla de LanguageTool que da falsos positivos en todo el corpus, agregá su id a lt.desactivar con el motivo en lt.motivos. Un hallazgo puntual revisado a mano va a excepciones.json.",
+  "lt": {
+    "url": "http://localhost:8081",
+    "jar": "~/dev-tools/LanguageTool-6.6/languagetool-server.jar",
+    "java": "~/dev-tools/jdk-17.0.19+10/bin/java",
+    "idioma_es": "es-AR",
+    "idioma_en": "en-US",
+    "desactivar": [
+      "PUNTO_EN_ABREVIATURAS"
+    ],
+    "motivos": {
+      "PUNTO_EN_ABREVIATURAS": "«dif.» y «Sr.» son abreviaturas de la casa; LT pide reescribirlas en cada línea."
+    },
+    "severidad": {
+      "TYPOS": "error",
+      "GRAMMAR": "error",
+      "TYPOGRAPHY": "aviso",
+      "PUNCTUATION": "aviso",
+      "STYLE": "info",
+      "REDUNDANCY": "info",
+      "MISC": "aviso",
+      "CASING": "aviso",
+      "CONFUSED_WORDS": "aviso",
+      "SEMANTICS": "aviso"
+    },
+    "reglas": {}
+  },
+  "carpetas": [
+    "cronica",
+    "salas",
+    "sectores",
+    "malaga",
+    "reglas"
+  ],
+  "json_con_texto": [
+    "pnjs.json",
+    "pjs.json",
+    "arsenal.json",
+    "caminos.json",
+    "estados.json",
+    "vehiculos.json",
+    "escenas.json",
+    "sectores.json",
+    "malaga/pois.json"
+  ],
+  "leer": [
+    40,
+    120
+  ],
+  "leer_excluir": [
+    "cronica/03-interludio-monologo-de-elias.md",
+    "cronica/07-dramatis-personae.md"
+  ],
+  "leer_excluir_nota": "El monólogo de Elías es un handout que se lee entero; Dramatis personae son líneas sueltas de PNJ.",
+  "extension": {
+    "_comentario": "Palabras por tipo de página (docs/guia-de-estilo.md §Extensión). Fuera de la banda es aviso; a más de 1,5× (o menos de la mitad) es error.",
+    "sala": [
+      150,
+      350
+    ],
+    "sala_de_paso": [
+      40,
+      150
+    ],
+    "sector": [
+      200,
+      400
+    ],
+    "lugar": [
+      150,
+      300
+    ]
+  },
+  "plantilla": {
+    "es": {
+      "sala": [
+        "Qué hay.",
+        "Qué pasa.",
+        "Para el Narrador."
+      ],
+      "sala_de_paso": [
+        "Qué hay."
+      ],
+      "sector": [
+        "Qué hay.",
+        "Quién anda.",
+        "Qué pasa.",
+        "Para el Narrador."
+      ],
+      "lugar": [
+        "Qué es",
+        "Quién hay",
+        "Qué se consigue",
+        "Riesgo",
+        "Para el Narrador"
+      ]
+    },
+    "en": {
+      "sala": [
+        "What's here.",
+        "What happens.",
+        "For the Storyteller."
+      ],
+      "sala_de_paso": [
+        "What's here."
+      ],
+      "sector": [
+        "What's here.",
+        "Who's around.",
+        "What happens.",
+        "For the Storyteller."
+      ],
+      "lugar": [
+        "What It Is",
+        "Who's There",
+        "What You Can Get",
+        "Risk",
+        "For the Storyteller"
+      ]
+    }
+  },
+  "tuteo": [
+    "tú",
+    "tienes",
+    "puedes",
+    "debes",
+    "quieres",
+    "sabes",
+    "eres",
+    "pon",
+    "dime",
+    "tenlo",
+    "hazlo"
+  ],
+  "vosotros": [
+    "vosotros",
+    "vosotras",
+    "queréis",
+    "podéis",
+    "tenéis",
+    "sabéis",
+    "sois",
+    "estáis",
+    "os"
+  ],
+  "tuteo_nota": "Sólo en el texto para el Narrador: los diálogos («…», “…”, \"…\" y —…—) se sacan antes, porque los malagueños hablan en castellano de España (docs/guia-de-estilo.md §Cómo hablan los PNJ). «haz» queda afuera: en este corpus es casi siempre «haz de luz».",
+  "director": [
+    "deberá",
+    "deberán",
+    "el Narrador debe",
+    "la Narradora debe"
+  ],
+  "persona_leer": [
+    "ves",
+    "oís",
+    "olés",
+    "sentís",
+    "tenés",
+    "podés",
+    "estás",
+    "sos",
+    "tu",
+    "tus",
+    "vos",
+    "ti"
+  ],
+  "decide_por_pj": [
+    "deciden",
+    "decidís",
+    "se sienten",
+    "sienten miedo",
+    "sienten terror",
+    "sienten asco",
+    "sienten que",
+    "tienen miedo",
+    "les da miedo",
+    "no pueden evitar"
+  ],
+  "vara": [],
+  "vara_nota": "La vara de calidad interna no se cita al lector (CLAUDE.md). Se completa cuando se elija.",
+  "terminos_ingles_en_es": [
+    "Danger",
+    "Desperation",
+    "Despair",
+    "Overreach",
+    "Edges?",
+    "Perks?",
+    "Touchstones?",
+    "Creeds?",
+    "Storyteller",
+    "Willpower",
+    "Hunter: The Reckoning",
+    "Sense the Unnatural",
+    "Repel the Unnatural",
+    "Thwart the Unnatural",
+    "Martial",
+    "Faithful",
+    "Underground",
+    "Entrepreneurial",
+    "Inquisitive",
+    "Obfuscate"
+  ],
+  "terminos_ingles_permitidos_en": [
+    "cronica/09-aviso-legal.md"
+  ],
+  "terminos_es_en_en": [
+    "Peligro",
+    "Desesperación",
+    "Desesperanza",
+    "Facultad(es)?",
+    "Beneficios?",
+    "Piedras? de Toque",
+    "Narrador",
+    "Célula",
+    "Credo",
+    "baliza",
+    "balizas"
+  ],
+  "terminos_es_en_en_nota": "Nombres propios de Málaga y de la crónica (El Perchel, Somnia, Sor Anunciación) no cuentan: no están en la lista.",
+  "dif_rango": [
+    0,
+    5
+  ],
+  "habilidades": {
+    "attributes.strength": [
+      "Fuerza",
+      "Strength"
+    ],
+    "attributes.dexterity": [
+      "Destreza",
+      "Dexterity"
+    ],
+    "attributes.stamina": [
+      "Resistencia",
+      "Stamina"
+    ],
+    "attributes.charisma": [
+      "Carisma",
+      "Charisma"
+    ],
+    "attributes.manipulation": [
+      "Manipulación",
+      "Manipulation"
+    ],
+    "attributes.composure": [
+      "Compostura",
+      "Composure"
+    ],
+    "attributes.intelligence": [
+      "Inteligencia",
+      "Intelligence"
+    ],
+    "attributes.wits": [
+      "Astucia",
+      "Wits"
+    ],
+    "attributes.resolve": [
+      "Resolución",
+      "Resolve"
+    ],
+    "skills.athletics": [
+      "Atletismo",
+      "Athletics"
+    ],
+    "skills.brawl": [
+      "Pelea",
+      "Brawl"
+    ],
+    "skills.craft": [
+      "Artesanía",
+      "Craft"
+    ],
+    "skills.drive": [
+      "Conducir",
+      "Drive"
+    ],
+    "skills.firearms": [
+      "Armas de Fuego",
+      "Firearms"
+    ],
+    "skills.larceny": [
+      "Latrocinio",
+      "Larceny"
+    ],
+    "skills.melee": [
+      "Pelea con Armas",
+      "Melee"
+    ],
+    "skills.stealth": [
+      "Sigilo",
+      "Stealth"
+    ],
+    "skills.survival": [
+      "Supervivencia",
+      "Survival"
+    ],
+    "skills.animalken": [
+      "Trato con Animales",
+      "Animal Ken"
+    ],
+    "skills.etiquette": [
+      "Etiqueta",
+      "Etiquette"
+    ],
+    "skills.insight": [
+      "Perspicacia",
+      "Insight"
+    ],
+    "skills.intimidation": [
+      "Intimidación",
+      "Intimidation"
+    ],
+    "skills.leadership": [
+      "Liderazgo",
+      "Leadership"
+    ],
+    "skills.performance": [
+      "Interpretación",
+      "Performance"
+    ],
+    "skills.persuasion": [
+      "Persuasión",
+      "Persuasion"
+    ],
+    "skills.streetwise": [
+      "Callejeo",
+      "Streetwise"
+    ],
+    "skills.subterfuge": [
+      "Subterfugio",
+      "Subterfuge"
+    ],
+    "skills.academics": [
+      "Academicismo",
+      "Academics"
+    ],
+    "skills.awareness": [
+      "Consciencia",
+      "Awareness"
+    ],
+    "skills.finance": [
+      "Finanzas",
+      "Finance"
+    ],
+    "skills.investigation": [
+      "Investigación",
+      "Investigation"
+    ],
+    "skills.medicine": [
+      "Medicina",
+      "Medicine"
+    ],
+    "skills.occult": [
+      "Ocultismo",
+      "Occult"
+    ],
+    "skills.politics": [
+      "Política",
+      "Politics"
+    ],
+    "skills.science": [
+      "Ciencia",
+      "Science"
+    ],
+    "skills.technology": [
+      "Tecnología",
+      "Technology"
+    ]
+  },
+  "habilidades_nota": "Claves de systems/wod5e/system/api/def y nombres de lang/es/core-es.json y lang/en/core-en.json (wod5e 5.3.28). La etiqueta de @tirada usa estos nombres, en el orden de la ruta.",
+  "variantes_ignorar": [],
+  "terminos_casa": {
+    "es": [
+      {
+        "patron": "cronistas?",
+        "msg": "El módulo llama Narrador a quien dirige.",
+        "sug": "el Narrador"
+      },
+      {
+        "patron": "\\+ (Percepción|Empatía|Aguante|Convicción|Cuerpo a cuerpo)",
+        "msg": "Esa habilidad no está en la hoja de Cazador 5ª (Percepción y Empatía no existen; Aguante se tira como Atletismo y Convicción como Ocultismo; Cuerpo a cuerpo es Pelea con Armas).",
+        "sug": "Consciencia / Perspicacia / Atletismo / Ocultismo / Pelea con Armas"
+      }
+    ],
+    "en": [
+      {
+        "patron": "chroniclers?",
+        "msg": "The module calls whoever runs the game the Storyteller.",
+        "sug": "the Storyteller"
+      },
+      {
+        "patron": "\\+ (Perception|Empathy|Endurance|Conviction)",
+        "msg": "That skill isn't on the Hunter 5e sheet.",
+        "sug": "Awareness / Insight / Athletics / Occult"
+      }
+    ]
+  },
+  "terminos_casa_nota": "Errores de la casa que la capa 1 no veía porque viven en la prosa (juicio de los capítulos de reglas, 2026-12-20)."
+}

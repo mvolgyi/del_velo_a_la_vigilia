@@ -1,0 +1,39 @@
+{
+  "_id": "OIFBbAr30CTPCroh",
+  "_key": "!items!OIFBbAr30CTPCroh",
+  "name": "Extreme Protocol (Overload)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "OfRFmL1eZGRDgg7u",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Trauma Kit.</em></p><p>By Overloading, the Kit can convert up to 2 levels of the target's Aggravated damage to Superficial. Science doesn't erase the wound; it makes it survivable.</p><p><em>Overload: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-kit-de-trauma",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-ilu-kit-de-trauma",
+      "camino": "iluminado",
+      "mejora": "protocolo-extremo",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

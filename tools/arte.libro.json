@@ -1,0 +1,645 @@
+{
+  "_comentario": "Arte VERTICAL del libro PDF (tools/construir-libro.mjs): portada, aperturas de capítulo y láminas. Se genera en local con tools/arte-libro.mjs, como el libro de El Expediente Ward: Z-Image Turbo (Apache 2.0) a 1088×1408 → SeedVR2 3B (Apache 2.0) a 1632×2112, en assets/libro-crudo/; tools/duotono.mjs lo pasa a la paleta de la guía (azul de puerto, rojo vivo) en assets/libro/. `semilla` = la elegida a ojo entre `candidatas`. Los poderes de las reglas caseras (POD-*) van apaisados, 1344×768 sin escalar (entran a una columna), y el libro los pone bajo el título de cada poder (`regla` + `poder`, el comienzo del título en castellano).",
+  "prefijo": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: ",
+  "estilos": {
+    "apertura": {
+      "sufijo": "\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "portada": {
+      "sufijo": "\n\nCOMPOSITION: the subject sits in the middle and lower part of the picture. The upper third is calm, dark and simple: an empty black night sky with faint haze, with no buildings, no lights and no details in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "lamina": {
+      "sufijo": "\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "poder": {
+      "ancho": 1344,
+      "alto": 768,
+      "escalar": null,
+      "prefijo": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: ",
+      "sufijo": "\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark.",
+      "_comentario": "Z-Image a veces pinta un lienzo sobre fondo blanco: tools/arte-libro.mjs recorta ese margen (si la esquina es clara) y lleva la imagen de nuevo a 1344×768."
+    }
+  },
+  "assets": [
+    {
+      "id": "LIB-PORTADA",
+      "estilo": "portada",
+      "semilla": 30111,
+      "candidatas": [
+        30111,
+        30112,
+        30113
+      ],
+      "nota": "Portada: Somnia Biotech de noche, la clínica nueva de vidrio pegada al edificio viejo de piedra, con las luces rojas de emergencia encendidas en un solo piso. Elegida 30111: cielo negro arriba, planta baja roja, siluetas en la vereda; 30112 con un farol blanco en el tercio del título, 30113 con el rojo muy chico.",
+      "prompt": "A modern private sleep clinic on a quiet street in Málaga at night, seen from across the empty road at street level. A clean three-storey building of glass and white panels, its lobby dark, attached on one side to an older stone building with tall shuttered windows. All the windows are dark except one long row on the ground floor glowing with a dim red emergency light behind frosted glass. Two thin palm trees, an orange sodium streetlight, a closed metal gate and a security camera on a pole. The wet asphalt in the foreground reflects the red glow. No one on the street."
+    },
+    {
+      "id": "LIB-CAP01",
+      "estilo": "apertura",
+      "semilla": 30213,
+      "candidatas": [
+        30211,
+        30212,
+        30213
+      ],
+      "nota": "Apertura del capítulo 1 (introducción): Málaga de noche desde el monte, techos del centro, el puerto y el mar negro. Elegida 30213: el cielo más oscuro y el tercio de abajo en sombra (muro y agave); 30211 con el cielo azul claro.",
+      "prompt": "Málaga seen at night from a dark hillside above the old town: a dense sea of flat rooftops, terraces, water tanks and antennas, narrow streets glowing orange between them, a few church bell towers without detail, and beyond, the port with its container cranes and the black Mediterranean sea under a starless sky. In the foreground, the top of a crumbling stone wall and a dry agave plant in silhouette. One single red aircraft warning light blinks on a distant crane."
+    },
+    {
+      "id": "LIB-CAP02",
+      "estilo": "apertura",
+      "semilla": 30311,
+      "candidatas": [
+        30311,
+        30312,
+        30313
+      ],
+      "nota": "Apertura del capítulo 2 (los cazadores): cuatro empleados de espaldas en el pasillo de vidrio, con las luces de emergencia. Elegida 30311: cuatro siluetas, luz roja y reflejo en el piso; 30313 con pseudotexto en la espalda del guardia.",
+      "prompt": "Four people seen from behind, standing side by side in a long hospital corridor with a glass wall, during a power cut: a security guard in a dark uniform with a torch, a young man in a hoodie with a laptop bag, a thin young researcher in a lab coat, and a cleaner in a work tunic leaning on a mop. They stare through the thick glass into a dark ward beyond. The only light is a red emergency lamp above them and the faint green glow of an exit pictogram without letters. Their shadows stretch long across the polished floor."
+    },
+    {
+      "id": "LIB-CAP03",
+      "estilo": "apertura",
+      "semilla": 30411,
+      "candidatas": [
+        30411,
+        30412,
+        30413
+      ],
+      "nota": "Apertura del capítulo 3 (la crónica): la sala de ensayos del sueño a través del vidrio, durmientes con electrodos y una figura inclinada sobre una camilla. Elegida 30411: las luces rojas más fuertes y el hombre de traje inclinado; las otras dos casi iguales.",
+      "prompt": "Through a thick soundproof observation window, a dark clinical sleep-trial ward: a row of hospital beds with patients asleep under thin white sheets, electrode wires on their heads and small monitors glowing beside each bed. Red emergency lights flicker along the ceiling. Far down the room, a tall man in a dark suit leans over one of the beds, his back to us, a dark silhouette. Reflections of the corridor on the glass. Clinical, cold, silent."
+    },
+    {
+      "id": "LIB-CAP04",
+      "estilo": "apertura",
+      "semilla": 30512,
+      "candidatas": [
+        30511,
+        30512,
+        30513
+      ],
+      "nota": "Apertura del capítulo 4 (dramatis personae): la pared de corcho de Elías, fotos sin caras legibles e hilo rojo. Elegida 30512: el flexo sobre el corcho, hilo rojo, la figura de espaldas en sombra (Z-Image agregó una persona sentada).",
+      "prompt": "A wall of cork boards in a cramped old apartment at night, lit only by a single desk lamp pointed at it. The wall is covered with dozens of pinned photographs of people and buildings, blurry and out of focus, blank index cards, hand-drawn maps without words, and newspaper clippings with unreadable grey columns, all connected by taut red thread between pins. On the desk below, a full ashtray, an old flare gun and a coffee cup. The edges of the room fall into black."
+    },
+    {
+      "id": "LIB-CAP05",
+      "estilo": "apertura",
+      "semilla": 30612,
+      "candidatas": [
+        30611,
+        30612,
+        30613
+      ],
+      "nota": "Apertura del capítulo 5 (las escenas): el convento desconsagrado, claustro de noche, una sola vela. Elegida 30612: vela roja en la fuente, puerta de la capilla encendida, una figura lejos; 30613 con dos figuras en la puerta.",
+      "prompt": "The cloister of an old deconsecrated convent in Málaga at night: a square courtyard surrounded by worn stone arches, a dry fountain in the middle, weeds between the floor tiles, peeling whitewashed walls. Under the arches, a heavy wooden door to a chapel stands ajar with warm candlelight behind it, and a single red votive candle burns on the ground in front of it. Moonless sky, a single bare bulb on a cable hanging from one arch. Empty, watched."
+    },
+    {
+      "id": "LIB-CAP06",
+      "estilo": "apertura",
+      "semilla": 30713,
+      "candidatas": [
+        30711,
+        30712,
+        30713
+      ],
+      "nota": "Apertura del capítulo 6 (Málaga): una calle angosta del Perchel o del centro, adoquines mojados, persianas bajas, una figura lejos. Elegida 30713: la figura con capucha al centro de la calle, luz roja de la moto; las otras con la figura al costado.",
+      "prompt": "A narrow old street in Málaga at three in the morning, seen from the middle of the road: four- and five-storey buildings with small iron balconies, closed metal shutters on every shop, laundry hanging on a line, air-conditioning units, wet worn paving stones reflecting orange sodium streetlights. Far down the street, a single figure in a hooded jacket stands under a lamp, a dark silhouette, watching. A red tail light of a parked scooter glows near the kerb."
+    },
+    {
+      "id": "LIB-CAP07",
+      "estilo": "apertura",
+      "semilla": 30813,
+      "candidatas": [
+        30811,
+        30812,
+        30813
+      ],
+      "nota": "Apertura del capítulo 7 (reglas): la mesa de trabajo del cazador, equipo improvisado: bengala, sal, botellas, viales, soldador. Elegida 30813: bengala, cable, viales y humo del soldador; Z-Image agregó al cazador de espaldas.",
+      "prompt": "A cluttered workbench in a dim garage workshop at night, seen from slightly above: an orange flare gun, a coil of copper wire, a soldering iron with a thin curl of smoke, a box of heavy coarse salt, glass bottles with rags stuffed in their necks, a UV torch, a row of small glass medical vials with a dark red liquid in a rack, an old car battery and a pair of welding goggles. A single hanging work lamp throws a hard cone of light; the rest of the garage falls into black."
+    },
+    {
+      "id": "LIB-APENDICE",
+      "estilo": "apertura",
+      "semilla": 30911,
+      "candidatas": [
+        30911,
+        30912,
+        30913
+      ],
+      "nota": "Apertura del apéndice: el amanecer sobre el puerto de Málaga, la primera luz, después de la noche. Elegida 30911: la franja roja del amanecer y la figura al final de la escollera.",
+      "prompt": "The port of Málaga at the first light of dawn, seen from the end of a long concrete breakwater: calm grey sea, the dark line of the city and the mountains behind, container cranes standing still, a lighthouse with its light still on. A thin band of pale red light on the horizon where the sun is about to rise, the sky above still deep blue-black. A lone figure sits at the end of the breakwater with their back to us, a small silhouette, looking at the light."
+    },
+    {
+      "id": "LIB-L01",
+      "estilo": "lamina",
+      "semilla": 31011,
+      "candidatas": [
+        31011,
+        31012,
+        31013
+      ],
+      "nota": "Lámina: el rescate del Acto 1, Elías en la puerta del muelle de carga con la bengala encendida y el bidón. Elegida 31011: la bengala con humo rojo y el bidón rojo; 31013 parecida con un bidón azul.",
+      "prompt": "The steel service door of a clinic loading dock kicked open from the outside at night: in the doorway stands an older heavy-set man in a worn jacket, a dark backlit silhouette, holding up a burning red emergency flare in one hand and an open jerrycan in the other. The flare floods the doorway with violent red light and smoke; the corridor in the foreground is dark, with a wet concrete floor and a yellow-and-black hazard stripe. No face visible."
+    },
+    {
+      "id": "LIB-L02",
+      "estilo": "lamina",
+      "semilla": 31113,
+      "candidatas": [
+        31111,
+        31112,
+        31113
+      ],
+      "nota": "Lámina: la cripta bajo el convento, el relicario de vidrio y la priora dormida. Elegida 31113: la priora con la cara en sombra, tubos, velas rojas y nichos con huesos; 31111 con la cara visible.",
+      "prompt": "A low vaulted crypt beneath an old convent: rough stone walls, niches with old bones, a narrow stone stair coming down from above. In the centre, a long glass reliquary case on a stone plinth, and inside it lies a very old nun in a dark habit, perfectly still, her hands crossed, her face hidden in shadow under her veil. Dozens of melted red candles on the floor around it, and medical tubes with dark liquid running from steel stands into the case. Cold, holy, wrong."
+    },
+    {
+      "id": "LIB-L03",
+      "estilo": "lamina",
+      "semilla": 31212,
+      "candidatas": [
+        31211,
+        31212,
+        31213
+      ],
+      "nota": "Lámina: el garaje de Huelin, la vieja célula, abandonado: un coche tapado, las herramientas, el polvo. Elegida 31212: coche tapado, colchón, archivero, guante rojo en el piso.",
+      "prompt": "An abandoned small mechanic's garage in a working-class Málaga neighbourhood at night, seen from the half-raised metal roller door: an old car under a dusty tarpaulin, tool walls with missing tools, a dented filing cabinet, a stained mattress against the wall, a soldering station gathering dust. Moonlight and orange streetlight slice in under the door. On the floor, a dark stain and a single red work glove."
+    },
+    {
+      "id": "POD-hendir",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Hendir",
+      "semilla": 41003,
+      "candidatas": [
+        41001,
+        41002,
+        41003
+      ],
+      "nota": "Poder: Hendir. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41003.",
+      "prompt": "A plain kitchen knife hanging in the dark; along its edge runs a thin seam of crimson light, like a wound that refuses to close, and around the blade black smoke takes the shape of clawed hands recoiling from it."
+    },
+    {
+      "id": "POD-custodia",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Custodia",
+      "semilla": 41012,
+      "candidatas": [
+        41011,
+        41012,
+        41013
+      ],
+      "nota": "Poder: Custodia. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41012.",
+      "prompt": "A threshold drawn in white salt across black floorboards, seen from above: on one side a single small candle flame; on the other an immense shadow pressing against an invisible wall, its long fingers flattened as if against glass."
+    },
+    {
+      "id": "POD-atravesar",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Atravesar",
+      "semilla": 41021,
+      "candidatas": [
+        41021,
+        41022,
+        41023
+      ],
+      "nota": "Poder: Atravesar. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41021.",
+      "prompt": "A single human eye wide open in the dark; in its iris, the mask of a beautiful face cracks and peels away, revealing something hollow and inhuman behind it."
+    },
+    {
+      "id": "POD-iluminar",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Iluminar",
+      "semilla": 41033,
+      "candidatas": [
+        41031,
+        41032,
+        41033
+      ],
+      "nota": "Poder: Iluminar. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41033.",
+      "prompt": "A storm of black ink chaos swirling around a crowd of small grey silhouettes; at its centre one figure lifts a lantern, and around the lantern there is a perfect circle of stillness the storm cannot enter."
+    },
+    {
+      "id": "POD-balsamo",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Bálsamo",
+      "semilla": 41042,
+      "candidatas": [
+        41041,
+        41042,
+        41043
+      ],
+      "nota": "Poder: Bálsamo. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41042.",
+      "prompt": "Two hands touching palm to palm; a thread of crimson light flows from the wounded hand into the healer's hand, which cracks like porcelain where the pain arrives."
+    },
+    {
+      "id": "POD-sosegar",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Sosegar",
+      "semilla": 41052,
+      "candidatas": [
+        41051,
+        41052,
+        41053
+      ],
+      "nota": "Poder: Sosegar. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41052.",
+      "prompt": "A snarling wolf-like shadow with burning eyes, and one human hand resting gently on its brow; where the hand touches, the fire in the eyes dies out and the shadow softens."
+    },
+    {
+      "id": "POD-presagio",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Presagio",
+      "semilla": 41061,
+      "candidatas": [
+        41061,
+        41062,
+        41063
+      ],
+      "nota": "Poder: Presagio. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41061.",
+      "prompt": "A figure standing perfectly still while a knife hangs frozen in the air a hand's breadth from their throat; behind the knife, faint ghost images show where it will be in the next instant, like a multiple exposure."
+    },
+    {
+      "id": "POD-senalar",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Señalar",
+      "semilla": 41071,
+      "candidatas": [
+        41071,
+        41072,
+        41073
+      ],
+      "nota": "Poder: Señalar. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41071.",
+      "prompt": "A long crimson thread running from a clenched fist across a painted night map of rooftops, through narrow alleys and down into the earth, ending at a pale sleeping shape buried beneath the city."
+    },
+    {
+      "id": "POD-sondear",
+      "estilo": "poder",
+      "regla": "01-la-marca-de-los-heraldos",
+      "poder": "Sondear",
+      "semilla": 41083,
+      "candidatas": [
+        41081,
+        41082,
+        41083
+      ],
+      "nota": "Poder: Sondear. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41083.",
+      "prompt": "A hand pressed on an old armchair in an empty room; from the touch, the room unfolds into faded, overlapping memories drifting like smoke and torn photographs, two struggling figures half visible in them."
+    },
+    {
+      "id": "POD-municion-tratada",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Munición Tratada",
+      "semilla": 41092,
+      "candidatas": [
+        41091,
+        41092,
+        41093
+      ],
+      "nota": "Poder: Munición Tratada. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41092.",
+      "prompt": "A single bullet suspended in darkness, its brass casing etched with fine diagrams like alchemical circuitry, and a small glass window in it showing a glowing drop of crimson liquid inside."
+    },
+    {
+      "id": "POD-emisor-de-perimetro",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Emisor de Perímetro",
+      "semilla": 41102,
+      "candidatas": [
+        41101,
+        41102,
+        41103
+      ],
+      "nota": "Poder: Emisor de Perímetro. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41102.",
+      "prompt": "A small black box on a floor emitting concentric rings drawn as ripples in the air, like a stone dropped into still water; a dark clawed hand reaches the outermost ring and withers."
+    },
+    {
+      "id": "POD-designador",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Designador",
+      "semilla": 41101,
+      "candidatas": [
+        41111,
+        41112,
+        41113
+      ],
+      "nota": "Poder: Designador. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41101.",
+      "prompt": "A thin crimson line of light crosses a dark room and lands on a well-dressed man's chest; where the dot touches, his elegant shadow on the wall splits open and a monstrous shape spills out of it."
+    },
+    {
+      "id": "POD-difusor-de-calma",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Difusor de Calma",
+      "semilla": 41121,
+      "candidatas": [
+        41121,
+        41122,
+        41123
+      ],
+      "nota": "Poder: Difusor de Calma. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41121.",
+      "prompt": "From a small speaker, sound and a fine mist bloom outwards like flowers across a panicked crowd drawn as frantic black scribbles; where the mist reaches, the scribbles straighten into calm, orderly lines of people."
+    },
+    {
+      "id": "POD-kit-de-trauma",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Kit de Trauma",
+      "semilla": 41132,
+      "candidatas": [
+        41131,
+        41132,
+        41133
+      ],
+      "nota": "Poder: Kit de Trauma. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41132.",
+      "prompt": "An open steel case like a reliquary, lined with glowing crimson vials and needles arranged like sacred icons; from it, fine threads of red light stitch shut a dark wound in a lying human silhouette."
+    },
+    {
+      "id": "POD-inhibidor",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Inhibidor",
+      "semilla": 41143,
+      "candidatas": [
+        41141,
+        41142,
+        41143
+      ],
+      "nota": "Poder: Inhibidor. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41143.",
+      "prompt": "A dart with a crimson vial frozen mid-flight towards a raging creature drawn in jagged black ink strokes; past the point of impact, the strokes turn into calm, still lines."
+    },
+    {
+      "id": "POD-motor-predictivo",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Motor Predictivo",
+      "semilla": 41151,
+      "candidatas": [
+        41151,
+        41152,
+        41153
+      ],
+      "nota": "Poder: Motor Predictivo. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41151.",
+      "prompt": "A lone figure in a dark street overlaid with translucent branching paths of light, like a glowing decision tree of possible futures spreading through the city; a single path is lit in crimson."
+    },
+    {
+      "id": "POD-rastreador-de-firma",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Rastreador de Firma",
+      "semilla": 41161,
+      "candidatas": [
+        41161,
+        41162,
+        41163
+      ],
+      "nota": "Poder: Rastreador de Firma. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41161.",
+      "prompt": "A compass whose needle is a drop of blood sealed in a glass capillary, lying on a painted night map of an old Mediterranean city; the needle points along a crimson line winding through the streets."
+    },
+    {
+      "id": "POD-reconstructor",
+      "estilo": "poder",
+      "regla": "02-la-ciencia-del-umbral",
+      "poder": "Reconstructor",
+      "semilla": 41171,
+      "candidatas": [
+        41171,
+        41172,
+        41173
+      ],
+      "nota": "Poder: Reconstructor. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41171.",
+      "prompt": "A room rebuilt from millions of tiny points of light hanging in the dark like a ghostly scan, frozen at the instant of a struggle between two figures made of light points; a crimson line traces the path of the blow."
+    },
+    {
+      "id": "POD-osteoinjerto",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Osteoinjerto",
+      "semilla": 41181,
+      "candidatas": [
+        41181,
+        41182,
+        41183
+      ],
+      "nota": "Poder: Osteoinjerto. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41181.",
+      "prompt": "An old anatomical engraving of a human forearm come to life: the skin peeled back like a page to show the bone growing into curved blades along the arm, crimson only at their tips."
+    },
+    {
+      "id": "POD-glandula-apotropaica",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Glándula Apotropaica",
+      "semilla": 41191,
+      "candidatas": [
+        41191,
+        41192,
+        41193
+      ],
+      "nota": "Poder: Glándula Apotropaica. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41191.",
+      "prompt": "An anatomical study of a hand and wrist with a dark gland like a seed pod beneath the skin; its secretion is painted as a glowing line along a door frame, and black shapes beyond the door refuse to touch it."
+    },
+    {
+      "id": "POD-mirada-de-depredador",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Mirada de Depredador",
+      "semilla": 41202,
+      "candidatas": [
+        41201,
+        41202,
+        41203
+      ],
+      "nota": "Poder: Mirada de Depredador. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41202.",
+      "prompt": "An extreme close-up of one eye with the iris of a wolf, amber and crimson with a slit pupil; reflected in it, small and cornered, a terrified monster."
+    },
+    {
+      "id": "POD-feromonas-de-calma",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Feromonas de Calma",
+      "semilla": 41211,
+      "candidatas": [
+        41211,
+        41212,
+        41213
+      ],
+      "nota": "Poder: Feromonas de Calma. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41211.",
+      "prompt": "A figure in a dark crowd exhales a soft crimson mist that curls among the people like incense smoke; the faces turned towards it are calm, eyes half closed, as if asleep on their feet."
+    },
+    {
+      "id": "POD-plasma-universal",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Plasma Universal",
+      "semilla": 41221,
+      "candidatas": [
+        41221,
+        41222,
+        41223
+      ],
+      "nota": "Poder: Plasma Universal. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41221.",
+      "prompt": "A transfusion painted like a sacred image: a crimson tube loops like a ribbon from the arm of a pale standing figure to a figure lying at its feet; their blood is the only colour in the picture."
+    },
+    {
+      "id": "POD-toque-supresor",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Toque Supresor",
+      "semilla": 41233,
+      "candidatas": [
+        41231,
+        41232,
+        41233
+      ],
+      "nota": "Poder: Toque Supresor. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41233.",
+      "prompt": "A palm pressed on the chest of a howling figure; from the hand, dark veins spread over the figure like roots, and the howl breaks apart into drifting dust."
+    },
+    {
+      "id": "POD-reflejo-anticipatorio",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Reflejo Anticipatorio",
+      "semilla": 41243,
+      "candidatas": [
+        41241,
+        41242,
+        41243
+      ],
+      "nota": "Poder: Reflejo Anticipatorio. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41243.",
+      "prompt": "A human spine painted as a glowing column of nerves running down a dark silhouette; the body is already twisting aside while a ghostly afterimage still stands where a thrown bottle passes through."
+    },
+    {
+      "id": "POD-olfato-quimerico",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Olfato Quimérico",
+      "semilla": 41252,
+      "candidatas": [
+        41251,
+        41252,
+        41253
+      ],
+      "nota": "Poder: Olfato Quimérico. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41252.",
+      "prompt": "A hunter crouched in a narrow street at night; the air is full of visible trails of scent painted as threads of coloured smoke, and one crimson trail winds away down the street into the darkness."
+    },
+    {
+      "id": "POD-memoria-tactil",
+      "estilo": "poder",
+      "regla": "03-la-carne-templada",
+      "poder": "Memoria Táctil",
+      "semilla": 41263,
+      "candidatas": [
+        41261,
+        41262,
+        41263
+      ],
+      "nota": "Poder: Memoria Táctil. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41263.",
+      "prompt": "Fingertips touching a shattered window; from the cracks, the past rises as crimson silhouettes and gestures etched into the glass, a violent memory imprinted in the material."
+    },
+    {
+      "id": "POD-ojo-compuesto",
+      "estilo": "poder",
+      "regla": "04-injertos-de-segunda-generacion",
+      "poder": "Ojo Compuesto",
+      "semilla": 41271,
+      "candidatas": [
+        41271,
+        41272,
+        41273
+      ],
+      "nota": "Poder: Ojo Compuesto. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41271.",
+      "prompt": "A human eye whose iris is made of countless tiny facets like an insect's, each facet reflecting a different scene of the night city."
+    },
+    {
+      "id": "POD-malla-subdermica",
+      "estilo": "poder",
+      "regla": "04-injertos-de-segunda-generacion",
+      "poder": "Malla Subdérmica",
+      "semilla": 41282,
+      "candidatas": [
+        41281,
+        41282,
+        41283
+      ],
+      "nota": "Poder: Malla Subdérmica. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41282.",
+      "prompt": "An anatomical cutaway of a human torso in the style of an old engraving: a fine hexagonal biological net woven between skin and muscle, with bullets lying flattened against it like coins."
+    },
+    {
+      "id": "POD-glandula-de-sobremarcha",
+      "estilo": "poder",
+      "regla": "04-injertos-de-segunda-generacion",
+      "poder": "Glándula de Sobremarcha",
+      "semilla": 41291,
+      "candidatas": [
+        41291,
+        41292,
+        41293
+      ],
+      "nota": "Poder: Glándula de Sobremarcha. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41291.",
+      "prompt": "A runner in a rainy street painted as a long smear of overlapping silhouettes, fast as a streak of light, while every raindrop around them hangs perfectly still in the air."
+    },
+    {
+      "id": "POD-miofibras-sinteticas",
+      "estilo": "poder",
+      "regla": "04-injertos-de-segunda-generacion",
+      "poder": "Miofibras Sintéticas",
+      "semilla": 41302,
+      "candidatas": [
+        41301,
+        41302,
+        41303
+      ],
+      "nota": "Poder: Miofibras Sintéticas. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41302.",
+      "prompt": "An ordinary man whose arm muscles are thick braided cables of crimson and black like ship's rope, wrenching a steel door off its hinges in a shower of sparks."
+    },
+    {
+      "id": "POD-ojos-de-la-bestia",
+      "estilo": "poder",
+      "regla": "04-injertos-de-segunda-generacion",
+      "poder": "Ojos de la Bestia",
+      "semilla": 41313,
+      "candidatas": [
+        41311,
+        41312,
+        41313
+      ],
+      "nota": "Poder: Ojos de la Bestia. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41313.",
+      "prompt": "Total darkness, and in it two eyes shining like a cat's in the beam of a distant torch; around them, only the faintest outline of a human face."
+    },
+    {
+      "id": "POD-mimetismo-dermico",
+      "estilo": "poder",
+      "regla": "04-injertos-de-segunda-generacion",
+      "poder": "Mimetismo Dérmico",
+      "semilla": 41321,
+      "candidatas": [
+        41321,
+        41322,
+        41323
+      ],
+      "nota": "Poder: Mimetismo Dérmico. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41321.",
+      "prompt": "A human figure half dissolved into an old peeling wall of a narrow alley, its skin painted with the same cracked plaster and stains as the wall, so that only its outline and its eyes remain."
+    },
+    {
+      "id": "POD-rostro-maleable",
+      "estilo": "poder",
+      "regla": "04-injertos-de-segunda-generacion",
+      "poder": "Rostro Maleable",
+      "semilla": 41332,
+      "candidatas": [
+        41331,
+        41332,
+        41333
+      ],
+      "nota": "Poder: Rostro Maleable. Ronda 2026-11-04: lámina pintada y simbólica (la ronda fotográfica anterior quedaba demasiado literal). Elegida 41332.",
+      "prompt": "A face being reshaped like soft clay by its own hands in front of a broken mirror; each shard of the mirror reflects a different face."
+    }
+  ]
+}

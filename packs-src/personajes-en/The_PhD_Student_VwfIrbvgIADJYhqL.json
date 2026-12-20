@@ -1,0 +1,438 @@
+{
+  "_id": "VwfIrbvgIADJYhqL",
+  "_key": "!actors!VwfIrbvgIADJYhqL",
+  "name": "The PhD Student",
+  "type": "hunter",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "2cWtDPtMzAPnTSqk",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "The PhD Student",
+    "actorLink": true,
+    "disposition": 1,
+    "lockRotation": true,
+    "sight": {
+      "enabled": true,
+      "range": 3
+    },
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    }
+  },
+  "system": {
+    "headers": {
+      "concept": "Research fellow consumed by a dataset that shouldn't exist",
+      "chronicle": "From Veil to Vigil",
+      "ambition": "Defend his dissertation and land a postdoc far from Málaga.",
+      "desire": "Open the forbidden dataset one more time.",
+      "touchstones": "<p>His former thesis advisor at the university, Professor Inés Montero. Somnia sends thugs to “interview” his former professors: if she gets hurt, it's because of the data he copied.</p>",
+      "creedfields": "Gaining information during the Hunt: research, breaking and entering, and interrogation."
+    },
+    "attributes": {
+      "strength": {
+        "value": 1
+      },
+      "dexterity": {
+        "value": 2
+      },
+      "stamina": {
+        "value": 2
+      },
+      "charisma": {
+        "value": 2
+      },
+      "manipulation": {
+        "value": 2
+      },
+      "composure": {
+        "value": 3
+      },
+      "intelligence": {
+        "value": 4
+      },
+      "wits": {
+        "value": 3
+      },
+      "resolve": {
+        "value": 3
+      }
+    },
+    "skills": {
+      "academics": {
+        "value": 3
+      },
+      "science": {
+        "value": 3
+      },
+      "medicine": {
+        "value": 3
+      },
+      "investigation": {
+        "value": 2
+      },
+      "technology": {
+        "value": 2
+      },
+      "occult": {
+        "value": 2
+      },
+      "insight": {
+        "value": 2
+      },
+      "persuasion": {
+        "value": 2
+      },
+      "awareness": {
+        "value": 1
+      },
+      "etiquette": {
+        "value": 1
+      },
+      "finance": {
+        "value": 1
+      },
+      "stealth": {
+        "value": 1
+      },
+      "athletics": {
+        "value": 1
+      },
+      "subterfuge": {
+        "value": 1
+      },
+      "drive": {
+        "value": 1
+      }
+    },
+    "health": {
+      "max": 5,
+      "value": 5,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 6,
+      "value": 6,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "bio": {
+      "history": "<p>Research fellow under an agreement between the university and Somnia Biotech. They gave him access to anonymized data from the sleep trials, and he found something that didn't add up: patients with impossible blood counts, anemia curves repeating in cycles, volunteers who “left the study” without ever being discharged. He copied the full dataset without authorization, and he hasn't thought about anything else since.</p><p>The night of the blackout he was working late, consumed by those numbers. When his monitor goes dark, he steps into the hallway looking for maintenance staff or the guard, and ends up at the glass of the clinical trials wing, watching the explanation for his charts: Marcos drinking from a sleeper.</p><p>In Act 2 he knows exactly what to look for on the servers in Salas's lab; in Act 3 he's the translator of the horror, the one who understands the biological atrocity of the Crypt. If he saves the hard drive during the escape and receives Mara's notebook in the epilogue, he becomes the Heir of the Workshop.</p>"
+    },
+    "notes": "<p><strong>Specialties:</strong> Medicine (clinical lab analysis), Academics (biostatistics), Science (hematology)</p><p><strong>Suggested Advantages and Flaws:</strong></p><ul><li>Edge: Global Access</li><li>Edge: Library</li><li>Contacts ●● (researchers and lab technicians)</li><li>Allies ●● (two colleagues from his research group)</li><li>Status ● (university research fellow)</li><li>Linguistics ● (academic English and German)</li><li>Resources ● (fellowship stipend)</li><li>Flaw: Dark Secret ● (copied Somnia's patient dataset without authorization)</li><li>Flaw: Addiction ● (amphetamines for studying)</li></ul><p><strong>Arsenal set:</strong> Investigator Set — no item: amateur forensics kit, lockpicks</p>"
+  },
+  "items": [
+    {
+      "name": "Inquisitive",
+      "type": "creed",
+      "img": "systems/wod5e/assets/icons/items/item-default.svg",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "system": {
+        "description": "",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "",
+          "page": ""
+        },
+        "edges": "",
+        "drives": "",
+        "desperationFields": "Gaining information during the Hunt: research, breaking and entering, and interrogation."
+      },
+      "_id": "tkmMNdh9A8GKQmi6",
+      "_key": "!actors.items!VwfIrbvgIADJYhqL.tkmMNdh9A8GKQmi6"
+    },
+    {
+      "name": "Curiosity",
+      "type": "drive",
+      "img": "systems/wod5e/assets/icons/items/item-default.svg",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "system": {
+        "description": "",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "",
+          "page": ""
+        },
+        "redemption": "<p>he needs to understand what he saw through the glass and why his data had that shape. He is redeemed when the cell uncovers new information about its quarry.</p>"
+      },
+      "_id": "uUn2w1WamRRBGgru",
+      "_key": "!actors.items!VwfIrbvgIADJYhqL.uUn2w1WamRRBGgru"
+    },
+    {
+      "name": "Light Pistol (.22, .380)",
+      "type": "weapon",
+      "img": "icons/weapons/guns/gun-pistol-brass.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "pistola-liviana"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Composure + Firearms</td></tr><tr><th>Damage</th><td>+2</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Pocket</td></tr><tr><th>Resources</th><td>2</td></tr></tbody></table><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "ranged",
+        "weaponvalue": 2,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.composure"
+          },
+          "d2": {
+            "path": "skills.firearms"
+          }
+        }
+      },
+      "_id": "d5xPqT4Hm5eHndK9",
+      "_key": "!actors.items!VwfIrbvgIADJYhqL.d5xPqT4Hm5eHndK9"
+    },
+    {
+      "name": "Taser / Stun Baton",
+      "type": "weapon",
+      "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "taser"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Dexterity + Brawl (or Composure + Firearms)</td></tr><tr><th>Damage</th><td>+1</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Pocket</td></tr><tr><th>Resources</th><td>1</td></tr></tbody></table><p>On a margin of 2+: the mortal is incapacitated for 1 round. Against vampires: Superficial only, doesn't incapacitate</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "melee",
+        "weaponvalue": 1,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.dexterity"
+          },
+          "d2": {
+            "path": "skills.brawl"
+          }
+        }
+      },
+      "_id": "cnH8CAU2gGLLdkgU",
+      "_key": "!actors.items!VwfIrbvgIADJYhqL.cnH8CAU2gGLLdkgU"
+    },
+    {
+      "name": "Knife, Pocketknife",
+      "type": "weapon",
+      "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "cuchillo"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Strength + Melee</td></tr><tr><th>Damage</th><td>+2</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Pocket</td></tr><tr><th>Resources</th><td>1</td></tr></tbody></table><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "melee",
+        "weaponvalue": 2,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.strength"
+          },
+          "d2": {
+            "path": "skills.melee"
+          }
+        }
+      },
+      "_id": "mGp2lFbkADUW53Of",
+      "_key": "!actors.items!VwfIrbvgIADJYhqL.mGp2lFbkADUW53Of"
+    },
+    {
+      "name": "Mirror, Camera, Recorder",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "espejo-camara-grabadora"
+        }
+      },
+      "system": {
+        "description": "<p>Identification tools: odd reflections, no coherent thermal image, voices that weren't there. +1 die to related Investigation</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "k1UmE6XmVX58VKRy",
+      "_key": "!actors.items!VwfIrbvgIADJYhqL.k1UmE6XmVX58VKRy"
+    },
+    {
+      "name": "Mirror, Camera, Recorder",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "espejo-camara-grabadora"
+        }
+      },
+      "system": {
+        "description": "<p>Identification tools: odd reflections, no coherent thermal image, voices that weren't there. +1 die to related Investigation</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "BjOLzCUP4tiLKEm2",
+      "_key": "!actors.items!VwfIrbvgIADJYhqL.BjOLzCUP4tiLKEm2"
+    },
+    {
+      "name": "Molotov",
+      "type": "weapon",
+      "img": "icons/weapons/guns/gun-pistol-brass.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "molotov"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Dexterity + Athletics</td></tr><tr><th>Damage</th><td>+2 aggravated</td></tr><tr><th>Diff. / rule</th><td>2 at short range, 3 at medium</td></tr><tr><th>Concealment</th><td>—</td></tr><tr><th>Resources</th><td>1 (gasoline and a rag)</td></tr></tbody></table><p>Damage: 2 Aggravated, fixed, to whoever is at the point of impact; no margin is added. Whoever stays in the fire takes 1 Aggravated per round; the fire lasts 3 rounds or until put out (one action). Distance raises the Difficulty; it does not subtract dice. On a failure it lands wide of the target and burns anyway; on a total failure, at the thrower's feet</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "ranged",
+        "weaponvalue": 2,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.dexterity"
+          },
+          "d2": {
+            "path": "skills.athletics"
+          }
+        }
+      },
+      "_id": "BseTJMC0qbsL05fD",
+      "_key": "!actors.items!VwfIrbvgIADJYhqL.BseTJMC0qbsL05fD"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pj",
+      "pj": "doctorando",
+      "caminoProbable": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

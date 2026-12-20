@@ -10,24 +10,24 @@
       "baliza": "fe",
       "origen": {
         "nombre": "El Imbuimiento",
-        "texto": "<p>Un personaje se convierte en Imbuido solo en juego, nunca en creación de personaje (salvo que la crónica arranque con el Imbuimiento como escena inicial, al estilo del libro viejo).</p><p><strong>Disparador narrativo.</strong> El personaje enfrenta a lo sobrenatural en una situación desesperada y sin salida, y en lugar de quebrarse, elige: proteger, castigar o comprender. En ese instante escucha/ve/siente a los Heraldos (cada Imbuido lo percibe distinto: una voz, letras de fuego en el borde de la visión, un olor a ozono) y recibe la Marca.</p><p><strong>Disparador mecánico (opcional).</strong> Un momento candidato natural es cuando el jugador tira dados de Desesperación en una escena de vida o muerte contra un sobrenatural y saca un crítico, o cuando la célula está en Desesperación 5. La cronista decide; el Imbuimiento es un premio narrativo, no un derecho.</p><p><strong>Coste.</strong> El Imbuimiento otorga gratis la Segunda Vista (abajo). Cada Borde Imbuido adicional se compra como una Ventaja de 3 puntos (o con 6 PX en juego, el precio de un Borde normal). Las Mejoras cuestan lo mismo que un Perk normal.</p><p><strong>La cicatriz.</strong> Todo Imbuido gana también un Defecto de 1 punto a elección de la cronista que refleja cómo lo cambió el contacto: insomnio, un tic, quemaduras leves en las palmas, no soporta los espejos. Los Heraldos no tocan sin dejar marca.</p>"
+        "texto": "<p>Un personaje se convierte en Imbuido solo en juego, nunca en creación de personaje. En esta crónica llega por el Despertar del Epílogo; en cualquier otra, cuando la mesa lo juegue.</p><p><strong>Disparador narrativo.</strong> El personaje enfrenta a lo sobrenatural en una situación desesperada y sin salida, y en lugar de quebrarse, elige: castigar, cuidar o comprender. En ese instante escucha, ve o siente a los Heraldos (cada Imbuido lo percibe distinto: una voz, letras de fuego en el borde de la visión, un olor a ozono) y recibe la Marca.</p><p><strong>Disparador mecánico (opcional).</strong> Un momento candidato natural es cuando el jugador tira dados de Desesperación en una escena de vida o muerte contra un sobrenatural y saca un crítico, o cuando la célula está en Desesperación 5. El Narrador decide; el Imbuimiento es un premio narrativo, no un derecho.</p><p><strong>Coste.</strong> El Imbuimiento otorga gratis la Segunda Vista (abajo). Cada Borde Imbuido adicional se compra como una Ventaja de 3 puntos (o con 6 PX en juego, el precio de un Borde normal). Las Mejoras cuestan lo mismo que un Beneficio normal.</p><p><strong>La cicatriz.</strong> Todo Imbuido gana también un Defecto de 1 punto que refleja cómo lo cambió el contacto: insomnio, un tic, quemaduras leves en las palmas, no soportar los espejos. El jugador propone el Defecto al recibir la Marca y el Narrador lo aprueba; después lo hace pesar una vez por sesión, como cualquier Defecto. Los Heraldos no tocan sin dejar marca.</p>"
       },
       "activacion": {
         "nombre": "Encender la Chispa",
-        "texto": "<p>Usar un Borde Imbuido exige encender la Chispa: el jugador debe incluir los dados de Desesperación de la célula en la tirada del Borde, aunque no quiera. Los Heraldos no dan nada gratis.</p>"
+        "texto": "<p>Usar un Borde Imbuido exige encender la Chispa: el jugador debe incluir los dados de Desesperación de la célula en la tirada del Borde, aunque no quiera. Los Heraldos no dan nada gratis. Con la Desesperación de la célula en 0 no hay dados que sumar: el Borde sale limpio y sin riesgo de Silencio, y el único precio que queda es el Peligro.</p>"
       },
       "gasto": {
         "nombre": "Quemar",
-        "texto": "<p>Los efectos marcados como Quemar exigen además reducir la Desesperación de la célula en 1. Es un recurso compartido: cada milagro que pedís se lo sacás a tus compañeros. Si la Desesperación está en 0, no se puede Quemar.</p>"
+        "texto": "<p>Los efectos marcados como Quemar exigen además reducir la Desesperación de la célula en 1. Se paga después de tirar, y solo si el Borde funciona. Es un recurso compartido: cada milagro que se pide se le saca a los compañeros. Con la Desesperación en 0, no se puede Quemar.</p>"
       },
       "falloTotal": {
         "nombre": "Silencio de los Heraldos",
-        "texto": "<p>Si la tirada resulta en Desesperación total (falla con 1s en los dados de Desesperación), además de las consecuencias normales el personaje cae en Despair y los Heraldos callan: no puede usar ningún Borde Imbuido hasta salir de Despair según las reglas normales.</p>"
+        "texto": "<p>Si la tirada falla y al menos un dado de Desesperación sale 1, hay Desesperación total: además de las consecuencias normales, el personaje cae en Desesperanza y los Heraldos callan. No puede usar ningún Borde Imbuido hasta salir de Desesperanza según las reglas normales. La Segunda Vista no se pierde. Elías Roca, el Imbuido de la célula del garaje de Huelin, conserva la suya; sus Bordes callaron hace nueve años y no volvieron.</p>"
       },
-      "reglasComunes": "<p>Todos los Bordes Imbuidos comparten estas reglas:</p><ul><li><strong>Activación.</strong> Usar un Borde Imbuido exige encender la Chispa: el jugador debe incluir los dados de Desesperación de la célula en la tirada del Borde, aunque no quiera. Los Heraldos no dan nada gratis.</li><li><strong>Silencio de los Heraldos.</strong> Si la tirada resulta en Desesperación total (falla con 1s en los dados de Desesperación), además de las consecuencias normales el personaje cae en Despair y los Heraldos callan: no puede usar ningún Borde Imbuido hasta salir de Despair según las reglas normales.</li><li><strong>Quemar la Chispa.</strong> Los efectos marcados como Quemar exigen además reducir la Desesperación de la célula en 1. Es un recurso compartido: cada milagro que pedís se lo sacás a tus compañeros. Si la Desesperación está en 0, no se puede Quemar.</li><li><strong>La Marca atrae.</strong> Los sobrenaturales no detectan a un Imbuido en reposo, pero un Borde usado frente a un sobrenatural que sobrevive a la escena suma +1 de Peligro (Danger) al final de la sesión, además de lo que corresponda por los eventos. Los monstruos hablan entre ellos, y un mortal que hace eso es una anomalía que hay que investigar.</li><li><strong>Un Borde Imbuido por turno.</strong> La Segunda Vista es pasiva y no cuenta.</li></ul>",
+      "reglasComunes": "<p>Todos los Bordes Imbuidos comparten estas reglas:</p><ul><li><strong>Activación.</strong> Usar un Borde Imbuido exige encender la Chispa: el jugador debe incluir los dados de Desesperación de la célula en la tirada del Borde, aunque no quiera. Los Heraldos no dan nada gratis. Con la Desesperación de la célula en 0 no hay dados que sumar: el Borde sale limpio y sin riesgo de Silencio, y el único precio que queda es el Peligro.</li><li><strong>Dificultad y fallo.</strong> Un Borde que no indica dificultad es dif. 2. Si la tirada falla (o se pierde la enfrentada), el Borde no funciona, el turno se pierde y los dados de Desesperación se arriesgan igual.</li><li><strong>Silencio de los Heraldos.</strong> Si la tirada falla y al menos un dado de Desesperación sale 1, hay Desesperación total: además de las consecuencias normales, el personaje cae en Desesperanza y los Heraldos callan. No puede usar ningún Borde Imbuido hasta salir de Desesperanza según las reglas normales. La Segunda Vista no se pierde. Elías Roca, el Imbuido de la célula del garaje de Huelin, conserva la suya; sus Bordes callaron hace nueve años y no volvieron.</li><li><strong>Quemar la Chispa.</strong> Los efectos marcados como Quemar exigen además reducir la Desesperación de la célula en 1. Se paga después de tirar, y solo si el Borde funciona. Es un recurso compartido: cada milagro que se pide se le saca a los compañeros. Con la Desesperación en 0, no se puede Quemar.</li><li><strong>La Marca atrae.</strong> Los sobrenaturales no detectan a un Imbuido en reposo, pero si en la sesión algún Borde se usó frente a un sobrenatural que sobrevivió a la escena, la célula suma +1 de Peligro al final de esa sesión. Es +1 por sesión, sin importar cuántos Bordes se usaron ni cuántos Imbuidos hay en la célula. Los monstruos hablan entre ellos, y un mortal que hace eso es una anomalía que hay que investigar.</li><li><strong>Un Borde Imbuido por turno.</strong> La Segunda Vista es pasiva y no cuenta.</li></ul>",
       "defecto": {
         "nombre": "La cicatriz",
-        "texto": "<p>Todo Imbuido gana también un Defecto de 1 punto a elección de la cronista que refleja cómo lo cambió el contacto: insomnio, un tic, quemaduras leves en las palmas, no soporta los espejos. Los Heraldos no tocan sin dejar marca.</p>"
+        "texto": "<p>Todo Imbuido gana también un Defecto de 1 punto que refleja cómo lo cambió el contacto: insomnio, un tic, quemaduras leves en las palmas, no soportar los espejos. El jugador propone el Defecto al recibir la Marca y el Narrador lo aprueba; después lo hace pesar una vez por sesión, como cualquier Defecto. Los Heraldos no tocan sin dejar marca.</p>"
       },
       "coste": {
         "puntos": 3,
@@ -40,12 +40,12 @@
         {
           "id": "celo",
           "nombre": "Celo",
-          "texto": "<p>Castigar y proteger por la fuerza.</p>"
+          "texto": "<p>Castigar o defender por la fuerza.</p>"
         },
         {
           "id": "misericordia",
           "nombre": "Misericordia",
-          "texto": "<p>Amparar y redimir.</p>"
+          "texto": "<p>Cuidar, amparar y redimir.</p>"
         },
         {
           "id": "vision",
@@ -53,7 +53,7 @@
           "texto": "<p>Comprender.</p>"
         }
       ],
-      "notasRamas": "<p>Cada Imbuido resuena con una Virtud según cómo eligió en su Imbuimiento: Celo (castigar y proteger por la fuerza), Misericordia (amparar y redimir) o Visión (comprender). Puede comprar Bordes de su Virtud a coste normal; los de otras Virtudes cuestan 1 punto/2 PX más. Es una guía de personaje, no una jaula.</p><p>Sugerencia de mapeo con los Credos de H5: Martial y Faithful tiran a Celo, Underground y Entrepreneurial a Misericordia (protegen a los suyos), Inquisitive a Visión. Pero el Credo describe el método del cazador y la Virtud describe su alma; pueden no coincidir, y eso es interesante.</p>",
+      "notasRamas": "<p>Cada Imbuido resuena con una Virtud según cómo eligió en su Imbuimiento: Celo (castigar, o defender por la fuerza), Misericordia (cuidar, amparar y redimir) o Visión (comprender). Puede comprar Bordes de su Virtud a coste normal; los de otras Virtudes cuestan 1 punto/2 PX más. Es una guía de personaje, no una jaula.</p><p>Sugerencia de mapeo con los Credos: los Marciales y los Fieles tiran a Celo, los Clandestinos y los Emprendedores a Misericordia (cuidan a los suyos), los Inquisitivos a Visión. Pero el Credo describe el método del cazador y la Virtud describe su alma; pueden no coincidir, y eso es interesante.</p>",
       "pasiva": {
         "id": "segunda-vista",
         "nombre": "Segunda Vista",
@@ -61,20 +61,20 @@
         "rama": "",
         "gratis": true,
         "slots": 1,
-        "intro": "<p>Todo Imbuido la recibe gratis en el Imbuimiento. Reemplaza y supera al Borde estándar Sense the Unnatural.</p><p>El Imbuido ve el mundo como es. No hay efectos visuales dramáticos: simplemente el vampiro se ve muerto, la piel del hombre lobo no termina de quedarse quieta, el fantasma está ahí parado aunque nadie más lo vea.</p>",
-        "sistema": "<p>Pasiva. Ante un sobrenatural disfrazado, oculto o inmaterial, la cronista pide Resolución + Percepción (dificultad según el poder que lo oculte; contra disciplinas como Obfuscate o Mask of a Thousand Faces es una tirada enfrentada contra el poder del monstruo). No requiere encender la Chispa. Un éxito revela que algo está mal; un crítico revela qué tipo de criatura es, si el Imbuido ya conoció a una igual.</p>",
+        "intro": "<p>Todo Imbuido la recibe gratis en el Imbuimiento. Reemplaza y supera al Borde estándar Sentir lo antinatural.</p><p>El Imbuido ve el mundo como es. No hay efectos visuales dramáticos: simplemente el vampiro se ve muerto, la piel del hombre lobo no termina de quedarse quieta, el fantasma está ahí parado aunque nadie más lo vea.</p>",
+        "sistema": "<p>Pasiva. Ante un sobrenatural disfrazado, oculto o inmaterial, el Narrador pide Resolución + Consciencia (dif. 2). Si un poder oculta a la criatura (Ofuscación, Máscara de las Mil Caras), la dificultad sube a 3 o 4 y la tirada es enfrentada contra la reserva de ocultamiento que fije el Narrador. No requiere encender la Chispa. Con éxito, el Imbuido percibe que algo está mal; con crítico, qué tipo de criatura es, si ya conoció a una igual. Con fallo, no percibe nada, y el Narrador no confirma ni niega.</p>",
         "precioPropio": "",
         "marca": "",
         "emula": "",
         "reservas": [
           {
-            "nombre": "Resolución + Percepción",
+            "nombre": "Resolución + Consciencia",
             "dados": [
               "attributes.resolve",
               "skills.awareness"
             ],
-            "dificultad": 0,
-            "nota": "Dificultad según el poder que oculte; contra disciplinas de ocultamiento es enfrentada contra el poder del monstruo"
+            "dificultad": 2,
+            "nota": "Dif. 3 o 4 y enfrentada contra la reserva de ocultamiento que fije el Narrador si un poder oculta a la criatura"
           }
         ],
         "mejoras": [
@@ -82,7 +82,7 @@
             "id": "leer-la-herida",
             "nombre": "Leer la Herida",
             "gasto": false,
-            "texto": "<p>Con un turno de observación y una tirada de Inteligencia + Ocultismo (dif. 3), el Imbuido intuye una vulnerabilidad general de la criatura (el fuego, el sol, la plata, su ancla). La cronista da una pista, no una ficha técnica.</p>"
+            "texto": "<p>Con un turno de observación y una tirada de Inteligencia + Ocultismo (dif. 3), el Imbuido intuye una vulnerabilidad general de la criatura (el fuego, el sol, la plata, su ancla). El Narrador da una pista, no una ficha técnica. Con fallo, no saca nada en limpio.</p>"
           }
         ]
       },
@@ -95,19 +95,19 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>El arma del Imbuido, cualquiera sea, muerde la carne sobrenatural como si fuera bendita. No brilla ni arde: simplemente las heridas que hace no se cierran como deberían.</p>",
-          "sistema": "<p>Se enciende la Chispa al declarar el ataque. Durante la escena, los ataques cuerpo a cuerpo del Imbuido con esa arma infligen daño agravado a criaturas sobrenaturales, y estas no pueden usar curación sobrenatural sobre esas heridas hasta el final de la escena. Contra mortales el arma es un arma común, siempre.</p>",
+          "sistema": "<p>Hendir no tiene tirada propia: se activa con el ataque. La Chispa se enciende una sola vez por escena, en el primer ataque con esa arma, y los dados de Desesperación entran solo en esa tirada de ataque (Fuerza + Pelea con Armas); los ataques siguientes de la escena no los suman. Si el primer ataque falla, Hendir no se activa: el ataque siguiente vuelve a encender la Chispa. Activado, durante la escena los ataques cuerpo a cuerpo del Imbuido con esa arma infligen daño agravado a criaturas sobrenaturales, y estas no pueden usar curación sobrenatural sobre esas heridas hasta el final de la escena. Contra mortales el arma es un arma común, siempre.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
           "reservas": [
             {
-              "nombre": "Fuerza + Cuerpo a cuerpo",
+              "nombre": "Fuerza + Pelea con Armas",
               "dados": [
                 "attributes.strength",
                 "skills.melee"
               ],
               "dificultad": 0,
-              "nota": "Tirada de ataque; el texto no fija la reserva (se usa la estándar de H5). La activación se hace al declarar el ataque"
+              "nota": "Tirada de ataque, sin dificultad fija. La Chispa se enciende una vez por escena, en el primer ataque"
             }
           ],
           "mejoras": [
@@ -133,7 +133,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>El Imbuido traza un umbral (con sal, con tiza, con el propio cuerpo plantado en la puerta) y lo sobrenatural duda en cruzarlo.</p>",
-          "sistema": "<p>Un turno para trazar el límite de una habitación o vehículo, y Resolución + Ocultismo encendiendo la Chispa. Los éxitos quedan como reserva. Cada sobrenatural que intente cruzar debe superar esos éxitos con una tirada de Resolución + Resistencia (o el pool que la cronista juzgue); si falla, no puede cruzar este turno y sabe que algo lo rechazó. La Custodia dura la escena o hasta que el Imbuido cruce el umbral hacia afuera.</p>",
+          "sistema": "<p>Un turno para trazar el límite de una habitación o vehículo, y Resolución + Ocultismo (dif. 2) encendiendo la Chispa. Los éxitos quedan como reserva. Con fallo, no hay umbral. Cada sobrenatural que intente cruzar debe superar esos éxitos con una tirada de Resolución + Resistencia (o la reserva que el Narrador juzgue); si falla, no puede cruzar este turno y sabe que algo lo rechazó. La Custodia dura la escena o hasta que el Imbuido cruce el umbral hacia afuera.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -144,7 +144,7 @@
                 "attributes.resolve",
                 "skills.occult"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": "Los éxitos quedan como reserva que el sobrenatural debe superar"
             }
           ],
@@ -165,7 +165,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>La mirada del Juez. El Imbuido clava los ojos en una criatura y le arranca la máscara.</p>",
-          "sistema": "<p>Enfrentada: Resolución + Intimidación del Imbuido (Chispa encendida) contra Compostura + Subterfugio del objetivo. Si gana, durante la escena el objetivo no puede sostener disfraces sobrenaturales frente al Imbuido y su célula (los presentes ven lo que la Segunda Vista del Imbuido ve), y sufre +1 de dificultad en tiradas Sociales contra ellos. El monstruo sabe que fue visto.</p>",
+          "sistema": "<p>Enfrentada: Resolución + Intimidación del Imbuido (Chispa encendida) contra Compostura + Subterfugio del objetivo. Si gana, durante la escena el objetivo no puede sostener disfraces sobrenaturales frente al Imbuido y su célula (los presentes ven lo que la Segunda Vista del Imbuido ve), y sufre +1 de dificultad en tiradas Sociales contra ellos. El monstruo sabe que fue visto. Si pierde, el objetivo no nota nada fuera de lo común.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -197,18 +197,18 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Una calma que se contagia. Donde está el Imbuido, el pánico no prende.</p>",
-          "sistema": "<p>Carisma + Empatía encendiendo la Chispa. Los mortales presentes (hasta éxitos × 2 personas) quedan inmunes al pánico de masas y al terror sobrenatural durante la escena, y obedecen indicaciones razonables del Imbuido para ponerse a salvo sin discutir. No funciona sobre la célula (los cazadores ya eligieron mirar) ni controla mentes: la gente calmada sigue siendo gente.</p>",
+          "sistema": "<p>Carisma + Perspicacia (dif. 2) encendiendo la Chispa. Los mortales presentes (hasta éxitos × 2 personas) quedan inmunes al pánico de masas y al terror sobrenatural durante la escena, y obedecen indicaciones razonables del Imbuido para ponerse a salvo sin discutir. No funciona sobre la célula (los cazadores ya eligieron mirar) ni controla mentes: la gente calmada sigue siendo gente. Con fallo, el pánico sigue su curso.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
           "reservas": [
             {
-              "nombre": "Carisma + Empatía",
+              "nombre": "Carisma + Perspicacia",
               "dados": [
                 "attributes.charisma",
                 "skills.insight"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": ""
             }
           ],
@@ -229,7 +229,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>El Mártir carga con lo que otros no pueden. El Imbuido pone las manos sobre un herido y el dolor cambia de dueño.</p>",
-          "sistema": "<p>Un turno de contacto y Resolución + Medicina encendiendo la Chispa. Por cada éxito, cura 1 nivel de daño superficial del objetivo transfiriéndolo al propio Imbuido como daño superficial. Con la mejora de abajo puede absorber agravado. No funciona sobre uno mismo. El daño transferido no puede a su vez transferirse: alguien tiene que pagarlo.</p>",
+          "sistema": "<p>Un turno de contacto y Resolución + Medicina (dif. 2) encendiendo la Chispa. Por cada éxito, cura 1 nivel de daño superficial del objetivo transfiriéndolo al propio Imbuido como daño superficial. Con fallo, nada cambia de dueño. Con la mejora de abajo puede absorber agravado. No funciona sobre uno mismo. El daño transferido no puede a su vez transferirse: alguien tiene que pagarlo.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -240,7 +240,7 @@
                 "attributes.resolve",
                 "skills.medicine"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": ""
             }
           ],
@@ -261,13 +261,13 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>El Redentor cree que dentro del monstruo queda algo que escucha. A veces tiene razón.</p>",
-          "sistema": "<p>El Imbuido le habla directamente a la criatura (necesita que pueda oírlo) y tira Carisma + Empatía con la Chispa encendida, enfrentado a Resolución + Compostura del objetivo. Si gana, suprime durante la escena la furia sobrenatural activa del objetivo: un frenesí se corta, una ghoul enloquecida baja el arma, un espectro deja de aullar. La criatura no se vuelve aliada ni dócil; solo vuelve a poder elegir.</p>",
+          "sistema": "<p>El Imbuido le habla directamente a la criatura (necesita que pueda oírlo) y tira Carisma + Perspicacia con la Chispa encendida, enfrentado a Resolución + Compostura del objetivo. Si gana, suprime durante la escena la furia sobrenatural activa del objetivo: un frenesí se corta, una ghoul enloquecida baja el arma, un espectro deja de aullar. La criatura no se vuelve aliada ni dócil; solo vuelve a poder elegir. Si pierde, la furia sigue y la criatura lo tiene como objetivo.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
           "reservas": [
             {
-              "nombre": "Carisma + Empatía",
+              "nombre": "Carisma + Perspicacia",
               "dados": [
                 "attributes.charisma",
                 "skills.insight"
@@ -293,7 +293,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Medio segundo de ventaja. El Imbuido ve el cuchillo antes de que la mano se mueva.</p>",
-          "sistema": "<p>Se enciende la Chispa al inicio de la escena con Astucia + Consciencia (dif. 2). Si tiene éxito, durante la escena el Imbuido no puede ser emboscado ni sorprendido, y una vez por escena puede obligar a repetir una tirada (propia, de un aliado o de un enemigo) que acabe de resolverse, quedándose con el segundo resultado.</p>",
+          "sistema": "<p>Se enciende la Chispa al inicio de la escena con Astucia + Consciencia (dif. 2). Con éxito, durante la escena el Imbuido no puede ser emboscado ni sorprendido, y una vez por escena puede obligar a repetir una tirada propia o de un aliado que acabe de resolverse, quedándose con el segundo resultado. Con fallo, no hay ventaja: la escena empieza como empiece.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -313,7 +313,7 @@
               "id": "compartir-el-instante",
               "nombre": "Compartir el Instante",
               "gasto": true,
-              "texto": "<p>Quemando la Chispa, toda la célula queda cubierta contra la sorpresa esa escena. \"¡Al piso!\" llega siempre justo a tiempo.</p>"
+              "texto": "<p>Quemando la Chispa, toda la célula queda cubierta contra la sorpresa esa escena. «¡Al piso!» llega siempre justo a tiempo.</p>"
             }
           ]
         },
@@ -325,7 +325,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>El hilo invisible. Una vez que el Imbuido conoció a su presa, sabe hacia dónde tirar.</p>",
-          "sistema": "<p>Requiere haber visto a la criatura o tener algo suyo (sangre, un objeto personal, el cadáver de una víctima). Resolución + Investigación encendiendo la Chispa. Éxito: el Imbuido conoce la dirección general y una impresión de distancia (\"cerca, bajo tierra, hacia el río\"). Crítico: una imagen del lugar donde está ahora. La conexión dura hasta el amanecer o hasta que la criatura cruce agua corriente, salga de la ciudad o muera.</p>",
+          "sistema": "<p>Requiere haber visto a la criatura o tener algo suyo (sangre, un objeto personal, el cadáver de una víctima). Resolución + Investigación (dif. 2) encendiendo la Chispa. Éxito: el Imbuido conoce la dirección general y una impresión de distancia («cerca, bajo tierra, hacia el río»). Crítico: una imagen del lugar donde está ahora. Con fallo, no siente nada y el rastro no se puede reintentar hasta el próximo amanecer. La conexión dura hasta el amanecer o hasta que la criatura cruce agua corriente, salga de la ciudad o muera.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -336,7 +336,7 @@
                 "attributes.resolve",
                 "skills.investigation"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": ""
             }
           ],
@@ -357,7 +357,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>El pasado deja residuo. El Imbuido toca un objeto o un lugar y las imágenes llegan solas, quiera o no.</p>",
-          "sistema": "<p>Contacto físico con el objeto o la escena y Resolución + Consciencia encendiendo la Chispa. Éxito: un destello del evento más cargado emocionalmente vinculado a eso (segundos de imagen, sonido, olor). Crítico: la escena casi completa, con rostros. La cronista narra en fragmentos; las visiones son verdaderas pero no vienen con contexto ni subtítulos.</p>",
+          "sistema": "<p>Contacto físico con el objeto o la escena y Resolución + Consciencia (dif. 2) encendiendo la Chispa. Éxito: un destello del evento más cargado emocionalmente vinculado a eso (segundos de imagen, sonido, olor). Crítico: la escena casi completa, con rostros. Con fallo, solo ruido y un mal sabor. El Narrador narra en fragmentos; las visiones son verdaderas pero no vienen con contexto ni subtítulos. Si la visión es violenta, el Imbuido pierde 1 de Fuerza de Voluntad al recibirla.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -368,7 +368,7 @@
                 "attributes.resolve",
                 "skills.awareness"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": ""
             }
           ],
@@ -377,13 +377,13 @@
               "id": "voluntad-de-piedra",
               "nombre": "Voluntad de Piedra",
               "gasto": false,
-              "texto": "<p>Las visiones violentas normalmente cuestan 1 de Fuerza de Voluntad. Con esta mejora, no. El Imbuido ya vio demasiado como para que una más lo tumbe.</p>"
+              "texto": "<p>Las visiones violentas ya no cuestan el 1 de Fuerza de Voluntad de Sondear. El Imbuido ya vio demasiado como para que una más lo tumbe.</p>"
             }
           ]
         }
       ],
-      "notas": "<ul><li><strong>La Desesperación es el freno.</strong> Todo pasa por los dados compartidos de la célula. Un jugador que abusa de los Bordes está apostando la cordura de todos y vaciando el pozo con cada Quemar. El sistema se autorregula en la mesa.</li><li><strong>Despair pega más fuerte a un Imbuido.</strong> Perder el acceso a los Bordes hasta salir de Despair le da a esa mecánica un peso extra sin tocar sus reglas.</li><li><strong>Peligro como contador de campaña.</strong> El +1 de Danger por usar Bordes frente a testigos sobrenaturales convierte cada milagro en deuda. Los monstruos empiezan a preguntarse quién es ese mortal, y eso escala solo.</li><li><strong>Escala.</strong> Estos Bordes equivalen más o menos a niveles 1-2 de la edición vieja. Nada de Blaze, Smite ni resurrecciones: si la crónica llega a un punto donde eso tiene sentido, mejor diseñarlo como evento único que como compra de PX.</li><li><strong>Los Heraldos tienen agenda.</strong> Opcional pero recomendado: de vez en cuando, los Heraldos piden. Un mensaje críptico, un nombre, una dirección. Ignorarlos no quita poderes, pero los mensajes se vuelven más insistentes, más invasivos. Es el gancho de trama que la edición vieja hacía mejor que nadie.</li></ul>",
-      "foundry": "<ul><li>Cargá cada Borde Imbuido como un ítem de tipo Edge y cada Mejora como Perk asociado, igual que los Edges oficiales. El sistema wod5e ya maneja dados de Desesperación en las tiradas, así que \"encender la Chispa\" es simplemente marcar la opción de incluirlos.</li><li>La Segunda Vista conviene cargarla como Edge pasivo separado para que figure en la hoja.</li><li>Para el Quemar, no hay automatización nativa: bajá la Desesperación a mano desde el tracker de la célula y dejalo anotado en el chat con un /roll descriptivo o un mensaje de GM para que quede registro.</li><li>El +1 de Danger llevalo en tu tracker de crónica de fin de sesión, junto con las preguntas normales de Danger de H5.</li></ul>"
+      "notas": "<ul><li><strong>La Desesperación es el freno.</strong> Todo pasa por los dados compartidos de la célula, y por eso el freno aprieta más cuanto peor está la célula: con Desesperación 0 los Bordes no arriesgan nada, y el Peligro es el único precio. Un jugador que abusa de los Bordes está apostando la cordura de todos y vaciando el pozo con cada Quemar.</li><li><strong>Escala.</strong> Estos Bordes equivalen más o menos a niveles 1-2 de la edición vieja. Nada de llamas, golpes sagrados ni resurrecciones: si la crónica llega a un punto donde eso tiene sentido, mejor diseñarlo como evento único que como compra de PX.</li><li><strong>Presagio es el más fuerte.</strong> Por eso se limita a las tiradas propias o de un aliado. Si la mesa lo ve rendir de más, que el Narrador lo haga pagar con Peligro.</li><li><strong>Los Heraldos tienen agenda.</strong> De vez en cuando, los Heraldos piden: un mensaje críptico, un nombre, una dirección. Ignorarlos no quita poderes, pero los mensajes se vuelven más insistentes, más invasivos. En esta crónica, un pedido concreto que no se cumple al final de la próxima sesión cuesta +1 Desesperación de la célula (ver el Epílogo).</li></ul>",
+      "foundry": "<ul><li>Cargá cada Borde Imbuido como una Facultad y cada Mejora como Beneficio asociado, igual que las Facultades oficiales. El sistema wod5e ya maneja dados de Desesperación en las tiradas, así que «encender la Chispa» es simplemente marcar la opción de incluirlos.</li><li>La Segunda Vista conviene cargarla como Facultad pasiva separada para que figure en la hoja. Si el Imbuimiento llega por el Epílogo, usá el botón <strong>Otorgar camino</strong> del Panel del Narrador, que carga la Segunda Vista, el Defecto y la descripción; el que llega jugando se carga a mano, como acá.</li><li>Para el Quemar, no hay automatización nativa: bajá la Desesperación a mano desde la hoja de la Célula y dejalo anotado en el chat con un /roll descriptivo o un mensaje del Narrador para que quede registro.</li><li>El +1 de Peligro llevalo en tu registro de fin de sesión, junto con las preguntas normales de Peligro del básico.</li></ul>"
     },
     {
       "id": "iluminado",
@@ -395,11 +395,11 @@
       "baliza": "metodo",
       "origen": {
         "nombre": "El Avance",
-        "texto": "<p>Un personaje se convierte en Iluminado mediante el Avance: su primer prototipo funcional. Igual que el Imbuimiento, ocurre en juego, no en creación de personaje (con la misma excepción de crónicas que arranquen ahí).</p><p><strong>Disparador narrativo.</strong> El personaje sobrevivió a lo sobrenatural y respondió con obsesión metódica: muestras, mediciones, semanas sin dormir. El Avance llega cuando tiene tres cosas: material de estudio (restos, fluidos, grabaciones de una criatura), tiempo de taller, y un momento de desesperación intelectual, la madrugada en que deja de intentar que tenga sentido y simplemente lo hace andar.</p><p><strong>Disparador mecánico (opcional).</strong> Tras una escena donde la célula obtuvo material sobrenatural tangible, un jugador con al menos 3 en Ciencias, Tecnología o Artesanía puede proponer su Avance. La cronista decide, igual que con el Imbuimiento: es un premio narrativo.</p><p><strong>Coste.</strong> El Avance otorga gratis la Lente Espectral (abajo). Cada Artefacto adicional se compra como Ventaja de 3 puntos (o 6 PX en juego). Las Mejoras cuestan como un Perk normal. Misma economía que los Bordes Imbuidos, deliberadamente: nadie en la mesa elige el camino por ventaja mecánica.</p><p><strong>La obsesión.</strong> Todo Iluminado gana un Defecto de 1 punto que refleja lo que el método le hizo: no puede dejar un problema sin resolver, habla solo, desconfía de todo lo que no midió él mismo, duerme en el taller. El espejo de la cicatriz del Imbuido.</p>"
+        "texto": "<p>Un personaje se convierte en Iluminado mediante el Avance: su primer prototipo funcional. Igual que el Imbuimiento, ocurre en juego, no en creación de personaje (con la misma excepción de crónicas que arranquen ahí).</p><p><strong>Disparador narrativo.</strong> El personaje sobrevivió a lo sobrenatural y respondió con obsesión metódica: muestras, mediciones, semanas sin dormir. El Avance llega con tres cosas: material de estudio (restos, fluidos, grabaciones de una criatura), tiempo de taller y la madrugada en que deja de intentar que tenga sentido y simplemente lo hace andar. En esta crónica, el punto de partida es el cuaderno de Mara, con los aparatos que dejó sin terminar.</p><p><strong>Disparador mecánico (opcional).</strong> Tras una escena donde la célula obtuvo material sobrenatural tangible, un jugador con al menos 3 en Ciencia, Tecnología o Artesanía puede proponer su Avance, y el Narrador decide, igual que con el Imbuimiento: es un premio narrativo. Ese requisito rige para el Avance durante la campaña; el del Epílogo no lo pide.</p><p><strong>El Avance del Epílogo.</strong> Todo cazador que elige el Método hace una sola tirada: Inteligencia + Tecnología (dif. 2). No decide si el prototipo anda, sino que fija cuánto cuesta. Crítico: anda a la primera y su primer Artefacto comprado cuesta 2 puntos en vez de 3 (4 PX en vez de 6). Éxito: anda. Fallo: anda a la segunda, y la descarga de la primera le deja 1 de daño superficial.</p><p><strong>Coste.</strong> El Avance otorga gratis la Lente Espectral (abajo). Cada Artefacto adicional se compra como Ventaja de 3 puntos (o 6 PX en juego). Las Mejoras cuestan como un Beneficio normal. Es la misma economía que en los Bordes Imbuidos, a propósito: nadie elige el camino por ventaja mecánica.</p><p><strong>La obsesión.</strong> Todo Iluminado recibe un Defecto de 1 punto que refleja lo que el método le hizo. El jugador elige un rasgo al recibir el camino: no puede dejar un problema sin resolver, habla solo, desconfía de todo lo que no midió él mismo, o duerme en el taller. El Narrador lo hace pesar una vez por sesión, como cualquier Defecto (por ejemplo, el Iluminado no abandona la escena hasta cerrar el problema que lo atrapó, o −1 dado en una tirada Social por desconfiar). Es el espejo de la cicatriz del Imbuido.</p>"
       },
       "activacion": {
         "nombre": "Forzar el prototipo",
-        "texto": "<p>Usar la función anómala de un Artefacto exige forzarlo: el jugador debe incluir los dados de Desesperación de la célula en la tirada. La función normal del objeto (una cámara saca fotos, un botiquín venda) no requiere nada; lo imposible siempre cuesta.</p>"
+        "texto": "<p>Usar la función anómala de un Artefacto exige forzarlo: el jugador incluye los dados de Desesperación de la célula en la tirada. La función normal del objeto (una cámara saca fotos, un botiquín venda) no requiere nada; lo imposible siempre cuesta.</p>"
       },
       "gasto": {
         "nombre": "Sobrecarga",
@@ -407,12 +407,12 @@
       },
       "falloTotal": {
         "nombre": "Falla catastrófica",
-        "texto": "<p>Si la tirada resulta en Desesperación total, además de las consecuencias normales el Artefacto se quema: queda inservible hasta que el Iluminado lo repare (una escena de taller completa y una tirada de Inteligencia + Tecnología o Artesanía, dif. 3). Si el fallo ocurre en las manos del Iluminado, la cronista puede añadir 1 de daño superficial por descarga, esquirlas o quemadura química. La versión tecnológica del silencio de los Heraldos.</p>"
+        "texto": "<p>Desesperación total es que la tirada falle y al menos un dado de Desesperación salga 1. En ese caso, además de las consecuencias normales, el Artefacto se quema: queda inservible hasta que el Iluminado lo repare. Reparar exige una escena de taller completa y una tirada de Inteligencia + Tecnología o Artesanía (dif. 3). Si la reparación falla, el Artefacto sigue quemado y hace falta otra escena de taller. Un lote de Munición Tratada o el contenido del Kit de Trauma no se repara: se pierde y hay que prepararlo de nuevo. Si el fallo ocurre en las manos del Iluminado, el Narrador puede sumar 1 de daño superficial por descarga, esquirlas o quemadura química. La versión tecnológica del silencio de los Heraldos.</p>"
       },
-      "reglasComunes": "<p>Los Artefactos comparten estas reglas, paralelas a \"encender la Chispa\":</p><ul><li><strong>Activación.</strong> Usar la función anómala de un Artefacto exige forzarlo: el jugador debe incluir los dados de Desesperación de la célula en la tirada. La función normal del objeto (una cámara saca fotos, un botiquín venda) no requiere nada; lo imposible siempre cuesta.</li><li><strong>Falla catastrófica.</strong> Si la tirada resulta en Desesperación total, además de las consecuencias normales el Artefacto se quema: queda inservible hasta que el Iluminado lo repare (una escena de taller completa y una tirada de Inteligencia + Tecnología o Artesanía, dif. 3). Si el fallo ocurre en las manos del Iluminado, la cronista puede añadir 1 de daño superficial por descarga, esquirlas o quemadura química. La versión tecnológica del silencio de los Heraldos.</li><li><strong>Sobrecarga.</strong> Los efectos marcados como Sobrecarga exigen además reducir la Desesperación de la célula en 1. El Iluminado le exige al prototipo más de lo que fue diseñado para dar, y ese margen sale del mismo pozo compartido que los milagros. Con Desesperación en 0 no hay Sobrecarga.</li><li><strong>La anomalía atrae.</strong> Un Artefacto usado frente a un sobrenatural que sobrevive a la escena suma +1 de Peligro (Danger) al final de la sesión. Para un monstruo, un mortal con un arma que no debería existir es tan alarmante como uno que hace milagros, y encima este se puede robar.</li><li><strong>Manos ajenas.</strong> Un Artefacto prestado o robado funciona, pero mal: cualquier otro usuario tira con −2 dados y la falla catastrófica ocurre con cualquier 1 en los dados de Desesperación, no solo en Desesperación total. Nadie salvo el que lo construyó sabe exactamente qué cinta aislante está aguantando qué.</li><li><strong>Mantenimiento.</strong> Entre historias (no entre sesiones), cada Artefacto exige una escena breve de taller. Si el Iluminado no puede o no quiere dársela, el Artefacto opera a −1 dado hasta recibirla. Los prototipos no perdonan el abandono.</li><li><strong>Un Artefacto forzado por turno.</strong> La Lente Espectral en modo pasivo no cuenta.</li></ul>",
+      "reglasComunes": "<p>Los Artefactos comparten estas reglas, paralelas a «encender la Chispa»:</p><ul><li><strong>Activación.</strong> Usar la función anómala de un Artefacto exige forzarlo: el jugador incluye los dados de Desesperación de la célula en la tirada. La función normal del objeto (una cámara saca fotos, un botiquín venda) no requiere nada; lo imposible siempre cuesta.</li><li><strong>Dificultad y fallo.</strong> Si un Artefacto no dice otra cosa, la tirada es dif. 2. Con fallo, el Artefacto no funciona ese turno, el turno se pierde y los dados de Desesperación se arriesgan igual.</li><li><strong>Falla catastrófica.</strong> Desesperación total es que la tirada falle y al menos un dado de Desesperación salga 1. En ese caso, además de las consecuencias normales, el Artefacto se quema: queda inservible hasta que el Iluminado lo repare. Reparar exige una escena de taller completa y una tirada de Inteligencia + Tecnología o Artesanía (dif. 3). Si la reparación falla, el Artefacto sigue quemado y hace falta otra escena de taller. Un lote de Munición Tratada o el contenido del Kit de Trauma no se repara: se pierde y hay que prepararlo de nuevo. Si el fallo ocurre en las manos del Iluminado, el Narrador puede sumar 1 de daño superficial por descarga, esquirlas o quemadura química. La versión tecnológica del silencio de los Heraldos.</li><li><strong>Sobrecarga.</strong> Los efectos marcados como Sobrecarga exigen además reducir la Desesperación de la célula en 1. El Iluminado le exige al prototipo más de lo que fue diseñado para dar, y ese margen sale del mismo pozo compartido que los milagros. Con Desesperación en 0 no hay Sobrecarga.</li><li><strong>La anomalía atrae.</strong> Un Artefacto usado frente a un sobrenatural que sobrevive a la escena suma +1 de Peligro al final de la sesión (uno por sesión, sin importar cuántos Artefactos se usen). Para un monstruo, un mortal con un arma que no debería existir es tan alarmante como uno que hace milagros, y este se puede robar.</li><li><strong>Manos ajenas.</strong> Un Artefacto prestado o robado funciona, pero mal: cualquier otro usuario tira con −2 dados y la falla catastrófica ocurre con cualquier 1 en los dados de Desesperación, aunque la tirada tenga éxitos. Quien no lo construyó no conoce sus puntos débiles.</li><li><strong>Mantenimiento.</strong> Entre historias, cada Artefacto exige una escena breve de taller. Una historia es un arco de varias sesiones que cierra el Narrador. Sin esa escena, toda tirada del Artefacto sufre −1 dado hasta recibirla. La Lente Espectral y los consumibles (el lote, el contenido del Kit) no piden mantenimiento.</li><li><strong>Un Artefacto forzado por turno.</strong> La Lente Espectral es pasiva y no cuenta.</li></ul>",
       "defecto": {
         "nombre": "La obsesión",
-        "texto": "<p>Todo Iluminado gana un Defecto de 1 punto que refleja lo que el método le hizo: no puede dejar un problema sin resolver, habla solo, desconfía de todo lo que no midió él mismo, duerme en el taller. El espejo de la cicatriz del Imbuido.</p>"
+        "texto": "<p>Todo Iluminado recibe un Defecto de 1 punto que refleja lo que el método le hizo. El jugador elige un rasgo al recibir el camino: no puede dejar un problema sin resolver, habla solo, desconfía de todo lo que no midió él mismo, o duerme en el taller. El Narrador lo hace pesar una vez por sesión, como cualquier Defecto (por ejemplo, el Iluminado no abandona la escena hasta cerrar el problema que lo atrapó, o −1 dado en una tirada Social por desconfiar). Es el espejo de la cicatriz del Imbuido.</p>"
       },
       "coste": {
         "puntos": 3,
@@ -446,8 +446,8 @@
         "rama": "",
         "gratis": true,
         "slots": 1,
-        "intro": "<p>Todo Iluminado la recibe gratis con el Avance. Es el gemelo tecnológico de la Segunda Vista.</p><p>Una cámara modificada, unos anteojos con visor térmico intervenido, una app de espectrografía que no debería correr en ese teléfono. A través de la Lente, el mundo se ve como es: el vampiro no registra temperatura corporal coherente, el hombre lobo tiene una silueta térmica que no cierra, hay una figura en el pasillo que el sensor detecta y el ojo no.</p>",
-        "sistema": "<p>Mientras el Iluminado observa a través de la Lente, funciona como la Segunda Vista: ante un sobrenatural disfrazado, oculto o inmaterial, la cronista pide Resolución + Tecnología (contra poderes de ocultamiento, tirada enfrentada contra el poder del monstruo). La diferencia clave con la Segunda Vista: hay que estar mirando a través del aparato. Quitarle la Lente al Iluminado lo deja ciego a lo oculto; ese es el precio de no llevar el don adentro.</p>",
+        "intro": "<p>Todo Iluminado la recibe gratis con el Avance. Es el gemelo tecnológico de la Segunda Vista.</p><p>Una cámara modificada, unos anteojos con visor térmico, una app de espectrografía que no debería correr en ese teléfono. A través de la Lente, el vampiro no registra temperatura coherente, el hombre lobo tiene una silueta térmica que no cierra, y hay una figura en el pasillo que el sensor detecta y el ojo no.</p>",
+        "sistema": "<p>Pasiva: no se fuerza ni lleva dados de Desesperación. Reemplaza a Sentir lo antinatural y funciona como la Segunda Vista, pero solo mientras el Iluminado mira a través del aparato. Ante un sobrenatural disfrazado, oculto o inmaterial, tira Resolución + Tecnología (dif. 2; 3 o 4 si un poder oculta a la criatura, y entonces la tirada es enfrentada contra la reserva de ocultamiento que fija el Narrador). Éxito: algo está mal. Crítico: sabe qué tipo de criatura es. Fallo: la Lente no muestra nada y el Iluminado no sabe si no hay nada o si no alcanzó. Quitarle el aparato lo deja ciego a lo oculto: ese es el precio de no llevar el don adentro. Si la usa otro, tira con −2 dados.</p>",
         "precioPropio": "",
         "marca": "",
         "emula": "",
@@ -458,8 +458,8 @@
               "attributes.resolve",
               "skills.technology"
             ],
-            "dificultad": 0,
-            "nota": "Contra poderes de ocultamiento es enfrentada contra el poder del monstruo"
+            "dificultad": 2,
+            "nota": "Dif. 3 o 4 y enfrentada contra la reserva de ocultamiento que fije el Narrador si un poder oculta a la criatura; usada por otro, −2 dados"
           }
         ],
         "mejoras": [
@@ -467,7 +467,7 @@
             "id": "registro-forense",
             "nombre": "Registro Forense",
             "gasto": false,
-            "texto": "<p>La Lente graba. Con una escena de análisis posterior y una tirada de Inteligencia + Ciencias (dif. 3), el Iluminado extrae de la grabación una vulnerabilidad general de la criatura observada (el fuego, el sol, la plata, un patrón de comportamiento). Una pista, no una ficha técnica.</p>"
+            "texto": "<p>La Lente graba. Con una escena de análisis posterior y una tirada de Inteligencia + Ciencia (dif. 3), el Iluminado extrae de la grabación una vulnerabilidad general de la criatura observada (el fuego, el sol, la plata, un patrón de comportamiento). Una pista, no una ficha técnica. Con fallo, la grabación no dice nada útil.</p>"
           }
         ]
       },
@@ -480,28 +480,28 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Cartuchos cargados a mano con compuestos destilados de restos sobrenaturales, hojas con baño electrolítico que no figura en ningún manual. El arma es común; lo que muerde es el tratamiento.</p>",
-          "sistema": "<p>El Iluminado prepara un lote antes de la misión (escena de taller). Al usarlo en combate, se fuerza el prototipo al declarar el ataque: durante la escena, esa arma o munición inflige daño agravado a criaturas sobrenaturales, que no pueden aplicar curación sobrenatural sobre esas heridas hasta el final de la escena. Contra mortales es un arma común, siempre. El lote se agota al final de la escena: la química no dura.</p>",
+          "sistema": "<p>El Iluminado prepara un lote antes de la misión (escena de taller). Al usarlo en combate, se fuerza el prototipo al declarar el ataque, que se tira como siempre (con fallo, el ataque falla y el lote no se gasta): durante la escena, esa arma o munición inflige daño agravado a criaturas sobrenaturales, que no pueden aplicar curación sobrenatural sobre esas heridas hasta el final de la escena. Contra mortales es un arma común, siempre. El lote se agota al final de la escena: la química no dura.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
           "reservas": [
             {
-              "nombre": "Destreza + Armas de fuego",
+              "nombre": "Compostura + Armas de Fuego",
               "dados": [
-                "attributes.dexterity",
+                "attributes.composure",
                 "skills.firearms"
               ],
               "dificultad": 0,
-              "nota": "Tirada de ataque; el texto no fija la reserva (se usa la estándar de H5). La activación se hace al declarar el ataque (munición)"
+              "nota": "Es la tirada del ataque (munición); con fallo el ataque falla y el lote no se gasta"
             },
             {
-              "nombre": "Fuerza + Cuerpo a cuerpo",
+              "nombre": "Fuerza + Pelea con Armas",
               "dados": [
                 "attributes.strength",
                 "skills.melee"
               ],
               "dificultad": 0,
-              "nota": "Tirada de ataque; el texto no fija la reserva (se usa la estándar de H5). La activación se hace al declarar el ataque (hoja tratada)"
+              "nota": "Es la tirada del ataque (hoja tratada); con fallo el ataque falla y el lote no se gasta"
             }
           ],
           "mejoras": [
@@ -527,7 +527,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Una caja del tamaño de un router que emite algo entre el ultrasonido y otra cosa. Los sobrenaturales que se acercan sienten la piel equivocada.</p>",
-          "sistema": "<p>Un turno para desplegarlo cubriendo una habitación o vehículo y Resolución + Tecnología forzando el prototipo. Los éxitos quedan como reserva; cada sobrenatural que intente cruzar el perímetro debe superarlos con Resolución + Resistencia o no puede cruzar este turno, y sabe que algo lo rechazó. Dura la escena o hasta que se quede sin batería, se destruya o el Iluminado lo apague.</p>",
+          "sistema": "<p>Un turno para desplegarlo cubriendo una habitación o vehículo y Resolución + Tecnología (dif. 2) forzando el prototipo. Los éxitos quedan como reserva; cada sobrenatural que intente cruzar el perímetro debe superarlos con Resolución + Resistencia o no puede cruzar este turno, y sabe que algo lo rechazó. Fallo: no se despliega. Dura la escena; el Iluminado puede apagarlo, y cualquiera puede destruirlo con Fuerza + Pelea (dif. 2).</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -538,8 +538,8 @@
                 "attributes.resolve",
                 "skills.technology"
               ],
-              "dificultad": 0,
-              "nota": "Los éxitos quedan como reserva que el sobrenatural debe superar"
+              "dificultad": 2,
+              "nota": "Los éxitos quedan como reserva que el sobrenatural debe superar. Con fallo no se despliega. Destruirlo: Fuerza + Pelea (dif. 2)"
             }
           ],
           "mejoras": [
@@ -559,7 +559,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Un puntero, una luz, una frecuencia. El Designador marca a la criatura y le arranca la máscara delante de todos.</p>",
-          "sistema": "<p>Enfrentada: Resolución + Tecnología del Iluminado (prototipo forzado) contra Compostura + Subterfugio del objetivo. Si gana, durante la escena el objetivo no puede sostener disfraces sobrenaturales frente al Iluminado y su célula, y sufre +1 de dificultad en tiradas Sociales contra ellos. La criatura siente el haz encima como una mira láser en el pecho.</p>",
+          "sistema": "<p>Enfrentada: Resolución + Tecnología del Iluminado (prototipo forzado) contra Compostura + Subterfugio del objetivo. Si pierde, el haz no prende y el objetivo sabe que lo marcaron. Si gana, durante la escena el objetivo no puede sostener disfraces sobrenaturales frente al Iluminado y su célula, y sufre +1 de dificultad en tiradas Sociales contra ellos. La criatura siente el haz encima como una mira láser en el pecho.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -571,7 +571,7 @@
                 "skills.technology"
               ],
               "dificultad": 0,
-              "nota": "Enfrentada contra Compostura + Subterfugio del objetivo"
+              "nota": "Enfrentada contra Compostura + Subterfugio del objetivo; si pierde, el haz no prende y el objetivo sabe que lo marcaron"
             }
           ],
           "mejoras": [
@@ -591,7 +591,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Un dispersor químico, una frecuencia de audio subliminal en un parlante portátil. Donde funciona, el pánico no prende.</p>",
-          "sistema": "<p>Carisma + Tecnología forzando el prototipo. Los mortales presentes (hasta éxitos × 2 personas) quedan inmunes al pánico de masas y al terror sobrenatural durante la escena, y siguen indicaciones razonables del Iluminado para evacuar sin discutir. No afecta a la célula ni controla mentes.</p>",
+          "sistema": "<p>Carisma + Tecnología (dif. 2) forzando el prototipo. Los mortales presentes (hasta éxitos × 2 personas) quedan inmunes al pánico de masas y al terror sobrenatural durante la escena, y siguen indicaciones razonables del Iluminado para evacuar sin discutir. No afecta a la célula ni controla mentes. Con fallo, no hace efecto y los mortales siguen en pánico.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -602,7 +602,7 @@
                 "attributes.charisma",
                 "skills.technology"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": ""
             }
           ],
@@ -623,7 +623,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Un maletín de emergencias que hace cosas que un maletín no hace: coagulantes que no existen en el mercado, un estimulador que reinicia lo que no debería reiniciarse.</p>",
-          "sistema": "<p>Un turno de trabajo sobre el paciente y Inteligencia + Medicina forzando el prototipo. Cada éxito cura 1 nivel de daño superficial del objetivo. A diferencia del Bálsamo, el daño no se transfiere: lo paga el maletín. Cada uso consume reactivos: el Kit admite (Inteligencia del Iluminado) usos por historia antes de necesitar una escena de taller para reponerlo. No funciona sobre el propio Iluminado con las manos temblando: sobre uno mismo, −2 dados.</p>",
+          "sistema": "<p>Un turno de trabajo sobre el paciente e Inteligencia + Medicina (dif. 2) forzando el prototipo. Cada éxito cura 1 nivel de daño superficial del objetivo. A diferencia del Bálsamo, el daño no se transfiere: lo paga el maletín, que admite (Inteligencia del Iluminado) usos por historia antes de necesitar una escena de taller para reponer reactivos. Sobre uno mismo funciona con −2 dados. Con fallo, no cura y el uso se gasta igual.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -634,7 +634,7 @@
                 "attributes.intelligence",
                 "skills.medicine"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": "Sobre uno mismo, −2 dados"
             }
           ],
@@ -655,19 +655,19 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Un dardo, un aerosol, un pulso. Destilado de la propia biología del monstruo, apaga la furia sin apagar a la criatura.</p>",
-          "sistema": "<p>Requiere haber estudiado antes material de ese tipo de criatura (una muestra, una autopsia, horas de grabación). El Iluminado aplica el Inhibidor (ataque a distancia corta o contacto) y tira Compostura + Ciencias forzando el prototipo, enfrentado a Resolución + Compostura del objetivo. Si gana, suprime durante la escena la furia sobrenatural activa: el frenesí se corta, la ghoul baja el arma. La criatura no queda dócil; queda lúcida.</p>",
+          "sistema": "<p>Requiere haber estudiado antes material de ese tipo de criatura (una muestra, una autopsia, horas de grabación). El Iluminado debe estar a distancia corta o al alcance del objetivo, y tira una sola vez: Compostura + Ciencia forzando el prototipo, enfrentada a Resolución + Compostura del objetivo (la tirada incluye aplicar el dardo, el aerosol o el pulso; no hay ataque aparte). Si pierde, la dosis se pierde y la criatura sabe quién fue. Si gana, suprime durante la escena la furia sobrenatural activa: el frenesí se corta, la ghoul baja el arma. La criatura no queda dócil; queda lúcida.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
           "reservas": [
             {
-              "nombre": "Compostura + Ciencias",
+              "nombre": "Compostura + Ciencia",
               "dados": [
                 "attributes.composure",
                 "skills.science"
               ],
               "dificultad": 0,
-              "nota": "Enfrentada contra Resolución + Compostura del objetivo"
+              "nota": "Enfrentada contra Resolución + Compostura del objetivo; la tirada incluye aplicar la dosis"
             }
           ],
           "mejoras": [
@@ -687,7 +687,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Un algoritmo entrenado con todo lo que la célula grabó, corriendo en un teléfono reforzado, susurrando probabilidades a un auricular.</p>",
-          "sistema": "<p>Se fuerza el prototipo al inicio de la escena con Astucia + Tecnología (dif. 2). Con éxito, durante la escena el Iluminado no puede ser emboscado ni sorprendido (el Motor ve el patrón antes de que pase), y una vez por escena puede obligar a repetir una tirada recién resuelta, propia, de un aliado o de un enemigo, quedándose con el segundo resultado.</p>",
+          "sistema": "<p>Se fuerza el prototipo al inicio de la escena con Astucia + Tecnología (dif. 2). Con fallo, el Motor no engancha el patrón esa escena. Con éxito, durante la escena el Iluminado no puede ser emboscado ni sorprendido (el Motor ve el patrón antes de que pase), y una vez por escena puede obligar a repetir una tirada recién resuelta, propia, de un aliado o de un enemigo, quedándose con el segundo resultado.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -707,7 +707,7 @@
               "id": "red-de-celula",
               "nombre": "Red de Célula",
               "gasto": true,
-              "texto": "<p>Sobrecargando, todos los compañeros con auricular quedan cubiertos contra la sorpresa esa escena. La voz sintética diciendo \"movimiento, izquierda, ahora\" llega siempre justo a tiempo.</p>"
+              "texto": "<p>Sobrecargando, todos los compañeros con auricular quedan cubiertos contra la sorpresa esa escena. La voz sintética diciendo «movimiento, izquierda, ahora» llega siempre justo a tiempo.</p>"
             }
           ]
         },
@@ -719,18 +719,18 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Una muestra en un capilar, un sensor que no mide nada que la ciencia tenga nombre para medir, y una aguja que apunta.</p>",
-          "sistema": "<p>Requiere una muestra de la criatura (sangre, tejido, un objeto impregnado). Resolución + Ciencias forzando el prototipo. Éxito: dirección general e impresión de distancia. Crítico: el Rastreador triangula y da una ubicación aproximada en el mapa. La firma se degrada al amanecer, o antes si la criatura cruza agua corriente, sale de la ciudad o muere.</p>",
+          "sistema": "<p>Requiere una muestra de la criatura (sangre, tejido, un objeto impregnado). Resolución + Ciencia (dif. 2) forzando el prototipo. Fallo: la aguja gira sin rumbo. Éxito: dirección general e impresión de distancia. Crítico: el Rastreador triangula y da una ubicación aproximada en el mapa. La firma se degrada al amanecer, o antes si la criatura cruza agua corriente, sale de la ciudad o muere.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
           "reservas": [
             {
-              "nombre": "Resolución + Ciencias",
+              "nombre": "Resolución + Ciencia",
               "dados": [
                 "attributes.resolve",
                 "skills.science"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": ""
             }
           ],
@@ -751,7 +751,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Fotogrametría, análisis de residuos, micrófonos que levantan ecos de cosas que ya terminaron de sonar. El Reconstructor arma el pasado de una escena pieza por pieza.</p>",
-          "sistema": "<p>Requiere acceso físico a la escena o al objeto y una escena de trabajo de campo. Inteligencia + Investigación forzando el prototipo. Éxito: una reconstrucción parcial del evento más significativo vinculado al lugar u objeto (posiciones, secuencia, un fragmento de audio). Crítico: la escena casi completa, con rostros identificables. A diferencia de Sondear, el resultado es un archivo: se puede mostrar, compartir y volver a mirar. También se puede robar.</p>",
+          "sistema": "<p>Requiere acceso físico a la escena o al objeto y una escena de trabajo de campo. Inteligencia + Investigación (dif. 2, 3 si el evento pasó hace más de una semana) forzando el prototipo. Fallo: solo ruido. Éxito: una reconstrucción parcial del evento más significativo vinculado al lugar u objeto (posiciones, secuencia, un fragmento de audio). Crítico: la escena casi completa, con rostros identificables. A diferencia de Sondear, el resultado es un archivo: se puede mostrar, compartir y volver a mirar. También se puede robar.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -762,8 +762,8 @@
                 "attributes.intelligence",
                 "skills.investigation"
               ],
-              "dificultad": 0,
-              "nota": ""
+              "dificultad": 2,
+              "nota": "Dif. 3 si el evento pasó hace más de una semana"
             }
           ],
           "mejoras": [
@@ -771,13 +771,13 @@
               "id": "cadena-de-custodia",
               "nombre": "Cadena de Custodia",
               "gasto": false,
-              "texto": "<p>Los archivos del Reconstructor quedan cifrados y con firma de integridad. Sirven para convencer a un contacto escéptico, un policía, un periodista, un patrocinador de la org, de que lo que la célula dice haber visto pasó de verdad. La cronista decide cuánto pesa esa prueba, pero pesa.</p>"
+              "texto": "<p>Los archivos del Reconstructor quedan cifrados y con firma de integridad. Sirven para convencer a un contacto escéptico, un policía, un periodista, un patrocinador, de que lo que la célula dice haber visto pasó de verdad. El Narrador decide cuánto pesa esa prueba, pero pesa.</p>"
             }
           ]
         }
       ],
-      "notas": "<ul><li><strong>Paridad deliberada con los Bordes Imbuidos.</strong> Mismos costes, misma activación por Desesperación, mismo +1 de Danger, efectos espejados. La elección entre Heraldo y taller es de personaje, no de optimización.</li><li><strong>La fragilidad es el precio.</strong> El Imbuido pierde sus Bordes al caer en Despair; el Iluminado pierde el Artefacto quemado hasta repararlo, y encima se lo pueden robar, confiscar o romper. A cambio, algunas de sus cosas se comparten (Producción en Serie, los archivos del Reconstructor) y su don no depende de su estado mental.</li><li><strong>Materiales como gancho de trama.</strong> Munición Tratada, el Inhibidor y el Rastreador piden muestras y estudio previo. Eso convierte cada cadáver de monstruo en botín y cada autopsia en escena jugable.</li><li><strong>¿De dónde salió esto?</strong> Si en tu crónica existen las orgs, un Iluminado es un imán de atención: patrocinadores que quieren el prototipo, trajes grises que quieren saber quién filtró qué. El origen ambiguo de la Ciencia del Umbral es un arco de campaña esperando a que lo tires.</li><li><strong>Escala.</strong> Igual que los Bordes: equivalente a niveles 1-2 de la edición vieja. Nada de rayos desintegradores ni teletransporte; si la crónica lo pide alguna vez, que sea un evento único.</li></ul>",
-      "foundry": "<ul><li>Cargá cada Artefacto como ítem de tipo Edge con sus Mejoras como Perks, igual que los Bordes Imbuidos. Forzar el prototipo es marcar la inclusión de dados de Desesperación en la tirada.</li><li>La Lente Espectral va como Edge pasivo separado, con una nota de que requiere el objeto físico equipado.</li><li>El estado de cada Artefacto (operativo, quemado, sin mantenimiento, prestado) conviene llevarlo como efectos activos sobre el ítem o en una tabla de journal del taller del personaje; el sistema no lo automatiza.</li><li>Sobrecarga: igual que Quemar la Chispa, bajá la Desesperación a mano en el tracker de la célula y dejá registro en el chat.</li><li>El +1 de Danger va en tu tracker de fin de sesión, junto con las preguntas normales de Danger de H5.</li></ul>"
+      "notas": "<ul><li>Mismo precio que los Bordes Imbuidos: mismo costo de compra, misma activación por Desesperación, mismo +1 de Peligro, efectos espejados. El costo extra del Iluminado es la fragilidad: el Artefacto quemado hasta repararlo, el mantenimiento y las manos ajenas, y encima se lo pueden robar, confiscar o romper. A cambio, algunas de sus cosas se comparten (Producción en Serie, los archivos del Reconstructor) y su don no depende de su estado mental.</li><li><strong>Escala.</strong> Igual que los Bordes: niveles 1-2 de la edición de 1999. Nada de rayos desintegradores ni teletransporte.</li><li><strong>Muestras como gancho.</strong> Munición Tratada, el Inhibidor y el Rastreador piden muestras y estudio previo: cada cadáver de monstruo es botín y cada autopsia, una escena jugable.</li><li><strong>El comprador.</strong> Un prototipo que funciona es lo que Somnia Biotech querría comprar o confiscar: ofrece antes de amenazar.</li><li>Para otras crónicas: si no hay una empresa detrás, el imán de atención puede ser cualquier organización que pague por un prototipo.</li></ul>",
+      "foundry": "<ul><li>El botón <strong>Otorgar camino</strong> del Panel del Narrador carga en la hoja la Lente Espectral, <em>La obsesión</em> y la descripción del camino. Los Artefactos se cargan a mano.</li><li>Cargá cada Artefacto como Facultad con sus Mejoras como Beneficios, igual que los Bordes Imbuidos. Forzar el prototipo es marcar la inclusión de dados de Desesperación en la tirada.</li><li>La Lente Espectral va como Facultad pasiva separada, con una nota de que requiere el objeto físico equipado.</li><li>El estado de cada Artefacto (operativo, quemado, sin mantenimiento, prestado), el −2 de manos ajenas y los usos del Kit no los lleva el sistema: llevalos como efectos activos sobre el ítem o en una tabla en un diario del taller del personaje.</li><li>Sobrecarga: igual que Quemar la Chispa, bajá la Desesperación a mano en la hoja de la Célula y dejá registro en el chat.</li><li>El +1 de Peligro va en tu registro de fin de sesión, junto con las preguntas normales de Peligro del básico.</li></ul>"
     },
     {
       "id": "modificado",
@@ -789,24 +789,24 @@
       "baliza": "carne",
       "origen": {
         "nombre": "La Operación",
-        "texto": "<p>Un personaje se convierte en Modificado mediante su primera intervención, en juego, nunca en creación de personaje (con la excepción habitual de crónicas que arranquen ahí).</p><p><strong>Disparador narrativo.</strong> El cazador sobrevivió a lo sobrenatural con el cuerpo roto o con la certeza de que la próxima vez no alcanza. Y tenía acceso: material biológico de una criatura, un contacto en una clínica clandestina, un programa de una org que busca voluntarios, o conocimientos médicos propios y la desesperación suficiente para usárselos encima.</p><p><strong>Disparador mecánico (opcional).</strong> Tras una escena donde la célula obtuvo restos de una criatura, un jugador cuyo personaje quedó gravemente herido o tenga 3+ en Medicina o Ciencias puede proponer su Operación. La cronista decide; es un premio narrativo, como el Imbuimiento y el Avance.</p><p><strong>Coste.</strong> La Operación otorga gratis el Sentido Vestigial (abajo). Cada Modificación adicional se compra como Ventaja de 3 puntos (o 6 PX en juego). Las Mejoras cuestan como un Perk normal. Misma economía que los otros dos caminos, a propósito.</p><p><strong>La marca de la carne.</strong> Cada Modificación (incluido el Sentido Vestigial) deja una marca física permanente que un examen médico detectaría al instante y que a simple vista se nota como algo raro: cicatrices que no cierran del todo, una vena oscura, un olor tenue a hospital. Con la primera Modificación el personaje gana un Defecto de 1 punto que refleja esto (no puede sacarse la remera en público, los perros le ladran, los controles médicos son un problema). No se acumulan Defectos por cada mod, pero las marcas sí.</p><p><strong>El límite.</strong> Un cuerpo humano aguanta hasta (Resistencia) Modificaciones además del Sentido Vestigial. Pasarse de ahí no es una opción de compra; es un arco de crónica, y probablemente uno que termina mal.</p>"
+        "texto": "<p>Un personaje se convierte en Modificado mediante su primera intervención, en juego, nunca en creación de personaje (con la excepción habitual de crónicas que arranquen ahí).</p><p><strong>Disparador narrativo.</strong> El cazador sobrevivió a lo sobrenatural con el cuerpo roto o con la certeza de que la próxima vez no alcanza. Y tenía acceso: material biológico de una criatura, un contacto en una clínica clandestina, o conocimientos médicos propios y la desesperación suficiente para usárselos encima. En Málaga, la puerta más cercana son las manos de la Dra. Salas; si la crónica no llega ahí, vale cualquier clínica sin nombre del Perchel.</p><p><strong>Disparador mecánico (opcional).</strong> Tras una escena donde la célula obtuvo restos de una criatura, un jugador cuyo personaje quedó gravemente herido o tiene 3 o más en Medicina o Ciencia puede proponer su Operación. El Narrador decide; es un premio narrativo, como el Imbuimiento y el Avance.</p><p><strong>La intervención.</strong> Opera quien sabe: la Dra. Salas, un cirujano de clínica clandestina, o el propio cazador con los viales y los cuadernos que se salvaron. Tira siempre el cazador, opere quien opere: Resistencia + Atletismo (dif. 2; dif. 3 si se opera solo). La destreza del cirujano solo cuenta en la dificultad. La tirada no decide si cruza: decide el precio. Crítico: el injerto agarra a la primera y la primera Modificación comprada cuesta 2 puntos en vez de 3 (4 PX en vez de 6). Éxito: recibe el Sentido Vestigial y el Defecto <em>La marca de la carne</em>. Fallo: sobrevive y recibe lo mismo, pero el rechazo de la primera noche le deja 1 casilla de Salud con daño agravado permanente: no la cura el descanso ni la Medicina, se nota cuando hace frío, y en la práctica la Salud máxima baja 1.</p><p><strong>Coste.</strong> La Operación otorga gratis el Sentido Vestigial (sección 4). Cada Modificación adicional se compra como Ventaja de 3 puntos (o 6 PX en juego) y se injerta en una escena breve de cirugía, sin tirada, que cuenta el Narrador. Las Mejoras cuestan como un Beneficio normal. El precio de compra es el mismo que en los otros dos caminos; el resto se paga en el cuerpo (régimen, límite, rechazo).</p><p><strong>La marca de la carne.</strong> Con la Operación el personaje gana el Defecto de 1 punto <em>La marca de la carne</em>: cada Modificación (incluido el Sentido Vestigial) deja una marca física permanente que un examen médico detectaría al instante y que a simple vista se nota como algo raro (cicatrices que no cierran del todo, una vena oscura, un olor tenue a hospital). El jugador elige el rasgo (no puede sacarse la remera en público, los perros le ladran, los controles médicos son un problema) con el visto bueno del Narrador, que lo hace pesar una vez por sesión como cualquier Defecto. Hay un solo Defecto, sin importar cuántas Modificaciones se tengan; cada Modificación nueva suma una marca visible que el Narrador describe, sin efecto mecánico propio.</p><p><strong>El límite.</strong> Un cuerpo humano aguanta hasta (Resistencia) Modificaciones además del Sentido Vestigial. Las Mejoras no cuentan. La Línea (sección 5) queda fijada por la primera Modificación que compra el Modificado. Pasarse del límite no es una opción de compra: es un arco de crónica, y probablemente uno que termina mal. Es una regla propia de este camino: los otros dos no la tienen.</p>"
       },
       "activacion": {
         "nombre": "Exigir la carne",
-        "texto": "<p>Usar la función anómala de una Modificación exige exigirle a la carne: el jugador debe incluir los dados de Desesperación de la célula en la tirada. El tejido injertado no trabaja gratis.</p>"
+        "texto": "<p>Usar la función anómala de una Modificación exige exigirle a la carne: el jugador debe incluir los dados de Desesperación de la célula en la tirada. El tejido injertado no trabaja gratis. Una Modificación de duración de escena se exige una sola vez, en la tirada que la activa; los dados de Desesperación de esa tirada son los que cuentan para la crisis de rechazo. Con la Desesperación de la célula en 0 no hay dados que sumar: la Modificación sale limpia, sin crisis de rechazo; el precio que queda es el Peligro y el régimen.</p>"
       },
       "gasto": {
         "nombre": "Desgarro",
-        "texto": "<p>Los efectos marcados como Desgarro exigen además reducir la Desesperación de la célula en 1. El Modificado le exige al injerto más de lo que el cuerpo puede sostener, y ese margen sale del pozo compartido. Con Desesperación en 0 no hay Desgarro.</p>"
+        "texto": "<p>Los efectos marcados como Desgarro exigen además reducir la Desesperación de la célula en 1. Se paga después de tirar, y solo si la Modificación funciona. El Modificado le exige al injerto más de lo que el cuerpo puede sostener, y ese margen sale del pozo compartido. Con la Desesperación en 0 no hay Desgarro.</p>"
       },
       "falloTotal": {
         "nombre": "Crisis de rechazo",
-        "texto": "<p>Si la tirada resulta en Desesperación total, además de las consecuencias normales el cuerpo se rebela: el Modificado sufre 1 de daño agravado (fiebre, necrosis local, la sutura que se abre) y esa Modificación queda inerte hasta que reciba una escena de cuidados (Inteligencia + Medicina, dif. 3, propia o de otro). La versión de carne del silencio de los Heraldos y del prototipo quemado.</p>"
+        "texto": "<p>En la Carne, la Desesperación total no manda a la Desesperanza: la crisis de rechazo ocupa su lugar. El cuerpo se rebela: el Modificado sufre 1 de daño agravado (fiebre, necrosis local, la sutura que se abre) y esa Modificación queda inerte hasta que reciba una escena de cuidados (Inteligencia + Medicina, dif. 3, propia o de otro; si falla, sigue inerte hasta el amanecer siguiente). La versión de carne del silencio de los Heraldos y del prototipo quemado.</p>"
       },
-      "reglasComunes": "<p>Las Modificaciones comparten estas reglas, paralelas a encender la Chispa y forzar el prototipo:</p><ul><li><strong>Activación.</strong> Usar la función anómala de una Modificación exige exigirle a la carne: el jugador debe incluir los dados de Desesperación de la célula en la tirada. El tejido injertado no trabaja gratis.</li><li><strong>Crisis de rechazo.</strong> Si la tirada resulta en Desesperación total, además de las consecuencias normales el cuerpo se rebela: el Modificado sufre 1 de daño agravado (fiebre, necrosis local, la sutura que se abre) y esa Modificación queda inerte hasta que reciba una escena de cuidados (Inteligencia + Medicina, dif. 3, propia o de otro). La versión de carne del silencio de los Heraldos y del prototipo quemado.</li><li><strong>Desgarro.</strong> Los efectos marcados como Desgarro exigen además reducir la Desesperación de la célula en 1. El Modificado le exige al injerto más de lo que el cuerpo puede sostener, y ese margen sale del pozo compartido. Con Desesperación en 0 no hay Desgarro.</li><li><strong>El olor de la quimera.</strong> Una Modificación usada frente a un sobrenatural que sobrevive a la escena suma +1 de Peligro (Danger) al final de la sesión. Y hay algo peor: los sobrenaturales con sentidos agudizados (olfato de lupino, auspex, etc.) que examinen activamente al Modificado ganan +1 dado para notar que no es del todo normal, use o no sus Modificaciones. La carne injertada huele a lo que fue.</li><li><strong>El régimen.</strong> El Modificado depende de inmunosupresores y compuestos de mantenimiento (una escena breve de conseguir/preparar dosis entre historias, no entre sesiones). Sin el régimen, todas las Modificaciones operan a −1 dado y la cronista puede pedir chequeos de Resistencia + Aguante ante síntomas de rechazo. El equivalente del taller del Iluminado, pero adentro del cuerpo.</li><li><strong>No se presta, no se roba, no se apaga.</strong> A diferencia del Artefacto, nadie le puede sacar la Modificación al Modificado sin un quirófano. A diferencia del Borde, el Despair no la silencia. Ese es su punto fuerte, y por eso paga con daño propio y con el olor.</li><li><strong>Una Modificación exigida por turno.</strong> El Sentido Vestigial en pasiva no cuenta.</li></ul>",
+      "reglasComunes": "<p>Las Modificaciones comparten estas reglas, paralelas a encender la Chispa y forzar el prototipo:</p><ul><li><strong>Activación.</strong> Usar la función anómala de una Modificación exige exigirle a la carne: el jugador debe incluir los dados de Desesperación de la célula en la tirada. El tejido injertado no trabaja gratis. Una Modificación de duración de escena se exige una sola vez, en la tirada que la activa; los dados de Desesperación de esa tirada son los que cuentan para la crisis de rechazo. Con la Desesperación de la célula en 0 no hay dados que sumar: la Modificación sale limpia, sin crisis de rechazo; el precio que queda es el Peligro y el régimen.</li><li><strong>Dificultad y fallo.</strong> Una Modificación que no dice otra cosa es dif. 2. Si la tirada falla (o se pierde la enfrentada), la Modificación no funciona, el turno se pierde y los dados de Desesperación se arriesgan igual.</li><li><strong>Desesperación total.</strong> La tirada falla (o se pierde la enfrentada) y al menos un dado de Desesperación del Modificado sale 1.</li><li><strong>Crisis de rechazo.</strong> En la Carne, la Desesperación total no manda a la Desesperanza: la crisis de rechazo ocupa su lugar. El cuerpo se rebela: el Modificado sufre 1 de daño agravado (fiebre, necrosis local, la sutura que se abre) y esa Modificación queda inerte hasta que reciba una escena de cuidados (Inteligencia + Medicina, dif. 3, propia o de otro; si falla, sigue inerte hasta el amanecer siguiente). La versión de carne del silencio de los Heraldos y del prototipo quemado.</li><li><strong>Desgarro.</strong> Los efectos marcados como Desgarro exigen además reducir la Desesperación de la célula en 1. Se paga después de tirar, y solo si la Modificación funciona. El Modificado le exige al injerto más de lo que el cuerpo puede sostener, y ese margen sale del pozo compartido. Con la Desesperación en 0 no hay Desgarro.</li><li><strong>El olor de la quimera.</strong> Una Modificación usada frente a un sobrenatural que sobrevive a la escena suma +1 de Peligro al final de la sesión (uno por sesión, no por escena).</li><li><strong>Los que huelen.</strong> Los sobrenaturales con sentidos agudizados (olfato de lupino, auspex, etc.) que examinen activamente al Modificado ganan +1 dado para notar que no es del todo normal, use o no sus Modificaciones. La carne injertada huele a lo que fue.</li><li><strong>El régimen.</strong> El Modificado depende de inmunosupresores y compuestos de mantenimiento: una dosis por semana de juego, que cuesta una escena breve de conseguir y preparar. En Málaga la da la Dra. Salas o una farmacia de guardia del Perchel con receta dudosa. Sin proveedor, Inteligencia + Medicina (dif. 2) para improvisarla; con fallo, la dosis no sirve, se puede reintentar tras otra escena y cada intento fallido suma +1 de Peligro por el lío con los proveedores. Pasada la semana sin dosis, todas las exigencias activas operan a −1 dado (el Sentido Vestigial no) y al final de cada sesión se tira Resistencia + Atletismo (dif. 2): con fallo, 1 de daño superficial por síntomas de rechazo. La dosis se toma y todo vuelve. El equivalente del taller del Iluminado, pero adentro del cuerpo.</li><li><strong>No se presta ni se roba.</strong> A diferencia del Artefacto, nadie le puede sacar la Modificación al Modificado sin un quirófano. A diferencia del Borde, la Desesperanza no la silencia: solo el cuerpo puede apagarla, con la crisis de rechazo o el régimen.</li><li><strong>Una Modificación exigida por turno.</strong> El Sentido Vestigial en pasiva no cuenta.</li></ul>",
       "defecto": {
         "nombre": "La marca de la carne",
-        "texto": "<p>Cada Modificación (incluido el Sentido Vestigial) deja una marca física permanente que un examen médico detectaría al instante y que a simple vista se nota como algo raro: cicatrices que no cierran del todo, una vena oscura, un olor tenue a hospital. Con la primera Modificación el personaje gana un Defecto de 1 punto que refleja esto (no puede sacarse la remera en público, los perros le ladran, los controles médicos son un problema). No se acumulan Defectos por cada mod, pero las marcas sí.</p>"
+        "texto": "<p>Con la Operación el personaje gana el Defecto de 1 punto <em>La marca de la carne</em>: cada Modificación (incluido el Sentido Vestigial) deja una marca física permanente que un examen médico detectaría al instante y que a simple vista se nota como algo raro (cicatrices que no cierran del todo, una vena oscura, un olor tenue a hospital). El jugador elige el rasgo (no puede sacarse la remera en público, los perros le ladran, los controles médicos son un problema) con el visto bueno del Narrador, que lo hace pesar una vez por sesión como cualquier Defecto. Hay un solo Defecto, sin importar cuántas Modificaciones se tengan; cada Modificación nueva suma una marca visible que el Narrador describe, sin efecto mecánico propio.</p>"
       },
       "coste": {
         "puntos": 3,
@@ -832,7 +832,7 @@
           "texto": "<p>El cuerpo como instrumento de percepción.</p>"
         }
       ],
-      "notasRamas": "<p>Cada Modificado se define por una Línea según qué le pidió primero a su cuerpo: Refuerzo (el cuerpo como arma), Soporte (el cuerpo al servicio de otros) y Sensorio (el cuerpo como instrumento de percepción). Espejo de Celo, Misericordia y Visión, y de las tres Ramas del Iluminado. Las Modificaciones de la propia Línea se compran a coste normal; las de otras cuestan 1 punto/2 PX más.</p>",
+      "notasRamas": "<p>Cada Modificado se define por una Línea según qué le pidió primero a su cuerpo: Refuerzo (el cuerpo como arma), Soporte (el cuerpo al servicio de otros) y Sensorio (el cuerpo como instrumento de percepción). Las Modificaciones de la propia Línea se compran a coste normal; las de otras cuestan 1 punto/2 PX más.</p>",
       "pasiva": {
         "id": "sentido-vestigial",
         "nombre": "Sentido Vestigial",
@@ -841,7 +841,7 @@
         "gratis": true,
         "slots": 1,
         "intro": "<p>Todo Modificado lo recibe gratis con la Operación. Tercer gemelo de la Segunda Vista y la Lente Espectral.</p><p>Un injerto sensorial cultivado de tejido sobrenatural: un nervio óptico que no vino de un donante humano, un oído interno reconstruido con cartílago de otra cosa. El mundo oculto no se ve: se siente. Un escalofrío direccional, un gusto metálico cuando el vampiro entra al bar, la piel de gallina apuntando hacia el pasillo donde está parado el fantasma.</p>",
-        "sistema": "<p>Pasiva y siempre encendida, como la Segunda Vista, sin necesitar aparato como la Lente. Ante un sobrenatural disfrazado, oculto o inmaterial, la cronista pide Resolución + Consciencia (contra poderes de ocultamiento, enfrentada contra el poder del monstruo). La diferencia con sus gemelas: el Sentido Vestigial es visceral, no informativo. Un éxito dice que hay algo y dónde; nunca dice qué es, ni con crítico. Para identificar hace falta investigar como todo el mundo.</p>",
+        "sistema": "<p>Pasiva y siempre encendida, como la Segunda Vista, sin necesitar aparato como la Lente. Ante un sobrenatural disfrazado, oculto o inmaterial, el Narrador pide Resolución + Consciencia (dif. 2; dif. 3 o 4 si un poder lo oculta, caso en que se tira contra la reserva de ocultamiento). No exige la carne. La diferencia con sus gemelas: el Sentido Vestigial es visceral, no informativo. Un éxito dice que hay algo y dónde; nunca dice qué es, ni con crítico. Con fallo, no siente nada. Para identificar hace falta investigar como todo el mundo.</p>",
         "precioPropio": "",
         "marca": "",
         "emula": "",
@@ -852,8 +852,8 @@
               "attributes.resolve",
               "skills.awareness"
             ],
-            "dificultad": 0,
-            "nota": "Contra poderes de ocultamiento es enfrentada contra el poder del monstruo"
+            "dificultad": 2,
+            "nota": "Dif. 3 o 4 y contra la reserva de ocultamiento si un poder oculta a la criatura; no exige la carne"
           }
         ],
         "mejoras": [
@@ -861,7 +861,7 @@
             "id": "paladar-educado",
             "nombre": "Paladar Educado",
             "gasto": false,
-            "texto": "<p>Con experiencia, el escalofrío aprende matices. Si el Modificado ya enfrentó antes a ese tipo de criatura, un éxito también le dice de qué tipo se trata. El cuerpo recuerda lo que casi lo mata.</p>"
+            "texto": "<p>Si el Modificado ya enfrentó antes a ese tipo de criatura, un éxito también le dice de qué tipo se trata.</p>"
           }
         ]
       },
@@ -874,7 +874,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Espolones de hueso denso y cerámica biológica bajo los antebrazos, tratados con los mismos compuestos que la Munición Tratada del Iluminado, pero vivos.</p>",
-          "sistema": "<p>Se exige la carne al declarar el ataque. Durante la escena, los ataques desarmados del Modificado infligen daño como arma cuerpo a cuerpo ligera y agravado contra criaturas sobrenaturales, que no pueden aplicar curación sobrenatural sobre esas heridas hasta el final de la escena. No se le puede desarmar, obviamente. Contra mortales, los espolones hacen daño de arma común y dejan heridas muy difíciles de explicar en una comisaría.</p>",
+          "sistema": "<p>El Osteoinjerto no tiene tirada propia: se activa con el ataque, como Hendir. Se exige la carne en el primer ataque de la escena (Fuerza + Pelea, sin dificultad propia, como cualquier ataque). Si ese ataque falla, los espolones no se activan y el ataque siguiente vuelve a exigir la carne. Activado, durante la escena los espolones atacan con Fuerza + Pelea y suman +2 al daño (margen de éxitos + 2). Contra sobrenaturales el daño es agravado y no pueden aplicar curación sobrenatural sobre esas heridas hasta el final de la escena. No se pueden desarmar. Contra mortales el daño es superficial y deja heridas muy difíciles de explicar en una comisaría.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -886,7 +886,7 @@
                 "skills.brawl"
               ],
               "dificultad": 0,
-              "nota": "Tirada de ataque; el texto no fija la reserva (se usa la estándar de H5). La activación se hace al declarar el ataque (ataque desarmado)"
+              "nota": "Es la tirada del ataque, sin dificultad propia; si el primer ataque falla, no se activa y el siguiente vuelve a exigir la carne; daño margen + 2"
             }
           ],
           "mejoras": [
@@ -894,7 +894,7 @@
               "id": "estocada-visceral",
               "nombre": "Estocada Visceral",
               "gasto": true,
-              "texto": "<p>Desgarrando, el próximo ataque que impacte suma +2 al daño. El injerto sabe dónde morder porque alguna vez fue parte de algo que mordía.</p>"
+              "texto": "<p>Desgarrando, el próximo ataque que impacte suma +2 más al daño (+4 en total).</p>"
             },
             {
               "id": "retractiles",
@@ -912,19 +912,19 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Una glándula cultivada de tejido sobrenatural que segrega un compuesto que las criaturas de la noche no soportan. El Modificado lo suda, lo unta, marca territorio con él.</p>",
-          "sistema": "<p>Un turno para marcar el umbral de una habitación o vehículo con la secreción y Resolución + Aguante exigiendo la carne. Los éxitos quedan como reserva; cada sobrenatural que intente cruzar debe superarlos con Resolución + Resistencia o no puede cruzar este turno, y sabe que algo lo rechazó. Dura la escena o hasta que el Modificado cruce hacia afuera.</p>",
+          "sistema": "<p>Un turno para marcar el umbral de una habitación o vehículo con la secreción y Resolución + Atletismo (dif. 2) exigiendo la carne. Los éxitos quedan como reserva; cada sobrenatural que intente cruzar debe superarlos con Resolución + Resistencia o no puede cruzar este turno, y sabe que algo lo rechazó. Dura la escena o hasta que el Modificado cruce hacia afuera.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
           "reservas": [
             {
-              "nombre": "Resolución + Aguante",
+              "nombre": "Resolución + Atletismo",
               "dados": [
                 "attributes.resolve",
                 "skills.athletics"
               ],
-              "dificultad": 0,
-              "nota": "Aguante no existe en H5: se usa Atletismo. Los éxitos quedan como reserva que el sobrenatural debe superar"
+              "dificultad": 2,
+              "nota": "Los éxitos quedan como reserva que el sobrenatural debe superar"
             }
           ],
           "mejoras": [
@@ -932,7 +932,7 @@
               "id": "vigilia-de-la-piel",
               "nombre": "Vigilia de la Piel",
               "gasto": true,
-              "texto": "<p>Desgarrando al marcar, la barrera dura hasta el amanecer y protege a los mortales que duerman dentro de pesadillas y poderes mentales sobrenaturales. El Modificado amanece deshidratado y con hambre de sal.</p>"
+              "texto": "<p>Desgarrando al marcar, la barrera dura hasta el amanecer y protege a los mortales que duerman dentro de pesadillas y poderes mentales sobrenaturales.</p>"
             }
           ]
         },
@@ -944,7 +944,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Un iris injertado de algo que cazaba de noche. Cuando el Modificado clava los ojos en una criatura, esta reconoce a otro depredador, y las máscaras no funcionan entre depredadores.</p>",
-          "sistema": "<p>Enfrentada: Resolución + Intimidación del Modificado (carne exigida) contra Compostura + Subterfugio del objetivo. Si gana, durante la escena el objetivo no puede sostener disfraces sobrenaturales frente al Modificado y su célula, y sufre +1 de dificultad en tiradas Sociales contra ellos. La criatura sostiene esa mirada y entiende que del otro lado hay algo que ya no es presa.</p>",
+          "sistema": "<p>Enfrentada: Resolución + Intimidación del Modificado (carne exigida) contra Compostura + Subterfugio del objetivo. Si gana, durante la escena el objetivo no puede sostener disfraces sobrenaturales frente al Modificado y su célula, y sufre +1 de dificultad en tiradas Sociales contra ellos. Si pierde (el fallo de esta tirada), la criatura no se da por enterada, el turno se pierde y los dados de Desesperación se arriesgan igual. Si gana, la criatura sostiene esa mirada y entiende que del otro lado hay algo que ya no es presa.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -964,7 +964,7 @@
               "id": "jerarquia",
               "nombre": "Jerarquía",
               "gasto": false,
-              "texto": "<p>Si el Modificado gana la enfrentada por 3+ éxitos, la criatura además debe gastar 1 de Fuerza de Voluntad para atacarlo directamente durante esta escena. Instinto puro: a ese no.</p>"
+              "texto": "<p>Si el Modificado gana la enfrentada por 3+ éxitos, la criatura además debe gastar 1 de Fuerza de Voluntad para atacarlo directamente durante esta escena.</p>"
             }
           ]
         },
@@ -975,20 +975,20 @@
           "rama": "soporte",
           "gratis": false,
           "slots": 1,
-          "intro": "<p>Glándulas modificadas que saturan el aire cercano con algo que el cerebro mamífero lee como estamos a salvo, seguí a este.</p>",
-          "sistema": "<p>Carisma + Aguante exigiendo la carne. Los mortales presentes (hasta éxitos × 2 personas) quedan inmunes al pánico de masas y al terror sobrenatural durante la escena, y siguen indicaciones razonables del Modificado para evacuar sin discutir. No afecta a la célula ni controla mentes.</p>",
+          "intro": "<p>Glándulas modificadas que saturan el aire cercano con algo que el cerebro mamífero lee como «estamos a salvo, seguí a este».</p>",
+          "sistema": "<p>Carisma + Liderazgo (dif. 2) exigiendo la carne. Los mortales presentes (hasta éxitos × 2 personas) quedan inmunes al pánico de masas y al terror sobrenatural durante la escena, y siguen indicaciones razonables del Modificado para evacuar sin discutir. No afecta a la célula ni controla mentes.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
           "reservas": [
             {
-              "nombre": "Carisma + Aguante",
+              "nombre": "Carisma + Liderazgo",
               "dados": [
                 "attributes.charisma",
-                "skills.athletics"
+                "skills.leadership"
               ],
-              "dificultad": 0,
-              "nota": "Aguante no existe en H5: se usa Atletismo"
+              "dificultad": 2,
+              "nota": ""
             }
           ],
           "mejoras": [
@@ -996,7 +996,7 @@
               "id": "manada",
               "nombre": "Manada",
               "gasto": true,
-              "texto": "<p>Desgarrando, la señal química alcanza también a la célula: durante la escena, los compañeros pueden repetir una tirada fallada de miedo, frenesí inducido o terror sobrenatural. Después de años juntos, el cuerpo de la célula también reconoce el estamos a salvo.</p>"
+              "texto": "<p>Desgarrando, la señal química alcanza también a la célula: durante la escena, los compañeros pueden repetir una tirada fallada de miedo, frenesí inducido o terror sobrenatural.</p>"
             }
           ]
         },
@@ -1008,7 +1008,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>La sangre del Modificado, saturada de factores de coagulación y compuestos regenerativos, es un suero de trauma ambulante. El problema es que hay que sacársela.</p>",
-          "sistema": "<p>Un turno de transfusión de campo (el kit cabe en un bolsillo) y Resolución + Medicina exigiendo la carne. Por cada éxito, cura 1 nivel de daño superficial del objetivo, y el Modificado sufre 1 nivel de daño superficial por la extracción. El espejo exacto del Bálsamo del Imbuido: alguien tiene que pagarlo, y acá se paga en sangre literal. No funciona sobre uno mismo.</p>",
+          "sistema": "<p>Un turno de transfusión de campo (el kit cabe en un bolsillo) y Resolución + Medicina (dif. 2) exigiendo la carne. Por cada éxito, cura 1 nivel de daño superficial del objetivo, y el Modificado sufre 1 nivel de daño superficial por cada nivel que cura: alguien tiene que pagarlo, y acá se paga en sangre. No funciona sobre uno mismo.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -1019,7 +1019,7 @@
                 "attributes.resolve",
                 "skills.medicine"
               ],
-              "dificultad": 0,
+              "dificultad": 2,
               "nota": ""
             }
           ],
@@ -1028,7 +1028,7 @@
               "id": "ultima-reserva",
               "nombre": "Última Reserva",
               "gasto": true,
-              "texto": "<p>Desgarrando, la transfusión puede convertir hasta 2 niveles de daño agravado del objetivo en superficial, y el Modificado sufre 1 agravado. Hay noches en que volver a casa con todos cuesta un pedazo de uno.</p>"
+              "texto": "<p>Desgarrando, la transfusión puede convertir hasta 2 niveles de daño agravado del objetivo en superficial, y el Modificado sufre esos mismos niveles como agravado.</p>"
             }
           ]
         },
@@ -1040,7 +1040,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Glándulas en las palmas que sintetizan un neuroinhibidor destilado de la propia biología del monstruo. Un contacto sostenido, y la furia se apaga.</p>",
-          "sistema": "<p>Requiere haber incorporado antes material de ese tipo de criatura (parte del régimen: una dosis preparada a partir de muestras). El Modificado necesita tocar al objetivo (contacto, o presa) y tira Compostura + Medicina exigiendo la carne, enfrentado a Resolución + Compostura del objetivo. Si gana, suprime durante la escena la furia sobrenatural activa: el frenesí se corta, la criatura queda lúcida, no dócil.</p>",
+          "sistema": "<p>Requiere una dosis de Toque, distinta de la del régimen: preparar una lleva una escena breve y una muestra de ese tipo de criatura (sangre, tejido), sirve para un solo uso y se pueden llevar hasta 2 preparadas. El Modificado necesita tocar al objetivo (contacto, o presa) y tira Compostura + Medicina exigiendo la carne, enfrentado a Resolución + Compostura del objetivo. Si gana, suprime durante la escena la furia sobrenatural activa: el frenesí se corta, la criatura queda lúcida, no dócil. Si pierde (el fallo de esta tirada), la dosis se gasta, el turno se pierde y los dados de Desesperación se arriesgan igual.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -1052,7 +1052,7 @@
                 "skills.medicine"
               ],
               "dificultad": 0,
-              "nota": "Enfrentada contra Resolución + Compostura del objetivo"
+              "nota": "Enfrentada contra Resolución + Compostura del objetivo; requiere una dosis preparada con el régimen"
             }
           ],
           "mejoras": [
@@ -1072,7 +1072,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Tejido nervioso injertado a lo largo de la columna que reacciona a cosas que todavía no terminaron de pasar. El Modificado no ve el futuro: su cuerpo ya se movió cuando la mente pregunta por qué.</p>",
-          "sistema": "<p>Se exige la carne al inicio de la escena con Astucia + Consciencia (dif. 2). Con éxito, durante la escena el Modificado no puede ser emboscado ni sorprendido, y una vez por escena puede obligar a repetir una tirada recién resuelta, propia, de un aliado o de un enemigo, quedándose con el segundo resultado.</p>",
+          "sistema": "<p>Se exige la carne al inicio de la escena con Astucia + Consciencia (dif. 2). Con éxito, durante la escena el Modificado no puede ser emboscado ni sorprendido, y una vez por escena puede repetir una tirada recién resuelta, propia o de un aliado, quedándose con el segundo resultado (como Presagio, no alcanza a las tiradas enemigas). Con fallo, el reflejo no se enciende esa escena.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -1092,7 +1092,7 @@
               "id": "empujon",
               "nombre": "Empujón",
               "gasto": true,
-              "texto": "<p>Desgarrando, el reflejo alcanza para sacar a otros del camino: toda la célula queda cubierta contra la sorpresa esa escena. El manotazo que te tira al piso medio segundo antes del disparo.</p>"
+              "texto": "<p>Desgarrando, el reflejo alcanza para sacar a otros del camino: toda la célula queda cubierta contra la sorpresa esa escena.</p>"
             }
           ]
         },
@@ -1104,7 +1104,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Un epitelio olfativo reconstruido con tejido de rastreador nocturno. El mundo entero es un mapa de olores, y las criaturas sobrenaturales apestan a lo que son.</p>",
-          "sistema": "<p>Requiere haber olido antes a la criatura o tener una muestra suya (sangre, tejido, ropa impregnada). Resolución + Supervivencia exigiendo la carne. Éxito: dirección general e impresión de distancia. Crítico: el rastro concreto, calle por calle mientras lo siga. El rastro se degrada al amanecer, o antes si la criatura cruza agua corriente, sale de la ciudad o muere.</p>",
+          "sistema": "<p>Requiere haber olido antes a la criatura o tener una muestra suya (sangre, tejido, ropa impregnada). Resolución + Supervivencia (dif. 2) exigiendo la carne. Éxito: dirección general e impresión de distancia. Crítico: el rastro concreto, calle por calle mientras lo siga. Fallo: el olor se pierde entre otros y no se puede volver a intentar hasta la próxima escena. El rastro se degrada al amanecer, o antes si la criatura cruza agua corriente, sale de la ciudad o muere.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -1115,8 +1115,8 @@
                 "attributes.resolve",
                 "skills.survival"
               ],
-              "dificultad": 0,
-              "nota": ""
+              "dificultad": 2,
+              "nota": "Con fallo no se reintenta hasta la próxima escena"
             }
           ],
           "mejoras": [
@@ -1136,7 +1136,7 @@
           "gratis": false,
           "slots": 1,
           "intro": "<p>Terminaciones nerviosas injertadas en las yemas de los dedos que leen el residuo que los eventos violentos dejan en la materia. El Modificado toca, y el pasado le sube por el brazo.</p>",
-          "sistema": "<p>Contacto físico con el objeto o la escena y Resolución + Consciencia exigiendo la carne. Éxito: un destello del evento más cargado emocionalmente vinculado a eso (segundos de sensación: presión, temperatura, un sonido, un olor). Crítico: la secuencia casi completa, con rostros. Las impresiones son verdaderas pero llegan sin contexto, y llegan por el cuerpo: el Modificado siente el golpe que recibió la víctima.</p>",
+          "sistema": "<p>Contacto físico con el objeto o la escena y Resolución + Consciencia (dif. 2) exigiendo la carne. Si el lugar o el objeto guarda un hecho violento, intentar la lectura cuesta 1 de Fuerza de Voluntad por el impacto somático, haya éxito o no. Éxito: un destello del evento más cargado emocionalmente vinculado a eso (segundos de sensación: presión, temperatura, un sonido, un olor). Crítico: la secuencia casi completa, con rostros. Fallo: solo el golpe, sin imagen. Las impresiones son verdaderas, pero llegan sin contexto y por el cuerpo: el Modificado siente el golpe que recibió la víctima, sin sufrir daño.</p>",
           "precioPropio": "",
           "marca": "",
           "emula": "",
@@ -1147,8 +1147,8 @@
                 "attributes.resolve",
                 "skills.awareness"
               ],
-              "dificultad": 0,
-              "nota": ""
+              "dificultad": 2,
+              "nota": "Si el lugar guarda un hecho violento, intentar la lectura cuesta 1 de Fuerza de Voluntad, haya éxito o no"
             }
           ],
           "mejoras": [
@@ -1156,13 +1156,13 @@
               "id": "callo",
               "nombre": "Callo",
               "gasto": false,
-              "texto": "<p>Las lecturas violentas normalmente cuestan 1 de Fuerza de Voluntad por el impacto somático. Con esta mejora, no. Las yemas de los dedos también hacen callo.</p>"
+              "texto": "<p>Las lecturas violentas ya no cuestan Fuerza de Voluntad.</p>"
             }
           ]
         }
       ],
-      "notas": "<ul><li><strong>Paridad con los otros dos caminos.</strong> Mismos costes, misma activación por Desesperación, mismo +1 de Danger, efectos espejados uno a uno. Heraldo, taller o quirófano: la elección es de concepto, no de optimización.</li><li><strong>El precio distintivo es el cuerpo.</strong> El Imbuido pierde sus Bordes en Despair; el Iluminado pierde el Artefacto quemado o robado; el Modificado no pierde nada externo, pero la crisis de rechazo le pega en la salud, el régimen lo ata a proveedores, y los monstruos lo huelen aunque no haga nada. Es el camino más confiable en combate y el más caro de vivir.</li><li><strong>El límite de Resistencia es un arco, no un tope.</strong> El día que un jugador quiera pasarse de (Resistencia) Modificaciones, no le vendas el punto: jugalo. Qué le pasa a un cuerpo humano con demasiada quimera adentro es exactamente el tipo de pregunta que esta línea existe para hacer.</li><li><strong>Muestras como economía compartida.</strong> El Toque Supresor y el Olfato Quimérico piden material de criaturas, igual que la Munición Tratada del Iluminado. Si tenés un Iluminado y un Modificado en la misma célula, van a pelearse por el cadáver, y eso es una escena, no un problema.</li><li><strong>La sospecha es jugable.</strong> El resto de la célula tiene derecho a preguntarse cuánto de humano le queda al Modificado. No lo resuelvas: dejalo respirar en las escenas de mesa chica.</li><li><strong>Escala.</strong> Como los otros dos documentos: nivel 1-2 de la edición vieja. Sin regeneración instantánea, sin fuerza sobrehumana visible, sin saltar entre techos.</li></ul>",
-      "foundry": "<ul><li>Cada Modificación va como ítem de tipo Edge con sus Mejoras como Perks, igual que Bordes y Artefactos. Exigir la carne es incluir los dados de Desesperación en la tirada.</li><li>El Sentido Vestigial va como Edge pasivo separado.</li><li>La crisis de rechazo conviene llevarla como efecto activo sobre el ítem (Modificación inerte) más el daño agravado aplicado a mano; el régimen y sus penalizadores, como efecto activo sobre el actor.</li><li>Desgarro: igual que Quemar y Sobrecarga, bajá la Desesperación a mano en el tracker de la célula y dejá registro en el chat.</li><li>El +1 de Danger y el bonus de detección para sobrenaturales con sentidos agudizados van en tus notas de crónica; el segundo es simplemente +1 dado situacional cuando corresponda.</li></ul>"
+      "notas": "<ul><li><strong>El precio distintivo es el cuerpo.</strong> El Imbuido pierde sus Bordes en Desesperanza; el Iluminado pierde el Artefacto quemado o robado; el Modificado no pierde nada externo, pero paga en carne: la crisis de rechazo, el régimen y el olor.</li><li><strong>El límite.</strong> Cuando se cruza el límite de Resistencia, el Narrador no vende el punto: lo juega. Qué le pasa a un cuerpo humano con demasiada quimera adentro es exactamente el tipo de pregunta que esta línea existe para hacer.</li><li><strong>Muestras como economía compartida.</strong> El Toque Supresor pide material de criaturas, igual que la Munición Tratada del Iluminado (el Olfato Quimérico, solo si no hay rastro previo). Con un Iluminado y un Modificado en la misma célula, van a pelearse por el cadáver, y eso es una escena, no un problema.</li><li><strong>La sospecha es jugable.</strong> El resto de la célula tiene derecho a preguntarse cuánto de humano le queda al Modificado. El Narrador no lo resuelve: lo deja respirar en las escenas de mesa chica.</li><li><strong>Escala.</strong> Como los otros dos documentos: nivel 1-2 de la edición vieja. Sin regeneración instantánea, sin fuerza sobrehumana visible, sin saltar entre techos.</li></ul>",
+      "foundry": "<ul><li>Cada Modificación va como Facultad con sus Mejoras como Beneficios, igual que Bordes y Artefactos. Exigir la carne es incluir los dados de Desesperación en la tirada. La Línea se anota en la descripción de cada Facultad, y el Narrador lleva la cuenta del límite de Resistencia.</li><li>El Sentido Vestigial va como Facultad pasiva separada. El botón <em>Otorgar camino</em> del Panel del Narrador pone el Sentido Vestigial y el Defecto <em>La marca de la carne</em>; el recargo de 1 punto de otras Líneas se aplica a mano al comprar.</li><li>La crisis de rechazo conviene llevarla como efecto activo sobre el ítem (Modificación inerte) más el daño agravado aplicado a mano; el régimen y sus penalizadores, como efecto activo sobre el actor. La casilla agravada permanente de la Operación fallida se anota como nota en la hoja y se resta de la Salud máxima.</li><li>Desgarro: igual que Quemar (La Marca de los Heraldos) y Sobrecarga (La Ciencia del Umbral), se baja la Desesperación a mano en la hoja de la Célula, después de la tirada y solo si la Modificación funcionó, y se deja registro en el chat.</li><li>El +1 de Peligro va en las notas de crónica; el +1 dado para quien huele es una bonificación situacional cuando corresponda.</li></ul>"
     },
     {
       "id": "gen2",
@@ -1180,13 +1180,13 @@
         "texto": ""
       },
       "falloTotal": null,
-      "reglasComunes": "<p>Aplican todas las reglas de La Carne Templada (exigir la carne, crisis de rechazo, Desgarro, el régimen, el olor de la quimera, +1 Danger ante testigos sobrenaturales), con estos agregados:</p><ul><li><strong>Requisito.</strong> Solo un personaje que ya es Modificado (pasó por la Operación y tiene el Sentido Vestigial) puede recibir injertos de Segunda Generación. El cuerpo tiene que estar ya acostumbrado a aceptar quimera.</li><li><strong>Coste.</strong> Cada injerto de Segunda Generación cuesta 4 puntos de Ventaja (u 8 PX en juego). Las Mejoras cuestan como un Perk normal.</li><li><strong>Ocupan doble.</strong> Cada uno cuenta como 2 Modificaciones contra el límite de (Resistencia). Son injertos masivos: haces musculares completos, mallas subdérmicas, órganos nuevos.</li><li><strong>Techo de poder.</strong> Emulan Disciplinas de nivel 1-2, nunca más. Un Modificado con Miofibras es más fuerte que cualquier humano de su tamaño; no gana pulseadas contra un Brujah. La versión mortal siempre es la copia berreta: funciona, cuesta, y se nota.</li><li><strong>El olor empeora.</strong> Con uno o más injertos de Segunda Generación, el bonus de detección de los sobrenaturales con sentidos agudizados sube a +2 dados. Para un vampiro con Auspex, un Modificado de Segunda Generación prácticamente brilla.</li><li><strong>Efecto sostenido.</strong> Salvo que se indique lo contrario, activar el injerto (exigiendo la carne) dura la escena. Mantenerlo una segunda escena consecutiva exige un chequeo de Resistencia + Aguante (dif. 2) o el cuerpo pasa factura: 1 de daño superficial y el injerto se apaga.</li></ul>",
+      "reglasComunes": "<p>Rigen todas las reglas de La Carne Templada, con estos agregados:</p><ul><li><strong>Requisito.</strong> Solo un Modificado (pasó por la Operación y tiene el Sentido Vestigial) puede recibir injertos de Segunda Generación: el cuerpo tiene que estar acostumbrado a aceptar quimera. Hace falta Resistencia 3 o más, porque la Modificación previa y el injerto, que ocupa dos espacios, suman tres, y haber comprado antes al menos una Modificación de su Línea: el primer injerto nunca fija la Línea del Modificado.</li><li><strong>La cirugía.</strong> Los injertos se compran siempre en juego, nunca en la creación del personaje, con el visto bueno del Narrador. Piden una noche, un quirófano (o lo que haga de quirófano) y, como máximo, un injerto por sesión. Se tira Resistencia + Atletismo (dif. 2) con alguien que sepa operar, o dif. 3 sin cirujano (el propio cazador), como en la Operación: no decide si el injerto prende sino lo que cuesta, y con un fallo el cuerpo paga 1 casilla de Salud agravada que no se cura. Quien lo opera sabe quién se lo puso.</li><li><strong>Costo y Línea.</strong> Cada injerto cuesta 4 puntos de Ventaja (u 8 PX en juego). Las Mejoras cuestan como un Beneficio normal. Cada injerto pertenece a una Línea de La Carne Templada (ver la tabla) y fuera de la propia rige el mismo recargo: 1 punto (2 PX) más. Soporte incluye aquí la cobertura y la infiltración de la célula.</li><li><strong>Ocupan doble.</strong> Cada uno cuenta como 2 Modificaciones contra el límite de (Resistencia). Son injertos masivos: haces musculares completos, mallas subdérmicas, órganos nuevos.</li><li><strong>Techo.</strong> Emulan Disciplinas de nivel 1-2, nunca más: el injerto da lo que dice su ficha y nada de los niveles de arriba (el Rostro Maleable es lo que más se acerca al techo). Un Modificado con Miofibras es más fuerte que cualquier humano de su tamaño y no gana pulseadas contra un Brujah. La versión mortal funciona, cuesta y se nota.</li><li><strong>Activación.</strong> Activar un injerto toma la acción del turno (o la que diga su ficha): se tira la reserva de su ficha, exigiendo la carne, a dif. 2, como cualquier Modificación. Con un éxito, el injerto queda activo toda la escena. Con un fallo, no se enciende, el turno se pierde y los dados de Desesperación se arriesgan igual; se reintenta al turno siguiente. Con Desesperación total (fallo con un 1 en un dado de Desesperación), además sobreviene la Crisis de rechazo. Los injertos ya activos no cuentan para la regla de «una Modificación exigida por turno»; solo activar uno nuevo.</li><li><strong>Sostener.</strong> Mantener un injerto en una escena más no exige la carne ni lleva dados de Desesperación: al empezar cada escena se tira Resistencia + Atletismo (dif. 2 la segunda escena, +1 por escena), con dif. 2 la segunda escena, 3 la tercera y +1 por cada escena que se sume. Con un éxito, el injerto sigue activo y los usos «una vez por escena» se renuevan. Con un fallo, el cuerpo pasa factura: 1 de daño superficial y el injerto se apaga.</li><li><strong>Desgarro.</strong> No pide tirada propia: se declara al usar el efecto de la ficha, con el injerto activo (la Malla, como reacción). Cuesta 1 de Desesperación de la célula, que se baja después de tirar y solo si el efecto funciona; con Desesperación 0 no hay Desgarro. Si el efecto se juega en una tirada enfrentada, perderla es el fallo.</li><li><strong>Peligro y olor.</strong> El +1 de Peligro es el de La Carne Templada (una Modificación usada frente a un sobrenatural que sobrevive a la escena suma 1 al final de la sesión, uno por sesión y no por escena), más 1 si la cirugía la hizo la Dra. Salas: Somnia se entera. Con uno o más injertos de Segunda Generación, el dado de bonificación de los sobrenaturales con sentidos agudizados para notar que el Modificado no es normal pasa a +2 dados en vez de +1. Para un vampiro con Auspex, un Modificado de Segunda Generación prácticamente brilla.</li></ul>",
       "defecto": null,
       "coste": {
         "puntos": 4,
         "px": 8,
-        "fueraDeRamaPuntos": 0,
-        "fueraDeRamaPx": 0
+        "fueraDeRamaPuntos": 1,
+        "fueraDeRamaPx": 2
       },
       "ramasNombre": "",
       "ramas": [],
@@ -1200,9 +1200,9 @@
           "rama": "",
           "gratis": false,
           "slots": 2,
-          "intro": "<p>Retina reconstruida en capas, cóclea afinada, bulbo olfativo expandido. El mundo entra entero y a la vez.</p>",
-          "sistema": "<p>Se activa exigiendo la carne con Resolución + Consciencia (dif. 1; la tirada existe para arriesgar la Desesperación, no para fallar). Durante la escena: +2 dados a todas las tiradas de Percepción, lee labios a distancia, oye una conversación a través de una pared fina, reconoce un perfume en un ascensor vacío.</p>",
-          "precioPropio": "<p>Mientras está activo, el Modificado sufre −2 dados para resistir ataques sensoriales: un flash, una sirena o un grito a corta distancia pueden aturdirlo un turno (chequeo de Compostura + Aguante, dif. 2). Los sentidos abiertos se abren para todo.</p>",
+          "intro": "<p>Retina reconstruida en capas, cóclea afinada, bulbo olfativo expandido; el iris queda con anillos concéntricos que reflejan la luz. La muestra sale de ojos de cefalópodo y de rapaz nocturna, de las lonjas del puerto de Málaga.</p>",
+          "sistema": "<p>Se activa con Resolución + Consciencia (dif. 2), exigiendo la carne. Durante la escena: +2 dados a toda reserva que incluya Consciencia y a Investigación sobre rastros físicos; lee labios a distancia, oye una conversación a través de una pared fina, reconoce un perfume en un ascensor vacío.</p>",
+          "precioPropio": "<p>Mientras está activo, el Modificado sufre −2 dados para resistir ataques sensoriales. Ante un flash, una sirena o un grito a corta distancia, el Narrador pide Resistencia + Atletismo (dif. 2) con −2 dados: con un fallo, pierde su acción del turno; con un éxito, aguanta sin efecto.</p>",
           "marca": "Iris con anillos concéntricos, refleja la luz",
           "emula": "Auspex 1",
           "reservas": [
@@ -1212,17 +1212,17 @@
                 "attributes.resolve",
                 "skills.awareness"
               ],
-              "dificultad": 1,
+              "dificultad": 2,
               "nota": ""
             },
             {
-              "nombre": "Compostura + Aguante",
+              "nombre": "Resistencia + Atletismo",
               "dados": [
-                "attributes.composure",
+                "attributes.stamina",
                 "skills.athletics"
               ],
               "dificultad": 2,
-              "nota": "Aguante no existe en H5: se usa Atletismo. Chequeo del precio propio: resistir aturdimiento por ataque sensorial (flash, sirena, grito) mientras el injerto está activo"
+              "nota": "Chequeo del precio propio: resistir un flash, una sirena o un grito con −2 dados; con fallo pierde la acción del turno"
             }
           ],
           "mejoras": [
@@ -1230,13 +1230,13 @@
               "id": "enfoque-total",
               "nombre": "Enfoque Total",
               "gasto": true,
-              "texto": "<p>Desgarrando, la cronista le entrega un detalle de la escena que ningún sentido humano podría captar: el latido ausente del tipo del fondo, el olor a tierra de tumba bajo el perfume, la conversación susurrada en el piso de arriba.</p>"
+              "texto": "<p>Desgarrando, el Narrador le entrega un detalle de la escena que ningún sentido humano podría captar: el latido ausente del tipo del fondo, el olor a tierra de tumba bajo el perfume, la conversación susurrada en el piso de arriba.</p>"
             },
             {
               "id": "filtro",
               "nombre": "Filtro",
               "gasto": false,
-              "texto": "<p>Elimina el penalizador contra ataques sensoriales. El injerto aprende a cerrar la compuerta.</p>"
+              "texto": "<p>Elimina el penalizador contra ataques sensoriales.</p>"
             }
           ]
         },
@@ -1247,20 +1247,20 @@
           "rama": "",
           "gratis": false,
           "slots": 2,
-          "intro": "<p>Una red de fibra biológica tejida entre dermis y músculo, cultivada de tejido de algo que las balas no frenaban.</p>",
-          "sistema": "<p>Se activa exigiendo la carne con Resistencia + Aguante (dif. 1). Durante la escena, el Modificado tiene Armadura 2: cada turno convierte hasta 2 puntos de daño entrante de agravado a superficial, o de superficial a nada. Se apila con chaleco (primero la malla, después el chaleco, decisión de la cronista sobre el tope razonable).</p>",
-          "precioPropio": "<p>La malla no distingue: mientras está activa, el Modificado siente el dolor amortiguado y sufre −1 dado a tiradas de tacto fino y de Medicina sobre sí mismo. Y las heridas que la malla \"traga\" igual se acumulan como moretones profundos: al final de la escena, si la malla convirtió 4+ puntos, 1 de daño superficial por trauma interno.</p>",
+          "intro": "<p>Una red de fibra biológica tejida entre dermis y músculo, cultivada de tejido de algo que las balas no frenaban. La piel queda con textura de cuero fino y no marca en frío. El tejido viene conservado en hielo, de una clínica sin nombre del Perchel.</p>",
+          "sistema": "<p>Se activa con Resistencia + Atletismo (dif. 2), exigiendo la carne. Durante la escena, cada turno la malla convierte hasta 2 puntos de daño entrante en total (sumando ambos tipos), de agravado a superficial o de superficial a nada. Se suma al chaleco: la malla convierte primero sus 2 puntos y el chaleco aplica su valor al resto.</p>",
+          "precioPropio": "<p>La malla no distingue: mientras está activa, el dolor llega amortiguado y el Modificado sufre −1 dado a tiradas de tacto fino y de Medicina sobre sí mismo. Las heridas que traga se acumulan como moretones profundos: si al final de la escena convirtió 4 o más puntos, 1 de daño superficial por trauma interno (conviene llevar la cuenta en la ficha).</p>",
           "marca": "Piel con textura de cuero fino; no marca en frío",
           "emula": "Fortaleza 1-2",
           "reservas": [
             {
-              "nombre": "Resistencia + Aguante",
+              "nombre": "Resistencia + Atletismo",
               "dados": [
                 "attributes.stamina",
                 "skills.athletics"
               ],
-              "dificultad": 1,
-              "nota": "Aguante no existe en H5: se usa Atletismo"
+              "dificultad": 2,
+              "nota": ""
             }
           ],
           "mejoras": [
@@ -1268,13 +1268,13 @@
               "id": "aguantar-lo-imposible",
               "nombre": "Aguantar lo Imposible",
               "gasto": true,
-              "texto": "<p>Desgarrando como reacción, el primer ataque que lo impacte esta escena se ignora por completo, sea lo que sea. Una vez. El video después muestra a un tipo levantándose de algo de lo que nadie se levanta.</p>"
+              "texto": "<p>Desgarrando como reacción, el primer ataque físico o de arma que lo impacte esta escena no le hace daño. No sirve contra fuego, estaca ni luz del sol.</p>"
             },
             {
               "id": "tejido-sordo",
               "nombre": "Tejido Sordo",
               "gasto": false,
-              "texto": "<p>Elimina el daño por trauma acumulado de fin de escena. El cuerpo aprendió a distribuir el castigo.</p>"
+              "texto": "<p>Elimina el daño por trauma acumulado de fin de escena.</p>"
             }
           ]
         },
@@ -1285,8 +1285,8 @@
           "rama": "",
           "gratis": false,
           "slots": 2,
-          "intro": "<p>Un segundo sistema adrenal, sintético, con gatillo voluntario. El mundo no se pone lento: el Modificado se pone rápido, que no es lo mismo y duele distinto.</p>",
-          "sistema": "<p>Se activa exigiendo la carne con Destreza + Atletismo (dif. 1). Durante la escena: actúa primero en cada turno (empates entre Sobremarchas y Celeridades reales se resuelven con Destreza comparada) y +2 dados a reservas basadas en Destreza (esquivar, disparar en movimiento, conducir, sigilo activo).</p>",
+          "intro": "<p>Un segundo sistema adrenal, sintético, con gatillo voluntario. Deja un temblor fino permanente en las manos. El primer lote, mal purificado, salió del laboratorio de la Dra. Salas; de ahí el temblor.</p>",
+          "sistema": "<p>Se activa con Destreza + Atletismo (dif. 2), exigiendo la carne. Desde el turno siguiente y durante la escena: actúa primero en cada turno (los empates con Celeridad de verdad se resuelven con Destreza comparada) y +2 dados a reservas basadas en Destreza (esquivar, disparar en movimiento, conducir, sigilo activo).</p>",
           "precioPropio": "<p>Al terminar la escena, el bajón: −1 dado a todas las reservas físicas hasta descansar al menos una hora y comer algo. El cuerpo quema lo que no tiene.</p>",
           "marca": "Temblor fino permanente en las manos",
           "emula": "Celeridad 1-2",
@@ -1297,8 +1297,8 @@
                 "attributes.dexterity",
                 "skills.athletics"
               ],
-              "dificultad": 1,
-              "nota": ""
+              "dificultad": 2,
+              "nota": "Actúa primero desde el turno siguiente"
             }
           ],
           "mejoras": [
@@ -1306,13 +1306,13 @@
               "id": "instante-robado",
               "nombre": "Instante Robado",
               "gasto": true,
-              "texto": "<p>Desgarrando, una vez por escena el Modificado toma una acción física adicional en su turno (moverse y atacar, atacar dos veces, sacar a alguien de la línea de fuego y disparar). La copia mortal de la Celeridad de verdad, y el motivo por el que este injerto existe.</p>"
+              "texto": "<p>Desgarrando, una vez por escena el Modificado toma una acción física adicional en su turno (moverse y atacar, atacar dos veces, sacar a alguien de la línea de fuego y disparar). Es la copia mortal de la Celeridad de verdad.</p>"
             },
             {
               "id": "aterrizaje-suave",
               "nombre": "Aterrizaje Suave",
               "gasto": false,
-              "texto": "<p>Elimina el bajón post-escena. El sistema aprende a dosificar la vuelta.</p>"
+              "texto": "<p>Elimina el bajón post-escena.</p>"
             }
           ]
         },
@@ -1323,9 +1323,9 @@
           "rama": "",
           "gratis": false,
           "slots": 2,
-          "intro": "<p>Haces musculares completos reemplazados por fibra cultivada. No se ve como un fisicoculturista: se ve como un tipo normal con cordones raros bajo la piel, hasta que arranca una puerta del marco.</p>",
-          "sistema": "<p>Se activa exigiendo la carne con Fuerza + Atletismo (dif. 1). Durante la escena: +2 dados a todas las reservas basadas en Fuerza, y proezas sin tirada que un humano entrenado no puede hacer: saltar y agarrarse de un balcón de primer piso, reventar una puerta común de una patada, cargar a un adulto herido a paso de trote sostenido.</p>",
-          "precioPropio": "<p>El esqueleto y los tendones siguen siendo humanos. Cada fallo total en una tirada de Fuerza con las Miofibras activas significa 1 de daño superficial propio: desgarro, esguince, la fibra tirando de donde no debe.</p>",
+          "intro": "<p>Haces musculares completos reemplazados por fibra cultivada. No se ve un fisicoculturista sino un tipo normal con cordones raros bajo la piel. La fibra se cultiva en el Perchel, con muestra de un animal de carga que nunca se vio en un establo.</p>",
+          "sistema": "<p>Se activa con Fuerza + Atletismo (dif. 2), exigiendo la carne. Durante la escena: +2 dados a todas las reservas basadas en Fuerza, y proezas sin tirada que un humano entrenado no puede hacer: saltar y agarrarse de un balcón de primer piso, reventar una puerta común de una patada, cargar a un adulto herido a paso de trote sostenido.</p>",
+          "precioPropio": "<p>El esqueleto y los tendones siguen siendo humanos. Cada tirada de Fuerza sin éxitos con las Miofibras activas cuesta 1 de daño superficial propio: desgarro, esguince, la fibra tirando de donde no debe.</p>",
           "marca": "Musculatura con cordones visibles bajo la piel",
           "emula": "Potencia 1-2",
           "reservas": [
@@ -1335,7 +1335,7 @@
                 "attributes.strength",
                 "skills.athletics"
               ],
-              "dificultad": 1,
+              "dificultad": 2,
               "nota": ""
             }
           ],
@@ -1344,13 +1344,13 @@
               "id": "golpe-de-prensa",
               "nombre": "Golpe de Prensa",
               "gasto": true,
-              "texto": "<p>Desgarrando, un golpe (o agarre) suma +2 al daño, una vez por escena. Contra un mortal, esto es una ambulancia. Que el jugador lo sepa antes, no después.</p>"
+              "texto": "<p>Desgarrando, un golpe (o agarre) suma +2 al daño, una vez por escena. Contra un mortal rompe costillas.</p>"
             },
             {
               "id": "anclajes",
               "nombre": "Anclajes",
               "gasto": false,
-              "texto": "<p>Tendones reforzados en la misma cirugía: elimina el daño propio por fallos totales.</p>"
+              "texto": "<p>Tendones reforzados en la misma cirugía: elimina el daño propio por tiradas sin éxitos.</p>"
             }
           ]
         },
@@ -1361,28 +1361,34 @@
           "rama": "",
           "gratis": false,
           "slots": 2,
-          "intro": "<p>El injerto más viejo y más probado del catálogo: tapetum lucidum cultivado detrás de la retina. Lo que tienen los gatos, los lobos y las cosas que cazan de noche.</p>",
-          "sistema": "<p>Un turno de adaptación exigiendo la carne (sin tirada, pero los dados de Desesperación se arriesgan igual con cualquier otra tirada del turno, o con una tirada seca de Resolución + Aguante dif. 1 si no hay ninguna). Durante la escena: visión perfecta en oscuridad total, sin penalizadores. La contracara permanente: ante cualquier luz que lo enfoque de frente, los ojos del Modificado brillan como los de un animal. En una foto con flash, en los faros de un auto, en la linterna de un policía.</p>",
-          "precioPropio": "",
+          "intro": "<p>El injerto más viejo y más probado del catálogo: tapetum lucidum cultivado detrás de la retina, como el de los gatos, los lobos y las cosas que cazan de noche. La muestra es de lobo de monte, y se consigue en cualquier clínica clandestina.</p>",
+          "sistema": "<p>Se activa con Resolución + Atletismo (dif. 2), exigiendo la carne. Durante la escena: visión perfecta en oscuridad total, sin penalizadores, y +1 dado a Consciencia y Supervivencia para rastrear de noche.</p>",
+          "precioPropio": "<p>Ante cualquier luz que lo enfoque de frente (un flash, los faros de un auto, la linterna de un policía) los ojos del Modificado brillan como los de un animal, y con luz muy fuerte sufre −1 dado a las tiradas de vista.</p>",
           "marca": "Ojos que brillan como los de un gato ante cualquier luz",
           "emula": "Protean 1",
           "reservas": [
             {
-              "nombre": "Resolución + Aguante",
+              "nombre": "Resolución + Atletismo",
               "dados": [
                 "attributes.resolve",
                 "skills.athletics"
               ],
-              "dificultad": 1,
-              "nota": "Aguante no existe en H5: se usa Atletismo. Sin tirada propia: un turno de adaptación; los dados de Desesperación se arriesgan con cualquier otra tirada del turno, o con esta tirada seca si no hay ninguna"
+              "dificultad": 2,
+              "nota": ""
             }
           ],
           "mejoras": [
             {
+              "id": "ojo-de-cazador",
+              "nombre": "Ojo de Cazador",
+              "gasto": true,
+              "texto": "<p>Desgarrando, durante la escena ve el calor de los cuerpos a través de humo, niebla y follaje.</p>"
+            },
+            {
               "id": "parpado-interno",
               "nombre": "Párpado Interno",
               "gasto": false,
-              "texto": "<p>Una membrana nictitante que se cierra a voluntad: oculta el brillo (y protege de flashes y gas lacrimógeno con +2 dados a resistir), a cambio de un velo leve en la visión mientras está bajada (−1 a Percepción visual).</p>"
+              "texto": "<p>Una membrana nictitante que se cierra a voluntad: oculta el brillo y protege de flashes y gas lacrimógeno (+2 dados a resistir), a cambio de un velo en la visión mientras está bajada (−1 dado a las reservas que incluyan Consciencia y dependan de la vista).</p>"
             }
           ]
         },
@@ -1393,11 +1399,11 @@
           "rama": "",
           "gratis": false,
           "slots": 2,
-          "intro": "<p>Cromatóforos injertados en la piel expuesta, cultivados de algo que no era del todo pulpo ni del todo otra cosa. La piel lee el fondo y se le parece.</p>",
-          "sistema": "<p>Se activa exigiendo la carne con Destreza + Sigilo (dif. 1). Durante la escena: +3 dados a Sigilo mientras esté quieto o se mueva despacio, con piel expuesta (cara, manos; ropa ajustada de tela lisa acompaña \"bastante\", decisión de la cronista). Correr rompe el efecto ese turno.</p>",
-          "precioPropio": "",
+          "intro": "<p>Cromatóforos injertados en la piel expuesta, cultivados de algo que no era del todo pulpo ni del todo otra cosa. La piel lee el fondo y se le parece, y por eso queda con manchas que cambian de tono con el ánimo. La muestra sale de un tanque de la Costa del Sol, y nadie sabe decir de qué animal.</p>",
+          "sistema": "<p>Se activa con Destreza + Sigilo (dif. 2), exigiendo la carne. Durante la escena: +2 dados a Sigilo mientras esté quieto o se mueva despacio. Solo cuenta la piel expuesta (cara y manos): la ropa no se camufla. Correr rompe el efecto ese turno.</p>",
+          "precioPropio": "<p>Mientras está activo, las manchas delatan lo que siente: −1 dado a Subterfugio para ocultar una emoción ante quien lo vea de cerca.</p>",
           "marca": "Manchas que cambian de tono con el estado de ánimo",
-          "emula": "Protean (superficial)",
+          "emula": "Ofuscación (superficial)",
           "reservas": [
             {
               "nombre": "Destreza + Sigilo",
@@ -1405,8 +1411,8 @@
                 "attributes.dexterity",
                 "skills.stealth"
               ],
-              "dificultad": 1,
-              "nota": ""
+              "dificultad": 2,
+              "nota": "Desgarro enfrentado: Resolución + Consciencia del observador contra Destreza + Sigilo"
             }
           ],
           "mejoras": [
@@ -1414,13 +1420,13 @@
               "id": "piedra-en-la-pared",
               "nombre": "Piedra en la Pared",
               "gasto": true,
-              "texto": "<p>Desgarrando, durante 1 turno el Modificado inmóvil es efectivamente invisible a la vista casual y a las cámaras: la mirada resbala. Un observador que sepa exactamente dónde mirar tira Resolución + Consciencia enfrentada.</p>"
+              "texto": "<p>Desgarrando, durante 1 turno el Modificado inmóvil y con ropa oscura que le cubra casi todo el cuerpo es invisible a la vista casual y a las cámaras: la cara y las manos se vuelven fondo y la mirada resbala. Un observador que sepa exactamente dónde mirar tira Resolución + Consciencia enfrentada contra la Destreza + Sigilo del Modificado; si gana, lo ve y el efecto se corta.</p>"
             },
             {
               "id": "patron-voluntario",
               "nombre": "Patrón Voluntario",
               "gasto": false,
-              "texto": "<p>Control fino: puede formar manchas, tatuajes falsos o marcas de identificación a voluntad. Útil para infiltración; inquietante en una primera cita.</p>"
+              "texto": "<p>Control fino: puede formar manchas, tatuajes falsos o marcas de identificación a voluntad, útiles para infiltrarse.</p>"
             }
           ]
         },
@@ -1431,11 +1437,11 @@
           "rama": "",
           "gratis": false,
           "slots": 2,
-          "intro": "<p>Cartílago facial reemplazado por matriz programable. Diez minutos frente a un espejo, un dolor espantoso, y otra persona te devuelve la mirada.</p>",
-          "sistema": "<p>Requiere 10 minutos y concentración (no en combate, no huyendo). Tirada de Resistencia + Subterfugio (dif. 2) exigiendo la carne. Éxito: los rasgos cambian lo suficiente para burlar a testigos, cámaras de seguridad, comparación con fotos y reconocimiento casual. No cambia altura, contextura, voz ni manos: un análisis biométrico serio o alguien que lo conozca de cerca no se engañan. El cambio dura hasta que el Modificado lo revierta (otros 10 minutos) o hasta el próximo sueño profundo, cuando la matriz se relaja sola.</p>",
-          "precioPropio": "",
-          "marca": "En reposo profundo, la cara queda medio milímetro \"corrida\"",
-          "emula": "Protean (superficial)",
+          "intro": "<p>Cartílago facial reemplazado por matriz programable. En reposo profundo, la cara queda medio milímetro corrida. La matriz es de las primeras que aprendieron las Quimeras, y hasta la Dra. Salas la cambia a mano.</p>",
+          "sistema": "<p>Requiere 10 minutos frente a un espejo y concentración (no en combate, no huyendo). Se tira Resistencia + Subterfugio (dif. 2), exigiendo la carne. Con un éxito, los rasgos cambian lo suficiente para burlar a testigos, cámaras de seguridad, comparación con fotos y reconocimiento casual. No cambia altura, contextura, voz ni manos: un análisis biométrico serio o alguien que lo conozca de cerca no se engañan. El cambio dura hasta que el Modificado lo revierta (otros 10 minutos) o hasta el próximo sueño profundo, cuando la matriz se relaja sola. Con un fallo, los rasgos quedan corridos de un modo que cualquiera nota y hay que revertirlos; se puede reintentar mientras queden cambios en la noche.</p>",
+          "precioPropio": "<p>Cada cambio de cara cuesta 1 de daño superficial y cuenta para el tope: el fallido, y también la reversión. Después de tres cambios en una misma noche, la matriz no responde hasta el día siguiente.</p>",
+          "marca": "En reposo profundo, la cara queda medio milímetro «corrida»",
+          "emula": "Ofuscación (superficial)",
           "reservas": [
             {
               "nombre": "Resistencia + Subterfugio",
@@ -1452,19 +1458,19 @@
               "id": "el-rostro-prestado",
               "nombre": "El Rostro Prestado",
               "gasto": true,
-              "texto": "<p>Desgarrando, puede copiar un rostro concreto que haya observado de cerca al menos una escena. Engaña a conocidos casuales del original (el portero, un compañero de oficina); nunca a familia, pareja o socios íntimos, y la voz sigue siendo la suya. Usar la cara de alguien es el tipo de decisión que una célula discute a los gritos, y así debería ser.</p>"
+              "texto": "<p>Desgarrando, puede copiar un rostro concreto que haya observado de cerca al menos una escena. Engaña a conocidos casuales del original (el portero, un compañero de oficina); nunca a familia, pareja o socios íntimos, y la voz sigue siendo la suya.</p>"
             },
             {
               "id": "memoria-de-forma",
               "nombre": "Memoria de Forma",
               "gasto": false,
-              "texto": "<p>El injerto guarda hasta 3 configuraciones fijas que puede adoptar en 2 minutos en vez de 10. Tres identidades de bolsillo, cada una tan buena como sus documentos falsos.</p>"
+              "texto": "<p>El injerto guarda hasta 3 configuraciones fijas que puede adoptar en 2 minutos en vez de 10; cada cambio cuesta igual su daño superficial.</p>"
             }
           ]
         }
       ],
-      "notas": "<ul><li><strong>Siguen siendo mortales.</strong> Armadura 2 no para una ráfaga, +2 dados no ganan contra Potencia 3, y la invisibilidad dura un turno y de parado. La Segunda Generación empareja la cancha un rato; no la da vuelta.</li><li><strong>El doble slot es el freno duro.</strong> Con Resistencia 3, un Modificado banca el Sentido Vestigial más una Gen II y una común, o tres comunes. Elegir es el juego.</li><li><strong>Cada injerto tiene su precio propio además del sistema común.</strong> Sobrecarga sensorial, bajón metabólico, tendones que se rompen, ojos que brillan. Las Mejoras que borran esos precios existen a propósito: son la zanahoria de PX que hace que el jugador invierta en su cuerpo roto en vez de en el próximo juguete.</li><li><strong>¿De dónde sale la cirugía?</strong> Nadie se injerta una Malla Subdérmica en el baño de su casa. Cada Gen II implica un quirófano real, un cirujano que sabe, y por lo tanto alguien que sabe de vos. Ese alguien es un PNJ con agenda. Usalo.</li><li><strong>La pregunta de La Carne Templada, subrayada.</strong> Con las Modificaciones comunes, la célula se pregunta si el Modificado sigue siendo humano. Con ojos que brillan en la oscuridad y una cara que cambia, se lo preguntan en voz alta. No lo resuelvas: es el mejor combustible de mesa chica que tiene este anexo.</li></ul>",
-      "foundry": "<ul><li>Cada injerto como ítem de tipo Edge con sus Mejoras como Perks, igual que toda la línea. Activación = incluir dados de Desesperación.</li><li>Los efectos sostenidos (Armadura 2, +2 dados de Destreza, etc.) conviene cargarlos como efectos activos que prendés y apagás sobre el actor; el chequeo de mantener una segunda escena va a mano.</li><li>Los precios propios (bajón de Sobremarcha, penalizador sensorial del Ojo Compuesto) también como efectos activos con nombre claro, así el jugador se acuerda de aplicárselos sin que se lo persigas.</li><li>El doble slot contra el límite de Resistencia llevalo anotado en la bio del personaje o en tu journal de crónica; el sistema no lo cuenta solo.</li></ul>"
+      "notas": "<ul><li><strong>Siguen siendo mortales.</strong> Convertir 2 puntos por turno no para una ráfaga que traiga 4 o más, +2 dados no ganan contra Potencia 3, y la invisibilidad dura un turno y de parado. La Segunda Generación empareja la cancha un rato; no la da vuelta.</li><li><strong>Por qué 4 puntos (8 PX) y no 3 (6 PX).</strong> Una Modificación común cuesta 3 puntos y ocupa un espacio. El injerto da más (+2 dados, conversión de daño, camuflaje) y por eso cuesta 1 punto más y ocupa dos. El espacio es lo escaso, no los puntos.</li><li><strong>El doble espacio es el freno duro.</strong> Con Resistencia 3, un Modificado banca el Sentido Vestigial más una Segunda Generación y una común, o tres comunes. Dejá que elija: las Mejoras que borran el precio propio de un injerto le dan una razón para invertir en su cuerpo.</li><li><strong>La cirugía es el gancho.</strong> Quien opera sabe quién se injertó, y en esta crónica ese alguien es la Dra. Salas o lo que aprendieron las Quimeras. Avisale al jugador, antes de que se acueste en la camilla, quién lo opera y qué se entera Somnia.</li><li><strong>La pregunta de La Carne Templada, subrayada.</strong> Con las Modificaciones comunes, la célula se pregunta si el Modificado sigue siendo humano. Con ojos que brillan en la oscuridad y una cara que cambia, se lo preguntan en voz alta. No la resuelvas: es el mejor combustible de mesa chica que tiene este anexo.</li></ul>",
+      "foundry": "<ul><li>Cada injerto va como Facultad, con sus Mejoras como Beneficios, igual que toda la línea. Activar es incluir los dados de Desesperación en la tirada.</li><li>Los efectos sostenidos (la conversión de 2 puntos de la Malla, +2 dados de Destreza, etc.) se cargan como efectos activos que se prenden y apagan sobre el actor; el chequeo de sostener, de la segunda escena en adelante, va a mano.</li><li>Los precios propios (el bajón de la Sobremarcha, el penalizador sensorial del Ojo Compuesto) también van como efectos activos con nombre claro, para que el jugador se acuerde de aplicarlos.</li><li>El doble espacio contra el límite de Resistencia y los puntos convertidos por la Malla se llevan anotados en la biografía del personaje; el sistema no los cuenta solo.</li></ul>"
     }
   ]
 }

@@ -1,0 +1,194 @@
+{
+  "_id": "CeQD0tbea8tCGC1W",
+  "_key": "!journal!CeQD0tbea8tCGC1W",
+  "name": "Vehicles and Chases",
+  "folder": "xga5vFHstdau9DJL",
+  "sort": 60,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "Wd9NOqD9V0hDe0eQ",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.Wd9NOqD9V0hDe0eQ",
+      "name": "Introduction",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Málaga at night belongs to whoever has a car.</p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "FE6GSdeh1bC5r11C",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.FE6GSdeh1bC5r11C",
+      "name": "Driving",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Getting from Huelin to the city center doesn&#39;t call for a roll. Under stress (fleeing, tailing someone, swerving to avoid a crash), roll <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.drive\" data-dificultad=\"2\" data-label=\"Dexterity + Drive (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Drive (Diff. 2)</a>.</p>\n<p><strong>Following a car</strong> without being noticed is <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.drive\" data-dificultad=\"2\" data-label=\"Wits + Drive (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Drive (Diff. 2)</a>, one roll per leg (every ten minutes or every change of neighborhood). Whoever drives rolls it or, if Elías is at the wheel, whoever is guiding him. A short trip, like Carretería to Martiricos, is a single leg; on a long one, two successes in a row get you to the destination. On a success, they don&#39;t see you. On a failure, they see you and whoever is driving the other car changes plans: in Act 2, Salas doesn&#39;t go up that night.</p>\n<p>Add the vehicle&#39;s <strong>handling</strong> to the pool. A <strong>total failure</strong> (no successes) on the stressed Dexterity + Drive roll is a collision: the car loses 1 structure. It doesn&#39;t count in contests or when following a car.</p>\n<p>Street conditions raise the difficulty of a single roll and, in a contest (chases, ramming), which has no difficulty, each +1 takes away 1 die. Difficulty never goes above 4. Both drivers on the same street suffer the condition; only &quot;lights off&quot; is suffered by whoever turns them off. Whoever picks the route (usually the one fleeing) is the one who pays the Danger.</p>\n<table>\n<thead>\n<tr>\n<th>Condition</th>\n<th>Difficulty</th>\n<th>Dice in a contest</th>\n<th>Danger</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Clear street, tense driving (base)</td>\n<td>2</td>\n<td>no change</td>\n<td>no</td>\n</tr>\n<tr>\n<td>Rain or wet asphalt by the port</td>\n<td>+1</td>\n<td>−1</td>\n<td>no</td>\n</tr>\n<tr>\n<td>At night with the lights off (to stay unseen)</td>\n<td>+2</td>\n<td>−2</td>\n<td>no</td>\n</tr>\n<tr>\n<td>Pedestrian alley in the historic center</td>\n<td>+2</td>\n<td>−2</td>\n<td>no</td>\n</tr>\n<tr>\n<td>Wrong way down the Alameda</td>\n<td>+2</td>\n<td>−2</td>\n<td>+1</td>\n</tr>\n</tbody></table>\n<p>In an alley, the van and the ambulance lose a further 2 dice (−4 in all).</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "9yNTTGciSQLNGm5t",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.9yNTTGciSQLNGm5t",
+      "name": "The Chronicle's Vehicles",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<table>\n<thead>\n<tr>\n<th>Vehicle</th>\n<th>Seats</th>\n<th>Structure</th>\n<th>Handling</th>\n<th>Speed</th>\n<th>Armor</th>\n<th>Location</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>@UUID[Actor.IRaFpBUzdiSWcHVG]{Elías&#39;s Beater}</td>\n<td>5</td>\n<td>6</td>\n<td>0</td>\n<td>slow</td>\n<td>0</td>\n<td>Somnia alley (Act 1); with Elías until they get the Seat out</td>\n</tr>\n<tr>\n<td>@UUID[Actor.zidUsRA9JbyBVyY9]{Elías&#39;s Seat}</td>\n<td>5</td>\n<td>7</td>\n<td>0</td>\n<td>normal</td>\n<td>0</td>\n<td>Huelin garage</td>\n</tr>\n<tr>\n<td>@UUID[Actor.tdPn51DUUAKd3rOL]{Black Somnia Sedan (Huelin)}</td>\n<td>5</td>\n<td>8</td>\n<td>0</td>\n<td>fast</td>\n<td>1</td>\n<td>Plaza de Huelin, across from Elías&#39;s building entrance</td>\n</tr>\n<tr>\n<td>@UUID[Actor.Vn6m2j0hYUZa3xBW]{Black Somnia Sedan (Carretería)}</td>\n<td>5</td>\n<td>8</td>\n<td>0</td>\n<td>fast</td>\n<td>1</td>\n<td>Carretería, across from Somnia</td>\n</tr>\n<tr>\n<td>@UUID[Actor.tCtkbTV1Qnoeay7p]{The Ambulance Without Lights}</td>\n<td>4</td>\n<td>10</td>\n<td>−1</td>\n<td>slow</td>\n<td>0</td>\n<td>Somnia loading dock</td>\n</tr>\n<tr>\n<td>@UUID[Actor.PiZIumcwjyusHD5k]{Port Delivery Van}</td>\n<td>3</td>\n<td>9</td>\n<td>−1</td>\n<td>slow</td>\n<td>0</td>\n<td>Muelle Uno, cargo docks</td>\n</tr>\n<tr>\n<td>@UUID[Actor.SBxFIEpmtSIIXHdA]{Station Taxi}</td>\n<td>5</td>\n<td>6</td>\n<td>0</td>\n<td>normal</td>\n<td>0</td>\n<td>Taxi rank at María Zambrano station</td>\n</tr>\n<tr>\n<td>@UUID[Actor.KaOECUY6OQaHijZX]{Policía Nacional Patrol Car}</td>\n<td>5</td>\n<td>8</td>\n<td>+1</td>\n<td>fast</td>\n<td>0</td>\n<td>Provincial Police Headquarters</td>\n</tr>\n</tbody></table>\n<p>The beater is old and dependable: Elías drives it, and it doesn&#39;t go into the tower or into Somnia. Dr. Salas&#39;s black car is the Carretería sedan. Taking the Seat out, by day or by night, puts its plate on Gálvez&#39;s list the following night.</p>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "3HHaYmegu9fa8HFR",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.3HHaYmegu9fa8HFR",
+      "name": "Chases",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>A single <strong>advantage counter</strong>, from 0 to 4, in favor of whoever is fleeing. It has the same scale as the one in Act 1, which is run on foot and counts steps; by car it is resolved with the rolls below. It starts at 2, or at 3 if the one fleeing got out first.</p>\n<p>Each round (one street, one bend), the one fleeing and the pursuer roll Dexterity + Drive + handling, opposed. The winner moves the counter 1 in their favor (2 on a margin of 3 or more). A tie doesn&#39;t move it. With several pursuers, each rolls separately and the best margin moves the counter. A passenger can spend their action navigating, <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.streetwise\" data-dificultad=\"2\" data-label=\"Wits + Streetwise (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Streetwise (Diff. 2)</a>: on a success, the driver adds 1 die that round.</p>\n<ul>\n<li><strong>4: they escape.</strong> They lose their pursuers in traffic or in a parking garage.</li>\n<li><strong>0: they&#39;re caught.</strong> The pursuer can cut them off, ram them, or fire at point-blank range.</li>\n<li><strong>Six rounds unresolved:</strong> a patrol car arrives and the chase ends. Both cars have to break off: whoever is fleeing gets away if they ditch or hide the car that same round; the pursuer withdraws. If the car belongs to the cell, +1 Danger (the license plate goes into the report).</li>\n</ul>\n<p><strong>Speed</strong> tips the scales on a straight stretch (an avenue, the port highway): fast against normal, or normal against slow, adds +1 die; fast against slow, +2. In alleys, it doesn&#39;t count. For example, the Seat (normal) flees from a sedan (fast) down an avenue. The sedan rolls with +1; if it wins by a margin of 2, the counter drops from 2 to 1.</p>\n<p><strong>Desperation by Creed.</strong> Desperation dice go into the round&#39;s roll when the driver, or most of the cell, fits the Creed:</p>\n<ul>\n<li><strong>Martial:</strong> they give chase to catch up and fight, or they ram.</li>\n<li><strong>Underground:</strong> they flee, hide, or tail a car without being seen.</li>\n<li><strong>Entrepreneurial:</strong> the car is what has to be obtained or protected.</li>\n<li><strong>Faithful:</strong> there&#39;s an innocent in the car or in the street.</li>\n<li><strong>Inquisitive:</strong> they&#39;re following a lead.</li>\n</ul>\n<p>Each 1 on the Desperation dice is +1 Danger, as always. An Overreach behind the wheel leaves a witness with a name: the Perchel terrace with its tables, the patrol car that writes down the plate, the camera on the Alameda.</p>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "2eWsbHAhAkI9LZJd",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.2eWsbHAhAkI9LZJd",
+      "name": "Ramming and Running Down",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Ramming is a contest: Dexterity + Drive against the other driver&#39;s Dexterity + Drive, or against Dexterity + Athletics if the target is a pedestrian. Damage = <strong>margin + 2</strong> (margin + 3 if the van or the ambulance rams). Outside a chase it is the same contest; losing it moves no counter.</p>\n<ul>\n<li><strong>The rammer wins:</strong> the damage goes to the other car&#39;s structure and its occupants take 1 Superficial each (2 on a margin of 3 or more). The rammer loses half that damage in structure (rounded down) and its occupants take 1 Superficial.</li>\n<li><strong>The rammer loses:</strong> there&#39;s no damage and the rival moves the counter 1 in their favor.</li>\n<li><strong>A pedestrian:</strong> getting hit is Superficial at low speed (street, parking lot) and Aggravated at high speed (chase, avenue): broken bones.</li>\n</ul>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "1URIB4qHtEeipycE",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.1URIB4qHtEeipycE",
+      "name": "Shooting From or At a Vehicle",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li><strong>Passengers shooting:</strong> −2 dice while the car is moving, −3 if the opposing driver won this round&#39;s roll.</li>\n<li><strong>A driver who shoots:</strong> −3 dice to the shot and −3 dice to their driving roll that round.</li>\n<li><strong>At the occupants:</strong> the car is cover (−2 dice to the attacker), and anyone inside defends with their full pool. Between movement and cover, the larger one applies; the penalty for a driver who shoots is added separately.</li>\n<li><strong>Tires:</strong> aiming at a wheel is <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.composure skills.firearms\" data-dificultad=\"3\" data-label=\"Composure + Firearms (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Composure + Firearms (Diff. 3)</a>. The same penalties apply. On a success, the driver has −2 dice to Drive until they stop. On a failure, the shot hits the bodywork and the driver hears it.</li>\n<li><strong>The driver:</strong> if the driver is incapacitated, the car crashes on the following round unless someone grabs the wheel with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.drive\" data-dificultad=\"3\" data-label=\"Dexterity + Drive (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Drive (Diff. 3)</a>. A crash like that does 4 damage to the structure and 2 Superficial damage to each occupant (1 with a seatbelt), and the chase is over for that car.</li>\n</ul>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "xokPR1jbHAv28iiy",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.xokPR1jbHAv28iiy",
+      "name": "Vehicle Damage",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Each vehicle has <strong>structure</strong> (from 6 to 10). At half or less (rounded up: 4 on the Seat) it&#39;s <strong>crippled</strong>: −1 die to Drive, and it drops one step of speed (fast, normal, slow; slow doesn&#39;t drop further). At 0, it&#39;s <strong>destroyed</strong>: it won&#39;t run.</p>\n<ul>\n<li><strong>Firearm:</strong> half its damage to the structure, rounded down, minimum 1 before armor.</li>\n<li><strong>Molotov:</strong> 2 to the structure and the car catches fire: 1 more per round. Putting it out is an action with a fire extinguisher; without one it can&#39;t be put out. The occupants take 1 Aggravated damage per round (fixed; armor doesn&#39;t reduce it) until they get out; getting out is an action and costs 1 Aggravated.</li>\n<li><strong>Ramming:</strong> the damage given above.</li>\n<li><strong>Armor:</strong> subtracts its value from each hit&#39;s damage, both to the structure and to the occupants, and can reduce it to 0.</li>\n</ul>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "kQCwFbIdyCtbC3TU",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.kQCwFbIdyCtbC3TU",
+      "name": "Stealing a Car",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Breaking into and hot-wiring an old car is <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.larceny\" data-dificultad=\"2\" data-label=\"Dexterity + Larceny (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Larceny (Diff. 2)</a>. A modern one with a proximity key also calls for <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"3\" data-label=\"Intelligence + Technology (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 3)</a>, or taking the key from its owner. On a failure the alarm goes off: the whole street looks, and it adds +1 Danger.</p>\n<p>Somnia&#39;s sedans carry a <strong>fleet GPS</strong> and have thugs inside: they have to be dealt with first, and that is a scene, not a roll. With the stolen car, whoever hunts for the tracker rolls <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.technology\" data-dificultad=\"2\" data-label=\"Wits + Technology (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Technology (Diff. 2)</a>. On a success they disable it. On a failure, a black car shows up behind them within twenty minutes. Before disabling it, you can read its route history: it gives routes and addresses, and the Storyteller decides what&#39;s there.</p>\n<p>Every car stolen in an area with cameras (the Alameda, Calle Larios, María Zambrano station) adds +1 Danger. Stealing the patrol car adds +2: the plate goes on the precinct&#39;s list that same night.</p>\n"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "rmzrGSSYMJAmaV5H",
+      "_key": "!journal.pages!CeQD0tbea8tCGC1W.rmzrGSSYMJAmaV5H",
+      "name": "Getting In, Getting Out, and Riding",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>In Foundry, each vehicle is a token. To get in, place your token next to it and use the <strong>Get In</strong> button on the vehicle token&#39;s HUD; to get out, <strong>Get Out</strong>. Passengers ride inside: they disappear from the map and move with the vehicle. No more people fit than there are <strong>seats</strong>; the first to get in is the driver, unless the Storyteller reassigns the role.</p>\n"
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

@@ -31,7 +31,7 @@ Reglas de activación rápida para los poderes adquiridos en el epílogo. Todos 
 ### 🕊️ La Marca de los Heraldos (Imbuidos — Fe)
 
 - **Activación (Encender la Chispa):** El jugador debe incluir dados de Desesperación en la tirada.
-- **Fallo Total (Silencio):** Si falla con un "1" en los dados de Desesperación, cae en Despair, los Heraldos callan temporalmente y pierde el acceso a sus Bordes.
+- **Fallo Total (Silencio):** Si falla con un "1" en los dados de Desesperación, cae en Desesperanza, los Heraldos callan temporalmente y pierde el acceso a sus Bordes.
 - **Poder Pasivo:** Segunda Vista gratis (ve el mundo oculto como es, sin efectos dramáticos ni luces).
 - **Quemar la Chispa:** Algunos poderes requieren reducir la Desesperación de la célula en 1.
 - **Consecuencia:** Usar un Borde ante un sobrenatural que sobrevive suma +1 de Peligro al final de la sesión.
@@ -39,7 +39,7 @@ Reglas de activación rápida para los poderes adquiridos en el epílogo. Todos 
 ### ⚙️ La Ciencia del Umbral (Iluminados — Método)
 
 - **Activación (Forzar el Prototipo):** El jugador debe incluir dados de Desesperación.
-- **Fallo Catastrófico:** El Artefacto se quema y queda inservible hasta recibir una escena de reparación (@tirada{attributes.intelligence+skills.technology|3|Inteligencia + Tecnología/Artesanía dif. 3}). Puede causar 1 de daño superficial al usuario.
+- **Fallo Catastrófico:** El Artefacto se quema y queda inservible hasta recibir una escena de reparación (@tirada{attributes.intelligence+skills.technology|3|Inteligencia + Tecnología (dif. 3)}). Puede causar 1 de daño superficial al usuario.
 - **Poder Pasivo:** Lente Espectral gratis (permite ver lo oculto pero solo mirando a través del dispositivo).
 - **Sobrecarga:** Algunos efectos potentes requieren reducir la Desesperación de la célula en 1.
 - **Mantenimiento:** Los artefactos operan con −1 dado si no reciben mantenimiento entre historias.
@@ -71,7 +71,7 @@ Tiradas enfrentadas generalmente contra **Destreza + Atletismo** del objetivo. *
 - **@npc{sor-anunciacion|Sor Anunciación}:** Vampira, antagonista principal y figura de pesadilla. Está viva y sin su "granja de sangre" en la clínica, lo que significa que tiene mucha hambre.
 - **@npc{dra-salas|Dra. Salas}:** Aliada culposa, cirujana de las Quimeras y ex científica de Orpheus. Posee la agenda con los datos de las tres cirugías previas; es una bomba de tiempo moral para la célula.
 - **@npc{marcos|Marcos}:** Vampiro joven y ex brazo armado de la clínica. Obsesionado con la célula por haberlo quemado dos veces; ahora posee una grotesca cicatriz por quemaduras y busca revancha personal.
-- **@npc{elias-roca|Elías Roca}:** Ex Imbuido atrapado en un Despair crónico. Atributos: Físico 4, Mental 7. Habilidades: Ocultismo 8. Salud: 5. Posee Convicción alta y Segunda Vista intacta, pero sus Bordes han sido silenciados permanentemente por los Heraldos.
+- **@npc{elias-roca|Elías Roca}:** Ex Imbuido atrapado en una Desesperanza crónica. Atributos: Físico 4, Mental 7. Habilidades: Ocultismo 8. Salud: 5. Posee Convicción alta y Segunda Vista intacta, pero sus Bordes han sido silenciados permanentemente por los Heraldos.
 
 ### 🕸️ Hilos de trama abiertos (consecuencias del epílogo)
 

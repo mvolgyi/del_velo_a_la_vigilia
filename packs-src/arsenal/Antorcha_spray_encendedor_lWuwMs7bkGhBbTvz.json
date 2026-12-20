@@ -7,7 +7,7 @@
   "folder": "CyTXIpzvobmRjGOW",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Fuerza + Cuerpo a cuerpo</td></tr><tr><th>Daño</th><td>+1 agravado</td></tr><tr><th>Dif. / regla</th><td>Fallo total: 1 superficial propio. Los vampiros chequean terror al fuego (§5)</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>—</td></tr></tbody></table><p>Daño: +1 agravado a vulnerables al fuego</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Fuerza + Cuerpo a cuerpo</td></tr><tr><th>Daño</th><td>+1 agravado</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>—</td></tr></tbody></table><p>Daño: +1 agravado a vulnerables al fuego. Fallo total: 1 superficial propio. Arde la escena entera. Qué hace ante un vampiro: Llama en la mano (§5)</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

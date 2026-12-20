@@ -1,0 +1,178 @@
+{
+  "unidad": "A1",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {
+      "nota": 3,
+      "motivo": "La página del acto es muy corrible: situación, caja, tirada con dificultad y tres grados, contador de ventaja, topes y un «Después» con cuatro ramas. Pero el Narrador tiene que improvisar más de cuatro cosas que la página debería decir: dónde está Marcos de verdad durante la huida (los sigue por el pasillo y a la vez ya espera en el muelle por el atajo), adónde van si Marcos los alcanza por segunda vez (el tope corta la persecución y no dice qué sigue), qué pasa si todos salen por el vidrio del hall, cómo llega la bengala a quemar a Marcos si la célula se atrinchera y Marcos se va silbando, qué hace el Informático con una consola que «controla la red eléctrica de las dos alas», y qué da un fallo en casi todas las tiradas de información (A2, A3, A5, A6, A7, A10, A14). La llave de la consola de recepción (A2) está del lado equivocado de la puerta que abre."
+    },
+    "agencia": {
+      "nota": 3,
+      "motivo": "Hay decisiones reales en casi cada sala (esconderse, armar fuego, llevarse el disco o las impresiones, forzar o ganar tiempo, jugarse la llave cuando Marcos agarra a alguien) y el Narrador recibe salidas previstas para el vidrio del hall, la planta vieja y el que no sube al coche. Pero casi nada de lo que eligen se ve: el contador de ventaja sólo decide si Marcos susurra a alguien (sin daño), el final es fijo (permitido) y las armas del acto no sirven por diseño. El impulso más probable de la mesa (sacar al durmiente que Marcos acaba de vaciar; restaurar la luz desde la consola; salir todos por el vidrio) o es un riel explícito sin compensación (A12) o no está previsto. El Doctorando recibe un gancho moral (monitores que se apagan en minutos) que nunca se paga."
+    },
+    "voz": {
+      "nota": 4,
+      "motivo": "Voseo limpio y directo para el Narrador («Arrancá», «Cortala», «describilos cada vez, más rápido, más fuerte»), condicionales con su consecuencia pegada y «¿Y si…?» en el formato del proyecto. La caja del Velo (unas 95 palabras, plural, presente, sin sentimientos, termina con los dedos en el vidrio) es modelo. Bajan la nota: A11 y la caja del Velo describen lo mismo (luz roja, vidrio mudo) y el Narrador no sabe cuál leer primero; la caja de A12 da olor y temperatura de una sala que nadie pisa; «los PJs» como plural en todas las salas; el símil «como una boca» aparece dos veces (A10 y el muelle del Acto 1)."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "Lo cotidiano antes de lo extraño y detalles propios que construyen por acumulación: el libro de visitas que exige la normativa, el pulsador de emergencia desconectado, el cartel «Entregas planta vieja: solo Marcos firma», las tres camisas blancas idénticas con la mancha lavada mil veces, el carro de limpieza, las farolas encendidas con la clínica a oscuras. La amenaza es la empresa tanto como el vampiro. Le falta el costo humano con nombre: el paciente al que Marcos se alimenta, el voluntario de la credencial del vestuario y los nombres sin salida del libro de visitas son anónimos, y la guía pide que los durmientes tengan pulsera y cama. Algún diminutivo suelto («ojito rojo») chirría con el resto."
+    },
+    "ritmo": {
+      "nota": 4,
+      "motivo": "Buena escalera: cuatro aperturas cortas y cotidianas, una revelación central breve y fuerte (el Velo), una persecución con reglas simples, el muelle y un cierre con ramas. Las salas pequeñas son más cortas que la página del acto y el Velo no se estira. Se queda en 4 porque la persecución no escala: entre la Escena del Velo y el muelle no cambia nada en el edificio (ni una voz por la radio, ni una luz que se apaga, ni un pasillo que se cierra); las salas funcionan como menú y el contador casi no se mueve, así que el tramo medio corre plano hasta que aparece Elías."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "El texto sigue casi todo el canon de la noche del apagón (hora, farolas, 112, patrullero, ghoul y matones que no intervienen, llave de la consola en el cinturón, PV-07, utilitario viejo, ambulancia que no sale, papel con dirección). Hay varias inconsistencias menores que el Narrador puede salvar pero que se notan: la tarjeta del médico de A5 «no funciona sin energía» mientras el lector del ala sigue en verde en PV-07; el rezo de la planta vieja se oye solo en el Acto 1 y exige tirada en A14; la puerta del ala o «la puerta sur» de Marcos no es la puerta de emergencia, pero A11 las mezcla; armar un molotov es un turno en la página del acto y dos en A8; la voz de Marcos por la radio (canon) se perdió; el lector está en verde en el texto de A11 y «el ojito rojo» se apaga en el mismo apartado."
+    }
+  },
+  "nota_global": 6.6,
+  "defectos": [
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [52, 65],
+      "descripcion": "No queda claro dónde está Marcos durante la huida. Las salas lo ponen detrás de la célula (A4: «dejalo pasar despacio frente a la puerta»; A5: «aparece en la puerta y se apoya en el marco»; A7: abre casilleros; A6: «se sienta en el pasillo a esperar»), la regla de la ventaja lo hace alcanzarlos en cualquier punto («Marcos alcanza al último de la fila») y, a la vez, la ruta dice «Marcos conoce el atajo: baja por la puerta de emergencia y, cuando ellos llegan al muelle, ya los está esperando». No se dice cuándo deja de seguirlos y se adelanta, ni qué pasa con la ventaja a partir de entonces.",
+      "arreglo": "Fijar la regla en una oración: mientras la célula esté en A4–A8 y A2, Marcos camina detrás de ellos; cuando cruzan el control de acceso o la puerta de servicio hacia A9, toma el atajo y la ventaja deja de contar (el muelle ya lo tiene esperando). Que A4–A7 digan «Marcos (a ventaja 0 o 1)» en vez de ponerlo en cada lado."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [65, 65],
+      "descripcion": "«La persecución termina en el muelle o la segunda vez que Marcos alcanza a alguien, lo que pase primero.» No se dice qué pasa con la célula cuando termina por la segunda captura, ni adónde van: el apartado sólo prosigue con la rama del que se atrinchera. Tampoco dice cómo se ve el muelle y la bengala si la célula se encerró (Marcos «se aleja silbando» y «desde allá llegan el golpe… y el resplandor rojo»): la mesa no ve a Marcos quemarse, y el final de la noche, el momento en que Elías es el primero que sabe lo que pasa, queda fuera de pantalla.",
+      "arreglo": "Agregar: al segundo agarrón, Marcos suelta al caído y los encamina hacia el muelle («Por acá, pibes»), con la ventaja en 0. En la rama del atrincherado, que Elías golpee la puerta del cuarto o que la célula salga al muelle justo cuando la bengala le da a Marcos en la cara, y que la mesa lo vea."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [56, 60],
+      "descripcion": "La economía de la ventaja se anula sola. «Cada turno baja la ventaja en 1» y esconderse con éxito, el extintor y la llama dan +1 (esconderse, extintor) o +2 (llama): como esconderse, usar el extintor o armar el molotov también son un turno, el efecto neto es 0 (0 en esconderse, 0 en extintor, +1 en la llama). El contador sólo baja por forzar la puerta de A2 y por las tiradas fallidas, y empieza en 3. El Narrador no sabe si el −1 del turno se aplica además del +1.",
+      "arreglo": "Decir que el costo de un turno ya está incluido en el efecto («esconderse con éxito: +1 neto») o subir los premios (+2 esconderse, +2 extintor, +3 llama). Aclarar el tope en 4."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [28, 28],
+      "descripcion": "Las tiradas de información de la planta nueva no dicen qué da el fallo: libro de visitas (A2), grabador (A3, línea 40), impresiones (A5, línea 64), consola (A6, línea 76), camisas (A7, línea 88), cajas (A10, línea 124) y el murmullo (A14, línea 174). Sólo las del bloque de la persecución (ruido: ventaja −1) tienen consecuencia. Antes de la Escena del Velo, en las aperturas, un fallo no cuesta nada y la mesa lo repite hasta acertar. En la persecución, además, no se dice qué da la tirada de Latrocinio dif. 3 para sacarle la llave a Marcos (fallo: ¿Marcos se la da en la cara? ¿la pierde?).",
+      "arreglo": "Una regla general al principio de la planta nueva: fallo = no hay dato esta vez; se puede repetir en la persecución a costa de un turno. Y una línea en la Latrocinio de Marcos: con fallo, Marcos lo nota y lo mira sin soltar la llave (−1 ventaja)."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [26, 28],
+      "descripcion": "La llave de la consola de recepción está en el lugar equivocado. La consola está en A2, que los PJ sólo alcanzan después de atravesar el control de acceso que la llave abre («Es el desbloqueo de la consola de recepción (A2) y abre el control de acceso sin tirada», Acto 1, línea 61). Quien llega de A4 no puede usar una consola que queda detrás de la puerta trabada, y quien está ya en A2 no la necesita para ir al muelle.",
+      "arreglo": "Aclarar que la cerradura mecánica está en la propia puerta de vidrio, del lado del pasillo central (A4), o mover el desbloqueo a un panel de A4. Que A2 diga «el Guardia sabe que la puerta tiene un desbloqueo con llave» en vez de «la consola de recepción»."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [64, 64],
+      "descripcion": "La tarjeta de un médico en A5 «no funciona sin energía: es inútil ahora, útil en el Acto 3». Pero A6 (línea 74) y A11 (línea 134) dicen que el lector de la puerta del ala de ensayos sigue en verde por la línea PV-07. El primer intento de una mesa con una tarjeta de médico y una puerta con lector energizado es probar la tarjeta en el ala, y la página sólo dice «nadie entra esta noche» (A12, línea 149).",
+      "arreglo": "Decir qué pasa: la tarjeta del médico no tiene nivel para el ala (el lector pita en rojo aunque esté en verde) o el lector del ala sólo responde a una tarjeta de Marcos. Con una línea alcanza."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [74, 78],
+      "descripcion": "«La consola de monitoreo controla la red eléctrica de las dos alas», dice A6, y el Informático llega con una razón explícita («lo llamaron para levantar los servidores»). La acción obvia, restaurar la luz de la planta nueva o abrir los lectores, no tiene respuesta: sólo se dice que cortar PV-07 «no funciona». El Narrador tiene que improvisar en el momento en que la mesa más espera una salida técnica.",
+      "arreglo": "Una línea en A6: el Informático puede intentar reponer la planta nueva con Inteligencia + Tecnología (dif. 3); con éxito se enciende un tramo de luz (A4 y A11) durante un par de turnos pero los lectores siguen trabados porque están configurados para quedarse así; con fallo salta una alarma muda en la garita (+1 Peligro)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [14, 18],
+      "descripcion": "A1 prevé que un PJ rompa el vidrio y salga solo («Marcos lo deja salir solo y se queda con los demás»). No dice qué pasa si los cuatro rompen el vidrio y salen, la salida más probable de una mesa que ve la calle «a dos metros». El Acto 1 sólo cubre «alguno» por el hall.",
+      "arreglo": "Agregar un «¿Y si salen todos?» en A1: Marcos aparece detrás del vidrio roto, sin apuro, y no los sigue; los matones los miran; Elías cierra la escena en la calle con el coche, con el mismo gancho de «Suban». El cierre del acto no cambia."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [21, 21],
+      "descripcion": "El gancho del Doctorando es moral y con reloj: «los monitores de las camillas no aguantan sin luz más que unos minutos». El acto nunca lo cobra. A12 (línea 151) dice que no pueden sacar a un durmiente («no tienen cómo entrar ni adónde llevarlo») y no dice qué pasa con los monitores ni con el paciente al que Marcos acaba de alimentarse («la manta sube y baja cada vez más despacio»): ¿vive? ¿muere? La mesa va a preguntar.",
+      "arreglo": "Fijar el destino de esa noche, aunque sea por el impulso de otra escena: el paciente sigue respirando (la prueba de que la clínica lo cuida para la próxima vez) o está muerto cuando vuelven en el Acto 3. Y una línea en A12 que cierre la deuda que abre A5."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [134, 138],
+      "descripcion": "La salida de Marcos del ala se describe con tres nombres de puerta que el Narrador no puede separar. La página del acto: «sale del ala por la puerta sur, que se abre sin tarjeta», y después «queda parado entre ellos y la puerta de emergencia». A11: «En el extremo sur hay dos puertas» (se enumeran la del ala, «en la pared», y la de emergencia, «en el fondo del pasillo»), la del ala «trabada para los PJs, con el lector en verde», y en el Narrador: «Que el ojito rojo del lector se apague solo cuando Marcos pasa frente a él» (verde vs rojo). El canon dice que la puerta sur es la de emergencia y que Marcos sale delante de ella.",
+      "arreglo": "Una oración limpia en A11: la puerta del ala (lector, sin tarjeta para ellos) y, al sur, la de emergencia que baja al muelle; Marcos sale por la del ala y se queda parado delante de la de emergencia. En la página del acto, quitar «la puerta sur». Unificar el color del lector."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [23, 23],
+      "descripcion": "La apertura del Limpiador dice que «del otro lado alguien reza» sin tirada, y A14 (línea 174) exige Astucia + Consciencia (dif. 2) para oírlo y dice que el Limpiador «lo reconoce». Además, la caja de A14 no incluye el rezo. Ahora la apertura, que es la primera sala de ese jugador, depende de una tirada que el texto del acto da por hecha.",
+      "arreglo": "Unificar: el Limpiador lo oye sin tirada porque lleva semanas oyéndolo (lo dice el canon); la tirada de A14 es para los demás y para distinguir las palabras en latín."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [28, 28],
+      "descripcion": "El costo humano no tiene nombres, y es lo que la guía pide («los durmientes tienen pulsera y cama»). El libro de visitas tiene «varios nombres» con entrada y sin salida (A2), la credencial de A7 es «de un voluntario que, según el libro de recepción, nunca salió», las bolsas de A12 están «rotuladas con nombres» y el paciente que Marcos acaba de vaciar no es nadie. Todas son las mejores ocasiones del acto para que la mesa sienta a una persona.",
+      "arreglo": "Dar dos o tres nombres y usarlos de punta a punta: el voluntario de la credencial (A7) aparece como un renglón del libro (A2) y su cama está en A12 con una pulsera con el mismo nombre. Registrarlo en el canon antes de usarlo."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [130, 150],
+      "descripcion": "Tres cajas describen lo mismo desde el mismo vidrio. La de A11 («camillas en fila bajo la luz roja intermitente… El vidrio no deja pasar ningún sonido. Ven todo. No oyen nada»), la del Velo (línea 34 del acto: «La luz de emergencia del ala parpadea en rojo… el vidrio no deja pasar ni un ruido») y la de A12, que además da olor y temperatura de una sala que nadie pisa («huele a hierro y a desinfectante», «El aire es tibio»). A11 dice «usalas desde ahí, una sola vez», pero A11 tiene su propia caja; el Narrador no sabe cuál leer.",
+      "arreglo": "Dejar una sola caja de llegada en A11 (sin la luz roja ni el vidrio mudo, que dice el Velo) y que la del Velo la continúe. Convertir la caja de A12 en un texto sin olores, para el Narrador que describa las camillas desde afuera, o sacarla."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [100, 100],
+      "descripcion": "Armar un molotov o un aerosol con encendedor «lleva dos turnos» en A8, mientras que la página del acto cuenta «armar un molotov» como un turno con peso (línea 56). También cambia la tirada del escondite: A4 usa Compostura + Sigilo y A10 Destreza + Sigilo para el mismo +1 de ventaja. Tampoco se explica por qué la llama de la mesa no alcanza y la bengala sí: quien probó un molotov en la cara de Marcos va a preguntar.",
+      "arreglo": "Unificar a un turno (el costo ya es 1) y una sola tirada de sigilo. Dar la razón en una frase en A13 o el acto: la bengala quema blanca y larga (magnesio); la llama de la mesa es un chispazo que él mira con curiosidad."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [74, 74],
+      "descripcion": "Elías entra «con un bidón de gasoil abierto en una mano y una bengala encendida en la otra», y el bidón no vuelve a aparecer: ni se usa, ni se derrama, ni lo deja. Un bidón abierto con una bengala es un peligro inmediato para la mesa. También se pierde un detalle del canon: la radio del Guardia, que «una vez» daba la voz de Marcos diciendo su nombre.",
+      "arreglo": "Decir para qué es el bidón (una línea de fuego en el umbral para cortarle el paso a Marcos, que después se apaga) y volver a poner la voz de Marcos por la radio en la apertura del Guardia (línea 24)."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/sectores/somnia-carreteria.md",
+      "lineas": [16, 20],
+      "descripcion": "El texto de «Después se va: solo quería que lo vieran» y la parte del matón que camina a pie están copiados entre el Acto 1 (líneas 84–85) y el sector (línea 20), y esa duplicación puede divergir. Además, el sector dice «dos matones que fuman dentro del auto» (singular) mientras la caja y el Acto 1 ponen «dos sedanes negros».",
+      "arreglo": "Dejar el texto de la persecución por el coche sólo en el Acto 1 y que el sector remita; poner «del auto» en plural o decir en qué sedán están."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [40, 40],
+      "descripcion": "«La única salida es la puerta al pasillo central» se repite casi igual en A3, A7 y A8, y «la ventaja baja 1 más» en A2 y la regla del acto. El cierre formulaico empuja a leer las salas como una lista de plantilla.",
+      "arreglo": "Decirlo una vez en A4 (todas las salas laterales son sin salida) y quitarlo de A3, A7, A8."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [47, 47],
+      "descripcion": "«un ojito rojo encendido, como si los mirara» (A4) es el único diminutivo y el único animismo de las cajas del acto; el símil «como una boca» está dos veces (A10, caja, línea 119; acto, línea 69). Son tics de adjetivo en un texto que, por lo demás, construye con objetos.",
+      "arreglo": "Quitar «ojito» y «como si los mirara» (el lector en rojo ya es el detalle) y cambiar uno de los dos «como una boca»."
+    }
+  ],
+  "lo_mejor": "La página del acto como motor: situación, aperturas con motivo para ir al pasillo de cristal, la Escena del Velo con su caja de 95 palabras, la regla de que Marcos «juega, no mata» con consecuencias medidas (susurro, +1 Peligro, la llave que se puede robar) y un «Después» que cubre suben, no suben, se separan y llaman a la policía. Las salas tienen detalles propios y corporativos que valen más que cualquier adjetivo: el pulsador de emergencia arrancado como «la primera pista de que el sistema está pensado para que nadie salga», el libro de visitas que exige la normativa, el cartel «Entregas planta vieja: solo Marcos firma», el casillero de Marcos con tres camisas idénticas y el casillero que nunca abre."
+}

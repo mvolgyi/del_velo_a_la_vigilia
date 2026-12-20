@@ -1,0 +1,42 @@
+{
+  "_id": "C0mwHRU5qrgsSwap",
+  "_key": "!journal!C0mwHRU5qrgsSwap",
+  "name": "Handout — Elías's Monologue",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 21,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/03-interludio-monologo-de-elias.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "yzEfb0deF8zYZuAZ",
+      "_key": "!journal.pages!C0mwHRU5qrgsSwap.yzEfb0deF8zYZuAZ",
+      "name": "Introduction",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Read aloud in the living room (C3), once the cell is inside and Elías has put the kettle on. It ends at the window; the Question comes later, at dawn (Interlude, “The Question”).</p>\n<section class=\"dvv-leer\"><p>Elías locks the door with three deadbolts, slides a rusty bolt across, and lowers the blinds. Inside it smells of black tobacco and damp. One whole wall is corkboard: photos, clippings from Málaga newspapers, floor plans with coffee stains, red string tying faces to dates. Some of the photos are nine years old, and the sun has turned them blue.</p>\n<p>Elías doesn&#39;t look at you right away. He limps to the kitchen, lights the burner, and comes back with some chipped mugs and a thermos.</p>\n<p>“Here,” he says, and hands you a bitter mate and a couple of mugs of black coffee. “Drink, dammit. Breathe. What you saw in there... your head&#39;s looking for an explanation. There isn&#39;t one.”</p>\n<p>He sits down across from you. He has purple shadows under his eyes and an old scar on the back of his hand.</p>\n<p>“I&#39;m not going to lie to you so you can relax. Those things aren&#39;t the ones from the movies. They don&#39;t run, they don&#39;t need to. They don&#39;t breathe. One of them can take three guys like me. By day, they sleep. And you&#39;re on their list now. So listen up.”</p>\n<p>He raises a finger, gnarled.</p>\n<p>“One: bullets don&#39;t go in. Don&#39;t waste your time. Fire and sun. That&#39;s the only thing that hurts them.”</p>\n<p>He raises the second.</p>\n<p>“Two: phones off. No SIM, no battery. No names on the phone, no little texts, no social media. And don&#39;t even think about going to the cops. They don&#39;t work alone: they&#39;ve got people. Humans like you and me, hooked on their blood. Ghouls, they call them. The one in Somnia&#39;s guardhouse is one.”</p>\n<p>He takes a sip of coffee and lowers his voice.</p>\n<p>“And three. This one cost me my four friends, my garage cell in Huelin. You never go down into the crypt without a plan for dawn. If you&#39;re going into their den, you have to know how you&#39;ll hold out till the sun comes up. If not, you don&#39;t come out.”</p>\n<p>He looks for a while at the leather-bound notebook on the table, full of diagrams and drawn wiring.</p>\n<p>“That was Mara&#39;s. Our tech. She built gadgets that shouldn&#39;t have worked, and they worked. She left it half done.”</p>\n<p>He points with his chin toward the kitchen.</p>\n<p>“In the fridge, all the way in the back, there are three vials of what they make at that clinic. We took them that night. Nine years, and I never knew what to do with them.”</p>\n<p>He rubs his face with both hands.</p>\n<p>“Something else happened to me. One night some voices spoke to me and my eyes opened. Then they killed my friends right in front of me and the voices went quiet.” He shrugs. “I&#39;ll tell you another day.”</p>\n<p>He gets up slowly, goes to the window, and opens the blind two fingers&#39; width. Down in the square, a black sedan sits double-parked, engine off, someone inside.</p>\n<p>“There they are,” he says, without turning around. “They&#39;ve known me for years. Now they know you. Sleep a while if you can. When it gets light, we talk.”</p>\n</section>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

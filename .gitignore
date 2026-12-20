@@ -28,3 +28,6 @@ scratch/
 
 # Archivos de trabajo del skill de diseño (direction.json, capturas del inspector)
 .taste-skill/
+
+# El libro PDF: lo arma la release y se sube aparte (tools/construir-libro.mjs)
+libro/*.pdf

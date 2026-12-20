@@ -1,0 +1,39 @@
+{
+  "_id": "r1QTxIN0XNmYK7ds",
+  "_key": "!items!r1QTxIN0XNmYK7ds",
+  "name": "Pack (Tear)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "H5pPGrjjNT6cYCsV",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Calming Pheromones.</em></p><p>By Tearing, the chemical signal also reaches the cell: for the scene, teammates can reroll a failed roll against fear, induced frenzy, or supernatural terror.</p><p><em>Tear: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-feromonas-de-calma",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-mod-feromonas-de-calma",
+      "camino": "modificado",
+      "mejora": "manada",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

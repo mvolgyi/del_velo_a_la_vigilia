@@ -1,0 +1,46 @@
+{
+  "_id": "gS0krHEkmdu8nH0l",
+  "_key": "!items!gS0krHEkmdu8nH0l",
+  "name": "Vestigial Sense — Resolve + Awareness (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>≈ Second Sight</em></p>\n<p>Every Modified receives it for free with the Operation. The third twin of Second Sight and the Spectral Lens.</p><p>A sensory graft cultured from supernatural tissue: an optic nerve that didn't come from a human donor, an inner ear rebuilt with cartilage from something else. The hidden world isn't seen: it's felt. A directional chill, a metallic taste when the vampire walks into the bar, goosebumps pointing toward the hallway where the ghost is standing.</p>\n<p><strong>System.</strong></p><p>Passive and always on, like Second Sight, without needing a device like the Lens. Faced with a disguised, hidden, or immaterial supernatural being, the Storyteller calls for Resolve + Awareness (Diff. 2; Diff. 3 or 4 if a power conceals it, in which case it's a contest against the concealment pool). It doesn't demand the flesh. The difference from its twins: the Vestigial Sense is visceral, not informative. A success says there's something and where; it never says what it is, not even on a critical. On a failure, nothing is felt. Identifying it takes investigating like everyone else.</p><p><em>Diff. 3 or 4 and against the concealment pool if a power hides the creature; it doesn't demand the flesh.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-sentido-vestigial",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.awareness"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-sentido-vestigial",
+      "camino": "modificado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

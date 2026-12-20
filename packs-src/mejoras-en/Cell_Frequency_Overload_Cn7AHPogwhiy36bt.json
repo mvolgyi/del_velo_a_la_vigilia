@@ -1,0 +1,39 @@
+{
+  "_id": "Cn7AHPogwhiy36bt",
+  "_key": "!items!Cn7AHPogwhiy36bt",
+  "name": "Cell Frequency (Overload)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "OfRFmL1eZGRDgg7u",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Calm Diffuser.</em></p><p>By Overloading, the effect is also tuned to the Cell: for the scene, Cell mates can reroll one failed roll against fear, induced frenzy, or supernatural terror.</p><p><em>Overload: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-difusor-de-calma",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-ilu-difusor-de-calma",
+      "camino": "iluminado",
+      "mejora": "frecuencia-de-celula",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

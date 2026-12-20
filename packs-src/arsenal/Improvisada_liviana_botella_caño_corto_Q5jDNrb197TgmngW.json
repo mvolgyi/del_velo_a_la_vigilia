@@ -7,7 +7,7 @@
   "folder": "vg9D2hi3tw8xzwvf",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Fuerza + Pelea</td></tr><tr><th>Daño</th><td>+1</td></tr><tr><th>Dif. / regla</th><td>Se rompe con fallo total</td></tr><tr><th>Ocultamiento</th><td>Depende</td></tr><tr><th>Recursos</th><td>—</td></tr></tbody></table><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Fuerza + Cuerpo a cuerpo</td></tr><tr><th>Daño</th><td>+1</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>Depende</td></tr><tr><th>Recursos</th><td>—</td></tr></tbody></table><p>Se rompe con fallo total</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",
@@ -28,7 +28,7 @@
         "path": "attributes.strength"
       },
       "d2": {
-        "path": "skills.brawl"
+        "path": "skills.melee"
       }
     }
   },

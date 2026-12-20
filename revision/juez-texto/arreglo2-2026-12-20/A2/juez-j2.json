@@ -1,0 +1,194 @@
+{
+  "unidad": "A2",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {
+      "nota": 3,
+      "motivo": "Casi toda tirada tiene dificultad y grados, y las escenas se abren con situación y salida. Pero el Narrador tiene que improvisar de 4 a 5 cosas que la página debería decir: qué trae y qué hace la ambulancia sin luces que va a buscar al durmiente (l.49), qué da el «más» que promete la página a quien sepa de sistemas o medicina (l.34), qué se hace si capturan a Salas o atacan a Marcos en el rellano (l.25-41), con qué señales se muestra el reloj de la Vigilia mientras corre y cómo se entra al convento de noche para la ruta 2 del Plan (l.82). Además el Plan no define qué cuenta como «respuesta» a la pregunta 3 (l.84)."
+    },
+    "agencia": {
+      "nota": 4,
+      "motivo": "Hay varias maneras de encarar cada problema: seguir el auto, esperar en la torre, ir un día sin Salas, entrar por el río o distraer al matón; cuidar, estudiar o dejar al durmiente; dos rutas a la cripta y tres enfoques combinables. Los fracasos mueven la historia (Marcos en el piso, el corcho arrancado, la ambulancia, el sedán en la esquina) y la lista de «¿Y si…?» cubre lo más obvio. Resta que el enfoque Fuego sale gratis desde la primera noche (kit de la cocina, l.87 y l.83), que la puerta de la Carne casi no tiene escena propia, que el Guardia no tiene su momento y que faltan las salidas más probables: capturar a Salas, atacar a Marcos, bajar ya."
+    },
+    "voz": {
+      "nota": 4,
+      "motivo": "Voseo directo y corto para el Narrador («Contale a la mesa…», «No los ofrezcas», «No lo expliques»), cajas de lectura en plural y presente que no deciden y casi no revelan, y PNJ con voz y tic propios y constantes (Antonio: «Esa no la abre nadie, hijo»; Julián en castellano de España; Elías: «Así no se gana. Así se espera»). Descuentos: el «Qué pasa» de Martiricos (l.18) es un párrafo-pared con cuatro tiradas encadenadas, y la caja de Gaona (l.10-12) termina en descripción y no en algo que invite a actuar."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "El horror es corporativo y por acumulación: sedán negro frente a la casa, tarjeta que no pasa, la curita en el pliegue del brazo y el folleto de Somnia, Rafa «el vigilante de los crucigramas», Fali cantando coplas, Antonio que cobra «por no preguntar», el sedán con el motor encendido en la esquina de Carretería. Lo cotidiano va antes que lo extraño y Marcos llama tres veces, despacio. Pero el costo humano de los durmientes queda sin nombre aunque el canon tiene tres nombres (Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos) y la página dice que «lo dice la pulsera, en código» sin conectar nada (l.47)."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "Hay variedad real (infiltración, dilema moral, vigilia/rezo, trabajo de taller, la visita de Marcos) y la escalera de la presión sube sola. Pero la escalada de la sandbox es débil: nada de lo que pasa las noches 1-3 se ve (el reloj no tiene señales) y el único acontecimiento programado es la ambulancia. La escena 7 (el garaje, una de las salidas principales) está detrás del Plan (l.77-99) y se lee como posterior, y la escena 3 (viales) es un remite de una línea. El Plan, que es el cierre y el motor del Acto 3, es la parte más clara, aunque vacía de umbrales."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "Casi todo cierra con el canon (horarios de Salas, Custodia, Seat, matrícula en la lista de Gálvez, 4 noches, 5 camillas, 8 rondas). Inconsistencias menores: Elías va al convento «de día» (l.30) cuando el canon dice «De día no sale»; el auto de Elías no se acerca a Carretería (l.15) pero la tirada de seguimiento arranca en Carretería (Martiricos l.18); «Datos…» da alarmas apagadas «entren por donde entren» (l.88) cuando el canon lo ata a entrar por la planta vieja; «el reloj corre desde la primera noche» (l.69) frente a «marcá una por cada noche en la que la célula sale» (l.71); la frase «desde ese fallo» del garaje (l.17) no se entiende."
+    }
+  },
+  "nota_global": 6.6,
+  "defectos": [
+    {
+      "categoria": "CANON",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [30, 30],
+      "descripcion": "«¿Y si Elías no quiere ir? … Al convento, de día, sí.» El canon (Interludio) fija «Elías sale de madrugada, a las seis, antes del amanecer, al bar de Paco cuando abre. De día no sale.» Así que de día va al convento (y al garaje con Antonio, l.95) contradice al canon.",
+      "arreglo": "Decidir uno: o Elías no va a ningún lugar de día y el Narrador le hace dar la información a los PJ la noche anterior (y se cambia «de día, sí» por «ni de día»), o se corrige el canon con una excepción explícita («sólo sale de día para ir al convento»). Mientras tanto, quitar la frase."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [15, 15],
+      "descripcion": "La regla del coche («el utilitario viejo de Elías, que maneja él y no se acerca a Carretería», y no va a la torre, l.30) choca con la escena 1: «siguiendo al auto negro desde Carretería» (l.34 y Martiricos l.18: «Seguir el auto negro desde Carretería… Astucia + Conducir»). No se dice con qué coche los PJ siguen el auto, y el del PJ tiene la matrícula quemada (Málaga l.18). El Narrador tiene que inventar el vehículo.",
+      "arreglo": "Aclarar que seguir el auto es opcional (la foto del corcho alcanza para esperar a Salas en la torre) y, si se hace, con qué: taxi/VTC (deja registro, +1 Peligro según Málaga), moto prestada, o Elías las lleva hasta Plaza de la Marina, a la salida de Carretería. Que la tirada de Conducir diga qué cambia con el vehículo."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [34, 37],
+      "descripcion": "«Cualquiera puede ir; un PJ que sepa de sistemas o de medicina va a encontrar más.» Ninguna línea dice qué es ese «más». La notebook de Salas (l.37: «se llevan la notebook», cifrada en el canon) y la agenda no tienen uso para el Informático o el Doctorando: sólo aparecen como causa de detección. La página promete algo que sólo ella puede dar.",
+      "arreglo": "Dar una tirada concreta por oficio: Inteligencia + Tecnología (dif. 3) para abrir la notebook desde el piso de Elías (da el reloj de la Vigilia y la lista de las tres Quimeras con +1 Método), Inteligencia + Medicina (dif. 2) con el historial del F11 que identifica a un durmiente por la pulsera. O quitar la promesa."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [49, 49],
+      "descripcion": "«a las dos noches, la ambulancia sin luces de Somnia lo viene a buscar adonde esté… si lo esconden en el piso de Elías, la ambulancia viene a la plaza de Huelin.» La escena más cargada del Acto 2 queda sin resolver: quién va (¿cuántos ghouls?), qué hace si la mesa la intercepta, qué cuesta (Peligro, presión), si el durmiente se resiste o va solo. Sin esto, «cuidar» es siempre una promesa que se pierde a las dos noches.",
+      "arreglo": "Cuatro líneas: la ambulancia trae un conductor y dos ghouls; si no la interceptan, se lo llevan y la Piedra de Toque del PJ que más lo cuidó sube un escalón (Somnia dice «sabemos quién fue»); si la interceptan, es +2 Peligro (mataron a ghouls) o +1 (sólo los frenaron) y el durmiente queda con ellos pero Somnia no lo vuelve a buscar; el durmiente nunca opone resistencia."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [45, 47],
+      "descripcion": "Los tres durmientes dados de alta son «el que duerme en un banco», «el que descarga cajas», «el del calabozo 1». «No sabe su nombre; lo dice la pulsera, en código.» Ese código es la única pista con el nombre de una persona y no lleva a ningún lado: el libro de visitas del Acto 1 tiene tres nombres con entrada y sin salida (Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos). La guía pide que el costo humano tenga nombre.",
+      "arreglo": "Que cada durmiente lleve una pulsera cuyo código, con Inteligencia + Tecnología (dif. 2) o con la agenda de Salas, se cruza con uno de los tres nombres del libro de visitas. Un nombre por durmiente, y la ambulancia cuando se lo lleva, se lleva a alguien con nombre."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [69, 75],
+      "descripcion": "El reloj de la Vigilia corre «desde la primera noche… lo sepa la mesa o no» (l.69), pero «marcá una por cada noche en que la célula sale» (l.71): son dos reglas. Y si la mesa no lo descubre, no hay ninguna señal para el Narrador sobre cómo mostrar que el tiempo corre (la brief quiere que la mesa sienta que se acaba el tiempo aunque nadie lo diga). Tampoco dice qué hace la Quimera nueva «en Málaga» (dónde aparece, qué busca) ni qué pasa si el reloj completa una segunda vuelta (¿cuatro camillas?).",
+      "arreglo": "Escribir una frase por marca: 1 = el sedán en doble fila ya no está; 2 = un celador de Atarazanas deja de ir; 3 = la ambulancia pasa dos veces por Huelin; 4 = la transferencia. Decir en una línea que la Quimera nueva aparece cerca de la Piedra de Toque con presión más alta y qué tira para huir. Fijar que se cobra sólo la primera transferencia en el acto, o que una segunda deja cuatro camillas."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [25, 41],
+      "descripcion": "La lista «¿Y si la mesa hace otra cosa?» no cubre tres cosas muy probables en una mesa de cazadores con molotovs a mano: capturar o atacar a Salas en la torre (el canon la quiere viva para el Epílogo); atacar a Marcos en el rellano cuando la sal aguanta (l.40, la mesa tiene fuego en el piso); y bajar a la cripta la primera noche sin preparar nada. En los tres el Narrador tiene que decidir en vivo.",
+      "arreglo": "Agregar tres «¿Y si…?»: «¿Y si agarran a Salas? Los matones que la acompañan avisan a Gálvez; ella negocia, ofrece una cosa y huye la noche siguiente; +2 Peligro.» «¿Y si atacan a Marcos en el rellano? No lo destruyen (es el Acto 3); se va y la presión de todos sube un escalón.» «¿Y si quieren bajar ya? Se juega el Plan igual, sin enfoques y con el reloj del amanecer en 8 rondas.»"
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [83, 89],
+      "descripcion": "La pregunta 2 dice «molotovs y bengalas (el baúl del Seat, la cocina de Elías), sal» y el enfoque Fuego pide «al menos tres molotovs o bengalas, sal»: como el piso ya tiene el kit de molotovs (l.41, «el kit de molotovs está ahí mismo») y la sal ya está en el umbral, Fuego es gratis desde la noche 1. «Nuestra Propia Arma» tampoco cuesta nada más allá de inyectarse. Sólo Datos exige trabajo. No hay cantidades en la cocina, así que «al menos tres» no se puede comprobar. Se pierde la sensación de que la mesa llega «con piezas que consiguió ella».",
+      "arreglo": "Fijar en C4 (o acá) cuántos molotovs quedan en el piso (por ejemplo, dos) para que el tercero y la bengala dependan del Seat o de una compra en negro (Ferretería Velázquez, +1 Peligro). Exigir al «que se queda atrás» una escena en el acto (una despedida, una carta) y no sólo la frase."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [84, 84],
+      "descripcion": "«Si no hay respuesta, el reloj del amanecer del Acto 3 empieza en 8 rondas en vez de 6.» No dice qué cuenta como respuesta (¿cualquier frase, una hora más un responsable?) y un Narrador puede leer «8» como más tiempo, cuando es más rondas que aguantar. El Plan es el cierre del acto y esta es su única consecuencia numérica.",
+      "arreglo": "«Con respuesta» = la mesa dice a qué hora bajan, quién sostiene la puerta y quién carga. Reescribir: «…empieza en 8 rondas en vez de 6: tienen que aguantar dos rondas más.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [82, 82],
+      "descripcion": "La ruta 2 del Plan (sacristía del convento) no dice cómo se entra al convento de noche. La página sólo cubre el camino de día («Julián abre a las diez», l.61-65) y el sector Gaona sólo da el portón con ghoul de ronda cada media hora, cámara y +1 Peligro si lo ven; no hay cerradura, tirada ni camino a la sacristía. La mesa puede elegir esa ruta y el Narrador tiene que inventar la entrada.",
+      "arreglo": "Agregar al sector Gaona un «De noche, adentro»: Destreza + Latrocinio (dif. 3) en el portón o trepar por los andamios del cartel de obra con Atletismo (dif. 2); la cámara se apaga con Tecnología (dif. 2); entre dos rondas del ghoul hay diez minutos."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [93, 99],
+      "descripcion": "La escena 7 («El garaje de la célula»), una de las cuatro o cinco salidas principales (da el Seat, el aparato de Mara y el baúl), está después del Plan (escena 6). Quien abre la página a mitad de la sesión lee los siete bloques como una secuencia y concluye que el garaje es posterior al Plan. La escena 3 (viales) ocupa una sola línea de remisión.",
+      "arreglo": "Mover «El garaje de la célula» antes de «El reloj de la Vigilia» (queda 5) y dejar el reloj y el Plan como cierre (6 y 7). Fundir la escena 3 en un bloque «Lo que ya está en el piso» que además remita al cuaderno de Mara."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/sectores/martiricos-laboratorio.md",
+      "lineas": [18, 18],
+      "descripcion": "El «Qué pasa» es un solo párrafo con cuatro tiradas encadenadas (seguir el auto, puerta del río, distraer al matón, qué cuesta ser detectado) con sus fracasos metidos entre punto y coma. A mitad de la sesión el Narrador no encuentra la tirada que busca.",
+      "arreglo": "Pasarlo a cuatro viñetas: «Seguir el auto»; «Entrar por la puerta del río»; «Distraer al matón»; «Si los detectan». Una tirada y un fallo por viñeta."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/sectores/martiricos-laboratorio.md",
+      "lineas": [18, 18],
+      "descripcion": "Seguir el auto con fallo: «el matón los ve en el espejo y esa noche Salas no sube (vuelven el viernes)». «Vuelven el viernes» supone que es martes. No dice si el matón vio caras (¿Peligro? ¿lo cuenta?) y la noche cuenta como salida para el reloj sin nada que mostrar.",
+      "arreglo": "«…vuelven el próximo martes o viernes». Decir si el matón vio caras: sí = +1 Peligro y su descripción llega a Gálvez; no = sólo pierden la noche."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [88, 88],
+      "descripcion": "«Datos, Aparatos y Química… las alarmas de Somnia no suenan, y los ghouls llegan a la cripta dos rondas tarde, entren por donde entren.» El canon (El Acto 2) ata la ventaja a la planta vieja («entran por la planta vieja sin alarma y los ghouls llegan dos rondas tarde»). Con la entrada por el convento no hay alarma de la planta vieja que aislar.",
+      "arreglo": "Cambiar «entren por donde entren» por «si entran por la planta vieja» o fijar en el canon que la ventaja vale por las dos puertas."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [17, 23],
+      "descripcion": "La escalera de la presión llega a 4 y no dice qué pasa después: ¿el PJ cuyo escalón es 4 puede seguir subiendo con otra noche en casa?, ¿se reinicia tras «la Piedra de Toque no vuelve a casa una noche»?, ¿el +1 Desesperación del escalón 3 y 4 se cobra una vez por PJ o cada vez que se muestra? «Bajar la presión» no dice si queda en 1 de forma permanente.",
+      "arreglo": "Una línea: «El escalón 4 es el techo; después de mostrarlo, la presión vuelve a 2 y no cobra otra Desesperación por esa Piedra de Toque. La Desesperación se cobra una sola vez por escalón y por PJ.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [41, 41],
+      "descripcion": "«arranca el corcho de Elías de la pared: nueve años en el piso.» El corcho es también la fuente de las pistas que la mesa tiene para elegir escenas («la foto de Salas en el corcho», l.13 y l.34, el plano de Somnia). No dice si la mesa pierde esa información ni qué cuesta recomponerla.",
+      "arreglo": "Decir que la mesa conserva lo que ya vio, que lo que no copiaron se pierde (el horario de Salas) y que Elías pasa la noche juntando fotos del suelo: una escena de un minuto, sin tirada."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/sectores/huelin-garaje.md",
+      "lineas": [17, 17],
+      "descripcion": "«Somnia sabe que el garaje existió: desde ese fallo, un sedán negro pasa despacio por la Carretera de Cádiz cada noche a la una.» No se entiende si la causa es el fallo de la persiana o que Somnia ya lo sabía, ni qué hace el sedán (¿una amenaza? ¿una consecuencia para la matrícula?). Además «si nadie vigila el pasaje» no dice qué hace el camionero despierto. El Seat llega con nueve años de lona: no hay tirada ni condición (batería, combustible) para sacarlo.",
+      "arreglo": "Reescribir: «Si el fallo despierta al camionero, el sedán aparece cada noche a la una». Añadir una línea al Seat: arranca con puente o con Inteligencia + Artesanía (dif. 2); sin tirada, tarda una noche y cuenta como salida."
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "C",
+      "archivo": "content/sectores/convento-gaona.md",
+      "lineas": [10, 12],
+      "descripcion": "La caja de lectura termina en la descripción de la tapia («sigue hasta perderse detrás de la clínica») y no en algo que invite a actuar: ni un sonido ni un movimiento. La guía pide que cierre abierta.",
+      "arreglo": "Terminar con un detalle vivo: una luz que se enciende en un balcón, el ghoul del chaleco que cruza el portón, el murmullo detrás de la tapia."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [34, 99],
+      "descripcion": "Las tres puertas no están equilibradas en el acto: Método tiene tres escenas con baliza (cuadernos, durmiente estudiado, aislar el rack en el Plan), Fe tiene dos (cuidar al durmiente, rezar) y Carne sólo los viales de la heladera, que «no se ofrece» (l.57). El Guardia no tiene un papel por oficio (la brief reparte por oficio): el Limpiador reconoce el olor a cera (l.65), el Informático y el Doctorando tienen la promesa de «más», pero el Guardia no.",
+      "arreglo": "Dar una escena de Carne: Elías o Mara, con un detalle del cuaderno, que lo pide en una línea («la fiebre se estudia en el cuerpo»). Dar al Guardia un papel: distraer al matón del garaje (Martiricos l.18) con Intimidación o Subterfugio con ventaja por oficio."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/malaga/00-malaga.md",
+      "lineas": [15, 18],
+      "descripcion": "La tabla de tiempos de desplazamiento (a pie, metro, coche) no incluye Martiricos ni Gaona, los dos lugares de las escenas principales. Para el seguimiento del auto (Conducir) y para saber si llegan antes de las once, el Narrador no tiene la distancia.",
+      "arreglo": "Agregar «Del centro a Martiricos, 15 minutos a pie; en coche, 10; de Carretería a la torre, 10»."
+    }
+  ],
+  "lo_mejor": "La escalera de la presión (l.17-23 de 04-acto-2.md): cuatro escalones con detalles concretos y propios (el sedán que no se esconde, la tarjeta que no pasa, la curita en el pliegue del brazo con el folleto de Somnia en el bolsillo), la advertencia «Nunca llegues a este escalón sin haber mostrado el 3» y la regla de que bajar la presión cuesta una noche y cuenta como salida. Con la visita de Marcos con tres golpes, despacio, y la Custodia que aguanta si alguien detrás cree, es el corazón del horror corporativo y da a la mesa una decisión con costo real cada noche."
+}

@@ -14,7 +14,7 @@ De día, turistas y la taquillera, Rocío, que cierra puntual: "Se cierra a las 
 
 ## Qué se consigue
 
-- Vigilancia: con prismáticos se distinguen los tejados de la calle Gaona y quién entra al convento. @tirada{attributes.wits+skills.awareness|2|Astucia + Atención}.
+- Vigilancia: con prismáticos se distinguen los tejados de la calle Gaona y quién entra al convento. @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia}.
 - Un punto de encuentro con salidas por tres caminos distintos.
 - Ver amanecer: el horizonte del este es el primero en encenderse. Saber cuántos minutos faltan para el sol no es poca cosa.
 

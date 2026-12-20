@@ -7,7 +7,7 @@
   "folder": "INScTYsqQGcEdcCX",
   "sort": 700,
   "system": {
-    "description": "<p><em>≈ Presagio</em></p>\n<p>Un algoritmo entrenado con todo lo que la célula grabó, corriendo en un teléfono reforzado, susurrando probabilidades a un auricular.</p>\n<p><strong>Sistema.</strong></p><p>Se fuerza el prototipo al inicio de la escena con Astucia + Tecnología (dif. 2). Con éxito, durante la escena el Iluminado no puede ser emboscado ni sorprendido (el Motor ve el patrón antes de que pase), y una vez por escena puede obligar a repetir una tirada recién resuelta, propia, de un aliado o de un enemigo, quedándose con el segundo resultado.</p>\n<p><em>Activación — Forzar el prototipo: incluí los dados de Desesperación de la Célula en la tirada.</em></p>",
+    "description": "<p><em>≈ Presagio</em></p>\n<p>Un algoritmo entrenado con todo lo que la célula grabó, corriendo en un teléfono reforzado, susurrando probabilidades a un auricular.</p>\n<p><strong>Sistema.</strong></p><p>Se fuerza el prototipo al inicio de la escena con Astucia + Tecnología (dif. 2). Con fallo, el Motor no engancha el patrón esa escena. Con éxito, durante la escena el Iluminado no puede ser emboscado ni sorprendido (el Motor ve el patrón antes de que pase), y una vez por escena puede obligar a repetir una tirada recién resuelta, propia, de un aliado o de un enemigo, quedándose con el segundo resultado.</p>\n<p><em>Activación — Forzar el prototipo: incluí los dados de Desesperación de la Célula en la tirada.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

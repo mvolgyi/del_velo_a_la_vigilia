@@ -1,0 +1,46 @@
+{
+  "_id": "GTeq20yFc3AWodyS",
+  "_key": "!items!GTeq20yFc3AWodyS",
+  "name": "Illuminate — Charisma + Insight (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "DWIGCWPWQ5ZCDDV3",
+  "sort": 400,
+  "system": {
+    "description": "<p><em>Illuminate</em></p>\n<p>A contagious calm. Wherever the Imbued is, panic doesn't catch.</p>\n<p><strong>System.</strong></p><p>Charisma + Insight (Diff. 2) kindling the Spark. Mortals present (up to successes × 2 people) become immune to mass panic and supernatural terror for the scene, and follow the Imbued's reasonable instructions to get to safety without arguing. It doesn't work on the cell (the hunters already chose to look) and it doesn't control minds: calmed people are still people. On a failure, the panic runs its course.</p>\n<p><em>Activation — Kindle the Spark: add the Cell's Desperation dice to the roll.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-iluminar",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.charisma"
+      },
+      "d2": {
+        "path": "skills.insight"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-imb-iluminar",
+      "camino": "imbuido",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

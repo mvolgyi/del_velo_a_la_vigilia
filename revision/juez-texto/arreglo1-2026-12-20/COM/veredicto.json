@@ -1,0 +1,466 @@
+{
+  "unidad": "COM",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 4.0,
+    "agencia": 4.0,
+    "voz": 4.0,
+    "tono": 4.5,
+    "ritmo": 4.0,
+    "coherencia": 3.0
+  },
+  "nota": 7.56,
+  "notas_por_juez": [
+    7.38,
+    7.75
+  ],
+  "spread": 0.37,
+  "pasa": true,
+  "motivos": [],
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        144,
+        155
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "G10 dice que la cámara de la reja 'cubre todo el pasillo y su imagen sale en G9' y que el agente de monitores se da cuenta 'en segundos' si la tapan, pero no da ninguna tirada ni condición para cruzar G10 sin que lo vean. G1 ('Colarse: G3, G10, G4, G5') y G3 (la puerta de personal a las 02:30) mandan a la mesa justo por ahí. El DM tiene que inventar si la cámara los ve, cuándo mira el agente y qué cuesta.",
+        "G10 es el paso obligado para colarse (G3 -> G10 -> G4, G5, G8, G9), y el Narrador dice: «La cámara de la reja cubre todo el pasillo y su imagen sale en G9: si alguien la tapa, el agente de monitores se da cuenta en segundos». No dice qué pasa con quien simplemente camina por G10, ni cuándo mira el agente de G9, ni cuál es el punto ciego. Las tiradas de G10 sólo cubren las rondas, no la cámara."
+      ],
+      "arreglo": [
+        "En G10 añadí una tirada para cruzar a la vista de la cámara (por ejemplo Astucia + Tecnología o Sigilo dif. 3, o 'sin tirada si G9 está vacía o es el relevo') y el resultado: éxito, nadie ve; fallo, el de monitores baja en tres minutos. Que G9 y G10 digan lo mismo.",
+        "Agregar una regla en «Qué pasa»: el agente de monitores mira G10 cada pocos minutos; cruzar el pasillo sin que lo vean es Destreza + Sigilo (dif. 2) o cruzar justo en la ronda del 15/45 a espaldas de los agentes; con fallo, baja a mirar en tres minutos. O decir que la cámara sólo ve la reja y no el tramo G3-G4."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        221,
+        221
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "G14: 'La pulsera se corta sin tirada, en la celda; cortada, Somnia no lo ubica por el código. Sin cortar, la ambulancia lo busca la noche siguiente.' El Acto 2 (sección 2) dice que si lo cuidan 'a las dos noches, la ambulancia sin luces lo viene a buscar adonde esté', sin mencionar la pulsera. Dos plazos y dos reglas para el mismo reloj.",
+        "G14: «La pulsera se corta sin tirada... cortada, Somnia no lo ubica por el código. Sin cortar, la ambulancia lo busca la noche siguiente», pero en la misma sala: «Llevárselo es +1 Peligro: Somnia sabe quién fue». La página del Acto 2 dice que a quien cuida al durmiente la ambulancia lo busca «a las dos noches... adonde esté». Tres versiones de cuánto tarda Somnia y si la pulsera importa."
+      ],
+      "arreglo": [
+        "Unificar con el canon: o la pulsera es lo que los ubica y cortarla gana tiempo (y se corrige el Acto 2), o G14 dice que cortarla los gana dos noches y el plazo de base es el del Acto 2.",
+        "Unificar con el Acto 2: sin cortar, a las dos noches; cortada, la ambulancia tarda más o no lo ubica, pero Somnia sabe quién fue. Decir en G14 qué gana la mesa con cortar la pulsera (+1 noche, por ejemplo)."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        71,
+        75
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La foto del muelle de la noche del apagón en la pizarra de G4 es lo único que dice 'qué sabe la policía' del PJ, pero no se dice qué muestra (¿se ven caras?, ¿Marcos?) ni qué consecuencia tiene que la mesa la vea o se la lleve. Es el mejor gancho de la sala y queda como color.",
+        "G4: «Fallo en la primera: la agente se quita un auricular y pregunta si buscan a alguien; sin una excusa, llama al control»: no dice qué cuesta que llame al control (Peligro, G2 avisado). Además la foto del muelle «tomada desde una cámara de tráfico», con nota de Gálvez, contradice en el tono a G5 («Tiene cuatro nombres de empleados... y ninguna foto»): una foto del muelle de la noche del apagón podría mostrar a los cuatro."
+      ],
+      "arreglo": [
+        "Decir en 'Qué hay' qué se ve (la cadena del muelle, un coche, ninguna cara nítida) y en 'Qué pasa' qué cambia: que sepan que la policía no los busca todavía, o una línea sobre qué hace la agente si falta la foto.",
+        "Decir que el fallo es +1 Peligro y el agente de G2 queda avisado; aclarar que la foto es del muelle vacío o del camión de Somnia y no muestra caras, o ajustar G5."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        93,
+        93
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "G5: 'Solo se quiebra si lo graban', pero ninguna sala dice cómo grabarlo (G6 y G7 graban a otros, no a él) y, a la vez, la Intimidación con fotos del sobre ya hace que 'ceda' con un éxito. Quedan dos reglas distintas para quebrarlo.",
+        "No hay «¿Y si…?» para dos salidas probables de la mesa en G5: que agredan, secuestren o maten a Gálvez (el Acto 2 dice +2 Peligro por matar a un matón, pero un policía es otra cosa), y que un PJ detenido intente fugarse por su cuenta: G11 sólo dice «Una fuga por el garaje (G12): +1 Peligro y una orden de busca», sin tirada ni ruta para quien está dentro de la celda sin llaves."
+      ],
+      "arreglo": [
+        "Cambiar a 'Solo confiesa del todo si lo graban' y decir cómo (un móvil en G5 con la tirada de G2 si pasa un objeto, o la grabación de G7 si interroga a un PJ), o borrar la frase.",
+        "Agregar en G5 un «¿Y si lo atacan?»: la comisaría entera cierra filas, +2 Peligro y orden de busca para los cuatro. En G11, un «¿Y si el detenido se fuga?»: remitir a la ruta de G14 con la dificultad subida y decir qué hacen los otros tres."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        197,
+        211
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "G13 dice que la voz canta 'desde las 02:00', pero G1 lo hace fichar cuarenta minutos en G11 y a las 03:00 lo lleva a G7 por veinte minutos; G14 lo describe 'sigue cantando' en la celda y G13 'Las tres celdas están ocupadas' como si siempre fuera así. Un PJ que escuche a las 03:10 oye una celda vacía.",
+        "G13: «Las tres celdas están ocupadas: el durmiente (G14), el chico (G15) y el borracho (G16)». G1 (línea 31) dice que antes de las 02:00 G14 está vacía y que después de las 04:30 ya se llevaron al durmiente, y que el chico sale a las 07:00 y el borracho a las 09:00. La caja de G13 y la de G14 muestran siempre al durmiente cantando. Además G11 dice que un PJ detenido «va acá» (G16), es decir, la celda de G16 puede no ser la única ocupada ni libre."
+      ],
+      "arreglo": [
+        "En G13 y G14: 'canta desde las 02:40, menos los veinte minutos en que Gálvez lo tiene en G7'. En G13 Qué hay: 'tres celdas ocupadas, salvo la 1 durante el interrogatorio'.",
+        "En G13 y en G14, condicionar al horario: «Entre las 02:00 y las 04:30 las tres celdas están ocupadas; antes y después de ese tramo, la 1 está vacía». Decir en G16 o G11 qué pasa si hay un PJ detenido y la celda se llena."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        103,
+        103
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "G6: el párrafo de 'Qué pasa' mezcla la escena (lo que dice el durmiente y el de traje), la entrada al cuarto, la copia de la grabación y el fallo en un solo bloque de más de diez oraciones; la tirada de entrada no dice por dónde se entra (la puerta es G5) ni a qué hora conviene. El DM tiene que releerlo para saber qué tira primero. Además '¿Dónde reza?' se lee como 'Somnia no sabe dónde reza', cuando Somnia tiene a la Priora en la cripta.",
+        "G6 «Qué pasa», G7 (115), G8 (127), G9 (140) y G12 (190) son cada uno un solo párrafo de 150-250 palabras con entre cuatro y seis tiradas encadenadas y sus consecuencias (por ejemplo G6: sigilo, copia, marca, fallo, diez minutos, +1 Peligro, todo seguido). A mitad de sesión el Narrador no encuentra rápido qué se tira para qué. G2, G5 y G14 sí usan viñetas."
+      ],
+      "arreglo": [
+        "Partir en viñetas: cuándo (03:00 con Gálvez fuera, por G5), entrar (Sigilo), copiar (Tecnología), fallo. Reemplazar 'Se aprende que Somnia no sabe qué quiere decir' por lo que de verdad se aprende (que Somnia necesita saber qué escuchan los durmientes).",
+        "Pasar a viñetas, una por intención de la mesa («Entrar sin que lo noten», «Copiar la grabación», «Si fallan»), como en G2 y G5. Mantener el texto, cambiar la forma."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        21,
+        22
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G1: '01:00. El hombre de traje de Somnia llega y espera en G6 hasta el traslado' y '02:00. La Policía Local trae al durmiente'. Si Gálvez se entera por la pulsera recién a las 02:00 (G14), ¿por qué Somnia ya tiene a un hombre sentado una hora antes? El orden de causas está invertido y un jugador atento lo nota."
+      ],
+      "arreglo": [
+        "Dar el porqué en el texto (y en el canon, que lo fija): la Local avisó por radio a las 01:00 de un paciente descalzo en la Alameda y Gálvez llamó a la tarjeta; el de traje llega a esperar a que lo traigan. O mover su llegada a las 02:15."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        108,
+        118
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G7 es la sala del PJ detenido, pero no dice cuándo lo interrogan. A las 03:00 Gálvez está con el durmiente, a las 23:00 fuma, 'interroga Gálvez o un agente de Judicial'. El DM no sabe si el interrogatorio es a la media hora de ingresar, a las 03:20 o a las 05:00, ni quién lo hace, y de eso depende si el de traje (que llega a la 01:00) ya está mirando."
+      ],
+      "arreglo": [
+        "Añadí una línea: 'Si un PJ ingresa antes de la 01:00, lo interroga un agente de Judicial sin el de traje (la tirada pierde el +1 Peligro de «Somnia también»); desde la 01:00 hasta las 03:00 lo hace Gálvez, y a las 03:20 si Gálvez estaba con el durmiente.'"
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        91,
+        93
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G5 dice que con fotos del sobre y de la lista, Manipulación + Intimidación (dif. 2) hace que Gálvez ceda, cuente y suelte a un detenido. El Narrador dice: «Acorralado, quema la lista, llama a la tarjeta y se ampara en el procedimiento. Solo se quiebra si lo graban». No queda claro si la prueba que sirve es la foto (que el Narrador no considera suficiente) o una grabación (que ningún bullet pide). El Narrador no sabe qué prima ni si hay una tirada para grabar."
+      ],
+      "arreglo": [
+        "Unificar: o «Solo se quiebra si ve que tienen pruebas (fotos o grabación)», o agregar una tirada (Tecnología, dif. 2) para grabar la conversación en el despacho y que la grabación sea la prueba que baja la dif. de la Intimidación."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        115,
+        118
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G7 es el interrogatorio del PJ detenido, pero G1 y G6 dicen que a las 03:00 Gálvez ocupa G7 con el durmiente veinte minutos y no dicen cuándo interroga a un PJ. Falla: «la policía tiene un nombre, y Somnia también (+1 Peligro)», y más abajo «Si el PJ habla, cuesta +1 Peligro y un escalón de presión»: no se distingue hablar de fallar, ni si se suma. «¿Y si el PJ acepta hablar? Que dé lo que quiera» deja la consecuencia al Narrador."
+      ],
+      "arreglo": [
+        "Fijar cuándo interroga a un PJ (p. ej. 03:30, después del durmiente, con el de traje en G6), separar «falla la tirada» (la policía tiene un nombre, +1 Peligro) de «habla por su voluntad» (+1 Peligro y un escalón por cada Piedra de Toque nombrada) y decir que no se acumulan."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        127,
+        128
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Orden de busca» aparece como consecuencia en G2 (línea 49), G8 (línea 127) y G11 (línea 177) y no se dice qué hace: ni quién busca, ni durante cuánto, ni cómo pesa sobre las salidas de Acto 2 (el Acto 2 sólo dice que Gálvez «empieza a buscar con nombre y foto»). El Narrador tiene que inventar el peso de la sanción más cara de la página."
+      ],
+      "arreglo": [
+        "Definir una vez, en G1, qué es la orden de busca (p. ej. la Policía Nacional vigila las estaciones y el piso de Elías a partir de la noche siguiente, +1 Peligro por noche fuera si salen de día) y remitir desde G2, G8 y G11."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        138,
+        140
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G9: «Dos agentes cubren la sala: uno atiende la radio y el otro, los monitores». Para apartarlos hay dos vías: el pulsador de G2 (corren los dos) o «un detenido que arma jaleo en G13 (baja uno, tres minutos)». La segunda vía deja un agente en la consola, y «Con los dos agentes adentro no se toca la consola». La vía de G13 no sirve para lo que dice."
+      ],
+      "arreglo": [
+        "Quitar la vía de G13, o decir que con uno solo en la sala la tirada de Tecnología sube a dif. 4 y el agente mira el monitor; o que el jaleo debe ser en dos puntos a la vez."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        167,
+        174
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "G11: 'Cuánto dura.' y 'Cómo salen:' son párrafos sueltos fuera de la plantilla (no van en negrita ni dentro de Qué pasa). Es la tabla que más va a consultar el DM con un PJ detenido y está entre dos bloques de lo demás. 'Armado en el arco: sale a la mañana' no dice a qué hora.",
+        "Frases ambiguas: G11 «Lo de Somnia que un PJ lleve en los bolsillos se anota y llega a Gálvez» (¿una tarjeta, un frasco, el Compuesto A?); G12 «Sacar a alguien por acá es +1 Peligro (el mismo de G14 si es el mismo PJ)» (¿el mismo +1 o no se suma?). Además G11 usa «Cuánto dura.» y «Cómo salen:» como títulos sin negrita, fuera de la plantilla."
+      ],
+      "arreglo": [
+        "Ponerlos en negrita como bloques propios (**Cuánto dura.** / **Cómo salen.**) y dar hora en cada línea (07:00, a media mañana, 09:00).",
+        "Decir qué objetos son «de Somnia»; escribir «no se suma con el de G14 si es el mismo PJ en la misma noche». Poner los dos títulos de G11 en negrita."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        103,
+        215
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "En G6 y en el Acto 2 el durmiente repite «Ella reza. Me pide que vuelva». En G14, hablándole, 'dice que la mujer le dijo que se despertara, que ya vienen a buscarlo y que no quiere volver a dormirse'. Es el mismo personaje y la misma voz, con dos mensajes opuestos y sin que el texto lo marque como cambio a propósito."
+      ],
+      "arreglo": [
+        "Hacer que G14 conserve la frase del Acto 2 y agregue lo nuevo ('Me pide que vuelva. Yo no quiero volver'), o aclarar que cuando está despierto contradice lo que dice dormido."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        226,
+        227
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G14 es la única sala de la unidad donde la mesa tiene la elección Fe/Método/Carne más clara («Cuidarlo sin pedir nada es una escena de Fe; estudiarlo, de Método»), pero la página no da ninguna baliza ni remite a dónde se cobra; las balizas están en el Acto 2. Tampoco dice adónde llevan al durmiente una vez fuera, ni qué hacen con él a las 04:30 si ya lo sacaron y el sedán llega."
+      ],
+      "arreglo": [
+        "Remitir en una línea a la escena «El durmiente dado de alta» del Acto 2 donde se mueven las balizas, y decir adónde sigue el sedán al encontrar la celda vacía (G12 ya lo insinúa)."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        190,
+        190
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G12: 'Qué pasa' es un solo párrafo con dos tiradas, el éxito y fallo de cada una, y una regla final ('Si el durmiente ya no está…'). Es la sala del clímax a las 04:30 y es la más difícil de leer en vivo."
+      ],
+      "arreglo": [
+        "Pasar a tres viñetas: ver la entrega (Sigilo dif. 3), colarse con el sedán (Atletismo dif. 3), y '¿Y si el durmiente ya no está?'."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        14,
+        14
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El costo humano no tiene nombres: la pareja del vestíbulo, el chico, el borracho ('No le pongas nombre propio: nadie en la comisaría lo llama de otro modo que «el del escaparate»'). La guía de estilo pide que las víctimas con nombre pesen. El chico y los padres son el único peso emocional de la sala y quedan anónimos."
+      ],
+      "arreglo": [
+        "Dar nombre al chico (y apellido a los padres, que la madre diga el nombre en G1). El borracho puede seguir siendo 'el del escaparate' como decisión de los agentes, pero el texto del Narrador no tiene que prohibir el nombre."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        45,
+        45
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G2: la tirada de Latrocinio baja a dif. 2 'mientras el del mostrador está en el bar', pero a las 02:30 es el agente de G3 el que se va y el que mira el monitor de G2 sigue ahí; no se explica por qué se facilita (G1 dice 'el del arco, solo'). Además G8 pone +1 Peligro por arma sin que el tope '+2 por visita, sin contar pelea ni fuga' diga si cuenta el robo."
+      ],
+      "arreglo": [
+        "Explicar en G2 que a las 02:30 el del arco está solo y distraído atendiendo el teléfono del mostrador; en G1 aclarar si el tope incluye el robo de armas."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        6,
+        6
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El intro dice 'Somnia tiene amigos aquí', pero el resto del texto del Narrador es rioplatense ('acá', 'dejá', 'elegí'). Es texto para el Narrador, no un diálogo."
+      ],
+      "arreglo": [
+        "'Somnia tiene amigos acá'. Revisar el resto de la página por peninsulismos en el texto del Narrador."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        190,
+        192
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G12 repite lo que ya dice G14 (la ruta del garaje, +1 Peligro 'el mismo de G14 si es el mismo PJ') y G5 y G11 vuelven a listar las salidas de Gálvez. El DM busca la misma regla en cuatro salas y el costo se repite con variantes."
+      ],
+      "arreglo": [
+        "Dejar el costo (+1 Peligro por llevarse al durmiente) una sola vez en G14 y en G12 remitir a G14; poner en G1 una línea que resuma 'Cómo se sale' con remisiones."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        236,
+        238
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "G15 Para el Narrador: «La celda donde pasó la noche Elías Roca... si él está con los PJ, se queda mirando la cruz». Elías no entra a la comisaría (es el lugar que descarta y el Acto 2 dice que no sale de día ni de noche a Somnia); un Narrador no sabe cuándo se daría eso. Además «Es el costo humano de la noche» explica el efecto en vez de mostrarlo."
+      ],
+      "arreglo": [
+        "Reformular: «Si un PJ muestra después la cruz a Elías (con una foto o contándosela)...», o cortar esa frase y dejar que G4 y G7 cubran el reencuentro. Cortar la frase del costo humano; los padres y el chico ya lo muestran."
+      ]
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "C",
+      "archivo": "content/salas/comisaria-interior.md",
+      "lineas": [
+        97,
+        105
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La caja de G6 describe al hombre de traje sentado, pero el Narrador dice «Fuera de esas horas, la sala está vacía». Lo mismo con G14, que siempre muestra al durmiente cantando aunque antes de las 02:00 y después de las 04:30 no está. Varias cajas (G2, G7, G9) terminan en un objeto quieto y no en un movimiento o un sonido que invite a actuar."
+      ],
+      "arreglo": [
+        "Marcar en el encabezado de G6 y G14 que la caja es para el horario en que están (o dar una variante de una línea para la sala vacía) y cerrar las cajas con un estímulo («una puerta se cierra a lo lejos», «el pulsador parpadea»)."
+      ]
+    }
+  ],
+  "sha": "c909daceb31f22dc",
+  "lo_mejor": [
+    "El reloj de la noche de G1: una tabla de horas con las salas entre paréntesis que organiza toda la comisaría, deja ventanas reales para colarse (02:30, relevo de las 06:00), junta los tres usos del brief (Detenido / Visitar / Colarse) y pone un tope de Peligro por visita. Y el motivo del durmiente: la pulsera con código, el traslado firmado sobre el mostrador, el sedán a las 04:30 y las salidas con costo distinto (garaje, Gálvez, dejarlo) hacen que salir con algo útil sea posible si piensan.",
+    "El reloj de la noche de G1 y los tres atajos «Detenido / Visitar / Colarse»: ponen en una sola página los horarios, las rondas, el traslado de las 04:30 y los costos, y cada sala se engancha ahí. G14 es la mejor sala: la ruta en cuatro pasos, el papel firmado que baja la dificultad, la salida barata por Gálvez y el costo en Peligro. G15 y G16 le ponen cara humana a la burocracia: el chico, la pareja que espera en el vestíbulo, la cruz de hace nueve años. La amenaza es el papel con tu nombre (sobre, lista de matrículas, ficha, traslado hospitalario), tal como pide el brief."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "PiZIumcwjyusHD5k",
+  "_key": "!actors!PiZIumcwjyusHD5k",
+  "name": "Port Delivery Van",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/furgoneta-ghoul.webp",
+  "folder": "SBb8tzJiywySVLxM",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Port Delivery Van",
+    "actorLink": false,
+    "disposition": 0,
+    "width": 2,
+    "height": 4,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/furgoneta-ghoul.webp",
+      "fit": "contain"
+    },
+    "displayName": 30,
+    "lockRotation": false
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Vehicle · 3 seats"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 0
+      },
+      "social": {
+        "value": 0
+      },
+      "mental": {
+        "value": 0
+      }
+    },
+    "exceptionaldicepools": {},
+    "health": {
+      "max": 9,
+      "value": 9,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 0,
+      "value": 0,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 0,
+      "strongest": 0
+    },
+    "description": "<p>A white Renault Trafic with a half-peeled “Logística Costa del Sol” decal. A Somnia @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} uses it to pick up crates at the port that the clinic doesn't want going through normal customs. Three seats up front; in back, a windowless cargo area.</p><p><strong>Cargo:</strong> crates of reagents with labels in German, a portable cooler with bags of plasma, and, badly hidden under a tarp, a crate with @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.C9FmdnppITizz2QD]{two heavy pistols} that Joaquín threw in “for the same price.”</p><p><strong>Glove compartment:</strong> forged delivery notes and a port security pass.</p><table class=\"dvv-ficha\"><tbody><tr><th>Seats</th><td>3</td></tr><tr><th>Structure</th><td>9</td></tr><tr><th>Handling</th><td>-1</td></tr><tr><th>Armor</th><td>0</td></tr><tr><th>Speed</th><td>slow</td></tr></tbody></table>",
+    "privatenotes": "<p>The ghoul leaves it at the loading docks with the keys in the ignition while he argues with Joaquín. Stealing it is easy; getting it out of the port compound isn't: port security asks for the pass (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.subterfuge\" data-dificultad=\"2\" data-label=\"Manipulation + Subterfuge\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Subterfuge</a>).</p><p>No GPS: Somnia doesn't track it, but the ghoul will notice it's missing within an hour and warn Marcos. The delivery notes are a clue to what the clinic is receiving (Method).</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "vehiculo",
+      "vehiculo": {
+        "id": "furgoneta-ghoul",
+        "tipo": "furgoneta",
+        "plazas": 3,
+        "estructura": 9,
+        "maniobra": -1,
+        "blindaje": 0,
+        "velocidad": "lenta",
+        "ancho": 2,
+        "largo": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

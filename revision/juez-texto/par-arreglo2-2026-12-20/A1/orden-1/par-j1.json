@@ -1,0 +1,76 @@
+{
+  "criterios": {
+    "mesa": {
+      "gana": "Y",
+      "fuerza": 3,
+      "motivo": "Y convierte la persecución en reglas que el DM puede correr sin improvisar: dónde está Marcos según la ventaja, qué es un turno (correr es gratis), qué suma y qué resta, los tres finales del tope, qué hace el rehén. Agrega el fallo de varias tiradas (grabador, impresiones, consola, camisas, cajas), los nombres de los tres desaparecidos y qué pasa si el fuego prende en A8. X deja esas cosas al DM."
+    },
+    "agencia": {
+      "gana": "Y",
+      "fuerza": 3,
+      "motivo": "Y prevé salidas que X no tenía: salir todos por el vidrio, que Marcos se lleve a alguien y la mesa lo siga o no, el atrincheramiento con Elías golpeando la puerta, incendiar el vestuario con costo real, la cadena que se rompe sin sumar Peligro. Los fallos tienen consecuencia en vez de ser un vacío."
+    },
+    "voz": {
+      "gana": "Y",
+      "fuerza": 1,
+      "motivo": "Y elimina el «ojito rojo, como si los mirara» y otros toques, y la caja nueva de A12 es más sobria; el texto del DM queda más directo («Describí dos turnos de oscuridad»). La aclaración «Esta caja no se lee antes del Velo» es útil. Diferencia leve."
+    },
+    "tono": {
+      "gana": "Y",
+      "fuerza": 1,
+      "motivo": "Y suma detalles concretos: la voz de Marcos en la estática, «desde ahora lo que les pase no lo registra nadie», el puño de camisa, la puerta que todavía se mueve «como si alguien acabara de soltarla», la pulsera con código y la «anemia, transfusión» a la mañana. Pierde el ojito rojo, pero en balance gana."
+    },
+    "ritmo": {
+      "gana": "Y",
+      "fuerza": 1,
+      "motivo": "La persecución queda más estructurada y con tres cierres distintos; el muelle gana la línea de fuego y la salida ordenada de Elías. Algo más largo, pero la extensión acompaña lo central."
+    },
+    "coherencia": {
+      "gana": "Y",
+      "fuerza": 2,
+      "motivo": "Y arregla contradicciones y huecos: la llave del desbloqueo pasa de «consola de recepción» a cilindro del control de acceso (A2) de los dos lados; la tarjeta del médico se explica contra el lector verde del ala; la credencial de A7 se liga a Carmen Fajardo Gil del libro de A2; armar el molotov cuesta un turno en A8 y en la regla; el éxito del escondite en A4/A10 coincide con la regla de la ventaja; el Peligro del muelle es explícito."
+    }
+  },
+  "diferencias": [
+    {
+      "archivo": "content/cronica/01-acto-1.md",
+      "que": "Persecución reescrita: ventaja con posición de Marcos, correr gratis, turno definido, turnos que suman, tres finales del tope (muelle, segunda captura con rehén, atrincheramiento con Elías).",
+      "a_favor": "Y"
+    },
+    {
+      "archivo": "content/cronica/01-acto-1.md",
+      "que": "Muelle: Peligro explícito si no rompen la cadena, línea de fuego de Elías y salida ordenada, caso nuevo de todos fuera por el vidrio.",
+      "a_favor": "Y"
+    },
+    {
+      "archivo": "content/cronica/01-acto-1.md",
+      "que": "Gancho: voz de Marcos en la radio, monitores sin batería; el éxito en la Escena del Velo ahora depende de que nadie falle; la salida de Marcos del ala queda ubicada.",
+      "a_favor": "Y"
+    },
+    {
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "que": "Resultados de fallo en grabador, impresiones, consola, camisas y cajas; nombres de los tres desaparecidos y credencial ligada a uno de ellos.",
+      "a_favor": "Y"
+    },
+    {
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "que": "A2: la llave abre el cilindro de desbloqueo del control de acceso (antes «consola de recepción»); A5: la tarjeta del médico se explica contra el lector del ala.",
+      "a_favor": "Y"
+    },
+    {
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "que": "A4, A8, A10: el escondite exitoso suma 1 y el fallo resta; armar un molotov cuesta un turno; incendiar el cuarto tiene consecuencias definidas; se quitan «ojito rojo» y «carro».",
+      "a_favor": "Y"
+    },
+    {
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "que": "A12 con caja de lectura más sobria y aclaración de cuándo se lee; los pacientes siguen vivos, con pulseras con código; A13: el Limpiador oye el rezo sin tirada y los demás con tirada.",
+      "a_favor": "Y"
+    }
+  ],
+  "global": {
+    "gana": "Y",
+    "fuerza": 3,
+    "motivo": "Y es claramente mejor para correr en la mesa: reglas de persecución cerradas, fallos con consecuencia, salidas alternativas previstas y datos que cierran entre páginas. Los cambios de voz y tono son leves y también favorables."
+  }
+}

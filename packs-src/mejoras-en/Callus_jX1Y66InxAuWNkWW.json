@@ -1,0 +1,39 @@
+{
+  "_id": "jX1Y66InxAuWNkWW",
+  "_key": "!items!jX1Y66InxAuWNkWW",
+  "name": "Callus",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "H5pPGrjjNT6cYCsV",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Tactile Memory.</em></p><p>Violent readings no longer cost Willpower.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-memoria-tactil",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-mod-memoria-tactil",
+      "camino": "modificado",
+      "mejora": "callo",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

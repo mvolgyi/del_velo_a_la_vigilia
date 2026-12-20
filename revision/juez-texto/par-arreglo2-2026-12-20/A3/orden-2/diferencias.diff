@@ -1,0 +1,183 @@
+--- X.md
++++ Y.md
+@@ -26,8 +26,8 @@
+ **Lo que trae el Plan.** Antes de empezar, mirá qué enfoques preparó la célula en la Encrucijada II (Acto 2, «El Plan») y anotalos a la vista:
+ - **Fuego, Fe y Sacrificio:** la puerta de piedra del pasillo lateral (E6) aguanta un turno más sin tirada.
+-- **Datos, Aparatos y Química:** las alarmas de Somnia no suenan y los ghouls de refuerzo (los dos de la antecámara, E2, y el de la bajada, B12) llegan a la cámara en cuatro rondas en vez de dos. Con los cuadernos de Salas estudiados, desconectar a un durmiente no pide tirada (E4).
++- **Datos, Aparatos y Química:** las alarmas de Somnia no suenan y los ghouls de refuerzo llegan a la cripta dos rondas tarde. Con los cuadernos de Salas estudiados, desconectar a un durmiente no pide tirada (E4).
+ - **Nuestra Propia Arma:** quien se inyectó el Compuesto A carga a un durmiente sin tirada y aguanta a Marcos cuerpo a cuerpo sin retroceder.
+ - **El aparato de Mara** terminado (Acto 2, el garaje): quien lo lleva oye venir a Marcos una ronda antes; no hay sorpresa.
+-- **Sin plan para el amanecer:** el reloj empieza en 8 rondas en vez de 6. El reloj es lo que hay que aguantar, no un plazo: más rondas son más rondas de caza.
++- **Sin plan para el amanecer:** el reloj empieza en 8 rondas en vez de 6.
+ 
+ ## 1. El Descenso
+@@ -39,24 +39,19 @@
+ - **El Guardia** va en punta y cubre la retaguardia. En cada tramo de escalera tira @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)}: con éxito, nadie del grupo es sorprendido (ni por el ghoul de la bajada ni por los de la antecámara); con fallo, el primero que dobla la esquina se lo encuentra de frente.
+ - **El Doctorando** es quien entiende lo que ven abajo: los restos del osario (E3), los durmientes (E4), la mesa de Salas (E5).
+-- **Elías** baja con ellos, último, con el bidón y una bengala sin encender. No desconecta a nadie: sostiene la luz y, en la huida, puede cargar a un durmiente. Si la mesa lo deja arriba (en el coche, en el pozo del claustro), el Gesto no ocurre.
+-
+-**Por dónde se llega.** Por la planta vieja, la escalera de la bajada (B12) termina en el pasillo lateral (E6), y su puerta de piedra se abre a la cámara (E4): se llega al relicario sin pasar por la antecámara. Los dos ghouls de E2 oyen lo que pase en la cámara y llegan en dos rondas. Por el convento, la escalera (E1) baja a la antecámara (E2), con sus ghouls, y de ahí al osario (E3) y a la cámara.
+-
+-**A qué hora.** Marcos baja a la cripta todas las noches a las 3:00 (lo dice el cuaderno de rondas de B2). Si la célula baja antes de las tres, Marcos no está: llega a las 3 por la escalera de la planta vieja e irrumpe donde estén (si tienen la radio de los ghouls, lo oyen anunciado). Si baja después, los espera en el osario.
+ 
+ ## 2. El relicario y el reloj
+ 
+-En la cámara (E4), seis camillas rodean el relicario y los tubos se pierden adentro. Las tiradas de cada sala están en las salas: esta página es el orden de la noche.
+-
+-**El reloj del amanecer.** Arranca cuando la célula desconecta al primer durmiente: **6 rondas** (8 sin plan para el amanecer). Es lo que la célula tiene que aguantar: hasta que llega a 0, Marcos y los ghouls la persiguen adonde vaya, también escaleras arriba. Mostralo en la mesa (un dado, una cuenta en el chat) y bajalo al final de cada ronda. Una ronda es un turno de cada jugador:
+-- **Desconectar a un durmiente** es una acción (E4: con tirada, salvo que hayan estudiado los cuadernos de Salas). Con fallo, el durmiente entra en shock: queda desconectado, pero solo sale cargado, y la alarma de su monitor suena.
++En la cámara (E4), seis camillas rodean el relicario y los tubos se pierden adentro. Los ghouls de la antecámara (E2) ya cayeron o están en camino; Marcos espera en el osario (E3). Las tiradas de cada sala están en las salas: esta página es el orden de la noche.
++
++**El reloj del amanecer.** Arranca cuando la célula desconecta al primer durmiente: **6 rondas** (8 sin plan para el amanecer). Mostralo en la mesa (un dado, una cuenta en el chat) y bajalo al final de cada ronda. Una ronda es un turno de cada jugador:
++- **Desconectar a un durmiente** es una acción (E4: con tirada, salvo que hayan estudiado los cuadernos de Salas).
+ - **Pelear, cargar, guiar, elegir** (la mesa de Salas, E5) es una acción cada una.
+ - **Subir de la cámara a la calle** cuesta **dos rondas** cargando o guiando a alguien, **una** sin carga.
+ - Mientras Sor Anunciación habla, el reloj no corre.
+ 
+-**Marcos irrumpe** (si ya está abajo) desde el osario al tercer durmiente desconectado, o antes si alguien entra al osario o suena una alarma. Dice su texto (*Dramatis personae*, «Irrumpiendo en la cripta») y pelea: su ficha tiene sus números. No viene a defender a Somnia, viene a cazar. Se lo destruye de tres maneras:
+-- **Fuego o estaca:** un ataque con fuego (molotov, bengala, el laboratorio de Salas en llamas) o con una estaca al corazón que supere su defensa por **5 éxitos o más** lo destruye en el acto. Es difícil a propósito: sumen los dados de Desesperación si el cazador pelea por su Credo, y peleen entre varios para que uno ataque mientras otros lo sujetan (cada uno que lo sujete con éxito le quita 1 dado de defensa). Con menos margen, el fuego le hace el daño de su ficha y lo hace retroceder una ronda.
+-- **El sol:** si cuando el reloj llega a 0 Marcos está arriba de la escalera de la planta vieja (B12), persiguiéndolos, la luz que entra por el muelle lo quema. Atraerlo hasta ahí es un plan.
+-- **El pozo del claustro:** el fondo del pozo seco del convento (D5) es un agujero con reja en la bóveda de la cámara (E4). Alguien que se quede arriba (Elías, o un cazador que no baje) puede dejar caer fuego o gasoil por ahí, una sola vez, cuando Marcos pase debajo: cuenta como un ataque con fuego que no se puede esquivar.
++**Marcos irrumpe** desde el osario al tercer durmiente desconectado, o antes si alguien entra al osario. Dice su texto (*Dramatis personae*, «Irrumpiendo en la cripta») y pelea: su ficha tiene sus números. No viene a defender a Somnia, viene a cazar. Se lo destruye de tres maneras:
++- **Fuego o estaca:** un ataque con fuego (molotov, bengala, el laboratorio de Salas en llamas) o con una estaca al corazón que supere su defensa por **5 éxitos o más** lo destruye en el acto. Con menos, el fuego le hace el daño de su ficha y lo hace retroceder una ronda.
++- **El sol:** si cuando el reloj llega a 0 Marcos está en la escalera de la planta vieja (B12) o más arriba, persiguiéndolos, la luz que entra por el muelle lo quema. Atraerlo hasta ahí es un plan.
++- **El pozo del claustro:** el pozo seco del convento (D5) da a la cámara. Alguien que se quede arriba puede dejar caer fuego o gasoil por ahí, una sola vez: cuenta como un ataque con fuego que no se puede esquivar.
+ 
+ ## 3. Anunciación y el Gesto de Elías
+@@ -66,7 +61,7 @@
+ **El trato.** No pelea: ofrece (*Dramatis personae*, «El trato monstruoso»). Los términos son tres: se llevan a los que ya desataron, suben ahora y no vuelven; este año nadie más «dona». Marcos se retira a su lado sin chistar.
+ - **Si aceptan,** ella vuelve a acostarse, los tubos de los que siguen conectados laten de nuevo y el reloj sigue. Suben con los que tienen. Nadie les dice que fue una victoria.
+-- **Si la atacan o siguen desconectando,** se levanta de la cama. No hay tirada que la lastime: el fuego le quema el hábito y nada más. De pie, no sale de la cámara (E4) ni corre: al final de cada ronda toma a quien esté más cerca del relicario, con una mano, como quien levanta a un chico, y le hace **4 de daño agravado**, sin tirada para esquivar. Si nadie queda en la cámara, vuelve a acostarse. Lo único que se puede hacer contra ella es irse.
+-
+-**El Gesto de Elías.** Cuando Sor Anunciación se levanta, o en el peor momento de la pelea con Marcos, @npc{elias-roca|Elías Roca} da un paso al frente, les ordena que retrocedan y se interpone, gritándole a un cielo que lleva nueve años mudo. Vos decidís si los Heraldos responden; decidilo por lo que pasó en la mesa, no antes: si la célula protegió a otros sin pedir nada (balizas de Fe), es más fácil que respondan. **Si un cazador se ofrece a hacerlo en lugar de Elías,** dejalo: el Gesto es suyo, con la misma regla, y Elías sale vivo cargando a un durmiente.
++- **Si la atacan o siguen desconectando,** se levanta de la cama. No hay tirada que la lastime: el fuego le quema el hábito y nada más.
++
++**El Gesto de Elías.** Cuando Sor Anunciación se levanta, o en el peor momento de la pelea con Marcos, @npc{elias-roca|Elías Roca} da un paso al frente, les ordena que retrocedan y se interpone, gritándole a un cielo que lleva nueve años mudo. Vos decidís si los Heraldos responden; decidilo por lo que pasó en la mesa, no antes.
+ - **Si responden:** las letras de fuego vuelven, los Bordes de Elías se encienden con una luz que llena la cámara y frenan a Sor Anunciación una ronda entera: esa ronda nadie recibe daño de ella. Elías muere en gracia (*Dramatis personae*, «Al apartar a Elías Roca»).
+ - **Si hay silencio:** nada pasa. Sor Anunciación lo aparta de un golpe, como a una silla rota. Elías cae, y la célula pierde esa ronda mirándolo.
+@@ -76,9 +71,9 @@
+ ## 4. Momento de Encrucijada III — El Acto Desesperado
+ 
+-Con Elías caído, los jugadores quedan solos. Cada uno puede hacer un gesto límite: es la acción que ya iba a hacer (proteger, resolver, aguantar), tirada con su reserva normal **más los dados de Desesperación** de la célula, contra la dificultad que tenga esa acción (2 o 3). Con fallo, la acción falla como cualquier otra; un 1 en los dados de Desesperación trae la Desesperanza (*Pantalla del Narrador*). Las balizas son las de siempre: registran qué puerta tocó, no deciden nada.
+-
+-- **El Destello:** quien se arroje a proteger a otro sin posibilidad táctica de ganar (interponerse: @tirada{attributes.dexterity+skills.athletics|2|Destreza + Atletismo (dif. 2)}) y saque un crítico siente que los Heraldos lo tocan: un instante de Segunda Vista y la fuerza justa para empujar a Marcos o resistir un golpe. La baliza está en E4.
+-- **El Cálculo:** quien resuelva el peor momento con lo que sabe (cerrar las vías en el orden correcto, cortar los cables del rack desde abajo, usar el aparato de Mara: @tirada{attributes.intelligence+skills.technology|3|Inteligencia + Tecnología (dif. 3)} o la habilidad que corresponda) y lo logre ve el mecanismo detrás del horror. La baliza está en E4.
+-- **La Marca:** no es una tirada. Quien reciba daño agravado grave (un cortocircuito, un golpe de Sor Anunciación) o pelee mano a mano con el Compuesto A en las venas sobrevive a heridas que deberían haberlo matado. Sus huesos se sueldan rápido; sabe que el monstruo ya está adentro. La baliza está en E4.
++Con Elías caído, los jugadores quedan solos. Cada uno puede hacer un gesto límite, y cada gesto es una tirada con dados de Desesperación (las reglas, en la *Pantalla del Narrador*: un 1 en esos dados trae la Desesperanza). Las balizas son las de siempre: registran qué puerta tocó, no deciden nada.
++
++- **El Destello:** quien se arroje a proteger a otro sin posibilidad táctica de ganar y saque un crítico con dados de Desesperación siente que los Heraldos lo tocan: un instante de Segunda Vista y la fuerza justa para empujar a Marcos o resistir un golpe. La baliza está en E4.
++- **El Cálculo:** quien resuelva el peor momento con lo que sabe (cerrar las vías en el orden correcto, cortar el rack desde abajo, usar el aparato de Mara) y lo logre con dados de Desesperación ve el mecanismo detrás del horror. La baliza está en E4.
++- **La Marca:** quien reciba daño agravado grave (un cortocircuito, un golpe de Sor Anunciación) o pelee mano a mano con el Compuesto A en las venas sobrevive a heridas que deberían haberlo matado. Sus huesos se sueldan rápido; sabe que el monstruo ya está adentro. La baliza está en E4.
+ 
+ ## 5. El amanecer (la huida)
+@@ -90,19 +85,7 @@
+ - **Alguien elige:** uno o dos se paran frente a la mesa de la Dra. Salas (E5) y tienen una acción: el disco duro o los viales. Las balizas están en E5. Lo que quede, arde.
+ 
+-**Cuando el reloj llega a 0,** sale el sol. Quien ya haya subido la escalera de la planta vieja (B12) está a salvo: la luz entra por el muelle hasta lo alto de esa escalera, y Marcos y los ghouls no la suben. Quien siga en la cripta queda a oscuras con ellos: avisale a la mesa cuántas rondas quedan desde la primera, para que cada uno elija sabiendo. Contá los durmientes que llegaron a la calle: ese es el número que se juega la crónica.
+-
+-Cuando el último cruce el muelle, leé:
+-
+-:::leer
+-La puerta de servicio se abre a un callejón que ya no está negro. El cielo sobre Carretería es gris, y el contenedor verde tiene una raya de luz en la tapa. Un camión de la basura da marcha atrás al fondo, pitando. Alguien de ustedes se sienta en el suelo mojado. Otro sigue sosteniendo a una persona que no sabe su propio nombre y que levanta la cara hacia la luz, despacio, como si se acordara de algo.
+-:::
+-
+-Ahí termina la sesión. El siguiente paso es el Epílogo, donde cada jugador elige en qué tipo de cazador se convierte su personaje.
+-
+-**¿Y si la mesa hace otra cosa?**
+-- **¿Y si matan a Marcos antes de que irrumpa?** (lo emboscan en el osario, lo queman en la escalera a las tres) Es la recompensa del Plan: la cámara queda para ellos y Sor Anunciación despierta solo si alguien toca el relicario.
+-- **¿Y si nadie sostiene la puerta?** Marcos y los ghouls pasan la puerta del pasillo lateral (E6) en la misma ronda que el último que sube: los alcanzan en la escalera.
+-- **¿Y si caen todos?** Sor Anunciación los deja donde cayeron. Se despiertan al mediodía en el pasillo lateral, sin los durmientes y con la puerta abierta: Somnia quiere que entiendan. **+2 Desesperación.** El Epílogo se juega igual.
+-- **¿Y si capturan a Salas?** No pelea; negocia. Sacarla a la calle cuenta como cargar a alguien. Lo que pase con ella después es cosa del Epílogo (E5).
++**Cuando el reloj llega a 0,** sale el sol. Quien ya esté en el umbral de la planta vieja o más arriba está a salvo: Marcos y los ghouls no pasan de la escalera (B12) con la luz entrando por el muelle. Quien siga en la cripta queda a oscuras con ellos: avisale a la mesa cuántas rondas quedan desde la primera, para que cada uno elija sabiendo. Contá los durmientes que llegaron a la calle: ese es el número que se juega la crónica.
++
++Si salen a tiempo, salen a tropiezos por la puerta de servicio de Somnia al callejón, con el cielo gris sobre Carretería. Están heridos y manchados de sangre, y es probable que Elías no esté con ellos. Ahí termina la sesión. El siguiente paso es el Epílogo, donde cada jugador elige en qué tipo de cazador se convierte su personaje.
+ 
+ === ARCHIVO: content/salas/somnia-planta-vieja.md ===
+@@ -122,5 +105,5 @@
+ **Qué hay.** El paso entre la pesada puerta de la planta nueva y el vestíbulo viejo. En el marco, la pintura moderna se termina de golpe y debajo asoma un revoque mucho más antiguo, con restos de una cruz de hierro arrancada (quedaron los cuatro agujeros de los clavos). En el piso, junto a la pared, una baldosa floja.
+ 
+-**Qué pasa.** El Limpiador sabe que la baldosa floja cruje: pisarla en el Acto 3 sin saberlo es un ruido que llega hasta el vestíbulo; quien no la conozca la esquiva con @tirada{attributes.wits+skills.awareness|1|Astucia + Consciencia (dif. 1)}, o el Limpiador avisa a todos y nadie tira. Con fallo, el crujido llega al vestíbulo: el matón de B2 viene a mirar. En el Acto 1, cruzar el umbral es entrar en territorio de @npc{marcos}: el murmullo de rezos que se oía desde la frontera se apaga en cuanto alguien apoya el pie aquí.
++**Qué pasa.** El Limpiador sabe que la baldosa floja cruje: pisarla en el Acto 3 sin saberlo es un ruido que llega hasta el vestíbulo; quien no la conozca debe superar @tirada{attributes.wits+skills.awareness|1|Astucia + Consciencia (dif. 1)} para esquivarla, o el Limpiador puede avisar a todos. En el Acto 1, cruzar el umbral es entrar en territorio de @npc{marcos}: el murmullo de rezos que se oía desde la frontera se apaga en cuanto alguien apoya el pie aquí.
+ 
+ **Para el Narrador.** Este es el último punto de retorno fácil. Al amanecer del Acto 3, los PJs cruzan el umbral en sentido contrario, heridos y cargando a un durmiente: desde aquí, la salida por el muelle y la puerta de servicio (A13) está a pocos metros.
+@@ -135,5 +118,5 @@
+ **Qué hay.** La antigua sala de espera del ala, con aberturas al pasillo de mantenimiento norte y al sur, y la puerta del archivo. La cámara del techo apunta al umbral: está conectada al rack prohibido, no a la red general, así que **sigue funcionando** durante el apagón. Detrás del mostrador hay un cuaderno de rondas de seguridad con la letra prolija de Marcos.
+ 
+-**Qué pasa.** En el Acto 1, la cámara graba a cualquiera que entre: la Dra. Salas la revisará al día siguiente. En el Acto 3, un @npc{maton-somnia|matón de Somnia} hace la ronda aquí (token oculto); revelalo si los PJs entran sin plan o si alguien pisa la baldosa de B1. Si los ve, no pelea: habla por la radio y retrocede hacia el muelle; esa radio avisa a los ghouls de abajo (*Acto 3*, refuerzos). Matarlo tiene el costo de siempre (Acto 2: +2 Peligro). El Limpiador conoce el punto ciego de la cámara, pegado a la pared norte: con él como guía, cruzar sin ser vistos exige @tirada{attributes.dexterity+skills.stealth|2|Destreza + Sigilo (dif. 2)}. Si el Informático ya aisló el rack (B7), la cámara está muerta y la tirada no hace falta. En el Acto 1 el matón no está: dejá su token oculto.
++**Qué pasa.** En el Acto 1, la cámara graba a cualquiera que entre: la Dra. Salas la revisará al día siguiente. En el Acto 3, un @npc{maton-somnia|matón de Somnia} hace la ronda aquí (token oculto); revelalo si los PJs entran sin plan. El Limpiador conoce el punto ciego de la cámara, pegado a la pared norte: con él como guía, cruzar sin ser vistos exige @tirada{attributes.dexterity+skills.stealth|2|Destreza + Sigilo (dif. 2)}. Si el Informático ya aisló el rack (B7), la cámara está muerta y la tirada no hace falta. En el Acto 1 el matón no está: dejá su token oculto.
+ 
+ **Para el Narrador.** El cuaderno de rondas muestra que Marcos baja a la "puerta de piedra" todas las noches a las 3:00. Si los PJs lo leen en el Acto 1, ya tienen el horario para el Acto 3.
+@@ -220,5 +203,5 @@
+ **Qué hay.** Puertas a la sala de máquinas (norte), al depósito viejo y a la puerta de piedra (sur). Una cámara barre el pasillo en vaivén desde la entrada del vestíbulo, conectada al rack prohibido. Junto a la puerta de piedra, en el piso, restos de cera de vela y pétalos secos.
+ 
+-**Qué pasa.** Es el lugar donde el Limpiador escuchaba los rezos. En el Acto 1, con la puerta de piedra cerrada, quien apoye la oreja con @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)} oye una voz de mujer, antigua, rezando en latín, y algo que podría ser una respiración enorme. En el Acto 3, cruzar el pasillo bajo la cámara (si el rack sigue encendido) exige @tirada{attributes.dexterity+skills.stealth|3|Destreza + Sigilo (dif. 3)}; el Limpiador conoce el ritmo del vaivén y puede darle un dado extra al grupo. Con fallo, la cámara los graba y la alarma silenciosa del rack avisa abajo: el ghoul de la bajada (B12) espera despierto.
++**Qué pasa.** Es el lugar donde el Limpiador escuchaba los rezos. En el Acto 1, con la puerta de piedra cerrada, quien apoye la oreja con @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)} oye una voz de mujer, antigua, rezando en latín, y algo que podría ser una respiración enorme. En el Acto 3, cruzar el pasillo bajo la cámara (si el rack sigue encendido) exige @tirada{attributes.dexterity+skills.stealth|3|Destreza + Sigilo (dif. 3)}; el Limpiador conoce el ritmo del vaivén y puede darle un dado extra al grupo.
+ 
+ **Para el Narrador.** En la huida del Acto 3, este pasillo es la recta final antes del umbral: hacé que los PJs oigan pasos detrás de ellos en la piedra. Quien carga al durmiente no puede correr.
+@@ -255,7 +238,7 @@
+ :::
+ 
+-**Qué hay.** El acceso a la cripta bajo el convento. La puerta de piedra es pesada y, mientras el rack está encendido, la traba un cierre magnético: en el Acto 1 no cede, y nadie sabe todavía lo de la argolla. Por la escalera bajan, pegados a la pared, los tubos de grado médico y los cables del rack. Detrás de la columna, una silla plegable y un termo: el puesto del ghoul de la bajada.
+-
+-**Qué pasa.** En el Acto 3, la puerta se abre sola si el rack está aislado (su cierre magnético está en la línea *PV-07*), o con la argolla de hierro que hay en el piso junto al marco, de este lado: el Limpiador vio a Marcos patearla al pasar. Bajar la escalera lleva a la cripta (otro mapa). En la **huida al amanecer** se sube por acá cargando o guiando a los @npc{durmiente|durmientes} (*Acto 3*, «El amanecer»); con el reloj en 0, la luz del muelle entra hasta lo alto de esta escalera, y Marcos y los @npc{ghoul-somnia|ghouls} no la suben.
++**Qué hay.** El acceso a la cripta bajo el convento. La puerta de piedra es pesada y en el Acto 1 está **cerrada desde abajo**: no cede. Por la escalera bajan, pegados a la pared, los tubos de grado médico y los cables del rack. Detrás de la columna, una silla plegable y un termo: el puesto del ghoul de la bajada.
++
++**Qué pasa.** En el Acto 3, la puerta se abre sola si el rack está aislado (su cierre magnético está en la línea *PV-07*), o con la argolla de hierro que hay en el piso junto al marco, de este lado: el Limpiador vio a Marcos patearla al pasar. Bajar la escalera lleva a la cripta (otro mapa). En la **huida al amanecer** se sube por acá cargando o guiando a los @npc{durmiente|durmientes} (*Acto 3*, «El amanecer»); con el reloj en 0, Marcos y los @npc{ghoul-somnia|ghouls} no pasan de esta escalera: la luz del muelle llega hasta el umbral.
+ 
+ **Para el Narrador.** Si sonó la alarma en B7, el ghoul espera despierto; si no, dormita en la silla y se lo puede reducir en silencio. En el Acto 1, nadie pasa de la puerta (el token del ghoul queda oculto) y el rezo que se oye detrás se detiene de golpe cuando alguien la toca.
+@@ -285,10 +268,10 @@
+ 
+ :::leer
+-Una sala baja de piedra húmeda, con nichos de enterramiento abiertos en las paredes. Un cirio arde en el suelo, junto a una silla plegable y un termo. Dos hombres con ambo de enfermero: uno sentado, con la cara iluminada por el celular; el otro de pie, fumando, con la ceniza larga. Más allá, entre columnas, un resplandor frío y azulado, y el pitido lento de un monitor médico.
+-:::
+-
+-**Qué hay.** Cinco nichos de enterramiento, la mayoría vacíos o con huesos revueltos. Dos @npc{ghoul-somnia|ghouls} con ambos de enfermero hacen guardia: uno sentado jugando con el celular, el otro de pie, fumando. Llevan una radio de mano que conecta con la seguridad de Somnia. Quitarle la radio a uno permite al Informático escuchar la frecuencia de la clínica con @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)}, y saber cuándo baja @npc{marcos} (a las tres, por la escalera de la planta vieja, si todavía no bajó).
+-
+-**Qué pasa.** Si los ghouls no fueron alertados, se los puede sorprender: @tirada{attributes.dexterity+skills.stealth|3|Destreza + Sigilo (dif. 3)} para acercarse sin ser vistos. Pelean sin miedo pero sin convicción; si uno cae, el otro intenta usar la radio. Si la radio suena y Marcos todavía no bajó, llega en tres rondas; si ya está abajo, sale del osario. Un cuchillo, una barra o un @item{taser|táser} alcanzan contra ellos; no hace falta fuego.
++Una sala baja de piedra húmeda, con nichos de enterramiento abiertos en las paredes como bocas negras. Un cirio arde en el suelo, junto a una silla plegable y un termo. Más allá, entre columnas, se adivina un resplandor frío y azulado, y el pitido lento de un monitor médico.
++:::
++
++**Qué hay.** Cinco nichos de enterramiento, la mayoría vacíos o con huesos revueltos. Dos @npc{ghoul-somnia|ghouls} con ambos de enfermero hacen guardia: uno sentado jugando con el celular, el otro de pie, fumando. Llevan una radio de mano que conecta con la seguridad de Somnia. Quitarle la radio a uno permite al Informático escuchar la frecuencia de la clínica con @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)}, y saber cuándo baja @npc{marcos}.
++
++**Qué pasa.** Si los ghouls no fueron alertados, se los puede sorprender: @tirada{attributes.dexterity+skills.stealth|3|Destreza + Sigilo (dif. 3)} para acercarse sin ser vistos. Pelean sin miedo pero sin convicción; si uno cae, el otro intenta usar la radio. Si la radio suena, Marcos llega en tres turnos. Un cuchillo, una barra o un @item{taser|táser} alcanzan contra ellos; no hace falta fuego.
+ 
+ **Para el Narrador.** Uno de los ghouls tiene en el bolsillo la llave de la cerradura de la puerta de piedra de la sacristía. Si la célula planea volver alguna vez al convento, esa llave vale oro.
+@@ -301,7 +284,7 @@
+ :::
+ 
+-**Qué hay.** Cuatro nichos del osario medieval y, mezclados con los huesos viejos, los restos de la célula del garaje de Huelin: cuatro esqueletos con jirones de ropa moderna, una zapatilla, un reloj. La mochila es de Mara. Adentro hay un aparato a medio terminar, una lente montada en un tubo con cables. No es el detector de su cuaderno: es otra cosa, y nadie sabe para qué servía. Revisar los restos con calma (@tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)}) muestra que no los mataron peleando: los dejaron desangrarse. Un fémur sirve como @item{improvisada-liviana|arma improvisada}.
+-
+-**Qué pasa.** Si la célula baja después de las tres, @npc{marcos} espera acá, entre los huesos: los olió en la escalera y prefiere cazarlos que avisarle a nadie. Si baja antes, el osario está vacío y Marcos llega a las tres (*Acto 3*, «A qué hora»). Irrumpe al tercer durmiente desconectado en la cámara (E4), o antes si alguien entra al osario (con el aparato de Mara terminado, quien lo lleva lo oye una ronda antes). Llevarse la mochila de Mara da ⚑{metodo|+1|Recuperar el aparato de Mara}.
++**Qué hay.** Cuatro nichos del osario medieval y, mezclados con los huesos viejos, los restos de la célula del garaje de Huelin: cuatro esqueletos con jirones de ropa moderna, una zapatilla, un reloj. La mochila es de Mara. Adentro hay un aparato a medio terminar, una lente montada en un tubo con cables, el mismo que aparece dibujado en su cuaderno. Revisar los restos con calma (@tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)}) muestra que no los mataron peleando: los dejaron desangrarse. Un fémur sirve como @item{improvisada-liviana|arma improvisada}.
++
++**Qué pasa.** @npc{marcos} espera acá, entre los huesos, desde antes de que ellos bajaran: los olió en la escalera y prefiere cazarlos que avisarle a nadie. Irrumpe al tercer durmiente desconectado en la cámara (E4), o antes si alguien entra al osario (con el aparato de Mara terminado, quien lo lleva lo oye una ronda antes). Llevarse la mochila de Mara da ⚑{metodo|+1|Recuperar el aparato de Mara}.
+ 
+ **Para el Narrador.** Si Elías bajó con ellos, ver los restos de sus amigos es el detonante de su gesto más adelante. Dale un momento en silencio antes de que Marcos aparezca.
+@@ -311,12 +294,12 @@
+ 
+ :::leer
+-La cámara es una nave de piedra románica sostenida por cuatro columnas achaparradas. En el centro, un relicario enorme de piedra y bronce, con una cruz tallada en la tapa, brilla con una luz fría que no viene de ninguna lámpara. A su alrededor, seis camillas de hospital. Seis personas dormidas, con vías en los brazos: una mujer con las uñas pintadas de rojo descascarado, un muchacho con un tatuaje de un nombre en la muñeca, un hombre mayor con la alianza todavía puesta. Los tubos corren por el suelo y se pierden, todos, dentro del relicario.
+-:::
+-
+-**Qué hay.** Los seis @npc{durmiente|durmientes}, conectados por vías que bombean su plasma hacia el relicario donde yace @npc{sor-anunciacion|Sor Anunciación}. Cada uno lleva la pulsera de Somnia, con un código. Los tubos se pueden cortar; las columnas y los nichos dan cobertura. En la bóveda, sobre el relicario, un agujero redondo con una reja: el fondo del pozo del claustro del convento (D5). Desconectar a un durmiente sin provocarle un shock pide @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)}, salvo que hayan estudiado a fondo los cuadernos de Salas (Acto 2): entonces no hay tirada. Con fallo, el durmiente entra en shock: queda desconectado pero solo sale cargado, y su monitor suena (si Marcos está en el osario, irrumpe). El Doctorando es quien entiende lo que está viendo.
+-
+-**Qué pasa.** Al tercer durmiente desconectado, Marcos irrumpe desde el osario (*Dramatis personae*). La pelea es en un espacio cerrado y lleno de equipo frágil. Si alguien toca el relicario, o al final de la tercera ronda de pelea con Marcos en pie, Sor Anunciación despierta y ofrece su trato; si la atacan, @npc{elias-roca|Elías} hace su Gesto (el orden y las reglas, en *Acto 3*). Las balizas de la Encrucijada III: El Destello ⚑{fe|+1|El Destello}; El Cálculo ⚑{metodo|+1|El Cálculo}; La Marca ⚑{carne|+1|La Marca}.
+-
+-**Para el Narrador.** Sor Anunciación no es un combate. Su trato (se llevan a los que desataron, suben ahora, no vuelven) es una salida real, no una trampa. Al desconectar el primer durmiente arranca el reloj del amanecer: 6 rondas, 8 sin plan (ver *Acto 3*).
++La cámara es una nave de piedra románica sostenida por cuatro columnas achaparradas. En el centro, un relicario enorme de piedra y bronce, con una cruz tallada en la tapa, brilla con una luz fría que no viene de ninguna lámpara. A su alrededor, seis camillas de hospital. Seis personas dormidas, pálidas como la cera, con vías en los brazos. Los tubos corren por el suelo y se pierden, todos, dentro del relicario.
++:::
++
++**Qué hay.** Los seis @npc{durmiente|durmientes}, conectados por vías que bombean su plasma hacia el relicario donde yace @npc{sor-anunciacion|Sor Anunciación}. Los tubos se pueden cortar; las columnas y los nichos dan cobertura. Desconectar a un durmiente sin provocarle un shock pide @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)}, salvo que hayan estudiado a fondo los cuadernos de Salas (Acto 2): entonces no hay tirada. El Doctorando es quien entiende lo que está viendo.
++
++**Qué pasa.** Al tercer durmiente desconectado, Marcos irrumpe desde el osario (ver su diálogo en *Dramatis personae*). La pelea es frenética, en un espacio cerrado y lleno de equipo frágil. Si alguien toca el relicario, o al final de la tercera ronda de pelea con Marcos en pie, Sor Anunciación despierta y ofrece su trato; si la atacan, @npc{elias-roca|Elías} hace su Gesto (el orden y las reglas, en *Acto 3*). Las balizas de la Encrucijada III: El Destello ⚑{fe|+1|El Destello}; El Cálculo ⚑{metodo|+1|El Cálculo}; La Marca ⚑{carne|+1|La Marca}.
++
++**Para el Narrador.** Sor Anunciación no es un combate: es una fuerza de la naturaleza. Su trato (se llevan a los que desataron, suben ahora, no vuelven) es una salida real, no una trampa. Al desconectar el primer durmiente arranca el reloj del amanecer: 6 rondas, 8 sin plan (ver *Acto 3*).
+ 
+ # E5. Laboratorio improvisado {sala: Laboratorio improvisado}
+@@ -341,5 +324,5 @@
+ **Qué hay.** El pasillo medieval que unía la cripta con el antiguo hospital de la orden y que hoy sube a la planta vieja de Somnia Biotech, y de ahí al muelle de carga (transición a la escena de la planta vieja). La puerta de piedra se abre hacia la cámara y se puede trabar con el cuerpo desde este lado.
+ 
+-**Qué pasa.** Es la vía de la huida al amanecer, con sus tres costos (el orden y el reloj, en *Acto 3*, «El amanecer»). **Alguien sostiene:** un PJ se queda un turno extra trabando con el cuerpo la puerta de piedra para que Marcos o los ghouls no pasen: @tirada{attributes.strength+skills.athletics|3|Fuerza + Atletismo (dif. 3)} (sin tirada con el enfoque de Fuego); con éxito, Marcos y los ghouls quedan del otro lado esa ronda y el que sostiene sube detrás de los demás, una ronda más tarde; con fallo, la puerta cede y Marcos pasa una ronda antes. **Alguien carga:** la tirada está en *Acto 3*. **Alguien elige:** ver E5. Si el reloj todavía no llegó a 0 cuando el último cruza, salen a tiempo.
++**Qué pasa.** Es la vía de la huida al amanecer, con sus tres costos (el orden y el reloj, en *Acto 3*, «El amanecer»). **Alguien sostiene:** un PJ se queda un turno extra trabando con el cuerpo la puerta de piedra para que Marcos o los ghouls no pasen: @tirada{attributes.strength+skills.athletics|3|Fuerza + Atletismo (dif. 3)} (sin tirada con el enfoque de Fuego); con fallo, la puerta cede y Marcos pasa una ronda antes. **Alguien carga:** la tirada está en *Acto 3*. **Alguien elige:** ver E5. Si el reloj todavía no llegó a 0 cuando el último cruza, salen a tiempo.
+ 
+ **Para el Narrador.** Si la célula entró por Somnia, este pasillo también fue su entrada: el Informático habrá aislado el rack de la planta vieja para cortar alarmas y cámaras. Si no lo hizo, al subir los espera un @npc{maton-somnia|matón} de turno en el muelle.

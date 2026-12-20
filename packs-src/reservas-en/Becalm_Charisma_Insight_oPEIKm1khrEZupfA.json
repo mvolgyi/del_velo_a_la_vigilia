@@ -1,0 +1,46 @@
+{
+  "_id": "oPEIKm1khrEZupfA",
+  "_key": "!items!oPEIKm1khrEZupfA",
+  "name": "Becalm — Charisma + Insight",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "DWIGCWPWQ5ZCDDV3",
+  "sort": 600,
+  "system": {
+    "description": "<p><em>Becalm</em></p>\n<p>The Redeemer believes that something inside the monster is still listening. Sometimes they're right.</p>\n<p><strong>System.</strong></p><p>The Imbued speaks directly to the creature (it must be able to hear) and rolls Charisma + Insight with the Spark kindled, contested by the target's Resolve + Composure. If they win, they suppress the target's active supernatural fury for the scene: a frenzy is cut short, a maddened ghoul lowers her weapon, a specter stops howling. The creature doesn't become an ally or docile; it simply gets to choose again. If they lose, the fury continues and the creature has them as its target.</p>\n<p><em>Activation — Kindle the Spark: add the Cell's Desperation dice to the roll.</em></p><p><em>Contest against the target's Resolve + Composure.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-sosegar",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.charisma"
+      },
+      "d2": {
+        "path": "skills.insight"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-imb-sosegar",
+      "camino": "imbuido",
+      "dificultad": 0,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

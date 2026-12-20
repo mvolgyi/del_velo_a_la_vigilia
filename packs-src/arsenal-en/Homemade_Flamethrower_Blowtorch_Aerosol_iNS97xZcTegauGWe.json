@@ -1,0 +1,52 @@
+{
+  "_id": "iNS97xZcTegauGWe",
+  "_key": "!items!iNS97xZcTegauGWe",
+  "name": "Homemade Flamethrower (Blowtorch + Aerosol)",
+  "type": "weapon",
+  "img": "icons/weapons/guns/gun-pistol-brass.webp",
+  "folder": "CyTXIpzvobmRjGOW",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Dexterity + Craft</td></tr><tr><th>Damage</th><td>+3 aggravated</td></tr><tr><th>Diff. / rule</th><td>2</td></tr><tr><th>Concealment</th><td>—</td></tr><tr><th>Resources</th><td>1 (workshop)</td></tr></tbody></table><p>Damage: 3 Aggravated, fixed, to the target and 1 to whoever stands next to them; no margin is added. Short range only. On a failure, it doesn't catch; on a total failure, it explodes: 2 Aggravated to whoever holds it</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "weaponType": "ranged",
+    "weaponvalue": 3,
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {
+      "d1": {
+        "path": "attributes.dexterity"
+      },
+      "d2": {
+        "path": "skills.craft"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "arma",
+      "arma": "lanzallamas",
+      "categoria": "especial",
+      "agravado": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

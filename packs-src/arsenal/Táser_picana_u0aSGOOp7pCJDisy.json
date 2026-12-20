@@ -7,7 +7,7 @@
   "folder": "aWbs3Zkyb7u1gkto",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Pelea (o Destreza + Armas de fuego)</td></tr><tr><th>Daño</th><td>+1</td></tr><tr><th>Dif. / regla</th><td>Con margen 2+: el mortal queda incapacitado 1 turno. A vampiros: solo superficial, no incapacita</td></tr><tr><th>Ocultamiento</th><td>Bolsillo</td></tr><tr><th>Recursos</th><td>1</td></tr></tbody></table><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Pelea (o Compostura + Armas de fuego)</td></tr><tr><th>Daño</th><td>+1</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>Bolsillo</td></tr><tr><th>Recursos</th><td>1</td></tr></tbody></table><p>Con margen 2+: el mortal queda incapacitado 1 ronda. A vampiros: solo superficial, no incapacita</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

@@ -1,0 +1,41 @@
+{
+  "_id": "b47fiptguiYZMPYC",
+  "_key": "!items!b47fiptguiYZMPYC",
+  "name": "The Obsession (The Science of the Threshold)",
+  "type": "feature",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": null,
+  "sort": 0,
+  "system": {
+    "description": "<p>Every Enlightened receives a 1-point Flaw that reflects what the method did to them. The player picks one trait when receiving the path: they can't leave a problem unsolved, they talk to themselves, they distrust anything they didn't measure themselves, or they sleep in the workshop. The Storyteller makes it weigh once per session, like any Flaw (for example, the Enlightened won't leave the scene until they close the problem that has them hooked, or −1 die on a Social roll for distrust). It's the mirror of the Imbued's Scar.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "points": 1,
+    "featuretype": "flaw"
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "rasgo",
+      "camino": "iluminado"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

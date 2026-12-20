@@ -1,0 +1,306 @@
+{
+  "_id": "hoj1rJUeaTvA06gq",
+  "_key": "!journal!hoj1rJUeaTvA06gq",
+  "name": "Málaga — Blocks on Foot",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 910,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/sectores"
+    }
+  },
+  "pages": [
+    {
+      "_id": "vYTt5MpUhRqg6b11",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.vYTt5MpUhRqg6b11",
+      "name": "Blocks",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Málaga blocks at street scale (1 m per square). From the city map, a token that enters a block's area appears in its street; stepping on the block's edge takes it back to the city, and each location's door leads inside.</p><ul><li>@UUID[Scene.7tUfy5A2ebpJ94dq]{Carretería · The Somnia Facade} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.Kng4JUERpw2dCKEp]{page}</li><li>@UUID[Scene.SuFeWW9kccoRyaZq]{Gaona · The Deconsecrated Convent} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.We3hNAsODe4wYFeq]{page}</li><li>@UUID[Scene.zvdT27QJkgXIptFe]{Huelin · The Square and Elías's Doorway} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.20hxb4COc5bgB7JV]{page}</li><li>@UUID[Scene.jzdWlT40m38No0XF]{Huelin · The Cell's Garage} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.hSrlnkGamcq0bK6z]{page}</li><li>@UUID[Scene.ZoRbtqbkuxXAjK1C]{Martiricos · The Satellite Lab} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.xy4SCQ2glwrDCkGb]{page}</li><li>@UUID[Scene.4ve7vqoz3rxUR2ia]{El Perchel · The Station and the Hostel} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.WYLDNb1VE30ljnNC]{page}</li><li>@UUID[Scene.bJw96ING0RTnEnNQ]{La Alameda · The All-Night Pharmacy} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.r1N5PDVgmp5EGVVW]{page}</li><li>@UUID[Scene.k6Pw1WQrh6R8nY8k]{Provincial Police Headquarters} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.oQvR6sxtYiC9FxMT]{page}</li><li>@UUID[Scene.90o7kMg3EvgstYzO]{The Port · Muelle Uno} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.ARhvvY7RyaoJB4ww]{page}</li><li>@UUID[Scene.jp0NVVq8htpFKq6a]{La Malagueta by Night} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.jsCUSEwA8wLGKRhI]{page}</li><li>@UUID[Scene.cugE1TsLpRiHF5b4]{The English Cemetery} — @UUID[JournalEntry.hoj1rJUeaTvA06gq.JournalEntryPage.JfQXvaSkQ8g1QPeT]{page}</li></ul>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "Kng4JUERpw2dCKEp",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.Kng4JUERpw2dCKEp",
+      "name": "Carretería · The Somnia Facade",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>The nineteenth-century facade with smoked glass, the guardhouse, and the loading-dock alley. This is where the cell gets out the night of the blackout, and where it comes back to watch in Act 2.</em></p><section class=\"dvv-leer\"><p>Rain runs down Carretería in rivulets that shine under the streetlights. Somnia&#39;s facade is smoked glass set inside an old building. On the opposite sidewalk sit two black sedans, engines off, windows fogged. Off to the side, a narrow alley trails away toward a green dumpster and a metal roll-up shutter.</p>\n</section><p><strong>What&#39;s here.</strong> The main entrance faces the street; the loading dock faces the back alley, with the sheet-metal service door beside the dumpster. A guardhouse controls vehicle access. Cameras on both corners and above the shutter: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 2)</a> to count them and spot the blind spot behind the dumpster. The doorways across the street provide cover.</p>\n<p><strong>Who&#39;s around.</strong> At night, the @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} in the guardhouse and two @UUID[Actor.9iZfEE32ZgK1g9mi]{thugs} smoking inside the car. In the small hours, an ambulance without lights pulls out at 3 a.m. By day, Loli from the newsstand: “Those guys in the car don&#39;t even buy a newspaper.”</p>\n<p><strong>What happens.</strong> In Act 1, @UUID[Actor.O2GuehcZV88rKsKt]{Elías} parks in the alley with his jerrycan and a @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.OJh3OkqAWt9hopa1]{bengala}: the street is the finish line of the escape. That night the ghoul and the thugs watch the cell come out and don&#39;t move: the game is Marcos&#39;s, and Somnia wants them seen. Whoever gets out alone through the lobby glass finds the two thugs watching from the car; one rolls down the window and flicks cigarette ash at their feet. In the Interlude and Act 2, watching the facade without being seen calls for <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>; noting license plates, <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.investigation\" data-dificultad=\"2\" data-label=\"Intelligence + Investigation (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Investigation (Diff. 2)</a>. +1 Danger if a PC from Act 1 lets themselves be seen: the guardhouse has their photos.</p>\n<p><strong>For the Storyteller.</strong> That night, keep the streetlights on while the clinic is dark. If they escape in Elías&#39;s car, one of the sedans turns on its lights and follows them for two blocks. Then it peels off: it only wanted to be seen. If they leave on foot, a thug walks behind them, unhurried, to the corner. The 3 a.m. ambulance doesn&#39;t go out that night: at that hour the clinic is still dark.</p>\n"
+      },
+      "sort": 10000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "somnia-carreteria"
+        }
+      }
+    },
+    {
+      "_id": "We3hNAsODe4wYFeq",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.We3hNAsODe4wYFeq",
+      "name": "Gaona · The Deconsecrated Convent",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>A narrow street in the historic center, the convent's wooden gate, and a wall with a bricked-up door that leads into Somnia's old wing.</em></p><section class=\"dvv-leer\"><p>Calle Gaona is so narrow that the balconies almost touch above their heads. The cobblestones shine with rain, and the air smells of rotting orange blossom and wet stone. The convent gate is old wood studded with iron nails; beside it, a faded construction sign. Farther on, the wall runs on until it disappears behind the clinic.</p>\n</section><p><strong>What&#39;s here.</strong> The gate, with a foundation camera above the lintel. Halfway along the wall, the outline of a door bricked up with newer brick: it leads into Somnia&#39;s old wing. Anyone who examines it with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.investigation\" data-dificultad=\"2\" data-label=\"Wits + Investigation (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Investigation (Diff. 2)</a> notices that the mortar near the bottom is scraped, as if something heavy had been dragged through there: the ghouls open it from the inside to carry out the “transferred” sleepers. On a failure, it&#39;s just an old wall. The doorways of the houses make good hiding spots; the quick way out is toward Carretería.</p>\n<p><strong>Who&#39;s around.</strong> At night, a @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} in a foundation vest who checks the gate every half hour. In the small hours, no one: just cats and the occasional lost tourist. By day, Julián, the caretaker, who opens the chapel and sweeps the doorstep: “If you want to see the chapel, come at ten. I don&#39;t open before then.”</p>\n<p><strong>What happens.</strong> In Act 2, a daytime visit is legal. At night, reaching the gate without the ghoul seeing them: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>. If he sees them, he doesn&#39;t attack: he phones Somnia&#39;s guardhouse, and ten minutes later a black sedan pulls up at the corner of Carretería with its engine running. +1 Danger if the ghoul sees them or if anyone touches the bricked-up door or the gate at night before Act 3. By day, Julián opens the chapel at ten and lets anyone who asks pray alone (Act 2, “The Chapel, by Day”).</p>\n<p><strong>For the Storyteller.</strong> Let the Cleaner smell the wax from the street. With an ear pressed to the wall, on the hour, a murmur in Latin. Don&#39;t explain it.</p>\n"
+      },
+      "sort": 20000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "convento-gaona"
+        }
+      }
+    },
+    {
+      "_id": "20hxb4COc5bgB7JV",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.20hxb4COc5bgB7JV",
+      "name": "Huelin · The Square and Elías's Doorway",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>Seventies working-class blocks, a square with benches, and Paco's bar on the corner. Elías's front door is in plain sight, and so are Somnia's black cars.</em></p><section class=\"dvv-leer\"><p>At this hour Huelin is a sleeping neighborhood: brick blocks with their shutters down, laundry on the lines that no one took in before the rain, and a square of stone benches under two ficus trees. On the corner, the shutter of Casa Paco is half down and lets out a shaft of yellow light. Across from Elías&#39;s front door, double-parked, sits a black sedan with someone inside.</p>\n</section><p><strong>What&#39;s here.</strong> Elías&#39;s front door, with a broken intercom and a door that doesn&#39;t quite close. The bar on the corner, with a picture window onto the square: the best spot for a stakeout. No cameras but the bank ATM&#39;s. Behind the block, a pedestrian passage to the park: the discreet way out. Checking who&#39;s in the sedan without being noticed: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 2)</a>. On a success, it&#39;s one of the thugs from the sidewalk on Carretería, with a photo of the front door on the dashboard. On a failure, the thug sees them looking and greets them with two fingers.</p>\n<p><strong>Who&#39;s around.</strong> At night, two @UUID[Actor.9iZfEE32ZgK1g9mi]{thugs} in the car and Manolo, the guy with the dog, who circles the square at midnight. In the small hours, Rubén the street sweeper with his cart. At six in the morning, before light, @UUID[Actor.O2GuehcZV88rKsKt]{Elías} goes down to Paco&#39;s bar as it opens and comes back with the paper. By day, retirees on the benches and Paco; Elías doesn&#39;t go out. Doña Remedios watches from the fourth floor.</p>\n<p><strong>What happens.</strong> During the Interlude and Act 2, the sedan is there almost every night; they watch, they don&#39;t touch. The first time a PC enters or leaves the building in view of the sedan, +1 Danger (only once: Somnia already knows they&#39;re with Elías). Getting into the building unnoticed: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>; on a failure, they were seen, and if it&#39;s the first time it counts toward the Danger. Confronting them: they roll down the window and smile; with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.intimidation\" data-dificultad=\"3\" data-label=\"Manipulation + Intimidation (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Intimidation (Diff. 3)</a> they pull away and don&#39;t come back that night; on a failure, one gets out of the car, leans on the door, and asks the PC about their family, by name. If the lab infiltration fails, that night @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} crosses this square on foot.</p>\n<p><strong>For the Storyteller.</strong> Don&#39;t let the thugs hide: they are the message. If someone slashes one of their tires, Paco sees it and says nothing.</p>\n"
+      },
+      "sort": 30000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "huelin-plaza"
+        }
+      }
+    },
+    {
+      "_id": "hSrlnkGamcq0bK6z",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.hSrlnkGamcq0bK6z",
+      "name": "Huelin · The Cell's Garage",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>A lane of lock-up garages between warehouses and workshops off the Carretera de Cádiz. A roll-up door that hasn't opened in nine years.</em></p><section class=\"dvv-leer\"><p>The garage lane is a row of metal roll-up doors painted different colors, every one of them padlocked. On the other side of the wall the Carretera de Cádiz rumbles, trucks on it even at night. It smells of motor oil and rain on sheet metal. One door, at the far end, has rust caked into its guides, as if nobody had lifted it in years.</p>\n</section><p><strong>What&#39;s here.</strong> The cell&#39;s garage, with an old padlock and the lock on the roll-up door: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.larceny\" data-dificultad=\"2\" data-label=\"Dexterity + Larceny (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Larceny (Diff. 2)</a>, or the key Antonio keeps. Inside wait Mara&#39;s workbench, an old @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Py5ozbh2UAqChiok]{ballesta} and, under a tarp, the cell&#39;s @UUID[Actor.zidUsRA9JbyBVyY9]{Seat} (Act 2, “The Cell&#39;s Garage”). Across the lane, a mechanic&#39;s shop, closed at night. A single streetlight, one camera pointed at the shop (not the lane). Two exits: the Carretera de Cádiz and a dirt alley toward the tracks.</p>\n<p><strong>Who&#39;s around.</strong> At night, the odd trucker asleep in his cab. By day, the noise from Fali&#39;s shop—he sings coplas under the cars—and Antonio, who takes cash in hand (fifty euros for the key and for not asking): “The one at the end, right? Nobody opens that one, son.”</p>\n<p><strong>What happens.</strong> The door screeches like a fingernail on a blackboard, and the sound carries down the whole lane: doing it quietly takes <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.strength skills.craft\" data-dificultad=\"2\" data-label=\"Strength + Craft (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Strength + Craft (Diff. 2)</a> with oil and patience; on a success, nobody notices; on a failure, the noise wakes the trucker in his cab and, if no one is watching the lane, +1 Danger. Somnia knows the garage existed: from that failure on, a black sedan rolls slowly along the Carretera de Cádiz every night at one. Studying the ground with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.investigation\" data-dificultad=\"2\" data-label=\"Wits + Investigation (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Investigation (Diff. 2)</a> shows that someone else forced the padlock years ago and locked it again: it was Elías, the night he came back alone, and he won&#39;t say so unless asked.</p>\n<p><strong>For the Storyteller.</strong> If @UUID[Actor.O2GuehcZV88rKsKt]{Elías} comes along, he stays at the mouth of the lane, smoking. Let the door rise slowly and the streetlight&#39;s glow get in before they do.</p>\n"
+      },
+      "sort": 40000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "huelin-garaje"
+        }
+      }
+    },
+    {
+      "_id": "xy4SCQ2glwrDCkGb",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.xy4SCQ2glwrDCkGb",
+      "name": "Martiricos · The Satellite Lab",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>Office towers beside the Guadalmedina, in the shadow of La Rosaleda. The doctor arrives at night in a black car, twice a week.</em></p><section class=\"dvv-leer\"><p>The office tower is a glass block with half its floors dark. Behind it, the bed of the Guadalmedina runs nearly dry between concrete walls, and beyond it looms the stadium. The garage ramp is lit like an operating room. In the lobby, a night watchman reads with his head propped on his hand.</p>\n</section><p><strong>What&#39;s here.</strong> The tower entrance (reception, keycard turnstiles), the garage ramp with its barrier arm, and the emergency door at the back, which opens onto the river walk. Cameras over the door and the ramp, none facing the river: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"2\" data-label=\"Intelligence + Technology (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 2)</a> to read the system: on a success, they know the river door has only a contact alarm; on a failure, they don&#39;t know which route is being watched. The angled parking and the riverbed railing are good for waiting under cover.</p>\n<p><strong>Who&#39;s around.</strong> At night, @UUID[Actor.0E2C7SibFCw5AFRl]{Rafa}, the night watchman with the crosswords, and on Tuesdays and Fridays, @UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas}, who arrives at 11 p.m. with a @UUID[Actor.9iZfEE32ZgK1g9mi]{thug} at the wheel, and waits in the garage with the radio on. In the small hours, joggers along the river. By day, office workers and traffic.</p>\n<p><strong>What happens.</strong> The Act 2 infiltration starts here. Tailing the black car unnoticed: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.drive\" data-dificultad=\"2\" data-label=\"Wits + Drive (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Drive (Diff. 2)</a>; on a success, they reach the tower behind Salas; on a failure, the thug sees them in the mirror and Salas doesn&#39;t go up tonight (they try again the next Tuesday or Friday). Slipping in through the river door: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"3\" data-label=\"Dexterity + Stealth (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 3)</a>; it&#39;s the entrance that leaves nothing on camera. On a failure, the contact alarm goes off: with Salas upstairs, they&#39;re detected; without her, it&#39;s Noise: Rafa comes up to look in two minutes (F3). Distracting the thug in the garage: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.subterfuge\" data-dificultad=\"2\" data-label=\"Manipulation + Subterfuge (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Subterfuge (Diff. 2)</a>; on a success, he doesn&#39;t come up even if an alert goes off; on a failure, he comes up at the first alert without waiting for the call. If they&#39;re detected, +1 Danger and @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} visits Elías&#39;s apartment that night (Act 2, “Following Salas”).</p>\n<p><strong>Inside.</strong> The lobby door and the emergency door on the river walk lead to the scene “The Tower and the Satellite Lab”: the ground floor with Rafa, and Somnia&#39;s sixth floor.</p>\n<p><strong>For the Storyteller.</strong> If there&#39;s a match at La Rosaleda, the street fills with people and Policía Nacional: cover or disaster. Reveal Salas only when she gets out of the car.</p>\n"
+      },
+      "sort": 50000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "martiricos-laboratorio"
+        }
+      }
+    },
+    {
+      "_id": "WYLDNb1VE30ljnNC",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.WYLDNb1VE30ljnNC",
+      "name": "El Perchel · The Station and the Hostel",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>The María Zambrano forecourt: the station facade, the taxi-stand lanes, and, in the little square across the way, a cheap hostal above a call shop. The place to hide someone or get out of town.</em></p><section class=\"dvv-leer\"><p>The station forecourt is bathed in white light, and its glass doors slide open and shut on their own for no one. A line of taxis waits with green roof lights on. In the little square across the way, between the two taxi lanes and the avenue, the Hostal Andalucía sign flickers above a call shop with its shutter half down. On a bench at the bus stop, someone sleeps sitting up.</p>\n</section><p><strong>What&#39;s here.</strong> The hostal&#39;s narrow doorway, next to Karim&#39;s call shop. The station, with cameras at every entrance and police in the concourse: it&#39;s the quick way out of the city, but everything that goes in there gets recorded. The hostal&#39;s sidewalk has no cameras; the taxi stand does. Working out which cameras cover the avenue: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.streetwise\" data-dificultad=\"2\" data-label=\"Wits + Streetwise (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Streetwise (Diff. 2)</a>.</p>\n<p><strong>Who&#39;s around.</strong> At night, taxi drivers, Karim smoking in the doorway, and Doña Concha at the front desk. In the small hours, travelers off the last train and a pair of Policía Nacional officers on patrol. By day, suitcases and hurry.</p>\n<p><strong>What happens.</strong> The one asleep on the bench is a discharged @UUID[Actor.62xFjZPXiec7OFTE]{Sleeper}: he never fully wakes, stares into space, and wears the Somnia wristband. Recognizing him: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine (Diff. 2)</a>. This is the Act 2 scene: care for him or study him. Getting him to the hostal without the taxi drivers remembering him: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>. +1 Danger if anyone calls an ambulance under his real name: Somnia sends it.</p>\n<p><strong>For the Storyteller.</strong> If a PC boards a train, the chronicle ends for them. Let Concha know it: “The ones who leave at night, sweetheart, don&#39;t come back.”</p>\n"
+      },
+      "sort": 60000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "perchel-estacion"
+        }
+      }
+    },
+    {
+      "_id": "r1N5PDVgmp5EGVVW",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.r1N5PDVgmp5EGVVW",
+      "name": "La Alameda · The All-Night Pharmacy",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>La Alameda Principal and the mouth of Calle Larios before dawn: the green cross of the 24-hour pharmacy, drunks, and a patrol car.</em></p><section class=\"dvv-leer\"><p>The plane trees of the Alameda drip onto the benches and the empty bus lane. On the Larios corner, the marble pavement shines like a mirror under the lit shop windows. On the corner of the block to the left, the pharmacy&#39;s green cross flickers above a night window with a buzzer. Half a block down, a patrol car sits with its engine running.</p>\n</section><p><strong>What&#39;s here.</strong> The pharmacy&#39;s armored window, with its camera above it. Calle Larios, pedestrian-only and full of shop cameras; the Alameda, wide, with the bus lane and stops for the night lines. The plane tree trunks and the shuttered kiosks offer some cover. To the south, the port and Muelle Uno; to the west, the bridge over the Guadalmedina.</p>\n<p><strong>Who&#39;s around.</strong> At night, tourists spilling out of the bars, delivery riders on bikes, and a Policía Local car parked by the mouth of Larios. Before dawn, drunks, street sweepers, and Carmen at the window. By day, the Alameda traffic and the buses, one after another.</p>\n<p><strong>What happens.</strong> Buying bandages with blood on their clothes in front of the patrol car: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.composure skills.subterfuge\" data-dificultad=\"2\" data-label=\"Composure + Subterfuge (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Composure + Subterfuge (Diff. 2)</a> or they get stopped for questioning (+1 Danger). A feverish man waits his turn at the window, drenched and in short sleeves: he&#39;s the @UUID[Actor.UpZ0DCdeSgMIlyXC]{Chimera}, Carmen&#39;s regular customer. Noticing something off: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 2)</a>. Following him to the sea: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>. If they confront him here, he runs; he won&#39;t fight with police in sight.</p>\n<p><strong>For the Storyteller.</strong> The Alameda is the city&#39;s hinge: every route through the night passes through here. Use it as a reminder that the normal world keeps running.</p>\n"
+      },
+      "sort": 70000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "alameda-farmacia"
+        }
+      }
+    },
+    {
+      "_id": "oQvR6sxtYiC9FxMT",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.oQvR6sxtYiC9FxMT",
+      "name": "Provincial Police Headquarters",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>Plaza de Manuel Azaña: the police station with its vans, the cops’ bar across the way, and a place where Somnia has friends.</em></p><section class=\"dvv-leer\"><p>The square is wide, paved in gray tile, with a few young trees and empty benches. The police station takes up one whole side, its wet flag hanging over the door and two vans double-parked out front. The upstairs windows are still lit. Across the way, a bar with a green awning has its lights on and the TV going.</p>\n</section><p><strong>What&#39;s here.</strong> The main entrance, with an officer on the door and the metal detector visible from the street. The vehicle entrance, off to the side, with a barrier arm. Cameras around the building’s entire perimeter: there are no blind spots. Bar Azaña, across the way, is where the cops have breakfast and talk about their cases. Exits: wide avenues in two directions and the taxi stand on the corner.</p>\n<p><strong>Who&#39;s around.</strong> At night, the duty officer on the door, vans coming and going, and @UUID[Actor.McivGNzuW5ztXdJP]{Sub-Inspector Gálvez} smoking on the sidewalk at 11 p.m. In the small hours, detainees walking out with their paperwork and a sleepy public defender. By day, lines for national ID cards and passports.</p>\n<p><strong>What happens.</strong> Getting something out of Gálvez on the sidewalk, outside the building and away from the cameras inside: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.persuasion\" data-dificultad=\"3\" data-label=\"Manipulation + Persuasion (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Persuasion (Diff. 3)</a>. In the bar, listening in on the officers with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.streetwise\" data-dificultad=\"2\" data-label=\"Wits + Streetwise (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Streetwise (Diff. 2)</a> reveals whether anyone is looking for a PC. Each visit: +1 Danger. Walking in armed and setting off the metal detector means a night in the cells.</p>\n<p><strong>Inside.</strong> The main door leads to the station’s ground floor (scene “Inside the Provincial Police Headquarters”): the lobby, the interrogation rooms, Gálvez’s office, and the holding cells.</p>\n<p><strong>For the Storyteller.</strong> One night, a black Somnia sedan parks in front of the station and a man in a suit walks in without going through the metal detector. Let them see it. That’s how they’ll understand why Elías rules out the police.</p>\n"
+      },
+      "sort": 80000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "comisaria"
+        }
+      }
+    },
+    {
+      "_id": "ARhvvY7RyaoJB4ww",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.ARhvvY7RyaoJB4ww",
+      "name": "The Port · Muelle Uno",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>The port's commercial promenade, empty at night, with the white pergola, the shuttered shops, and, behind the fences, containers and cranes that never stop.</em></p><section class=\"dvv-leer\"><p>The promenade&#39;s white pergola curves over wet wooden decking, and the shops of Muelle Uno have their shutters down. The yachts in the marina bob to a chiming of rigging. Behind a fence, stacked containers form a city of faded colors, and a crane turns slowly under an orange floodlight.</p>\n</section><p><strong>What&#39;s here.</strong> The promenade, wide and open, with benches and few corners: you can see anyone coming. The marine supply shop with the @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.OJh3OkqAWt9hopa1]{flares}, closed at night. The cargo port fence, with a service gate Joaquín uses to come and go. Port cameras on the poles. On the other side, the Paseo del Parque and its ficus trees: the way out toward downtown.</p>\n<p><strong>Who&#39;s around.</strong> At night, a private security guard who makes the rounds on a scooter, and Joaquín, who smokes by the fence waiting for customers. In the small hours, the Guardia Civil passes through the cargo dock. By day, cruise-ship tourists and packed terraces.</p>\n<p><strong>What happens.</strong> Buying off the books from Joaquín by the fence: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.streetwise\" data-dificultad=\"3\" data-label=\"Manipulation + Streetwise (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Streetwise (Diff. 3)</a> and +1 Danger per purchase. Sometimes a dark Somnia van loads boxes that Joaquín passes through the service gate: a @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} is behind the wheel. Watching without being seen: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>. Reading the labels on the boxes: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.investigation\" data-dificultad=\"2\" data-label=\"Wits + Investigation (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Investigation (Diff. 2)</a>.</p>\n<p><strong>For the Storyteller.</strong> The port is where Somnia&#39;s money becomes visible. If the cell arrives by car, have them park on the Paseo del Parque and walk: nobody drives onto the dock without someone writing it down.</p>\n"
+      },
+      "sort": 90000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "muelle-uno"
+        }
+      }
+    },
+    {
+      "_id": "jsCUSEwA8wLGKRhI",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.jsCUSEwA8wLGKRhI",
+      "name": "La Malagueta by Night",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>The beach in darkness, the beach bars shut, and the lamplit promenade, with the bullring behind it. Where the Loose Chimera hunts.</em></p><section class=\"dvv-leer\"><p>The seafront promenade is a row of streetlamps that goes dark the closer it looks toward the sea. Below, the sand is black and the beach bars are lumps with their tarps tied down. The giant letters on the beach glow, empty. Out in the water, a few meters from the shore, someone is standing waist-deep, very still.</p>\n</section><p><strong>What&#39;s here.</strong> The promenade, lit and lined with benches; the sand, with no light and no roofs. The wooden boardwalks down to the shoreline have a gap underneath: that&#39;s where the Chimera sleeps. The El Espeto beach bar, with Sebas&#39;s hammock. Behind the promenade, the tall buildings and, farther back, the bullring: the street toward the English Cemetery. The Farola at the port turns and sweeps the beach every few seconds.</p>\n<p><strong>Who&#39;s around.</strong> At night, a street-drinking crowd by the letters, a guy selling cans, and Sebas in his hammock. In the small hours, no one, except the @UUID[Actor.UpZ0DCdeSgMIlyXC]{Chimera}, feverish, in the water or under the boardwalks. By day, towels, sardine skewers, and swimmers.</p>\n<p><strong>What happens.</strong> Getting close without the Chimera smelling them: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"3\" data-label=\"Dexterity + Stealth (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 3)</a>. Talking to it: it&#39;s lucid in spells and asks for something for the fever; <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.charisma skills.insight\" data-dificultad=\"2\" data-label=\"Charisma + Insight (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Charisma + Insight (Diff. 2)</a> to keep it from bolting. If it feels cornered, it attacks. The Policía Local runs sweeps for street drinking: +1 Danger if they&#39;re still on the sand past 2 a.m.</p>\n<p><strong>For the Storyteller.</strong> The sea drowns out the screams. Let the Farola&#39;s beam pass and show the Chimera closer each time. At dawn, the sun comes up straight ahead: if someone holds it there until then, the scene changes tone.</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "malagueta"
+        }
+      }
+    },
+    {
+      "_id": "JfQXvaSkQ8g1QPeT",
+      "_key": "!journal.pages!hoj1rJUeaTvA06gq.JfQXvaSkQ8g1QPeT",
+      "name": "The English Cemetery",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><em>Iron gate, cypresses, and the Anglican chapel at the foot of Gibralfaro. A place to talk to the dead, or to bury something.</em></p><section class=\"dvv-leer\"><p>The Avenida de Pries climbs beneath the slope of Gibralfaro, its traffic all but dead at this hour. Behind the iron gate, the black cypresses sway in the wind off the sea, and the Anglican chapel shows pale among headstones from 1830. It smells of wet earth and geraniums. A cat watches them from the top of the wall.</p>\n</section><p><strong>What&#39;s here.</strong> The entrance gate, padlocked at night, with a sign listing opening hours in English and Spanish. The low walls on the hillside, easy to climb over: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.athletics\" data-dificultad=\"1\" data-label=\"Dexterity + Athletics (Diff. 1)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Athletics (Diff. 1)</a>. No cameras on the grounds; one at the traffic light on the avenue. Inside, the cypresses and tombs provide all the cover anyone could need.</p>\n<p><strong>Who&#39;s around.</strong> At night, cats and silence, and the Policía Local patrol that drives along the avenue every hour. In the small hours, the occasional dog walker coming down from Gibralfaro. By day, Mr. Alan Hughes with his tour groups, and the woman who waters the geraniums.</p>\n<p><strong>What happens.</strong> Getting over the wall between one patrol and the next: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.streetwise\" data-dificultad=\"2\" data-label=\"Wits + Streetwise (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Streetwise (Diff. 2)</a> to time the crossing; if they&#39;re found inside, +1 Danger. Finding the unmarked grave of Elías&#39;s cell in the dark: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.investigation\" data-dificultad=\"3\" data-label=\"Wits + Investigation (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Investigation (Diff. 3)</a>. Spending the night under the cypresses means sleeping on consecrated ground, though not Catholic ground: Sister Anunciación despises it.</p>\n<p><strong>For the Storyteller.</strong> It&#39;s the only place in the city where the cell can talk out loud without fear. Give them that calm before Act 3. If @UUID[Actor.O2GuehcZV88rKsKt]{Elías} dies, the funeral is here, and let it rain.</p>\n"
+      },
+      "sort": 110000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sector",
+          "sector": "cementerio-ingles"
+        }
+      }
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

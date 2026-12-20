@@ -8,14 +8,14 @@ intro: El edificio moderno de la clínica de ensayos del sueño, la noche del ap
 # A1. Hall de entrada {sala: Hall de entrada}
 
 :::leer
-Dos sofás de cuero sintético, una mesa ratona con revistas de bienestar y una pared de vidrio que da a la calle mojada. Afuera, el estacionamiento brilla bajo la lluvia. Adentro no hay más luz que el resplandor rojizo que llega desde el pasillo. El silencio es tan espeso que se oye el goteo de un paraguas olvidado.
+Dos sofás de cuero sintético, una mesa ratona con revistas de bienestar y una pared de vidrio que da a la calle mojada. Afuera, las farolas siguen encendidas y en la acera de enfrente hay dos sedanes negros con las lunas empañadas. Adentro no hay más luz que el resplandor rojizo que llega desde el pasillo. Un paraguas olvidado gotea sobre el piso.
 :::
 
-**Qué hay.** La entrada principal es una doble puerta de vidrio con cerradura magnética: sin energía, queda **trabada** y el lector junto al marco solo pita en rojo. El vidrio es laminado de seguridad; romperlo exige @tirada{attributes.strength+skills.athletics|4|Fuerza + Atletismo (dif. 4)} y hace un estruendo que se oye en todo el edificio. En el paragüero hay un paraguas largo con punta metálica (@item{improvisada-liviana|arma improvisada liviana}). Sobre la mesa, folletos de Somnia: "Dormí mejor. Viví más. Sumate a nuestros estudios remunerados".
+**Qué hay.** La entrada principal es una doble puerta de vidrio con cerradura magnética: sin energía, queda **trabada** y el lector junto al marco solo pita en rojo. El vidrio es laminado de seguridad; romperlo exige @tirada{attributes.strength+skills.athletics|4|Fuerza + Atletismo (dif. 4)} y hace un estruendo que se oye en todo el edificio. En el paragüero hay un paraguas largo con punta metálica (@item{improvisada-liviana|arma improvisada liviana}). Sobre la mesa, folletos de Somnia: "Duerme mejor. Vive más. Únete a nuestros estudios remunerados". Pegado al vidrio, el celular encuentra una barra que va y viene: es el único lugar de la planta con algo de señal (Acto 1, «Si llaman a la policía»).
 
-**Qué pasa.** Es la trampa más cruel de la huida: la calle está *ahí*, a dos metros, y no se puede salir. Si los PJs llegan corriendo desde recepción con @npc{marcos} detrás, describí cómo ven su propio reflejo en el vidrio, y detrás del reflejo, la silueta de Marcos caminando sin apuro. Desde aquí solo se vuelve a la recepción.
+**Qué pasa.** Dejá que la mesa sienta la calle *ahí*, a dos metros, sin poder salir. Si los PJs llegan corriendo desde recepción con @npc{marcos} detrás, describí cómo ven su propio reflejo en el vidrio, y detrás del reflejo, la silueta de Marcos caminando sin apuro. Desde aquí solo se vuelve a la recepción.
 
-**Para el Narrador.** Si un jugador insiste en romper el vidrio y lo logra, no lo castigues: Marcos lo deja salir solo y se queda con los demás. Separar al grupo también es una forma de ganar. Ese PJ puede reaparecer por la calle justo cuando Elías llega al muelle.
+**Para el Narrador.** Si un jugador insiste en romper el vidrio y lo logra, no lo castigues: Marcos lo deja salir solo y se queda con los demás. Separar al grupo también es una forma de ganar. Afuera, los matones lo miran desde el auto sin bajar. Ese PJ puede reaparecer por el callejón justo cuando Elías llega al muelle.
 
 # A2. Recepción {sala: Recepción}
 
@@ -23,9 +23,9 @@ Dos sofás de cuero sintético, una mesa ratona con revistas de bienestar y una 
 Un mostrador largo y blanco, con un monitor muerto que les devuelve su propia cara en negro. Detrás, el logo de Somnia apenas se adivina en la pared. Hacia el norte, el control de acceso de vidrio que da al pasillo central; hacia el este, una puerta gris de servicio.
 :::
 
-**Qué hay.** Detrás del mostrador: el libro de visitas en papel (lo exige la normativa), un cajón con tarjetas de acceso de visitante, caramelos y un cargador de linterna. El control de acceso es una puerta de vidrio **trabada**: el lector pita en rojo. Tiene un pulsador verde de emergencia, pero alguien lo desconectó: los cables cuelgan sueltos detrás de la tapa. El Guardia sabe que la consola de recepción tiene un desbloqueo mecánico con llave… y la llave no está en su gancho.
+**Qué hay.** Detrás del mostrador: el libro de visitas en papel (lo exige la normativa), un cajón con tarjetas de acceso de visitante, caramelos y un cargador de linterna. El control de acceso es una puerta de vidrio **trabada**: el lector pita en rojo. Tiene un pulsador verde de emergencia, pero alguien lo desconectó: los cables cuelgan sueltos detrás de la tapa. El Guardia sabe que el control de acceso tiene un cilindro de desbloqueo mecánico en el marco, con cerradura de los dos lados… y la llave no está en su gancho de la consola: la lleva Marcos colgada del cinturón (Acto 1, «La persecución»).
 
-**Qué pasa.** Quien hojee el libro de visitas con @tirada{attributes.intelligence+skills.investigation|2|Inteligencia + Investigación (dif. 2)} nota que casi todos los "voluntarios" ingresan de noche, y que varios nombres tienen entrada pero no salida. Forzar la puerta del control de acceso exige @tirada{attributes.strength+skills.athletics|3|Fuerza + Atletismo (dif. 3)} o abrir la cerradura con @tirada{attributes.dexterity+skills.larceny|3|Destreza + Latrocinio (dif. 3)}. Desde aquí, la puerta de servicio (sin lector) lleva al pasillo de servicio y de ahí al muelle.
+**Qué pasa.** Quien hojee el libro de visitas con @tirada{attributes.intelligence+skills.investigation|2|Inteligencia + Investigación (dif. 2)} nota que casi todos los "voluntarios" ingresan de noche, y que tres nombres tienen entrada pero no salida: Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos. Con fallo, solo ve una lista de nombres y horas; se puede volver a mirar si hay tiempo. Forzar la puerta del control de acceso exige @tirada{attributes.strength+skills.athletics|3|Fuerza + Atletismo (dif. 3)} o abrir la cerradura con @tirada{attributes.dexterity+skills.larceny|3|Destreza + Latrocinio (dif. 3)}; cualquiera de las dos lleva un turno. Con fallo, la puerta no cede y el golpe se oye en toda la planta: la ventaja baja 1 más y se puede volver a intentar. Desde aquí, la puerta de servicio (sin lector) lleva al pasillo de servicio y de ahí al muelle.
 
 **Para el Narrador.** Un pulsador de emergencia arrancado es la primera pista de que el sistema está pensado para que nadie salga. El Informático lo entiende de inmediato: las cerraduras están configuradas a propósito para **quedarse trabadas** si se corta la luz.
 
@@ -37,21 +37,21 @@ Una pared de monitores de circuito cerrado, todos en negro. La silla del guardia
 
 **Qué hay.** La base del Guardia. El piloto naranja es el grabador de las cámaras: tiene batería propia y siguió grabando unos minutos después del corte. Hay un armario metálico con linternas, un botiquín y una tonfa reglamentaria (@item{bate|tonfa}). En la pizarra, los turnos de la semana: el nombre de Marcos figura solo en turnos nocturnos, siempre en el "nivel inferior y planta vieja".
 
-**Qué pasa.** Revisar el grabador con @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)} muestra las últimas imágenes antes de que muera la batería: el pasillo de cristal vacío, la puerta del ala de ensayos abriéndose sola, una figura que entra sin pasar la tarjeta. Sacar el disco del grabador lleva un turno y una herramienta; quien se lo lleve tiene la primera prueba física de la noche ⚑{metodo|+1|Llevarse el disco del grabador de Seguridad}. La única salida es la puerta al pasillo central.
+**Qué pasa.** Revisar el grabador con @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)} muestra las últimas imágenes antes de que muera la batería: el pasillo de cristal vacío, la puerta del ala de ensayos abriéndose sola, una figura que entra sin pasar la tarjeta. Con fallo, la batería muere antes y la imagen se corta en la puerta abriéndose. Sacar el disco del grabador lleva un turno y una herramienta; quien se lo lleve tiene la primera prueba física de la noche ⚑{metodo|+1|Llevarse el disco del grabador de Seguridad}. La única salida es la puerta al pasillo central.
 
-**Para el Narrador.** El Guardia arranca aquí la escena: la caída de las cámaras lo obliga a hacer la ronda a pie. Si vuelven más tarde, el armario es el único lugar con luz portátil de toda la planta.
+**Para el Narrador.** El Guardia arranca aquí la escena: la caída de las cámaras lo obliga a hacer la ronda a pie. Si vuelven más tarde, el armario es el mejor lugar de la planta para conseguir luz portátil.
 
 # A4. Pasillo central {sala: Pasillo central}
 
 :::leer
-Un pasillo largo de linóleo gris, iluminado a tramos por dos luces de emergencia que tiñen todo de rojo. Entre una luz y otra, oscuridad. Cada lector de tarjeta a lo largo de la pared tiene un ojito rojo encendido, como si los mirara.
+Un pasillo largo de linóleo gris, iluminado a tramos por dos luces de emergencia que tiñen todo de rojo. Entre una luz y otra, oscuridad. Cada lector de tarjeta a lo largo de la pared tiene una luz roja encendida.
 :::
 
 **Qué hay.** La columna vertebral de la planta: puertas a Oficinas, Sala de servidores (con lector, **trabada**), Vestuario, Seguridad y Cuarto de limpieza; al sur, el control de acceso de vidrio que da a recepción (**trabado** del otro lado); al este, la puerta de vidrio al pasillo de cristal. En la pared, un plano de evacuación plastificado: la planta vieja aparece tachada con cinta adhesiva negra.
 
-**Qué pasa.** Es el lugar natural de encuentro antes de la Escena del Velo: el Doctorando sale de las oficinas buscando a alguien, el Guardia hace su ronda, el Informático llega rumbo a los servidores, el Limpiador viene con el carro. Durante la huida, es un embudo: todas sus salidas llevan a cuartos sin salida, salvo el control de acceso trabado. Golpear tarjetas contra los lectores solo produce pitidos rojos; describilos cada vez, más rápido, más fuerte.
+**Qué pasa.** Antes de la Escena del Velo, tres de los cuatro cruzan por acá camino al pasillo de cristal: el Doctorando sale de las oficinas buscando a alguien, el Guardia hace su ronda, el Informático sale de los servidores. El Limpiador llega al vidrio por el otro lado, desde el muelle. Durante la huida, es un embudo: todas sus salidas llevan a cuartos sin salida, salvo el control de acceso trabado. Golpear tarjetas contra los lectores solo produce pitidos rojos; describilos cada vez, más rápido, más fuerte.
 
-**Para el Narrador.** Marcos no corre. Si los PJs se esconden en un cuarto lateral, dejalo pasar despacio frente a la puerta, arrastrando los dedos por la pared. Pedí @tirada{attributes.composure+skills.stealth|2|Compostura + Sigilo (dif. 2)} para no hacer ruido; si fallan, golpea dos veces la puerta con los nudillos, saluda por su nombre y sigue de largo.
+**Para el Narrador.** Marcos no corre. Si los PJs se esconden en un cuarto lateral, dejalo pasar despacio frente a la puerta, arrastrando los dedos por la pared. Pedí @tirada{attributes.composure+skills.stealth|2|Compostura + Sigilo (dif. 2)} para no hacer ruido. Con éxito, pasa de largo (el turno suma 1 a la ventaja). Si fallan, golpea dos veces la puerta con los nudillos, saluda por su nombre y sigue de largo: el fallo resta, como cualquier tirada fallada.
 
 # A5. Oficinas {sala: Oficinas}
 
@@ -61,7 +61,7 @@ Cuatro escritorios bajo un techo de placas acústicas. Las pantallas acaban de m
 
 **Qué hay.** El escritorio del Doctorando, enterrado en impresiones del dataset prohibido: series de hemoglobina de los voluntarios durmientes, con caídas semanales que nadie explica. En el archivador bajo hay carpetas de "consentimiento informado" sin firma. En un cajón de otro escritorio, una linterna de llavero y una tarjeta de acceso de un médico.
 
-**Qué pasa.** Quien estudie las impresiones con @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)} entiende el patrón: las caídas son de alguien que pierde medio litro de sangre, siempre de noche, siempre en las mismas camas; y tres pacientes figuran como "transferidos a continuidad" sin centro de destino. Llevarse esas hojas no cambia nada esta noche, pero en el Acto 2 vale oro para el plan del Doctorando ⚑{metodo|+1|Rescatar las impresiones del dataset}. La tarjeta del médico no funciona sin energía: es inútil ahora, útil en el Acto 3.
+**Qué pasa.** Quien estudie las impresiones con @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)} entiende el patrón: las caídas son de alguien que pierde medio litro de sangre, siempre de noche, siempre en las mismas camas; y tres pacientes figuran como "transferidos a continuidad" sin centro de destino. Con fallo, ve números que bajan y no sabe por qué; el Doctorando puede volver a mirar las hojas en el Acto 2, con calma. Llevarse esas hojas no cambia nada esta noche, pero en el Acto 2 vale oro para el plan del Doctorando ⚑{metodo|+1|Rescatar las impresiones del dataset}. La tarjeta del médico no abre nada esta noche: los lectores de la planta nueva están muertos, y el del ala de ensayos, que sigue en verde, la rechaza con un pitido rojo (solo abre con la tarjeta de Marcos o la de la Dra. Salas). Útil en el Acto 3.
 
 **Para el Narrador.** El Doctorando arranca aquí cuando se apaga el monitor. Si alguien pasa demasiado tiempo leyendo durante la huida, Marcos aparece en la puerta y se apoya en el marco: "¿Interesante? Lo escribí yo, en parte. Con la boca".
 
@@ -71,35 +71,35 @@ Cuatro escritorios bajo un techo de placas acústicas. Las pantallas acaban de m
 El aire está más frío aquí, y quieto. Las filas de racks están mudas; solo el panel de una consola junto a la pared sigue vivo, alimentado por una batería, con un gráfico verde que sube y baja. Huele a polvo caliente y a ozono.
 :::
 
-**Qué hay.** La puerta tiene lector **trabado**, pero el Informático lleva la única llave física de cilindro del edificio: lo llamaron para levantar los servidores. Los racks de la planta nueva están apagados. La consola de monitoreo controla la red eléctrica de las dos alas, y muestra algo imposible: mientras toda la planta nueva está a cero, un circuito marcado *PV-07* (planta vieja) consume al máximo desde una línea propia que no figura en ningún plano.
+**Qué hay.** La puerta tiene lector **trabado**, pero el Informático lleva la llave de cilindro de esta sala: lo llamaron para levantar los servidores. Los racks de la planta nueva están apagados. La consola de monitoreo muestra la red eléctrica de las dos alas, pero no la manda: el tablero está en la planta vieja, del otro lado de *PV-07*. Levantar la luz desde aquí no responde. Lo que sí muestra es algo imposible: mientras toda la planta nueva está a cero, un circuito marcado *PV-07* (planta vieja) consume al máximo desde una línea propia que no figura en ningún plano. En la misma línea cuelgan dos lectores que siguen en verde: el de la puerta del ala de ensayos y el de la pesada puerta de la planta vieja.
 
-**Qué pasa.** Con @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)} el Informático confirma que *PV-07* alimenta un rack de la planta vieja y que esa línea baja "hacia abajo", a un punto sin nombre. Con un crítico, ve que el consumo sube y baja con el ritmo de una respiración. Intentar cortar *PV-07* desde aquí no funciona: la línea está protegida desde el otro lado.
+**Qué pasa.** Con @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)} el Informático confirma que *PV-07* alimenta un rack de la planta vieja y que esa línea baja "hacia abajo", a un punto sin nombre. Con un crítico, ve que el consumo sube y baja con el ritmo de una respiración, y que la puerta de la planta vieja no se soltó por el apagón: alguien la abrió desde el otro lado. Con fallo, la consola se cuelga y tarda un turno en volver. Intentar cortar *PV-07* desde aquí no funciona: la línea está protegida desde el otro lado.
 
-**Para el Narrador.** Esta es la semilla del Acto 3: el Informático va a volver a este circuito para aislar el rack. Si durante la huida alguien se encierra aquí, es un buen escondite (la puerta es pesada), pero no tiene otra salida: Marcos se sienta en el pasillo a esperar.
+**Para el Narrador.** Dejá que el Informático se lleve el nombre *PV-07*: en el Acto 3 vuelve a este circuito para aislar el rack. Si durante la huida alguien se encierra aquí, es un buen escondite (la puerta es pesada), pero no tiene otra salida: Marcos se sienta en el pasillo a esperar.
 
 # A7. Vestuario {sala: Vestuario}
 
 :::leer
-Una hilera de casilleros de acero, un banco atornillado al piso, el olor a desodorante y a ropa húmeda. Una de las puertas metálicas está entreabierta y se mueve apenas con la corriente del aire acondicionado muerto.
+Una hilera de casilleros de acero, un banco atornillado al piso, el olor a desodorante y a ropa húmeda. Una de las puertas metálicas está entreabierta y todavía se mueve apenas, como si alguien acabara de soltarla.
 :::
 
-**Qué hay.** Casilleros del personal, con candados de combinación. El del Limpiador tiene su ropa de calle y un rosario de su madre. El casillero entreabierto es el de Marcos: tres camisas blancas idénticas, planchadas, un frasco de colonia cara y nada más. Ningún objeto personal, ninguna foto. En el piso de otro casillero, una caja de herramientas de mantenimiento con una llave cruz (@item{bate|llave cruz}).
+**Qué hay.** Casilleros del personal, con candados de combinación. El del Limpiador tiene su ropa de calle y lo que su jugador quiera que guarde ahí. El casillero entreabierto es el de Marcos: tres camisas blancas idénticas, planchadas, un frasco de colonia cara y nada más. Ningún objeto personal, ninguna foto. En el piso de otro casillero, una caja de herramientas de mantenimiento con una llave cruz (@item{bate|llave cruz}).
 
-**Qué pasa.** Quien revise las camisas de Marcos con @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación (dif. 2)} encuentra en el puño de una de ellas una mancha marrón, lavada mil veces, que nunca terminó de salir. En el banco, alguien dejó una credencial de visitante con el nombre de un voluntario que, según el libro de recepción, nunca salió. La única salida es el pasillo central.
+**Qué pasa.** Quien revise las camisas de Marcos con @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación (dif. 2)} encuentra en el puño de una de ellas una mancha marrón, lavada mil veces, que nunca terminó de salir; con fallo, son tres camisas limpias. En el banco, alguien dejó una credencial de visitante a nombre de Carmen Fajardo Gil, una de las que, según el libro de recepción (A2), nunca salió. La única salida es el pasillo central.
 
 **Para el Narrador.** El vestuario es un callejón sin salida y Marcos lo sabe. Si alguien se esconde dentro de un casillero, dejá que Marcos abra todos los demás, uno por uno, sin apuro. No abre el último: se ríe y se va. Que eso pese más que un ataque.
 
 # A8. Cuarto de limpieza {sala: Cuarto de limpieza}
 
 :::leer
-Estantes de productos químicos con etiquetas de colores, un carro con balde y trapeador, un olor a lavandina que pica en la garganta. Es el único cuarto del edificio que no tiene lector de tarjeta: se abre con una llave que solo tiene el Limpiador.
+Estantes de productos químicos con etiquetas de colores, un balde con el trapeador apoyado en el estante, un olor a lavandina que pica en la garganta. La puerta no tiene lector, solo una cerradura vieja de llave.
 :::
 
-**Qué hay.** El territorio del Limpiador. Alcohol isopropílico, aerosoles desengrasantes, botellas de vidrio de limpiavidrios concentrado, trapos, un encendedor que alguien olvidó en el bolsillo de un guardapolvo. Con lo que hay se puede improvisar un @item{antorcha|aerosol con encendedor} o un @item{molotov|cóctel molotov} con @tirada{attributes.intelligence+skills.craft|2|Inteligencia + Artesanía (dif. 2)}. Colgado detrás de la puerta, el cuadrante de limpieza: la planta vieja figura con una nota a mano, "NO ENTRAR. Orden de Dirección".
+**Qué hay.** El territorio del Limpiador, que tiene la llave. Alcohol isopropílico, aerosoles desengrasantes, botellas de vidrio de limpiavidrios concentrado, trapos, un encendedor que alguien olvidó en el bolsillo de un guardapolvo. Con lo que hay se puede improvisar un @item{antorcha|aerosol con encendedor} o un @item{molotov|cóctel molotov} con @tirada{attributes.intelligence+skills.craft|2|Inteligencia + Artesanía (dif. 2)}. Colgado detrás de la puerta, el cuadrante de limpieza: la planta vieja figura con una nota a mano, "NO ENTRAR. Orden de Dirección".
 
-**Qué pasa.** Si los PJs descubren aquí que el fuego puede servir, adelantan la lección de Elías: Marcos retrocede ante las llamas igual que retrocederá ante la bengala. Usalo, pero que cueste: armar algo lleva dos turnos que Marcos usa para acercarse. La salida es el pasillo central.
+**Qué pasa.** Si los PJs descubren aquí que el fuego puede servir, adelantan la lección de Elías: una llama en la cara lo hace retroceder (+2 a la ventaja), aunque no lo quema; eso queda para la bengala. Usalo, pero que cueste: armar algo lleva un turno (Acto 1, «La persecución»), y con fallo la mezcla no prende. La salida es el pasillo central.
 
-**Para el Narrador.** Desde aquí el Limpiador empuja el carro hacia el muelle al inicio del acto, y así llega a la frontera con la planta vieja. Si alguien prende fuego cerca de los estantes, el cuarto entero puede arder: es un recurso desesperado, no un arma limpia.
+**Para el Narrador.** Desde aquí el Limpiador empuja el carro hacia el muelle al inicio del acto, y así llega a la frontera con la planta vieja. Si alguien prende fuego cerca de los estantes, el cuarto arde: el humo llena el pasillo central, Marcos no entra mientras haya llamas (la ventaja sube 2 una vez) y la célula pierde este cuarto y todo lo que había adentro. Es un recurso desesperado, no un arma limpia.
 
 # A9. Pasillo de servicio {sala: Pasillo de servicio}
 
@@ -109,7 +109,7 @@ Un pasillo angosto, de paredes sin pintar, con marcas de ruedas de carro en el p
 
 **Qué hay.** Une la recepción con el muelle de carga. No tiene lectores: es la ruta que usan el personal de limpieza y los repartidores. En una pared, un extintor de polvo y una caja de primeros auxilios. Pegado con cinta, un cartel hecho a mano: "Entregas planta vieja: solo Marcos firma".
 
-**Qué pasa.** Es la ruta de huida más directa una vez que los PJs logran pasar la recepción. Correr aquí no tiene obstáculos, y por eso resulta inquietante: cuando llegan al muelle, Marcos ya está más cerca de lo que debería. El extintor sirve para cegar a Marcos un instante (@tirada{attributes.dexterity+skills.athletics|2|Destreza + Atletismo (dif. 2)}): no le hace daño, pero gana un turno para el grupo.
+**Qué pasa.** Es la ruta de huida más directa una vez que los PJs logran pasar la recepción. Correr aquí no tiene obstáculos, y por eso resulta inquietante: cuando llegan al muelle, Marcos ya está más cerca de lo que debería. El extintor sirve para cegar a Marcos un instante (@tirada{attributes.dexterity+skills.athletics|2|Destreza + Atletismo (dif. 2)}): no le hace daño, pero suma 1 a la ventaja. Con fallo, el polvo se va contra la pared y Marcos se ríe.
 
 **Para el Narrador.** El cartel es una pista para el Acto 2: alguien recibe envíos para la planta vieja. Si los PJs vuelven al Acto 3 por la puerta trasera, entran exactamente por este pasillo.
 
@@ -121,9 +121,9 @@ Estanterías de metal hasta el techo, cajas selladas con cinta azul, un pallet e
 
 **Qué hay.** Insumos de la clínica: sábanas descartables, guantes, cajas de vías intravenosas y bolsas de transfusión **vacías**, muchas más de las que justifica un estudio del sueño. Las etiquetas de algunos lotes llevan el código *CA-* y un número. En la pared del fondo, un gabinete contra incendios con su @item{hacha-bombero|hacha de bombero} detrás de un vidrio. El pallet está lleno de cajas de suero fisiológico.
 
-**Qué pasa.** Quien revise las cajas con @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)} se da cuenta de que el volumen de bolsas de recolección alcanza para vaciar a varios pacientes por semana; el código *CA-* (Compuesto A) es la primera vez que esa sigla aparece en la crónica. Romper el gabinete del hacha hace ruido, pero el arma es real. Las estanterías permiten esconderse (@tirada{attributes.dexterity+skills.stealth|2|Destreza + Sigilo (dif. 2)}) mientras Marcos cruza el muelle.
+**Qué pasa.** Quien revise las cajas con @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)} se da cuenta de que el volumen de bolsas de recolección alcanza para vaciar a varios pacientes por semana (con fallo, son cajas de insumos y nada más); el código *CA-* es el del Compuesto A: que lo vean, aunque todavía no sepan qué es. Romper el gabinete del hacha hace ruido, pero el arma es real. Las estanterías permiten esconderse (@tirada{attributes.dexterity+skills.stealth|2|Destreza + Sigilo (dif. 2)}) mientras Marcos cruza el muelle: con éxito, pasa de largo y el turno suma 1.
 
-**Para el Narrador.** Si alguien se queda con el hacha, no la transformes en una solución: un golpe a Marcos lo enfurece más de lo que lo frena. Lo que funciona es el fuego, y eso lo trae Elías.
+**Para el Narrador.** Si alguien se queda con el hacha, no la transformes en una solución: un golpe a Marcos lo enfurece más de lo que lo frena (Acto 1, «La persecución»). El fuego lo frena unos pasos; lo que lo quema es la bengala de Elías.
 
 # A11. Pasillo de cristal {sala: Pasillo de cristal}
 
@@ -131,24 +131,26 @@ Estanterías de metal hasta el techo, cajas selladas con cinta azul, un pallet e
 Un corredor estrecho con una pared entera de vidrio grueso. Del otro lado, el ala de ensayos: camillas en fila bajo la luz roja intermitente, siluetas tapadas con mantas finas. El vidrio no deja pasar ningún sonido. Ven todo. No oyen nada.
 :::
 
-**Qué hay.** Dos luces de emergencia, una en cada extremo. El vidrio insonorizado del ala de ensayos es un muro: no se abre ni se rompe. Al sur, junto a la puerta del ala (**trabada**, lector en rojo), hay otra puerta que baja al muelle de carga. Al oeste, la puerta de vidrio al pasillo central.
+**Qué hay.** Dos luces de emergencia, una en cada extremo. El vidrio insonorizado del ala de ensayos es un muro: no se abre ni se rompe. En el extremo sur hay dos puertas. En la pared del ala, la puerta del ala de ensayos: **trabada** para los PJs, con el lector en verde (está en la línea *PV-07*). En el fondo del pasillo, una puerta de emergencia con barra antipánico, sin lector, que baja al muelle de carga: por ahí sube el Limpiador. Al oeste, la puerta de vidrio al pasillo central.
 
-**Qué pasa.** Aquí convergen los cuatro PJs y aquí se juega la **Escena del Velo**: leé el texto del Acto 1 (Marcos alimentándose de un @npc{durmiente}). Cada jugador tira @tirada{attributes.composure+attributes.resolve|2|Compostura + Resolución (dif. 2)}. Con crítico, ⚑{fe|+1|Crítico al mirar a Marcos}; con fallo, ⚑{carne|+1|Fallo al mirar a Marcos} y la @npc{dra-salas|Dra. Salas} anota su nombre. Después, Marcos habla a través del vidrio (texto en Dramatis personae) y sale del ala por la puerta del sur, que se abre para él sin tarjeta.
+**Qué pasa.** Aquí convergen los cuatro PJs y aquí se juega la **Escena del Velo** (Marcos alimentándose de un @npc{durmiente}). La caja, la tirada y sus balizas están en el Acto 1, «La Escena del Velo» y «Mirar»: usalas desde ahí, una sola vez. Después, la voz de Marcos les llega dentro de la cabeza (Dramatis personae) y él sale del ala por su puerta, que se abre sin tarjeta.
 
-**Para el Narrador.** La puerta del ala está entre los PJs y el muelle: cuando Marcos sale, les corta la ruta corta y los empuja hacia el oeste, al pasillo central. Ese es el inicio de la persecución. Que el ojito rojo del lector se apague solo cuando Marcos pasa frente a él.
+**Para el Narrador.** Marcos sale justo delante de la puerta de emergencia: queda parado entre los PJs y el muelle, y los empuja hacia el oeste, al pasillo central. Ese es el inicio de la persecución (Acto 1, «La persecución»). Si alguien intenta pasarle por al lado, lo alcanza: aplicá «Si la ventaja llega a 0». Que el ojito rojo del lector se apague solo cuando Marcos pasa frente a él.
 
 # A12. Ala de ensayos clínicos {sala: Ala de ensayos clínicos}
 tokens: marcos, durmiente x6
 
 :::leer
-Nueve camillas ancladas al piso, dos filas enfrentadas, monitores apagados sobre cada cabecera. Las mantas suben y bajan muy despacio. El aire es tibio, quieto, y huele a hierro y a desinfectante. En una de las camillas, alguien no respira como los demás.
+Nueve camillas ancladas al piso, dos filas enfrentadas, monitores apagados sobre cada cabecera. Las mantas suben y bajan muy despacio. El aire es tibio, quieto, y huele a hierro y a desinfectante. Sobre una camilla del este, la manta casi no se mueve.
 :::
 
-**Qué hay.** Seis pacientes durmientes, sedados y monitorizados por equipos que ahora están muertos. Tres camillas están vacías, con las sábanas recién cambiadas. Un gabinete de suministros sellado guarda sedantes, vías y bolsas de recolección rotuladas con nombres. @npc{marcos} está inclinado sobre la camilla del este más cercana al vidrio.
+Esta caja no se lee antes del Velo, que tiene la suya en el Acto 1: es para quien vuelve al vidrio después de la persecución.
 
-**Qué pasa.** En el Acto 1, los PJs ven esta sala **desde afuera**: el vidrio es insonorizado y la puerta está trabada. Si alguno logra entrar más tarde (por ejemplo, volviendo cuando Marcos los persigue en otra parte), puede revisar a los durmientes con @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)}: todos tienen marcas de punción en el cuello y en el brazo, y una anemia severa. Ninguno despierta, sacudan lo que sacudan. Las tres camillas vacías son las de los "transferidos a continuidad".
+**Qué hay.** Seis pacientes durmientes, sedados y monitorizados por equipos que ahora están muertos. Los monitores no tienen batería, pero los pacientes siguen dormidos y vivos, también el del que se alimentó Marcos: a la mañana figura en su hoja con «anemia, transfusión». Cada uno lleva una pulsera con un código, sin nombre. Tres camillas están vacías, con las sábanas recién cambiadas. Un gabinete de suministros sellado guarda sedantes, vías y bolsas de recolección rotuladas con nombres. @npc{marcos} está inclinado sobre la camilla del este más cercana al vidrio.
 
-**Para el Narrador.** No dejes que los PJs saquen a un durmiente esta noche: no tienen cómo, y la puerta del muelle no se abre. Es la deuda que van a pagar en el Acto 3, cuando alguien cargue a uno escaleras arriba. El token de Marcos sale de aquí al pasillo de cristal en cuanto termina la Escena del Velo.
+**Qué pasa.** En el Acto 1, los PJs ven esta sala **desde afuera**: el vidrio es insonorizado y la puerta se traba detrás de Marcos. Esta noche nadie entra. Desde el vidrio se ven las marcas de punción en el cuello del paciente del que se alimentó; el resto (las punciones en el brazo, la anemia severa) lo cuentan las impresiones del Doctorando en A5. Las tres camillas vacías son las de los "transferidos a continuidad".
+
+**Para el Narrador.** No dejes que los PJs saquen a un durmiente esta noche: no tienen cómo entrar ni adónde llevarlo. Es la deuda que van a pagar en el Acto 3, cuando alguien cargue a uno escaleras arriba. El token de Marcos sale de aquí al pasillo de cristal en cuanto termina la Escena del Velo.
 
 # A13. Muelle de carga {sala: Muelle de carga}
 tokens: elias-roca (oculto)
@@ -157,11 +159,11 @@ tokens: elias-roca (oculto)
 Un galpón de hormigón con manchas de aceite, pallets apilados y una persiana metálica cerrada que vibra con el viento de la calle. Huele a gasoil viejo y a lluvia. La única salida que queda es una puerta de servicio de chapa, con barra antipánico, al lado de un contenedor verde que se adivina del otro lado.
 :::
 
-**Qué hay.** La persiana del muelle tiene motor eléctrico: **trabada**. La puerta de servicio tiene la barra antipánico atada con una cadena y un candado: Somnia la cierra de noche. Hay racks de pallets y, en la pared este, la pesada puerta de la planta vieja, **abierta** de par en par.
+**Qué hay.** La persiana del muelle tiene motor eléctrico: **trabada**. La puerta de servicio tiene la barra antipánico atada con una cadena y un candado: Somnia la cierra de noche. Hay racks de pallets y, en la pared este, la pesada puerta de la planta vieja, **abierta** de par en par. En la esquina noroeste, la puerta de emergencia que sube al pasillo de cristal (sin lector): por ahí llega Marcos. Al oeste, el pasillo de servicio y el depósito.
 
-**Qué pasa.** El final del Acto 1. Los PJs llegan acorralados; Marcos dobla la esquina, pateando una tarjeta inútil, y dice su texto (Dramatis personae). Intentar romper la cadena exige @tirada{attributes.strength+skills.athletics|4|Fuerza + Atletismo (dif. 4)}: no deberían lograrlo a tiempo. Justo cuando Marcos va a terminar el juego, revelá el token de @npc{elias-roca|Elías}: patea la puerta desde la calle (el candado, viejo, salta), entra con un bidón de gasoil abierto y una @item{bengala} encendida al rojo y les grita que corran hacia afuera. Marcos sisea, se cubre la cara y retrocede hacia las sombras.
+**Qué pasa.** El final del Acto 1. Los PJs llegan acorralados; Marcos sale de la puerta de emergencia, pateando una tarjeta inútil, y dice su texto (Dramatis personae). La cadena, la entrada de @npc{elias-roca|Elías} con el bidón y la @item{bengala}, y qué pasa si alguien la rompe antes están en el Acto 1, «El muelle y el fuego». Marcos sisea, se cubre la cara y retrocede hacia las sombras.
 
-**Para el Narrador.** Si los PJs huyen por la puerta de la planta vieja, Marcos los sigue sin apuro; Elías entra igual por esta puerta y los saca de ahí. La quemadura de la bengala marca a Marcos para el Acto 3.
+**Para el Narrador.** Si los PJs huyen por la puerta de la planta vieja, Marcos los sigue sin apuro; Elías entra igual por la puerta de servicio, cruza el muelle con la bengala y los saca por donde entraron. Si llegan con fuego propio, Marcos se detiene a mirar la llama y sonríe: lo frena, no lo quema. La quemadura de la bengala marca a Marcos para el Acto 3.
 
 # A14. Frontera con la planta vieja {sala: Frontera con la planta vieja}
 
@@ -169,8 +171,8 @@ Un galpón de hormigón con manchas de aceite, pallets apilados y una persiana m
 Del otro lado de la pesada puerta, el piso cambia: deja de ser hormigón y se vuelve terrazo viejo, gastado en el centro. El aire que sale es más frío y huele a humedad, a piedra y, muy en el fondo, a cera de vela. Muy lejos, un zumbido de máquinas.
 :::
 
-**Qué hay.** Un tramo corto de pasillo entre los dos edificios. La pesada puerta, siempre cerrada y prohibida para el personal, está **abierta de par en par**: la cerradura magnética soltó sin energía. Un cartel de "Prohibido el paso — Solo personal autorizado" cuelga torcido. Este es el acceso a la planta vieja.
+**Qué hay.** Un tramo corto de pasillo entre los dos edificios. La pesada puerta, siempre cerrada y prohibida para el personal, está **abierta de par en par**. No se soltó por el apagón: su lector sigue con la luz verde, en la línea *PV-07*. Alguien la abrió desde el otro lado. Un cartel de "Prohibido el paso — Solo personal autorizado" cuelga torcido. Este es el acceso a la planta vieja.
 
-**Qué pasa.** El Limpiador encuentra la puerta abierta al inicio del acto mientras trapea cerca de la frontera. Quien preste atención con @tirada{attributes.wits+skills.awareness|2|Astucia + Alerta (dif. 2)} oye, muy por debajo del zumbido, un murmullo rítmico: alguien rezando en latín. El Limpiador lo reconoce: es el rezo que escuchaba detrás de la puerta de piedra. Cruzar lleva a la planta vieja (B1).
+**Qué pasa.** El Limpiador encuentra la puerta abierta al inicio del acto mientras trapea cerca de la frontera. Muy por debajo del zumbido hay un murmullo rítmico: alguien reza en latín. El Limpiador lo oye sin tirada: es el rezo que escuchaba hace semanas detrás de la puerta de piedra. Los demás lo distinguen del zumbido con @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)}; con fallo, solo oyen máquinas. Cruzar lleva a la planta vieja (B1).
 
 **Para el Narrador.** No obligues a nadie a entrar en el Acto 1: la puerta abierta es una invitación, no un pasillo. Si la cruzan, que el murmullo se detenga de golpe, como si alguien abajo hubiera dejado de rezar para escuchar. En el Acto 3, esta frontera es por donde la célula baja y por donde vuelve a salir al amanecer.

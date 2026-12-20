@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 6,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y es mucho más corrible: cumple los puntos del brief (visita de día con Julián y cámara, qué cambia de noche, cerradura/barra/pozo para el Plan, algo que hacer en cada sala) y da éxito, fallo y consecuencias en las tiradas. X es más limpio de leer pero deja al DM improvisando y tiene contradicciones internas.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          1
+        ],
+        "tono": [
+          "B",
+          1
+        ],
+        "ritmo": [
+          "B",
+          2
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "X es la versión que llevaría a la mesa: completa, con fracasos, ramas de día y noche, consecuencias en Peligro y coherencia con el canon. Y es una versión recortada, con huecos de mesa, varias contradicciones internas y una voz menos pulida.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          2
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          1
+        ],
+        "coherencia": [
+          "B",
+          3
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/base-2026-12-20/CONV",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/CONV"
+}

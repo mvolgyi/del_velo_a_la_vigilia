@@ -10,7 +10,7 @@ La Comisaría Provincial, en la plaza de Manuel Azaña: un edificio instituciona
 
 ## Quién hay
 
-El agente de la puerta, el subinspector Gálvez, de Homicidios, que tiene sobre la mesa dos desapariciones de pacientes de Somnia y una orden de arriba de no tocarlas: "Esto viene de muy arriba, chaval. Yo no te he visto".
+El agente de la puerta, el subinspector Gálvez, de Policía Judicial, que tiene sobre la mesa dos desapariciones de pacientes de Somnia y una orden de arriba de no tocarlas: "Esto viene de muy arriba, chaval. Yo no te he visto".
 
 ## Qué se consigue
 

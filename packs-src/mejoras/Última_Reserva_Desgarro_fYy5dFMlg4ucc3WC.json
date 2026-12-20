@@ -7,7 +7,7 @@
   "folder": "H5pPGrjjNT6cYCsV",
   "sort": 0,
   "system": {
-    "description": "<p><em>Mejora de Plasma Universal.</em></p><p>Desgarrando, la transfusión puede convertir hasta 2 niveles de daño agravado del objetivo en superficial, y el Modificado sufre 1 agravado. Hay noches en que volver a casa con todos cuesta un pedazo de uno.</p><p><em>Desgarro: además de incluir los dados de Desesperación, bajá la Desesperación de la Célula en 1.</em></p>",
+    "description": "<p><em>Mejora de Plasma Universal.</em></p><p>Desgarrando, la transfusión puede convertir hasta 2 niveles de daño agravado del objetivo en superficial, y el Modificado sufre esos mismos niveles como agravado.</p><p><em>Desgarro: además de incluir los dados de Desesperación, bajá la Desesperación de la Célula en 1.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

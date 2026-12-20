@@ -1,0 +1,98 @@
+{
+  "_id": "UpZ0DCdeSgMIlyXC",
+  "_key": "!actors!UpZ0DCdeSgMIlyXC",
+  "name": "Loose Chimera",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/quimera-suelta.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Loose Chimera",
+    "actorLink": false,
+    "disposition": -1,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/quimera-suelta.webp"
+    }
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Continuity volunteer operated on by Salas, a mortal modified with a graft"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 7
+      },
+      "social": {
+        "value": 2
+      },
+      "mental": {
+        "value": 3
+      }
+    },
+    "exceptionaldicepools": {
+      "brawl": {
+        "value": 9,
+        "active": true
+      },
+      "athletics": {
+        "value": 8,
+        "active": true
+      },
+      "stealth": {
+        "value": 7,
+        "active": true
+      },
+      "awareness": {
+        "value": 7,
+        "active": true
+      },
+      "survival": {
+        "value": 6,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 9,
+      "value": 9,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 5,
+      "value": 5,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 1
+    },
+    "generaldifficulty": {
+      "normal": 3,
+      "strongest": 5
+    },
+    "description": "<p>One of the three “continuity volunteers” Dr. Salas grafted modifications into weeks before the clinic fire. The players' cell isn't the first. With no maintenance regimen, no doctor, and no one to explain what's happening to him, he roams Málaga: surgical scars that won't close, fever, dark veins, and a hunger for something he doesn't understand.</p><p>He's not a monster by choice; he's what a PC who follows the path of the Flesh could become. He can be a victim, an enemy, or a mirror.</p><p><strong>Three variants</strong> (one for each volunteer):</p><ul><li><strong>A — The Brute</strong> (Reinforcement, Osteograft): reinforced bones; hits like a hammer.</li><li><strong>B — The Quick</strong> (Second-Generation Graft, Overdrive Gland): bursts of speed; appears and vanishes.</li><li><strong>C — The Tracker</strong> (Sensorium, Chimeric Scent): smells blood and the supernatural; follows the cell wherever it goes.</li></ul>",
+    "biography": "<h3>Powers</h3><p>Has the <strong>Vestigial Sense</strong> (feels the supernatural as chills and metallic tastes) and one graft depending on the variant:</p><ul><li><strong>A — Osteograft</strong>: +2 to Brawl damage, and his blows break doors and bones.</li><li><strong>B — Overdrive Gland</strong>: Haste (like the monster power) once per turn, at the cost of 1 Superficial damage to himself.</li><li><strong>C — Chimeric Scent</strong>: tracks anyone who has bled nearby; −2 Difficulty to find the cell.</li></ul><h3>Weaknesses</h3><ul><li><strong>No regimen</strong>: −1 die to everything for lack of immunosuppressants; each scene of exertion, roll 1 die: on a 1 he suffers a Rejection Crisis (1 Aggravated damage and the graft shuts down).</li><li><strong>The chimera's scent</strong>: supernatural beings detect him with +1 die; vampires might claim him.</li><li>Mortal in every other way: takes normal damage.</li></ul>",
+    "privatenotes": "<p><strong>Act 2 (critical on Follow Salas):</strong> the word “Chimera” comes into play; Salas's planner gives leads on the three volunteers.</p><p><strong>Afterward:</strong> the open thread “The Loose Chimeras.” They can show up hunting sleepers, looking for Salas, or asking the cell for help. Ideal for showing the Guard (path of the Flesh) his possible future.</p><p><em>Numbers:</em> all suggested. “Power” 1 indicates the graft; he's a modified mortal, not a supernatural being. The grafts are simplified from The Tempered Flesh and Second-Generation Grafts.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "quimera-suelta"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

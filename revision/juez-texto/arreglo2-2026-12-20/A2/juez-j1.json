@@ -1,0 +1,218 @@
+{
+  "unidad": "A2",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {
+      "nota": 4,
+      "motivo": "La página abre con situación, menú de escenas, escalera de presión con ejemplos concretos y un bloque «¿Y si…?» con salidas reales; casi toda tirada trae dificultad y qué da cada resultado. Se corre en la mesa. Pero el Narrador todavía improvisa varias cosas: qué día de la semana empieza el acto (sin eso, «martes y viernes» no se puede jugar), quién conduce si el coche de Elías no se acerca a Carretería, qué pasa cuando llega la ambulancia, qué hace el segundo ciclo del reloj, qué cuesta de verdad la matrícula del Seat, y el resultado de la tirada de la barra (Fuerza + Atletismo dif. 4) sin éxito ni fallo."
+    },
+    "agencia": {
+      "nota": 4,
+      "motivo": "Es un sandbox de verdad: la mesa elige el orden, cada noche cuesta algo, el durmiente tiene tres tratos posibles (cuidar, estudiar, dejar) sin que el texto diga cuál es el bueno, bajar la presión es una decisión con costo y el Plan se arma con piezas que la mesa consiguió. Las salidas inesperadas están previstas. Bajan la nota: la puerta de la Carne casi no tiene escenas (sólo los viales y un enfoque del Plan), el escalón 4 no tiene continuación y varios fracasos (barra, Seat, ambulancia) no mueven la historia."
+    },
+    "voz": {
+      "nota": 4,
+      "motivo": "Voseo directo y constante para el Narrador («preguntale», «tiralo ahí», «no lo ofrezcas»), imperativos cortos, PNJ con registro propio (Julián con «queréis», Antonio con «hijo», Elías argentino). Las cuatro cajas de lectura están en plural, en presente, son sensoriales y no deciden. Descuentos: párrafos-bloque muy densos (líneas 15 y 34), mezcla de léxico de España y rioplatense en el texto del Narrador («aparcar»/«estacionado», «notebook») y la caja de Martiricos termina en una imagen quieta en vez de en algo que invite a actuar."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "El horror corporativo se construye con detalles: la curita en el pliegue del brazo y el folleto en el bolsillo, el sedán en doble fila, la sal en el umbral, Elías sin decir nada toda la noche, el durmiente que mira a quien lo pinchó hasta que se va, Antonio cobrando «por la llave y por no preguntar». La amenaza está siempre a la vista y casi nunca toca. La página de Málaga, en cambio, suena a guía de ciudad (distancias, metro, tabla de lugares) y sólo rescata el tono en la sección de cómo opera Somnia."
+    },
+    "ritmo": {
+      "nota": 4,
+      "motivo": "Alterna infiltración, dilema moral, quietud de día, taller, asedio en el piso y plan; la escalera de presión y el reloj escalan sin ayuda del Narrador. Pero el §7 (garaje) está después del Plan, que tiene que ser el cierre; el §3 (viales) es un trámite de tres líneas; y si la célula nunca es detectada, Marcos no aparece en todo el acto: no hay un golpe fijo a mitad de camino que suba la apuesta."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "Casi todo cierra con el canon (martes y viernes a las once, cuatro noches, seis camillas a cinco, tres durmientes, Custodia, 8 rondas). Pero Elías va de día al convento y a la torre-garaje cuando el canon fija «de día no sale»; la célula sigue el auto desde Carretería con un coche que Elías no acerca a Carretería; el enfoque Datos se aparta del canon (el canon lo ata a entrar por la planta vieja) y la regla de las 8 rondas se lee al revés si no se aclara que más rondas es peor."
+    }
+  },
+  "nota_global": 7.4,
+  "defectos": [
+    {
+      "categoria": "CANON",
+      "severidad": "A",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [30, 30],
+      "descripcion": "«¿Y si Elías no quiere ir? … Al convento, de día, sí.» (y en la línea 15 el coche «que maneja él», con visitas de día al convento, el garaje y el mercado; en huelin-garaje.md línea 19 «Si Elías viene, se queda en la boca del pasaje»). El canon del Interludio fija: «Elías sale de madrugada, a las seis, antes del amanecer, al bar de Paco cuando abre. De día no sale.» Lo que el canon prohíbe, la página lo da por hecho en tres lugares. En la mesa, el Narrador no sabe si Elías puede acompañar de día o si tiene que quedarse en el piso.",
+      "arreglo": "Elegir uno y corregir el otro. Lo más económico: dejar el canon y cambiar la línea 30 a «Al convento y al garaje, de día, no va: los espera en el piso o en el bar de Paco» y decir en la línea 15 quién maneja el utilitario de día. Si en cambio se quiere que Elías salga de día, corregir primero el canon («De día no sale, salvo al convento») y revisar el Interludio."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [15, 15],
+      "descripcion": "«Hasta que saquen el Seat del garaje, el coche es el utilitario viejo de Elías, que maneja él y no se acerca a Carretería.» Pero la infiltración se arranca «siguiendo al auto negro desde Carretería» (línea 34) y martiricos-laboratorio.md línea 18 pide Astucia + Conducir (dif. 2) para seguirlo, con el fallo «el matón los ve en el espejo». Si Elías no se acerca a Carretería y es quien maneja, ¿quién sigue a quién, y con qué coche?",
+      "arreglo": "Decir cómo se sigue al auto antes del Seat: o bien Elías maneja el utilitario pero espera a dos calles de Carretería y un PJ toma un taxi/VTC o una moto prestada para la persecución (y la tirada de Conducir la hace ese PJ), o bien cambiar la tirada a seguirlo a pie hasta la parada del bus. Una línea en el §1 y otra en el sector."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [34, 34],
+      "descripcion": "La infiltración depende de que Salas sólo vaya martes y viernes, pero la página nunca dice qué día de la semana es la noche después de la Pregunta ni cuántas noches tiene la mesa hasta el próximo martes o viernes. Con el reloj de la Vigilia a 4 noches, el Narrador no puede decidir si la mesa tiene o no ventana para encontrarla. Tampoco dice a qué hora sale Salas de Carretería para poder seguirla.",
+      "arreglo": "Fijar: «El Acto 2 empieza un domingo (o el día que prefieras): el primer martes está a dos noches». Agregar «sale de Carretería a las 22:30» y un renglón sobre llevar la cuenta de los días en una tira de papel."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [84, 84],
+      "descripcion": "«Si no hay respuesta, el reloj del amanecer del Acto 3 empieza en 8 rondas en vez de 6.» Leído como castigo suena a ventaja (más rondas), porque en el canon el amanecer sólo salva en 0 y los PJ lo esperan. Un Narrador que no tenga el canon al lado lo aplica al revés.",
+      "arreglo": "Aclararlo: «Si no hay respuesta, el amanecer tarda dos rondas más en llegar: el reloj de la huida empieza en 8 rondas en vez de 6, y son dos rondas más con Marcos encima.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [73, 75],
+      "descripcion": "Cuando el reloj llega a 4 «la transferencia ocurre… El reloj vuelve a empezar». No dice qué pasa en el segundo ciclo (¿cuatro camillas? ¿otra Quimera?, ¿hay un tope?), ni qué hace en Málaga la «nueva Quimera»: si la mesa agota el reloj dos veces, el Narrador tiene que inventar la cuenta de durmientes del Acto 3. Además, una mesa que hace las cuatro escenas del menú lo agota casi sin querer.",
+      "arreglo": "Fijar que sólo hay una transferencia efectiva (el reloj se detiene en 4 y no vuelve a empezar), o dar la regla: «segunda transferencia: cuatro camillas». Agregar una línea sobre la Quimera nueva (dónde se la ve, si caza a la célula, si es un Peligro más en una noche concreta)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [69, 69],
+      "descripcion": "Promete tres maneras de descubrir el reloj: la agenda de Salas (F11), las impresiones de A5 y la libreta de B6. A5 y B6 están en el edificio de Carretería, donde el Acto 2 no ofrece escena. En la práctica sólo hay una vía (crítico en F11) y «si nunca lo descubren, la transferencia ocurre igual». El brief pide que el tiempo se acabe «aunque nadie lo diga», pero sin ninguna señal visible la mesa no tiene cómo reaccionar.",
+      "arreglo": "Agregar una pista que no dependa de un crítico: la pulsera del durmiente (§2, «lo dice la pulsera, en código») con una fecha marcada, o la ambulancia sin luces vista una noche desde la plaza de Huelin con un durmiente más. Una sola línea que el Narrador pueda soltar a la segunda noche de salidas."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [49, 49],
+      "descripcion": "«A las dos noches, la ambulancia sin luces de Somnia lo viene a buscar adonde esté… si lo esconden en el piso de Elías, la ambulancia viene a la plaza de Huelin.» Es el momento de mayor tensión del §2 y no hay nada más: quién baja (ghouls, matones, Marcos), si la mesa puede estar ahí y qué pasa si pelea (+2 Peligro por matar a un ghoul, línea 27) o si deja que se lo lleven.",
+      "arreglo": "Dos líneas: «Vienen dos ghouls y un matón, sin armas a la vista: quieren llevárselo con papeles de traslado. Si la mesa se interpone sin violencia, tirar Manipulación + Persuasión (dif. 3): con éxito, se retiran y vuelven en una noche; con fallo, se lo llevan y +1 Peligro.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/huelin-garaje.md",
+      "lineas": [17, 17],
+      "descripcion": "El encadenado de consecuencias del fallo en la persiana no se entiende: «el ruido despierta al camionero de la cabina y, si nadie vigila el pasaje, +1 Peligro. Somnia sabe que el garaje existió: desde ese fallo, un sedán negro pasa despacio…». ¿Cómo un camionero dormido avisa a Somnia? ¿Qué es «vigilar el pasaje» y con qué tirada? ¿Qué efecto tiene el sedán de la una (¿suma Peligro, ataca, sigue al Seat)?",
+      "arreglo": "Explicitar: «Con fallo, el camionero se despierta, mira y llama por radio (es de una empresa de Somnia / cobra por avisar): +1 Peligro. Un PJ de guardia en la boca del pasaje (Astucia + Consciencia, dif. 2) lo ve venir y lo tapa.» Dar al sedán de la una un efecto concreto (+1 Peligro si salen con el Seat a esa hora)."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [97, 97],
+      "descripcion": "Sacar el Seat «le da a la célula un coche para el resto del acto y para el Acto 3», con una única condición: su matrícula «termina en la lista de Gálvez a la noche siguiente». Un coche que lleva nueve años bajo una lona no arranca sin una tirada ni cuesta nada, y la lista de matrículas no tiene efecto jugable: ¿qué pasa cuando lo usan, un control, +1 Peligro cada vez, un patrullero en el Acto 3?",
+      "arreglo": "Agregar una tirada de Inteligencia + Artesanía (dif. 2) o de Fuerza + Artesanía para arrancarlo (con fallo, cuesta una noche y 100 € de batería) y fijar el costo: «cada noche que el Seat se mueve por Málaga, tirá un dado: con 1 a 3, un control de la Policía Nacional (+1 Peligro)»."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [88, 88],
+      "descripcion": "El enfoque *Datos, Aparatos y Química* dice que las alarmas no suenan y los ghouls llegan dos rondas tarde «entren por donde entren». El canon lo ata a la entrada: «entran por la planta vieja sin alarma y los ghouls llegan dos rondas tarde». Además pide «alguien que vaya a aislar el rack de la planta vieja» (que da +1 Método según el canon) sin que la página lo dé como acción en ningún sitio, y «el acceso al rack» en la línea 83 no tiene explicación.",
+      "arreglo": "Alinear con el canon (la ventaja vale sólo si entran por la planta vieja) o actualizar el canon para decir «entren por donde entren». Aclarar qué es «el acceso al rack» y dónde se consigue."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [93, 99],
+      "descripcion": "El §7 (garaje de la célula) viene después de «6. Momento de Encrucijada II — El Plan». El garaje da el Seat, el aparato de Mara y las bengalas, o sea piezas que el Plan pide, y un Narrador que lee en orden cierra el acto antes de leerlo. Mientras, el §3 (viales) son tres líneas que reenvían a otra página.",
+      "arreglo": "Mover el garaje al §3 (o §4) y dejar el Plan como último apartado. Fundir el §3 de los viales en una línea dentro de «Cómo arrancar»."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [11, 15],
+      "descripcion": "Los relojes corren sin que nadie los toque, pero no hay un golpe fijo que suba la apuesta a mitad del acto: si la mesa nunca es detectada, Marcos no aparece en las dos a cuatro sesiones. La presión (escalones 1 a 4) llega por papeles y autos, con buen tono, pero es siempre en segundo plano.",
+      "arreglo": "Agregar un hito que ocurra a la segunda o tercera salida pase lo que pase (una noche en que Marcos cruza la ciudad y la célula lo ve a lo lejos desde el coche, o una llamada de Salas a un PJ con la Piedra de Toque en su voz)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/convento-gaona.md",
+      "lineas": [16, 16],
+      "descripcion": "Julián abre la capilla, deja rezar solo, no pide documentos: el Narrador no sabe si trabaja para Somnia, si es un testigo inocente o si sabe lo de abajo. La mesa va a interrogarlo, y no hay una sola frase sobre qué sabe o qué hace si le preguntan por la sacristía. Tampoco se define la «fundación» (cámara «de la fundación», ghoul con chaleco «de la fundación») que nunca aparece en el canon.",
+      "arreglo": "Una línea para Julián: «Es sólo un viejo conserje; la fundación le paga y no pregunta. Si le preguntan por la sacristía: ‘Eso lo cierran desde hace años’.» Definir en dos palabras qué es la fundación (la que figura como dueña del convento, tapadera de Somnia)."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [82, 82],
+      "descripcion": "«Hay que romperla (Fuerza + Atletismo, dif. 4, y los ghouls de abajo lo oyen)»: no dice qué da el éxito, qué pasa con el fallo (¿se reintenta, hay daño, suma Peligro?) ni qué hacen exactamente los ghouls que oyen. Es una dificultad alta (casi imposible según la guía) sin la tirada como botón y sin consecuencia.",
+      "arreglo": "«Con éxito, la barra cede y los ghouls de abajo salen a mirar; con fallo, el ruido los alerta igual y hay que probar de nuevo (cada intento, +1 Peligro).» Considerar bajar a dif. 3."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [21, 21],
+      "descripcion": "El escalón 4 («La Piedra de Toque no vuelve a casa una noche… con una curita en el pliegue del brazo y un folleto de Somnia») es el más fuerte del acto, pero el texto no dice qué pasa después: ¿la presión se queda en 4, vuelve a 1, hay un escalón 5? ¿Qué hace el PJ con una Piedra de Toque con una aguja en el brazo?",
+      "arreglo": "«Tras el escalón 4, la presión de esa Piedra de Toque se queda en 4 (no sube más), pero la Desesperación sólo se paga una vez. Bajarla requiere sacarla de la ciudad.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [40, 41],
+      "descripcion": "Marcos «nombra a la Piedra de Toque de uno de ellos» sin que el texto diga de cuál. En la línea 41, si la sal no aguanta, arranca el corcho («nueve años en el piso») pero no hay costo jugable: ¿se pierde la foto con «martes y viernes» que usa la infiltración, el plano de Somnia o el dato de alguna pista? El momento más fuerte del acto queda sin consecuencia mecánica.",
+      "arreglo": "«Elegí a la Piedra de Toque del PJ que más Peligro sumó esa noche.» Si el corcho cae: «Se pierde la foto de Salas y la dirección del garaje: Elías tiene que contarlas de memoria (Resolución + Perspicacia, dif. 2).»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [47, 47],
+      "descripcion": "«No sabe su nombre; lo dice la pulsera, en código.» No se dice qué da el código ni para qué sirve a la mesa. La pulsera sería la pista natural al reloj y a los voluntarios con nombre del libro de visitas, y se desperdicia.",
+      "arreglo": "Conectarla: «Descifrar el código (Inteligencia + Tecnología, dif. 2) da el número de camilla y una fecha: la próxima transferencia. Si no lo descifran, sigue siendo sólo un número.»"
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [15, 16],
+      "descripcion": "Los párrafos «Una noche, una salida» (línea 15) y «Seguir a Salas» (línea 34) concentran cinco o seis reglas en un solo bloque: noche/día, reloj, coche, ruta de Salas, días de la semana. La regla del coche está enterrada al final de un párrafo sobre horarios. En mitad de la sesión el Narrador tiene que releer.",
+      "arreglo": "Partir en viñetas cortas con negrita («Noche», «Día», «Coche»; «Cuándo va Salas», «Cómo lo saben», «Qué pasa si van otro día»)."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [17, 17],
+      "descripcion": "«cuando el PJ se deja ver con su nombre real donde Somnia mira»: no define dónde mira Somnia. La página de Málaga lo hace por otro lado («un DNI real donde Somnia puede mirar», línea 41) pero aquí se queda abierta.",
+      "arreglo": "Reenviar: «(hoteles, tarjetas, el 091, taxis; ver «Regla rápida de Peligro» en Málaga)»."
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "C",
+      "archivo": "content/sectores/martiricos-laboratorio.md",
+      "lineas": [10, 12],
+      "descripcion": "La caja termina en «un vigilante lee con la cabeza apoyada en la mano»: queda en una imagen quieta que no invita a la mesa a hacer algo. La comparación «iluminada como un quirófano» es un adjetivo disfrazado.",
+      "arreglo": "Cerrar en algo que se mueva o suene: «Un auto negro baja por la rampa y la barrera se levanta sin que nadie la toque», o un ascensor que se abre vacío en el vestíbulo."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/sectores/martiricos-laboratorio.md",
+      "lineas": [14, 14],
+      "descripcion": "«Inteligencia + Tecnología (dif. 2) para leer el sistema» no dice cómo se lee desde la calle (¿un portátil, una antena, la WiFi del vestíbulo?). Y con fallo, «no saben qué ruta está mirada»: no queda claro qué se pierde.",
+      "arreglo": "«Con un portátil y pegado a la barandilla del cauce, el Informático engancha la WiFi de la administración…». Con fallo: «Se queda sin señal y cuenta como visto por el vigilante (Rafa sale a mirar).»"
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/sectores/martiricos-laboratorio.md",
+      "lineas": [22, 22],
+      "descripcion": "«Si hay partido en La Rosaleda, la calle se llena de gente y de policía nacional: cobertura o desastre.» Es una buena idea, pero no se dice cuándo (calendario), qué dados mueve ni qué pasa con la agenda de martes y viernes. Se queda en un adorno.",
+      "arreglo": "Dar el efecto: «+1 dado de Sigilo en la calle; −1 dado de Conducir; la policía pide DNI en la rampa (+1 Peligro si dan nombre real)»."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/malaga/00-malaga.md",
+      "lineas": [14, 19],
+      "descripcion": "La sección de movilidad es una lista de guía turística (tiempos a pie, metro, bus, coche, taxi) sin ningún detalle que haga de Málaga el escenario de un horror cotidiano; sólo «está lleno de cámaras» y «deja registro» rozan el tono. Además la Línea 2 del metro «baja por Huelin y la Carretera de Cádiz»: la línea real termina antes de Huelin (conviene verificarlo), y mezcla «aparcar» y «estacionar».",
+      "arreglo": "Condensar a una tabla y marcar para cada medio qué deja registro. Verificar la línea de metro y quitar el nombre de línea si no existe el tramo."
+    }
+  ],
+  "lo_mejor": "La escalera de la presión, con su primer escalón («un sedán negro estacionado frente a su casa, una cara que se repite en la parada del bus. Nadie habla») y su cuarto («una curita en el pliegue del brazo y un folleto de Somnia en el bolsillo»): convierte la amenaza de una empresa en algo que la mesa decide cada noche, con costo visible. Muy buena también la escena del durmiente dado de alta (tres tratos, ninguno señalado como correcto, y el costo de la ambulancia a las dos noches), la visita de Marcos al piso con la sal en el umbral, y los sectores: Antonio («La del fondo, ¿no? Esa no la abre nadie, hijo»), la cámara que graba a todos pero nadie mira, y la huella de Elías en el candado que se confirma entre dos páginas."
+}

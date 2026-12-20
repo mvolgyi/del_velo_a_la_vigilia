@@ -1,0 +1,39 @@
+{
+  "_id": "r2QtjrZ6poLBLP3i",
+  "_key": "!items!r2QtjrZ6poLBLP3i",
+  "name": "Ojo de Cazador (Desgarro)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Mejora de Ojos de la Bestia.</em></p><p>Desgarrando, durante la escena ve el calor de los cuerpos a través de humo, niebla y follaje.</p><p><em>Desgarro: además de incluir los dados de Desesperación, bajá la Desesperación de la Célula en 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "Del Velo a la Vigilia",
+      "page": "Injertos de Segunda Generación"
+    },
+    "edge": "dvv-gen2-ojos-de-la-bestia",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-ojos-de-la-bestia",
+      "camino": "gen2",
+      "mejora": "ojo-de-cazador",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

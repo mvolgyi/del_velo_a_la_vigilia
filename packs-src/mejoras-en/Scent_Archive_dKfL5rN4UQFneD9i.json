@@ -1,0 +1,39 @@
+{
+  "_id": "dKfL5rN4UQFneD9i",
+  "_key": "!items!dKfL5rN4UQFneD9i",
+  "name": "Scent Archive",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "H5pPGrjjNT6cYCsV",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Chimeric Scent.</em></p><p>The Modified never forgets a scent: they automatically recognize any creature they've already tracked if they cross paths with it again within smelling range, without a roll and through mundane disguises.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-olfato-quimerico",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-mod-olfato-quimerico",
+      "camino": "modificado",
+      "mejora": "archivo-olfativo",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

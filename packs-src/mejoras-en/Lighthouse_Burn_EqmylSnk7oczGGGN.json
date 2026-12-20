@@ -1,0 +1,39 @@
+{
+  "_id": "EqmylSnk7oczGGGN",
+  "_key": "!items!EqmylSnk7oczGGGN",
+  "name": "Lighthouse (Burn)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "V5MBsMZ65ACU9A1P",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Illuminate.</em></p><p>By Burning the Spark, the effect extends to the cell as well: for the scene, all companions can reroll a failed roll against fear, induced frenzy, or supernatural terror.</p><p><em>Burn: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-iluminar",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-imb-iluminar",
+      "camino": "imbuido",
+      "mejora": "faro",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

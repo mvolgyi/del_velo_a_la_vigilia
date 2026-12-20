@@ -10,10 +10,14 @@ import { DVV } from "./constantes.mjs";
  */
 export class Caminos {
   static #datos = null;
+  static #idioma = null;
 
+  /** Carga los datos en el idioma de la crónica (se recargan si cambia). */
   static async cargar() {
-    if (!this.#datos) {
-      this.#datos = await foundry.utils.fetchJsonWithTimeout(DVV.ruta("content/caminos.json"));
+    const idioma = DVV.idioma();
+    if (!this.#datos || this.#idioma !== idioma) {
+      this.#datos = await foundry.utils.fetchJsonWithTimeout(DVV.rutaDatos("caminos.json", idioma));
+      this.#idioma = idioma;
     }
     return this.#datos;
   }

@@ -1,0 +1,41 @@
+{
+  "_id": "OTQUuLhfGodusCKF",
+  "_key": "!items!OTQUuLhfGodusCKF",
+  "name": "Stake + Hammer",
+  "type": "gear",
+  "img": "icons/containers/bags/pack-leather-black-brown.webp",
+  "folder": "gn38oQNim6zBkRSS",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Use</th><td>Strength + Melee</td></tr><tr><th>Damage</th><td>+0</td></tr><tr><th>Rule</th><td>See Staking (§5). The hammer adds +1 die to the attack on the heart</td></tr><tr><th>Resources</th><td>—</td></tr></tbody></table>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "equipo",
+      "equipo": "estaca-martillo"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

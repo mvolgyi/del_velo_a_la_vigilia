@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 5,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y es claramente mejor para correr en la mesa: reglas de persecución cerradas, fallos con consecuencia, salidas alternativas previstas y datos que cierran entre páginas. Los cambios de voz y tono son leves y también favorables.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          1
+        ],
+        "tono": [
+          "B",
+          1
+        ],
+        "ritmo": [
+          "B",
+          1
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 2,
+      "motivo": "Y ordena mejor las reglas de la ventaja y alivia el texto, pero lo logra recortando ramas jugables (el rehén, la fuga por el vidrio, la salida de a uno tras la línea de fuego), consecuencias de fallo y los nombres que dan peso al tono. Para llevar a la mesa, X deja menos huecos.",
+      "criterios": {
+        "mesa": [
+          "B",
+          2
+        ],
+        "agencia": [
+          "B",
+          2
+        ],
+        "voz": [
+          "B",
+          1
+        ],
+        "tono": [
+          "B",
+          1
+        ],
+        "ritmo": [
+          "A",
+          1
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/A1",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo2-2026-12-20/A1"
+}

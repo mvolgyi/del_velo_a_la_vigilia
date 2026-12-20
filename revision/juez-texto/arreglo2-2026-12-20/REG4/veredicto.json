@@ -1,0 +1,422 @@
+{
+  "unidad": "REG4",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 3.0,
+    "agencia": 4.0,
+    "voz": 4.0,
+    "tono": 4.0,
+    "ritmo": 4.0,
+    "coherencia": 3.0
+  },
+  "nota": 7.0,
+  "notas_por_juez": [
+    7.0,
+    7.0
+  ],
+  "spread": 0.0,
+  "pasa": true,
+  "motivos": [],
+  "defectos": [
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "A",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        21,
+        21
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Hace falta Resistencia 2 o más, porque el injerto ocupa dos espacios, y haber comprado antes al menos una Modificación de su Línea». El límite es (Resistencia) Modificaciones además del Sentido Vestigial: con Resistencia 2, una Modificación previa más un injerto de dos espacios suman 3. La nota de la línea 137 dice lo correcto («Con Resistencia 3 ... el Sentido Vestigial más una Segunda Generación y una común»)."
+      ],
+      "arreglo": [
+        "Cambiar el requisito a Resistencia 3 o más (una Modificación previa más el injerto de dos espacios), o decir que la Modificación previa no cuenta contra el límite. Revisar la línea 137 y la ficha de Foundry con la misma cuenta."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "A",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        21,
+        21
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Hace falta Resistencia 2 o más, porque el injerto ocupa dos espacios, y haber comprado antes al menos una Modificación de su Línea». El límite de La Carne Templada es (Resistencia) Modificaciones además del Sentido Vestigial: con Resistencia 2, una Modificación previa (1 espacio) más el injerto (2) son 3 espacios. El requisito se puede cumplir sobre el papel y es imposible en el juego. La nota de la línea 137 lo confirma, pues lo que cabe con Resistencia 3 es «una Segunda Generación y una común»."
+      ],
+      "arreglo": [
+        "Cambiar el requisito a Resistencia 3 o más (una Modificación previa más el injerto), o decir que la Modificación previa debe ocupar su espacio y que por tanto el mínimo real es 3. Ajustar la línea 137 para que no parezca un ejemplo suelto."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        29,
+        29
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "«más 1 si la cirugía la hizo la Dra. Salas: Somnia se entera». No dice cuándo se suma (en el momento de la cirugía, al final de la sesión), si es por injerto o una sola vez, ni qué pasa si opera una Quimera, aunque la línea 138 manda avisar al jugador «qué se entera Somnia» sea quien sea el cirujano. Tampoco aclara qué pasa con la parte de Somnia si Salas está presa de la célula, como prevé el Epílogo.",
+        "«más 1 si la cirugía la hizo la Dra. Salas: Somnia se entera». No dice cuándo se suma ni cuántas veces: una sola vez al operarse, cada sesión en que se use el injerto, o por injerto. Un Narrador puede sumarlo a cada sesión sin darse cuenta o no sumarlo nunca."
+      ],
+      "arreglo": [
+        "Una frase: «+1 de Peligro por cada injerto que opere Salas, al terminar la sesión de la cirugía; si opera una Quimera o el propio cazador, no suma, pero…». Y alinear con la línea 138.",
+        "Escribir: «+1 de Peligro, una sola vez, el día de la cirugía, por cada injerto que Salas haga; no se repite por sesión». O, si es permanente, decirlo."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        23,
+        23
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "«Las Mejoras cuestan como un Beneficio normal»: sin el número. El Narrador tiene que buscarlo en otro documento. Tampoco se repite que las Mejoras no cuentan para el límite de Resistencia, cosa que importa porque las fichas tienen una Mejora cada una. La cirugía no dice qué da un crítico (el base lo premia).",
+        "«Las Mejoras cuestan como un Beneficio normal», pero no dice si una Mejora pide cirugía ni si cuenta contra el límite. Anclajes (línea 95) menciona «la misma cirugía», lo que sugiere que se instalan al operar. Un jugador no sabe si puede comprar una Mejora entre sesiones ni si ocupa espacio (en La Carne Templada las Mejoras no cuentan)."
+      ],
+      "arreglo": [
+        "Poner el costo en puntos y PX, y una frase «Las Mejoras no ocupan espacio»; decir que el crítico en la cirugía no da nada especial.",
+        "Agregar en la sección 1: «Una Mejora se compra en juego, no cuenta contra el límite y se instala en la misma cirugía del injerto o en otra (una noche, una por sesión)». Elegir una y que Anclajes lo repita."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        27,
+        27
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Sostener se tira «al empezar cada escena», pero el Rostro Maleable dura «hasta el próximo sueño profundo» o hasta revertirlo (línea 125), y la Sobremarcha tiene el bajón «al terminar la escena» (línea 79). No se dice si el Rostro se sostiene escena a escena, ni si el bajón llega al final de cada escena sostenida o recién cuando se apaga.",
+        "La etiqueta del botón repite lo que dice la oración siguiente («dif. 2 la segunda escena, +1 por escena» y luego «con dif. 2 la segunda escena, 3 la tercera y +1 por cada escena que se sume»), y el botón tira siempre dif. 2. A partir de la tercera escena el Narrador tiene que acordarse de subirla."
+      ],
+      "arreglo": [
+        "En Sostener: «No rige para el Rostro Maleable, que dura hasta el sueño, ni…». En la Sobremarcha: «el bajón llega cuando el injerto se apaga, no al final de cada escena sostenida».",
+        "Dejar la etiqueta en «Resistencia + Atletismo (dif. 2)» con una nota en la hoja de Foundry, y borrar la repetición de la oración. Decir también hasta dónde llega (a dif. 5 es casi imposible)."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        15,
+        15
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«En esta crónica, quien sabe hacerlos es la Dra. Salas, o lo que aprendieron las Quimeras». Nunca dice cuándo está disponible la Segunda Generación en la crónica (el Modificado nace en el Epílogo) ni qué hace el Narrador si Salas está muerta o presa y las Quimeras ya no cooperan. «Lo que aprendieron las Quimeras» es oscuro."
+      ],
+      "arreglo": [
+        "Una línea de situación: cuándo se ofrece (tras el Epílogo o después de una Operación en juego), con quién y a qué precio si falta Salas (las Quimeras operan a cambio de no quedarse solas, como en el Epílogo)."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        125,
+        125
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Rostro Maleable dura «hasta que el Modificado lo revierta ... o hasta el próximo sueño profundo», pero la regla común dice que con un éxito «el injerto queda activo toda la escena» y que Sostener se tira «al empezar cada escena». No se dice si el Rostro se sostiene, si la cara se mantiene cuando el injerto se apaga, ni si el Rostro Prestado (Desgarro) dura lo mismo."
+      ],
+      "arreglo": [
+        "Agregar una frase en la ficha: «El Rostro no se sostiene: el cambio dura hasta que lo reviertas o hasta el sueño profundo, y no pide la tirada de Sostener». Decir lo mismo del rostro copiado."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        27,
+        28
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Los precios propios se cobran «al terminar la escena» (bajón de la Sobremarcha, línea 79) o «al final de la escena» (trauma de la Malla, línea 67), pero un injerto sostenido sigue activo en la escena siguiente. No se dice si el bajón o el trauma se cobran al terminar cada escena, solo cuando el injerto se apaga o al final de la última. También falta qué pasa con el daño de la Malla acumulado al sostener."
+      ],
+      "arreglo": [
+        "Añadir una línea en Sostener: «Los precios que se cobran 'al terminar la escena' se cobran cuando el injerto se apaga, no cada escena» (o al revés) y ajustar las fichas de la Sobremarcha y la Malla."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        28,
+        28
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Cuesta 1 de Desesperación… solo si el efecto funciona». Para los Desgarros sin tirada ni oponente (Enfoque Total, Ojo de Cazador, Instante Robado, El Rostro Prestado) no hay un «funciona» medible. Además los límites son desparejos: Sobremarcha y Miofibras dicen «una vez por escena», Ojo de Cazador y Enfoque Total no, y Enfoque Total no dice cuántos detalles ni cuánto dura."
+      ],
+      "arreglo": [
+        "Regla general: «un Desgarro sin tirada cuesta su punto en cuanto se declara, y se puede usar una vez por escena salvo que la ficha diga otra cosa». Y precisar el alcance de Enfoque Total (un detalle por Desgarro)."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        125,
+        127
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Con un fallo «los rasgos quedan corridos de un modo que cualquiera nota y hay que revertirlos», y el fallido y la reversión cuentan para el tope de tres cambios por noche. Fallo (1), reversión (2), reintento (3): si el tercero falla, el cazador queda con la cara mal toda la noche y sin reversión («la matriz no responde hasta el día siguiente»). La ficha no dice si eso es a propósito."
+      ],
+      "arreglo": [
+        "Decidir la consecuencia: o el fallo no cuenta para el tope, o el tercer cambio puede revertirse siempre, o se escribe a propósito («si fallás el último, te quedás con esa cara hasta mañana») para que el Narrador lo use como complicación."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        35,
+        43
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Cuatro de siete injertos se tiran con Atletismo (Malla, Sobremarcha, Miofibras, Ojos de la Bestia, este último con Resolución + Atletismo, sin relación con unos ojos), y Sostener y la cirugía también: un Modificado sin Atletismo casi no puede usar la mitad del catálogo. Además Ojos de la Bestia (+1 dado de noche, visión nocturna) es mucho menos que el Ojo Compuesto (+2 a toda reserva de Consciencia) por el mismo precio de 4 puntos y dos espacios."
+      ],
+      "arreglo": [
+        "Cambiar la reserva de Ojos de la Bestia a Resolución + Supervivencia o Consciencia, y dar a la Sobremarcha o a las Miofibras otra habilidad plausible (Pelea o Atletismo a elección). Subir los Ojos de la Bestia a +2 dados de noche, o decir en las notas que son el injerto barato y que el recargo del doble espacio es lo que se paga."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        27,
+        27
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La dificultad de Sostener se dice dos veces, en la etiqueta del botón y en la frase siguiente: «(dif. 2 la segunda escena, +1 por escena)… con dif. 2 la segunda escena, 3 la tercera y +1 por cada escena que se sume». Además, con +1 por escena sin tope, la quinta escena llega a dif. 5, que la guía reserva a lo casi imposible.",
+        "El costo de 4 puntos y el doble espacio se explican en la sección 1 (23, 24, 25) y otra vez en las notas (136, 137). En Foundry, los efectos activos se describen dos veces (144 y 145)."
+      ],
+      "arreglo": [
+        "Dejar una sola mención y poner un tope (por ejemplo dif. 4), o decir que a dif. 5 mejor se reactiva.",
+        "Dejar la regla en una sola parte y en las notas sólo la razón («por qué 4 puntos»); unir las dos viñetas de Foundry sobre efectos activos."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        15,
+        15
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La crónica tiene el costo humano de esta tecnología en las tres Quimeras con nombre (Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos) y la página sólo habla de «voluntarios» como fuente de saber: el tono corporativo y el peso de quién pagó por este catálogo no entran.",
+        "La apertura usa fórmulas de contraportada («Ingeniería inversa aplicada al propio cuerpo», «gente con demasiadas muestras y demasiada poca prudencia»), y más abajo hay expresiones de balance de juego («empareja la cancha un rato», «prácticamente brilla», «Es la copia mortal de la Celeridad de verdad»)."
+      ],
+      "arreglo": [
+        "Una frase que remita a las Quimeras como origen del procedimiento y como precio (los voluntarios que entraron y no salieron).",
+        "Cortar o reemplazar por un detalle concreto de la crónica (qué huele el vampiro, qué se ve en la camilla) y dejar el balance para las notas del Narrador."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        22,
+        22
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La cirugía no dice qué da un éxito crítico (en la Operación, el crítico baja el precio), y «Quien lo opera sabe quién se lo puso» se entiende al revés. Además cada fallo suma una casilla agravada permanente sin tope: tres cirugías con fallo bajan 3 la Salud máxima, algo que el Narrador tiene que ver venir."
+      ],
+      "arreglo": [
+        "Aclarar «Quien lo opera sabe quién recibió el injerto» y decir qué hace un crítico (o que no cambia nada). Considerar un tope (por ejemplo, 2 casillas) o que la Medicina las compense."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        57,
+        57
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Los Desgarros no dicen cuántas veces se pueden usar: Instante Robado y Golpe de Prensa son «una vez por escena», Aguantar lo Imposible «el primer ataque», Enfoque Total, Ojo de Cazador y Rostro Prestado no tienen límite escrito. Enfoque Total deja que el Narrador entregue «un detalle» sin decir cuántos ni qué categoría de detalle."
+      ],
+      "arreglo": [
+        "Agregar «una vez por escena» donde falte (o decir que son ilimitados mientras la célula tenga Desesperación) y fijar «un detalle por Desgarro» en Enfoque Total."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        66,
+        70
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La conversión pasiva de la Malla dice «de agravado a superficial o de superficial a nada», pero sólo el Desgarro excluye «fuego, estaca ni luz del sol»: no queda claro si la conversión normal funciona contra el fuego y el sol, y la estaca/fuego son las armas principales contra los vampiros de la crónica."
+      ],
+      "arreglo": [
+        "Decir si la conversión de 2 puntos rige contra fuego y sol (por ejemplo, no contra el sol y sí contra fuego de área)."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        117,
+        117
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "En Piedra en la Pared, el observador tira Resolución + Consciencia enfrentada contra «la Destreza + Sigilo del Modificado»: no se aclara si cuentan los +2 dados de Sigilo del injerto ni si el Modificado reserva una tirada propia."
+      ],
+      "arreglo": [
+        "Escribir «Destreza + Sigilo del Modificado (con los +2 del injerto)»."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        133,
+        139
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La sección 4 está dirigida al Narrador («Dejá que elija», «Avisale al jugador, antes de que se acueste en la camilla», «No la resuelvas») en una página marcada jugadores: si, y el consejo de avisar al jugador qué se entera Somnia se lee como consejo de mesa a los propios jugadores."
+      ],
+      "arreglo": [
+        "Pasar la sección 4 a un bloque «Para el Narrador» claramente rotulado, o reescribirla en impersonal para ambos lectores."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        33,
+        43
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La tabla dice que sirve para buscar, pero no lleva el precio propio ni el Desgarro, que son lo que el Narrador busca a mitad de sesión. Tampoco indica que el Rostro Maleable tarda 10 minutos en vez de un turno."
+      ],
+      "arreglo": [
+        "Agregar una columna «Precio / Desgarro» con una frase por injerto y marcar el Rostro con «10 minutos» en la columna de reserva."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+      "lineas": [
+        91,
+        91
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El precio de las Miofibras solo se cobra cuando una tirada de Fuerza sale sin éxitos, con +2 dados de bonificación: casi nunca pasa. Es el precio más flojo del catálogo y la Mejora Anclajes lo quita, por lo que el injerto con +2 dados, proezas sin tirada y Golpe de Prensa apenas cuesta algo en juego."
+      ],
+      "arreglo": [
+        "Cobrar el daño con cualquier fallo en la tirada (no sólo sin éxitos) o con Desesperación total, o sumar un precio fijo por escena (1 de daño superficial al apagarse)."
+      ]
+    }
+  ],
+  "sha": "9a275578b42219c0",
+  "lo_mejor": [
+    "Cada injerto es una ficha completa y uniforme (sistema, precio propio, Desgarro, Mejora) con un precio corporal concreto y propio, que se juega y se recuerda: el trauma acumulado de la Malla, el bajón de la Sobremarcha, el brillo de los ojos, las manchas que delatan lo que siente el Modificado. La tabla resumen y las notas de equilibrio (por qué 4 puntos, por qué el espacio es lo escaso) justifican el costo y dejan al Narrador una guía clara del equilibrio con los otros caminos.",
+    "Las fichas: el mismo orden (Sistema, precio propio, Desgarro, Mejora), precios que se notan en el cuerpo y en la calle (los ojos que brillan con el flash, las manchas que delatan una emoción, el temblor permanente) y detalles de origen anclados en Málaga (lonjas del puerto, clínica del Perchel, tanque de la Costa del Sol). La sección 4 explica con claridad por qué cuesta 4 puntos y ocupa dos espacios, y la cirugía como gancho con la Dra. Salas y las Quimeras cierra con el canon."
+  ]
+}

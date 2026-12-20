@@ -1,0 +1,46 @@
+{
+  "_id": "SnOxcxu5a86wnzJ1",
+  "_key": "!items!SnOxcxu5a86wnzJ1",
+  "name": "Ojos de la Bestia — Resolución + Atletismo (dif. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "IUJmQ8f7T6tgqp7i",
+  "sort": 500,
+  "system": {
+    "description": "<p><em>Protean 1 · emula Protean 1</em></p>\n<p>El injerto más viejo y más probado del catálogo: tapetum lucidum cultivado detrás de la retina, como el de los gatos, los lobos y las cosas que cazan de noche. La muestra es de lobo de monte, y se consigue en cualquier clínica clandestina.</p>\n<p><strong>Sistema.</strong></p><p>Se activa con Resolución + Atletismo (dif. 2), exigiendo la carne. Durante la escena: visión perfecta en oscuridad total, sin penalizadores, y +1 dado a Consciencia y Supervivencia para rastrear de noche.</p>\n<p><strong>El precio propio.</strong></p><p>Ante cualquier luz que lo enfoque de frente (un flash, los faros de un auto, la linterna de un policía) los ojos del Modificado brillan como los de un animal, y con luz muy fuerte sufre −1 dado a las tiradas de vista.</p>\n<p><strong>La marca:</strong> Ojos que brillan como los de un gato ante cualquier luz</p>\n<p><em>Activación — exigir la carne: incluí los dados de Desesperación. Ocupa 2 Modificaciones contra el límite de Resistencia.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "Del Velo a la Vigilia",
+      "page": "Injertos de Segunda Generación"
+    },
+    "edge": "dvv-gen2-ojos-de-la-bestia",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.athletics"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-gen2-ojos-de-la-bestia",
+      "camino": "gen2",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

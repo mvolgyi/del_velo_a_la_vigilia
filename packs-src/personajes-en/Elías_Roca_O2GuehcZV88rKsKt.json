@@ -1,0 +1,90 @@
+{
+  "_id": "O2GuehcZV88rKsKt",
+  "_key": "!actors!O2GuehcZV88rKsKt",
+  "name": "Elías Roca",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/elias-roca.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Elías Roca",
+    "actorLink": false,
+    "disposition": 0,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/elias-roca.webp"
+    }
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Survivor of the Huelin garage cell, former Imbued in chronic Despair"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 4
+      },
+      "social": {
+        "value": 4
+      },
+      "mental": {
+        "value": 7
+      }
+    },
+    "exceptionaldicepools": {
+      "occult": {
+        "value": 8,
+        "active": true
+      },
+      "investigation": {
+        "value": 8,
+        "active": true
+      },
+      "awareness": {
+        "value": 8,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 5,
+      "value": 5,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 7,
+      "value": 7,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 3,
+      "strongest": 4
+    },
+    "description": "<p>An older man with a limp, purple bags under his eyes, and gnarled, scarred fingers. Nine years ago his cell, the “Huelin garage” cell, went down into the Crypt without a plan for dawn, and he was the only one who came out alive; that same night they stole three vials of Compound A. Ever since, he's lived in a rented apartment that smells of black tobacco and damp, with a giant corkboard covered in covert photos, clippings, and plans of Somnia tied together with red string.</p><p>He was Imbued: the Heralds chose him and gave him Second Sight. When his friends were killed, the voices went silent and left him in Despair. He keeps his Second Sight intact and a high Conviction, but his Edges have been permanently silenced.</p><p>He's gruff, distrustful, and protective in his own way. He doesn't offer heroic speeches, just survival rules: fire and sun; no cell phones and no police; ghouls exist; never go down into the Crypt without a plan for dawn. He keeps Mara's notebook, and the three vials in the fridge.</p>",
+    "biography": "<h3>Powers</h3><ul><li><strong>Second Sight (intact)</strong>: he sees the hidden world as it is.</li><li><strong>Silenced Edges</strong>: he can't use any Imbued Edge. Narrative exception: Elías's Gesture in Act 3, if the Storyteller decides the Heralds answer, kindles his Edges one last time with a blinding light that halts Sister Anunciación.</li><li><strong>High Conviction</strong>: +2 dice to resist Daunt, Awe, and Compel.</li></ul><h3>Weaknesses</h3><ul><li><strong>Chronic Despair</strong>: he can't use Desperation dice or receive the cell's benefits from them.</li><li><strong>Worn-out body</strong>: limping and with Health 5; he can't last through a long fight.</li><li><strong>Survivor's guilt</strong>: given the chance to save another cell, he sacrifices himself without thinking.</li></ul>",
+    "privatenotes": "<p><strong>Act 1:</strong> the older man who kicks in the loading dock door with a drum of diesel and a flare.</p><p><strong>Interlude:</strong> host of the hideout; read his monologue (handout) and let the Three Doors appear on their own.</p><p><strong>Act 2:</strong> his hideout is Marcos's target if the infiltration fails.</p><p><strong>Act 3:</strong> Elías's Gesture. Decide whether the Heralds answer (he dies in grace, the argument for Faith) or there's silence (Sister Anunciación swats him aside, the argument for the Chimera).</p><p><strong>Epilogue:</strong> he, or a posthumous letter of his, hands Mara's notebook to the PhD Student.</p><p><em>Numbers:</em> Physical 4, Mental 7, Occult 8, and Health 5 come from the Screen. Social 4, Willpower 7, Investigation 8, Awareness 8, and the Difficulties are suggested.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "elias-roca"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_fuente": {
+    "convento-planta": "38cf6ff94130d74e",
+    "cripta": "95572826eb39dadd"
+  },
+  "planos": {
+    "convento-planta": {
+      "nombre": "Act 2 · The Deconsecrated Convent",
+      "nota": "By day, with no services: a legal visit. The Cleaner feels the weight of the place. Whoever stays alone at the altar can pray (Act 2, Resolve + Conviction Diff. 2). The stone door of the sacristy is locked; behind it, the stairs lead down to the crypt (region). The cloister surrounds a gravel courtyard with a dry well; the cells open onto the east gallery.",
+      "regiones": [
+        {
+          "nombre": "Stairs to the crypt"
+        },
+        {
+          "nombre": "Arrival from the street (Gaona · the deconsecrated convent)"
+        },
+        {
+          "nombre": "Exit to the street (Gaona · the deconsecrated convent)"
+        }
+      ]
+    },
+    "cripta": {
+      "nombre": "Act 3 · The Reliquary Crypt",
+      "nota": "Very dark: the only light is the cold glow of the reliquary. The sleepers lie on medical gurneys around the reliquary where Sister Anunciación sleeps, connected by IV lines (movable tiles: they can be cut). Dr. Salas's table (hard drive and vials of Compound A) is in the makeshift lab, to the northeast. The stone door of the side passage is the one someone holds open during the escape; behind it, the passage climbs to Somnia's old wing and from there to the loading dock (region). The west stairs climb to the convent's sacristy (region). Columns and niches provide cover.",
+      "luces": [
+        {
+          "nombre": "Makeshift lab lamp"
+        },
+        {
+          "nombre": "Church candle on the convent stairs"
+        },
+        {
+          "nombre": "Antechamber church candle"
+        }
+      ],
+      "regiones": [
+        {
+          "nombre": "Stairs to the convent"
+        },
+        {
+          "nombre": "Exit to Somnia Biotech (old wing → loading dock)"
+        }
+      ]
+    }
+  }
+}

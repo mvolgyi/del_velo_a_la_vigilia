@@ -1,0 +1,52 @@
+{
+  "_id": "Py5ozbh2UAqChiok",
+  "_key": "!items!Py5ozbh2UAqChiok",
+  "name": "Crossbow",
+  "type": "weapon",
+  "img": "icons/weapons/guns/gun-pistol-brass.webp",
+  "folder": "aWbs3Zkyb7u1gkto",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Composure + Firearms</td></tr><tr><th>Damage</th><td>+2</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Bag</td></tr><tr><th>Resources</th><td>2</td></tr></tbody></table><p>1 round to reload; silent; accepts special bolts (§4)</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "weaponType": "ranged",
+    "weaponvalue": 2,
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {
+      "d1": {
+        "path": "attributes.composure"
+      },
+      "d2": {
+        "path": "skills.firearms"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "arma",
+      "arma": "ballesta",
+      "categoria": "fuego",
+      "agravado": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

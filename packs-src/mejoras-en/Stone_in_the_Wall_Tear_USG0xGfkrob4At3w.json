@@ -1,0 +1,39 @@
+{
+  "_id": "USG0xGfkrob4At3w",
+  "_key": "!items!USG0xGfkrob4At3w",
+  "name": "Stone in the Wall (Tear)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Dermal Mimicry.</em></p><p>By Tearing, for 1 turn the motionless Modified, wearing dark clothing that covers almost the whole body, is invisible to casual sight and to cameras: the face and hands turn into background and the gaze slides right off. An observer who knows exactly where to look rolls an opposed Resolve + Awareness against the Modified's Dexterity + Stealth; if they win, they see them and the effect is cut off.</p><p><em>Tear: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-mimetismo-dermico",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-mimetismo-dermico",
+      "camino": "gen2",
+      "mejora": "piedra-en-la-pared",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

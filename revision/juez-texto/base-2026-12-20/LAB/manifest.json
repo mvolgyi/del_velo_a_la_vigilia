@@ -1,0 +1,50 @@
+{
+  "unidad": "LAB",
+  "fecha": "2026-12-20T15:02:13",
+  "archivos": [
+    {
+      "archivo": "content/salas/laboratorio-satelite.md",
+      "lineas": 152,
+      "palabras": 3239
+    }
+  ],
+  "palabras": 3239,
+  "contexto": [
+    {
+      "n": 1,
+      "origen": "docs/guia-de-estilo.md",
+      "archivo": "contexto-1.md"
+    },
+    {
+      "n": 2,
+      "origen": "historia/canon.md",
+      "archivo": "contexto-2.md"
+    },
+    {
+      "n": 3,
+      "origen": "docs/vara.md",
+      "archivo": "contexto-3.md"
+    },
+    {
+      "n": 4,
+      "origen": "content/cronica/00-vision-general.md",
+      "archivo": "contexto-4.md"
+    },
+    {
+      "n": 5,
+      "origen": "content/cronica/07-dramatis-personae.md",
+      "archivo": "contexto-5.md"
+    },
+    {
+      "n": 6,
+      "origen": "content/cronica/04-acto-2.md",
+      "archivo": "contexto-6.md"
+    },
+    {
+      "n": 7,
+      "origen": "content/sectores/martiricos-laboratorio.md",
+      "archivo": "contexto-7.md"
+    }
+  ],
+  "sha": "97dfc817cc1a696a"
+}

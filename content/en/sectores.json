@@ -1,0 +1,61 @@
+{
+  "_fuente": {
+    "somnia-carreteria": "419cbbd61e3d471c",
+    "convento-gaona": "b69a3cef69e9353c",
+    "huelin-plaza": "aed5a498b9c64f81",
+    "huelin-garaje": "25a8ba4df62e54ff",
+    "martiricos-laboratorio": "e76eebd9eb8bdf12",
+    "perchel-estacion": "edc30e274d5e9e85",
+    "alameda-farmacia": "e530d9d2be67086d",
+    "comisaria": "cab4610af5468162",
+    "muelle-uno": "534b466bfabe8ae5",
+    "malagueta": "f75e287dd2108694",
+    "cementerio-ingles": "d3c0ae969708c8a8"
+  },
+  "sectores": {
+    "somnia-carreteria": {
+      "nombre": "Carretería · The Somnia Facade",
+      "nota": "The night of the blackout and the escape. Black cars parked outside, cameras, the loading dock in the back alley."
+    },
+    "convento-gaona": {
+      "nombre": "Gaona · The Deconsecrated Convent",
+      "nota": "A narrow street in the historic center, the wooden gate, a wall with a bricked-up door into Somnia's old wing."
+    },
+    "huelin-plaza": {
+      "nombre": "Huelin · The Square and Elías's Doorway",
+      "nota": "Working-class neighborhood: seventies apartment blocks, the square with its benches, the bar on the corner. Somnia's black cars prowl at night."
+    },
+    "huelin-garaje": {
+      "nombre": "Huelin · The Cell's Garage",
+      "nota": "Warehouses and workshops along the Carretera de Cádiz. The garage has been shut for nine years."
+    },
+    "martiricos-laboratorio": {
+      "nombre": "Martiricos · The Satellite Lab",
+      "nota": "An office park by the river. Salas visits twice a week; the Act 2 infiltration."
+    },
+    "perchel-estacion": {
+      "nombre": "El Perchel · The Station and the Hostel",
+      "nota": "Across from María Zambrano: a cheap hostel, a call shop, taxis, the station's cameras."
+    },
+    "alameda-farmacia": {
+      "nombre": "La Alameda · The All-Night Pharmacy",
+      "nota": "The Alameda Principal and the corner of Larios in the small hours: the 24-hour pharmacy, drunks, a patrol car."
+    },
+    "comisaria": {
+      "nombre": "Provincial Police Headquarters",
+      "nota": "The Plaza de Manuel Azaña: the police station's facade behind its garden of fanned-out paths, and the traffic circle. The main door leads inside (lobby, holding cells, interrogation rooms)."
+    },
+    "muelle-uno": {
+      "nombre": "The Port · Muelle Uno",
+      "nota": "The harbor promenade at night: containers in the background, Joaquín the stevedore, the shuttered fish market."
+    },
+    "malagueta": {
+      "nombre": "La Malagueta by Night",
+      "nota": "The beach in darkness, the beach bars closed, the promenade with its streetlights. The Loose Chimera hunts around here."
+    },
+    "cementerio-ingles": {
+      "nombre": "The English Cemetery",
+      "nota": "Iron railings, cypresses, the Anglican chapel, headstones from 1830. A place to talk to the dead or bury something."
+    }
+  }
+}

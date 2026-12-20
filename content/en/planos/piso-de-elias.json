@@ -1,0 +1,30 @@
+{
+  "_fuente": {
+    "piso-de-elias": "02069420dec50bf7"
+  },
+  "planos": {
+    "piso-de-elias": {
+      "nombre": "Interlude · Elías Roca's Apartment",
+      "nota": "Elías locks the door with three deadbolts and slides home a rusted bolt (locked door); he lowers the blinds. It smells of black tobacco and damp. The corkboard, bursting with photos, covers the north wall of the living room, facing the couch. Mara's notebook is on the table (Workshop Door). The three vials of Compound A are at the back of the fridge (Chimera Door). If the hunters are spotted in Act 2, Marcos comes here that night: the salt Ward is drawn across the threshold of the front door.",
+      "luces": [
+        {
+          "nombre": "Kitchen fluorescent tube (flickering)"
+        },
+        {
+          "nombre": "Street neon through the bedroom window"
+        },
+        {
+          "nombre": "Street neon through the kitchen window"
+        }
+      ],
+      "regiones": [
+        {
+          "nombre": "Arrival from the street (Huelin · the square and Elías's building entrance)"
+        },
+        {
+          "nombre": "Exit to the street (Huelin · the square and Elías's building entrance)"
+        }
+      ]
+    }
+  }
+}

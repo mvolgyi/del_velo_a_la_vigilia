@@ -1,0 +1,5945 @@
+[
+ {
+  "archivo": "content/cronica/00-vision-general.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Málaga. Somnia Biotech, una clínica de ensayos del sueño, alimenta en secreto a una vampira antigua con la sangre de sus pacientes \"durmientes\" y la destila en ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/00-vision-general.md",
+  "linea": 38,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Quimera suelta — \"voluntario de continuidad\" con un injerto.",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 20,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"Miren bien. Llévense la imagen. ¿A quién le van a llorar mañana? ¿A la policía? Son comida, pibes. Comida que camina. Y ahora tengo postre.\"",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 28,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"¿Ya se quedaron sin aire? Qué pena tener que correrlos, les juro. Me arruinan el traje, transpiran, hacen ruido. Te voy a arrancar la garganta a vos primero, a",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 36,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"Ustedes son unos pelotudos bárbaros. ¿En serio volvieron a bajar? Me quemaron la cara, pedazos de mierda. No los voy a matar rápido. Los voy a desarmar despaci",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 48,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"Tanto ruido. Tanta urgencia por respirar unas décadas más. He rezado en esta cripta durante cuatrocientos años esperando que Dios me conteste, y el único ruido",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 56,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"Guarden eso, criaturas. No tienen con qué lastimarme. Se van a llevar a los que desataron, porque la eternidad me enseñó a ser paciente, y van a subir por esa ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 64,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"Tu fe es ruido. Silencio.\"",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 76,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"No te muevas o te vas a desangrar, pibe. Las suturas que te hicieron en la guardia son una mierda. Quedate quieto.\"",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 84,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"Lo que viste ahí abajo no es el infierno, es biología. Biología depredadora, antigua, pero maleable. Somnia era una picadora de carne, sí, pero la ciencia que ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/07-dramatis-personae.md",
+  "linea": 92,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "\"Estás roto. Ese bicho te hizo pedazos y tu cuerpo humano no da para más; el mundo de la calle ya no te sirve. Dejame arreglar algo de lo que rompí. Te voy a ab",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/08-pantalla-del-narrador.md",
+  "linea": 34,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Fallo Total (Silencio): Si falla con un \"1\" en los dados de Desesperación, cae en Desesperanza, los Heraldos callan temporalmente y pierde el acceso a sus Borde",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/08-pantalla-del-narrador.md",
+  "linea": 71,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Sor Anunciación: Vampira, antagonista principal y figura de pesadilla. Está viva y sin su \"granja de sangre\" en la clínica, lo que significa que tiene mucha ham",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/cronica/08-pantalla-del-narrador.md",
+  "linea": 80,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Los Trajes Grises / Tecnocracia: Somnia Biotech no operaba en el vacío. Tenía poderosos financistas corporativos que acaban de perder su valiosísima fuente del ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 8,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "449 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 33,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "351 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 64,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "373 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 77,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "473 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 178,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "427 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 232,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "480 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 8,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "519 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 27,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "444 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 168,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "376 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/laboratorio-satelite.md",
+  "linea": 8,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "451 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/laboratorio-satelite.md",
+  "linea": 45,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "373 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/laboratorio-satelite.md",
+  "linea": 57,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "353 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/laboratorio-satelite.md",
+  "linea": 139,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "522 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 16,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. Si llegan con Elías, los hace subir rápido y en silencio; no quiere que la vecina les vea las caras. Si llegan solos, con el papel del Acto 1, el timb",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 18,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Para el Narrador. La vecina, la señora Pepa, es una fuente útil y gratuita: si un PJ la trata bien, cuenta que \"unos señores de traje\" preguntaron por Elías hac",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 26,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. La puerta trabada, el perchero, una caja de herramientas abierta en el piso y, al fondo, la puerta del baño. Abajo del perchero, una bolsa de supermerc",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 39,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. El corcho: nueve años de vigilancia sobre Somnia Biotech. Sobre la mesa, el cuaderno de tapas de cuero de Mara, lleno de mediciones y diagramas de apar",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 14,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. La entrada principal es una doble puerta de vidrio con cerradura magnética: sin energía, queda trabada y el lector junto al marco solo pita en rojo. El",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 28,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. Quien hojee el libro de visitas con Inteligencia + Investigación (dif. 2) nota que casi todos los \"voluntarios\" ingresan de noche, y que tres nombres ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 38,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. La base del Guardia. El piloto naranja es el grabador de las cámaras: tiene batería propia y siguió grabando unos minutos después del corte. Hay un arm",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 62,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. El escritorio del Doctorando, enterrado en impresiones del dataset prohibido: series de hemoglobina de los voluntarios durmientes, con caídas semanales",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 64,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. Quien estudie las impresiones con Inteligencia + Medicina (dif. 2) entiende el patrón: las caídas son de alguien que pierde medio litro de sangre, sie",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 66,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Para el Narrador. El Doctorando arranca aquí cuando se apaga el monitor. Si alguien pasa demasiado tiempo leyendo durante la huida, Marcos aparece en la puerta ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 76,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. Con Inteligencia + Tecnología (dif. 2) el Informático confirma que PV-07 alimenta un rack de la planta vieja y que esa línea baja \"hacia abajo\", a un ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 98,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. El territorio del Limpiador, que tiene la llave. Alcohol isopropílico, aerosoles desengrasantes, botellas de vidrio de limpiavidrios concentrado, trapo",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 110,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. Une la recepción con el muelle de carga. No tiene lectores: es la ruta que usan el personal de limpieza y los repartidores. En una pared, un extintor d",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 151,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. En el Acto 1, los PJs ven esta sala desde afuera: el vidrio es insonorizado y la puerta se traba detrás de Marcos. Esta noche nadie entra. Desde el vi",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 174,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. Un tramo corto de pasillo entre los dos edificios. La pesada puerta, siempre cerrada y prohibida para el personal, está abierta de par en par. No se so",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 31,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Para el Narrador. El cuaderno de rondas muestra que Marcos baja a la \"puerta de piedra\" todas las noches a las 3:00. Si los PJs lo leen en el Acto 1, ya tienen ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 39,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. El eje del ala vieja. No tiene cámaras: Somnia nunca las instaló porque nadie autorizado pasa por aquí salvo Marcos. Por debajo de la puerta de la sala",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 63,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. La antigua farmacia del ala. Las estanterías están vacías salvo una caja olvidada en el estante más alto: ampollas de un sedante discontinuado, con fec",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 77,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. Abrir el cajón exige Destreza + Latrocinio (dif. 2) o forzarlo con ruido. Las hojas arrancadas dejaron su marca en la siguiente: con un lápiz pasado d",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 87,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. El rack prohibido: el circuito PV-07 que el Informático vio en la consola de la planta nueva (A6). Tiene alimentación propia, alimenta las cámaras de l",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 124,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. El archivo histórico de pacientes, desde el dispensario de las monjas hasta los primeros años de Somnia. Las carpetas más viejas están escritas a mano;",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 126,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. Una búsqueda de una hora con Inteligencia + Academicismo (dif. 3) revela que pacientes con diagnósticos de \"sueño profundo\" desaparecen del registro c",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 136,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Qué hay. Las \"entregas de la planta vieja\" que solo firma Marcos (ver A9): cajas con bolsas de recolección, tubuladuras de grado médico, conectores, frascos de ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/sectores/convento-gaona.md",
+  "linea": 16,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Quién anda. De noche, un ghoul con chaleco de la fundación que hace la ronda del portón cada media hora. De madrugada, nadie: solo gatos y algún turista perdido",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/sectores/huelin-garaje.md",
+  "linea": 15,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Quién anda. De noche, algún camionero dormido en la cabina. De día, el ruido del taller de Fali, que canta coplas debajo de los coches, y Antonio, el dueño de l",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/sectores/martiricos-laboratorio.md",
+  "linea": 7,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "403 palabras",
+  "msg": "«sector»: 200–400 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/sectores/perchel-estacion.md",
+  "linea": 20,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Para el Narrador. Si un PJ sube a un tren, la crónica se acaba para él. Que Concha lo sepa: \"Los que se van de noche, cariño, no vuelven\".",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/sectores/somnia-carreteria.md",
+  "linea": 16,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Quién anda. De noche, el ghoul de la garita y dos matones que fuman dentro del auto. De madrugada, una ambulancia sin luces sale a las tres. De día, Loli, la de",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/00-malaga.md",
+  "linea": 35,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Autos negros: sedanes y furgonetas oscuras de una empresa de \"seguridad corporativa\". Los conducen matones; aparcan frente a las casas de las Piedras de Toque y",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/archivo-municipal.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Begoña Cifuentes, archivera, minuciosa y curiosa: \"Para el expediente de obra necesito el DNI y el motivo de la consulta. 'Curiosidad' no me vale, ¿eh?\".",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/archivo-municipal.md",
+  "linea": 20,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Licencias de obra de Somnia y de la \"rehabilitación\" del convento, con los nombres de los financistas: Inteligencia + Finanzas.",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/archivo-municipal.md",
+  "linea": 21,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Prensa de hace nueve años: cuatro vecinos de Huelin desaparecidos la misma noche, \"un ajuste de cuentas\", según el periódico. Resolución + Investigación.",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/armeria-perchel.md",
+  "linea": 9,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Una armería de toda la vida en El Perchel: escaparate con cuchillos de monte, carabinas de aire comprimido y un cartel de \"Licencias D y E — Tramitamos\". Huele ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/armeria-perchel.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Don Manuel Ortega, armero de tercera generación, bigote cano y ojo clínico: \"Sin licencia, lo único que te llevas de aquí es un cuchillo y un consejo\".",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/armeria-perchel.md",
+  "linea": 23,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Convencer a Ortega de que \"le guarde\" una escopeta a alguien con licencia: Manipulación + Persuasión.",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/armeria-perchel.md",
+  "linea": 31,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Ortega caza en la Serranía y cuenta de \"lobos\" que no eran lobos. Sabe más de lo que admite.",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/atarazanas.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Pepe \"el Carnicero\", puesto 14, manos como palas y humor negro: \"¿Sangre de cerdo? Para morcillas te la doy; para lo otro no quiero saberlo\". Turistas sacando f",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/atarazanas.md",
+  "linea": 30,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Un Durmiente dado de alta trabaja descargando cajas en la puerta trasera: escena \"El Durmiente Dado de Alta\" del Acto 2.",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/bar-huelin.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Paco, el dueño, sesentón con delantal y memoria de elefante: \"¿Los amigos de Elías? Pues sentaos, que el café no se toma solo\". Jubilados, albañiles y, de vez e",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/bar-huelin.md",
+  "linea": 27,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Buen sitio para que Elías cuente algo que no quiere decir en su casa, \"por si hay micrófonos\".",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/cementerio-ingles.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "De día, Mr. Alan Hughes, voluntario británico jubilado que hace las visitas guiadas: \"Most of them died of fever, you know. Muchos de fiebre\". De noche, gatos y",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/comisaria-provincial.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "El agente de la puerta, el subinspector Gálvez, de Policía Judicial, que tiene sobre la mesa dos desapariciones de pacientes de Somnia y una orden de arriba de ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/convento-desconsagrado.md",
+  "linea": 9,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Un convento de clausura del siglo XVII en la calle Gaona, entre Carretería y San Felipe Neri. Lo desacralizaron hace décadas y hoy figura como \"espacio cultural",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/convento-desconsagrado.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "De día, Julián, el conserje de la fundación, que abre la capilla para visitas y exposiciones: \"Se puede pasar, pero no toquen nada, que esto es BIC\". De noche, ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/convento-desconsagrado.md",
+  "linea": 17,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Visita legal de día (escena \"La Capilla, de Día\" del Acto 2). Quien rece a solas en el altar tira Resolución + Ocultismo.",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/desguace-cadiz.md",
+  "linea": 9,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Un desguace y chatarrería al final de una calle de talleres, cerca de la Misericordia, al oeste de la Carretera de Cádiz. Pilas de coches aplastados, un perro a",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/desguace-cadiz.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Los hermanos Ruiz: Juanma, que negocia, y Chico, que no habla y arregla motores. \"Aquí todo se paga en efectivo, quillo, y lo que no está en el libro no existe\"",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/desguace-cadiz.md",
+  "linea": 26,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Bajo, salvo que el coche aparezca en un control. La Guardia Civil revisa el desguace cada tanto por robos de catalizadores. +1 Peligro si el coche \"prestado\" qu",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/farmacia-guardia.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Carmen Ruiz, farmacéutica del turno de noche, cincuentona, gafas en la punta de la nariz: \"Sin receta no te puedo dar eso, cariño. Te doy gasas y agua oxigenada",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/ferreteria-velazquez.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Encarni, la encargada, eficiente y con prisa: \"¿Factura o ticket? Que tengo cola\". Dos dependientes jóvenes que reponen y un albañil siempre discutiendo un prec",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/garaje-huelin.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Nadie. A veces el dueño de las cocheras, Antonio, jubilado de la Renfe, que cobra en mano y no pregunta: \"Mientras pague, como si guarda ahí un elefante\".",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/gibralfaro.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "De día, turistas y la taquillera, Rocío, que cierra puntual: \"Se cierra a las ocho, ¿eh? Luego no os quejéis\". De noche, parejas en el mirador y algún corredor.",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/hospital-clinico.md",
+  "linea": 9,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "El Hospital Clínico Virgen de la Victoria, en el Campus de Teatinos: un bloque enorme de hormigón con urgencias abiertas las 24 horas y un aparcamiento siempre ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/hospital-clinico.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Celadores, enfermeras de urgencias y Lucía Benítez, residente de neurología de tercer año, agotada y honesta: \"Tres pacientes míos se apuntaron a ese ensayo. Ni",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/hostal-perchel.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Doña Concha, la dueña, que fuma en la recepción: \"Aquí no se pregunta, cariño, pero se paga por adelantado\". Abajo, Karim, el del locutorio, que libera celulare",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/hostal-perchel.md",
+  "linea": 18,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Celulares descartables con tarjeta prepago: 1 Recurso por tres. En España la tarjeta exige DNI; Karim tiene \"unas cuantas ya registradas\".",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/iglesia-santiago.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "El padre Ignacio Llamas, sesenta y tantos, ex misionero, insomne: \"No sé de qué huyes, hijo, pero aquí dentro no te va a pasar nada. O eso dice el jefe\". Doña P",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/laboratorio-salas.md",
+  "linea": 9,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Dos plantas alquiladas en una torre de oficinas de Martiricos, junto al Guadalmedina y a la sombra de La Rosaleda. En el buzón dice \"Somnia Biotech — Unidad de ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/laboratorio-salas.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "La Dra. Salas, martes y viernes. Un vigilante de la torre, Rafa, que hace crucigramas: \"A estas horas no sube nadie sin tarjeta, ¿eh?\". Un matón que la trae en ",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/laboratorio-salas.md",
+  "linea": 17,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Los cuadernos del Compuesto A y, con un crítico, la agenda de cirugías (escena \"Seguir a Salas\" del Acto 2).",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/malagueta.md",
+  "linea": 9,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "La playa urbana a dos pasos del centro, entre el puerto y los edificios altos del paseo marítimo. De día, toallas y chiringuitos con espetos. De noche, arena os",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/malagueta.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Turistas trasnochados, un vendedor de latas que va y viene, y Sebas, el vigilante del chiringuito El Espeto, que duerme en una hamaca: \"Yo no he visto nada, com",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/muelle-uno.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Joaquín, estibador y contrabandista menor, que vende lo que \"se cae\" de los contenedores: \"Aquí no hay nada, ¿vale? Y si hay, cuesta el doble\". Una tienda náuti",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/piso-elias.md",
+  "linea": 13,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Elías Roca, casi siempre. La vecina del cuarto, Doña Remedios, viuda y chismosa, que vigila el rellano por la mirilla: \"Ese hombre no sale ni a por el pan, hijo",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/somnia-biotech.md",
+  "linea": 9,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Una clínica privada de ensayos del sueño en el borde del centro histórico, entre Carretería y la calle Gaona: cristal ahumado sobre una fachada del XIX, un cart",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/malaga/somnia-biotech.md",
+  "linea": 26,
+  "regla": "COMILLAS_RECTAS",
+  "sev": "aviso",
+  "texto": "Una ambulancia sin luces sale a las tres de la mañana rumbo al centro. Quien la siga descubre adónde llevan a los durmientes que \"dan de alta\".",
+  "msg": "Comillas rectas: el módulo usa «latinas» y, adentro de ellas, “inglesas”.",
+  "sug": "«…» / “…”"
+ },
+ {
+  "archivo": "content/en/salas/comisaria-interior.md",
+  "linea": 7,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "446 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/comisaria-interior.md",
+  "linea": 76,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "484 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/comisaria-interior.md",
+  "linea": 147,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "354 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/comisaria-interior.md",
+  "linea": 177,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "406 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/comisaria-interior.md",
+  "linea": 231,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "483 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 7,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "525 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 26,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "454 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 167,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "384 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 7,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "440 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 44,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "379 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 138,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "521 palabras",
+  "msg": "«sala»: 150–350 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-nueva.md",
+  "linea": 106,
+  "regla": "LEER_EXTENSION",
+  "sev": "aviso",
+  "texto": "28 palabras",
+  "msg": "La lectura en voz alta va de 40 a 120 palabras.",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-vieja.md",
+  "linea": 59,
+  "regla": "LEER_EXTENSION",
+  "sev": "aviso",
+  "texto": "29 palabras",
+  "msg": "La lectura en voz alta va de 40 a 120 palabras.",
+  "sug": ""
+ },
+ {
+  "archivo": "content/en/sectores/martiricos-laboratorio.md",
+  "linea": 7,
+  "regla": "EXTENSION",
+  "sev": "aviso",
+  "texto": "403 palabras",
+  "msg": "«sector»: 200–400 palabras (docs/guia-de-estilo.md §Extensión).",
+  "sug": ""
+ },
+ {
+  "archivo": "content/cronica/01-acto-1.md",
+  "linea": 64,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ce algo al oído y lo suelta: «Shh. Respirá. Todavía no», o «Ten",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Sah | Sha | SSH",
+  "frag": "Shh"
+ },
+ {
+  "archivo": "content/cronica/01-acto-1.md",
+  "linea": 95,
+  "regla": "LT:SI_AFIRMACION",
+  "sev": "aviso",
+  "texto": "Si llaman a la policía. Adentro ",
+  "msg": "Se escribe con tilde si es una afirmación. Correcto si es una frase condicional.",
+  "sug": "Sí",
+  "frag": "Si"
+ },
+ {
+  "archivo": "content/cronica/02-interludio.md",
+  "linea": 23,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "l monólogo y el amanecer, los PJ pueden recorrer el piso, habl",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/02-interludio.md",
+  "linea": 43,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " dos frases y se calla. Si un PJ le pregunta y lo escucha sin ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/02-interludio.md",
+  "linea": 69,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "uién quiere. Elegí, para cada PJ, una presión sobre su Piedra ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 13,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ar. La primera escena de cada PJ es la presión de Somnia sobre",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 17,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " escalera de la presión. Cada PJ tiene un escalón de presión s",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 17,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "a persona (abajo) o cuando el PJ se deja ver con su nombre rea",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 20,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": ", y le deja un recado para el PJ. +1 Desesperación de la célul",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 23,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "es una decisión con costo: un PJ que pasa una noche protegiend",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 34,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "sala. Cualquiera puede ir; un PJ que sepa de sistemas o de med",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 36,
+  "regla": "LT:WHITESPACE_RULE",
+  "sev": "aviso",
+  "texto": "if. 2) y una noche en casa, da  y dice cómo se separa a un dur",
+  "msg": "Posible error tipográfico: múltiples espacios en blanco",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 39,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " si alguien detrás cree. Cada PJ que rece en voz alta tira Res",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 49,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "uda sin pedirle nada a cambio: . Cuesta: a las dos noches, la ",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 50,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "lo estudian y le sacan sangre: . Con Inteligencia + Medicina (",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 61,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "to por dentro, D1–D13). Si un PJ le pide un rato para rezar, J",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 64,
+  "regla": "LT:SE",
+  "sev": "aviso",
+  "texto": "ja a la cripta: cerradura que se ganzúa y una barra que solo se levan",
+  "msg": "Posible confusión. Si es del v. ‘saber’ o ‘ser’ se escribe con tilde.",
+  "sug": "de ganzúa | sé ganzúa",
+  "frag": "se ganzúa"
+ },
+ {
+  "archivo": "content/cronica/04-acto-2.md",
+  "linea": 65,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "El PJ que oía rezos en Somnia recon",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/cronica/05-acto-3.md",
+  "linea": 37,
+  "regla": "LT:SE",
+  "sev": "aviso",
+  "texto": "radura de la puerta de piedra se ganzúa (D2). La barra de la puerta d",
+  "msg": "Posible confusión. Si es del v. ‘saber’ o ‘ser’ se escribe con tilde.",
+  "sug": "de ganzúa | sé ganzúa",
+  "frag": "se ganzúa"
+ },
+ {
+  "archivo": "content/cronica/08-pantalla-del-narrador.md",
+  "linea": 69,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "💀 PNJs principales",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PNJ",
+  "frag": "PNJs"
+ },
+ {
+  "archivo": "content/cronica/08-pantalla-del-narrador.md",
+  "linea": 72,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "s Quimeras y ex científica de Orpheus. Posee la agenda con los dato",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Corpus | Orales | Opus",
+  "frag": "Orpheus"
+ },
+ {
+  "archivo": "content/cronica/09-aviso-legal.md",
+  "linea": 11,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "tradas de Paradox Interactive AB, y se usan con permiso. Todos",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "A | AL | AS",
+  "frag": "AB"
+ },
+ {
+  "archivo": "content/cronica/09-aviso-legal.md",
+  "linea": 23,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ficial de Paradox ni de White Wolf; el único logo oficial es el ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Golf | Wilf | Wolff",
+  "frag": "Wolf"
+ },
+ {
+  "archivo": "content/cronica/09-aviso-legal.md",
+  "linea": 25,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "es de OpenStreetMap, licencia ODbL).",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Del | Oral | Odio",
+  "frag": "ODbL"
+ },
+ {
+  "archivo": "content/cronica/09-aviso-legal.md",
+  "linea": 29,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "nza (edición en castellano de Nosolorol), que el módulo no incluye ni",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Nosotros | Nosología | Nomólogo",
+  "frag": "Nosolorol"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 27,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "16). Gálvez puede soltar a un PJ (G5).",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 60,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "mnia con el nombre real de un PJ es +1 Peligro. A los agentes ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 93,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "que sirve como seguro. Con un PJ sin cargos en sus manos, pued",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 107,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Si interrogan a un PJ, el de traje mira, y lo que e",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 107,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "el de traje mira, y lo que el PJ diga queda anotado.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 108,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Sin PJ, a las 03:00 Gálvez sienta al",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 126,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Si el PJ habla, cuesta +1 Peligro y un",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 126,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "iedra de Toque que nombre; un PJ detenido ya subió un escalón ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 128,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "s, con la Piedra de Toque del PJ y con el juez. Si el PJ pide ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 128,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "e del PJ y con el juez. Si el PJ pide abogado, la sesión se co",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 128,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "io o lo sacan antes. ¿Y si el PJ acepta hablar? Que dé lo que ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 144,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " lo único gratis: lo que a un PJ le quitaron en el ingreso y n",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 161,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "esaparece la prueba de que un PJ estuvo acá, o la célula se ll",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 187,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Qué pasa. Lo de Somnia que un PJ lleve en los bolsillos (una t",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 199,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "igro y una orden de busca. Un PJ detenido que quiera fugarse s",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 202,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Para el Narrador. Un PJ detenido es una escena, no un",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 202,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "quién comparte pasillo con el PJ: el chico (G15), el borracho ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 230,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " sabe de dónde le sale. Si un PJ habla con alguien por la vent",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 264,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "su célula: si él está con los PJ, se queda mirando la cruz y n",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/comisaria-interior.md",
+  "linea": 273,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "de las noches normales; si un PJ termina detenido, va acá. La ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 17,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": " Ocultismo (dif. 2): con éxito, ; con fallo, silencio y la sens",
+  "msg": "Sobra un espacio.",
+  "sug": ",;",
+  "frag": ", ;"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 17,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "r al durmiente sin pedir nada: . Usarlo para sacarle informaci",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 17,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": " sacarle información o sangre: . Reglas y costo, en el Acto 2 ",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 19,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ta de piedra de Somnia: si un PJ la reconoce, describí el esca",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 39,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Ganzuarla. Destreza + Latrocinio (dif. ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Ganarla | Lanzarla | Danzarla",
+  "frag": "Ganzuarla"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 44,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "o se toca, hijos, que esto es BIC»). Una excusa creíble, Manipu",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "BIT | TIC | BIS",
+  "frag": "BIC"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 54,
+  "regla": "LT:COMMA_MARCADOR_DISCURSIVO",
+  "sev": "aviso",
+  "texto": "). A quien llega a la escalera por otro lado le sirve Astucia + Investigac",
+  "msg": "Esta locución se escribe normalmente entre comas.",
+  "sug": ", por otro lado,",
+  "frag": " por otro lado"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 66,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "a fórmula de los cenotafios, «HIC NON IACET» (aquí no yace), y ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "TIC | HICE | SIC",
+  "frag": "HIC"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 66,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "a de los cenotafios, «HIC NON IACET» (aquí no yace), y la losa, f",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "TÁCET",
+  "frag": "IACET"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 104,
+  "regla": "LT:WHITESPACE_RULE",
+  "sev": "aviso",
+  "texto": "es un robo de patrimonio, y da  al cruzar el portón con ellos:",
+  "msg": "Posible error tipográfico: múltiples espacios en blanco",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 164,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "re la Piedra de Toque de cada PJ que entró sube un escalón.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 176,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "n entrar, siguen a uno de los PJ al salir. Perderlos exige Ast",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 176,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "arada, anotan dónde duerme el PJ (+1 Peligro y un escalón de p",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/convento-planta.md",
+  "linea": 180,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "retiran ante testigos. Si los PJ matan a uno, Somnia deja de f",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 29,
+  "regla": "LT:COMMA_PERO",
+  "sev": "aviso",
+  "texto": "n ser vistos. Pelean sin miedo pero sin convicción; si uno cae, e",
+  "msg": "En la mayoría de los casos la conjunción ‘pero’ va precedida de una coma.",
+  "sug": ", pero",
+  "frag": " pero"
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 42,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "Llevarse la mochila de Mara da .",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 55,
+  "regla": "LT:COMMA_PERO",
+  "sev": "aviso",
+  "texto": "a en shock: queda desconectado pero solo sale cargado, y su monit",
+  "msg": "En la mayoría de los casos la conjunción ‘pero’ va precedida de una coma.",
+  "sug": ", pero",
+  "frag": " pero"
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 55,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "zas de la Encrucijada III: El Destello ; El Cálculo ; La Marca .",
+  "msg": "Sobra un espacio.",
+  "sug": "Destello;",
+  "frag": "Destello ;"
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 55,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "ucijada III: El Destello ; El Cálculo ; La Marca .",
+  "msg": "Sobra un espacio.",
+  "sug": "Cálculo;",
+  "frag": "Cálculo ;"
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 55,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "stello ; El Cálculo ; La Marca .",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 66,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "a (dif. 2), ponen de pie a un PJ que acaba de caer.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 68,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "ta mesa. Salvar el disco duro da ; salvar los viales da . Lo que",
+  "msg": "Sobra un espacio.",
+  "sug": "da;",
+  "frag": "da ;"
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 68,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "duro da ; salvar los viales da . Lo que quede, arde.",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/cripta.md",
+  "linea": 80,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "necer»). Alguien sostiene: un PJ se queda un turno extra traba",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/laboratorio-satelite.md",
+  "linea": 135,
+  "regla": "LT:WHITESPACE_RULE",
+  "sev": "aviso",
+  "texto": "ien nombra a los muertos, gana  (una vez por cazador). Con fal",
+  "msg": "Posible error tipográfico: múltiples espacios en blanco",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/salas/laboratorio-satelite.md",
+  "linea": 150,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "os: Destreza + Sigilo (dif. 2) , un minuto con el éxito del Do",
+  "msg": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/salas/laboratorio-satelite.md",
+  "linea": 165,
+  "regla": "LT:WHITESPACE_RULE",
+  "sev": "aviso",
+  "texto": "para saber qué se siente, gana  (una vez por cazador). La puls",
+  "msg": "Posible error tipográfico: múltiples espacios en blanco",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/salas/laboratorio-satelite.md",
+  "linea": 167,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": " de F11, sin resistencia) y da . Si llega a la calle, no hay Q",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "fuente útil y gratuita: si un PJ la trata bien, cuenta que \"un",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 23,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "os ojos, un crucifijo de lata clavado cabeza abajo.",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "clavadas cabezas",
+  "frag": "clavado cabeza"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 26,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "es (sal). El crucifijo lo dio vuelta Elías la noche que las voces se cal",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "vuelto Elías",
+  "frag": "vuelta Elías"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 28,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "e. Cuando Marcos empuja, cada PJ que rece puede tirar Resoluci",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 53,
+  "regla": "LT:WHITESPACE_RULE",
+  "sev": "aviso",
+  "texto": "zadores. Quien se inyecte gana  y pasa la noche con fiebre: Re",
+  "msg": "Posible error tipográfico: múltiples espacios en blanco",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 55,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": ". Al día siguiente le deja al PJ un termo de café y una frazad",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 65,
+  "regla": "LT:COMMA_MARCADOR_DISCURSIVO",
+  "sev": "aviso",
+  "texto": "tado en la cama sin hablar. Si en cambio un PJ le pregunta por las fot",
+  "msg": "Esta locución se escribe normalmente entre comas.",
+  "sug": ", en cambio,",
+  "frag": " en cambio"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 65,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "a sin hablar. Si en cambio un PJ le pregunta por las fotos con",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 75,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "Qué hay. El lugar donde los PJs pueden lavarse la sangre y el",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 75,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " profundo. Con lo que hay, un PJ puede atender heridas superfi",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 75,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "onocer lo antinatural); si un PJ se lo pide, se lo presta.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/piso-de-elias.md",
+  "linea": 77,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "zador frente al lavabo. Si un PJ se inyectó el Compuesto A, ac",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 16,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "tros, sin poder salir. Si los PJs llegan corriendo desde recepc",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " desde el auto sin bajar. Ese PJ puede reaparecer por el calle",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 40,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "mera prueba física de la noche . La única salida es la puerta ",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 54,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "ador. Marcos no corre. Si los PJs se esconden en un cuarto late",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 64,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "ro para el plan del Doctorando . La tarjeta del médico no abre",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 100,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. Si los PJs descubren aquí que el fuego p",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 112,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "a más directa una vez que los PJs logran pasar la recepción. Co",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 114,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": " para la planta vieja. Si los PJs vuelven al Acto 3 por la puer",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 134,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": " de ensayos: trabada para los PJs, con el lector en verde (está",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 136,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "sa. Aquí convergen los cuatro PJs y aquí se juega la Escena del",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 138,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "encia: queda parado entre los PJs y el muelle, y los empuja hac",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 149,
+  "regla": "LT:AGREEMENT_DET_ADJ",
+  "sev": "aviso",
+  "texto": "nclinado sobre la camilla del este más cercana al vidrio.",
+  "msg": "Error de concordancia.",
+  "sug": "este más cercano | estos más cercanos | esta más cercana",
+  "frag": "este más cercana"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 151,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "Qué pasa. En el Acto 1, los PJs ven esta sala desde afuera: e",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 153,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "el Narrador. No dejes que los PJs saquen a un durmiente esta no",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 164,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "asa. El final del Acto 1. Los PJs llegan acorralados; Marcos sa",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-nueva.md",
+  "linea": 166,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "Para el Narrador. Si los PJs huyen por la puerta de la pla",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 18,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": ". Al amanecer del Acto 3, los PJs cruzan el umbral en sentido c",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 29,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "oken oculto); revelalo si los PJs entran sin plan o si alguien ",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 31,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "las noches a las 3:00. Si los PJs lo leen en el Acto 1, ya tien",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 41,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "es agua. En el Acto 1, si los PJs llegan aquí perseguidos, el z",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 53,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "o de cordón de rosario. Si un PJ con fe lo toma y lo guarda, n",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 65,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "e Sor Anunciación, aunque los PJs todavía no lo sepan. Quien ca",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 77,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "libreta es una prueba concreta .",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 89,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "Dra. Salas no ve bajar a nadie . Con fallo, salta una alarma s",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 116,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "ntes del umbral: hacé que los PJs oigan pasos detrás de ellos e",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 126,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "ó la del propio Elías. Si los PJs le muestran la caja en el Int",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/salas/somnia-planta-vieja.md",
+  "linea": 138,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "curidad en la cripta). Si los PJs arruinan los suministros (cor",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/sectores/comisaria.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " revela si alguien busca a un PJ. Cada visita: +1 Peligro. Ent",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/sectores/huelin-plaza.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " tocan. La primera vez que un PJ entra o sale del portal a la ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/sectores/huelin-plaza.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "en la puerta y le pregunta al PJ por su familia, por el nombre",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/sectores/muelle-uno.md",
+  "linea": 16,
+  "regla": "LT:VALLA_VAYA",
+  "sev": "aviso",
+  "texto": " Joaquín, que fuma junto a la valla esperando clientes. De madrug",
+  "msg": "Si es del v. ‘ir’, se escribe «vaya».",
+  "sug": "vaya",
+  "frag": "valla"
+ },
+ {
+  "archivo": "content/sectores/perchel-estacion.md",
+  "linea": 20,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Para el Narrador. Si un PJ sube a un tren, la crónica se",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/sectores/somnia-carreteria.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ón (dif. 2). +1 Peligro si un PJ del Acto 1 se deja ver: la ga",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/malaga/00-malaga.md",
+  "linea": 17,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Autobús: la EMT llega a todo; de madrugada so",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "EME | ETT | EMÚ",
+  "frag": "EMT"
+ },
+ {
+  "archivo": "content/malaga/00-malaga.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "elin (Acto 2). El coche de un PJ sirve, pero Somnia ya tiene l",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/malaga/00-malaga.md",
+  "linea": 19,
+  "regla": "LT:COMMA_PERO",
+  "sev": "aviso",
+  "texto": "Taxi / VTC: rápido pero deja registro (la app, la tar",
+  "msg": "En la mayoría de los casos la conjunción ‘pero’ va precedida de una coma.",
+  "sug": ", pero",
+  "frag": " pero"
+ },
+ {
+  "archivo": "content/malaga/cementerio-ingles.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": ": pasar la noche aquí da a un PJ creyente +1 dado a una tirada",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/malaga/comisaria-provincial.md",
+  "linea": 18,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "r si la policía busca a algún PJ: Astucia + Callejeo.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/malaga/convento-desconsagrado.md",
+  "linea": 9,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "entre Carretería y San Felipe Neri. Lo desacralizaron hace décad",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Herí | Meri | Mery",
+  "frag": "Neri"
+ },
+ {
+  "archivo": "content/malaga/convento-desconsagrado.md",
+  "linea": 13,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "o no toquen nada, que esto es BIC\". De noche, ghouls. En la cri",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "BIT | TIC | BIS",
+  "frag": "BIC"
+ },
+ {
+  "archivo": "content/malaga/farmacia-guardia.md",
+  "linea": 23,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "en recuerda. +1 Peligro si un PJ herido se presenta en persona",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/malaga/gibralfaro.md",
+  "linea": 23,
+  "regla": "LT:AGREEMENT_VERB_PARTICIPLE",
+  "sev": "aviso",
+  "texto": "orre. +1 Peligro si se quedan pasada la medianoche.",
+  "msg": "Posible confusión o falta de concordancia.",
+  "sug": "pasadas | pasando",
+  "frag": "pasada"
+ },
+ {
+  "archivo": "content/malaga/hospital-clinico.md",
+  "linea": 22,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "no de noche. +1 Peligro si un PJ entra con su nombre real.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/malaga/hostal-perchel.md",
+  "linea": 24,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " hostal, no. +1 Peligro si un PJ usa su DNI real en la recepci",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/malaga/piso-elias.md",
+  "linea": 27,
+  "regla": "LT:DET_FEM_NOM_FEM",
+  "sev": "aviso",
+  "texto": "os muestres; dejá que alguien la abra buscando leche.",
+  "msg": "En este caso se usa el artículo determinado masculino.",
+  "sug": "el abra",
+  "frag": "la abra"
+ },
+ {
+  "archivo": "content/malaga/somnia-biotech.md",
+  "linea": 18,
+  "regla": "LT:NO_SEPARADO",
+  "sev": "aviso",
+  "texto": "Sacarle a un ex compañero de turno qué cambió desde el ",
+  "msg": "Se escribe junto.",
+  "sug": "excompañero",
+  "frag": "ex compañero"
+ },
+ {
+  "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+  "linea": 13,
+  "regla": "LT:APOSTROFO_ANO",
+  "sev": "aviso",
+  "texto": "os Imbuidos de la edición del '99 (los Bordes de Celo, Miserico",
+  "msg": "Si se desea indicar abreviadamente el año, no debe usarse el apóstrofo.",
+  "sug": "99",
+  "frag": "'99"
+ },
+ {
+  "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+  "linea": 88,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "El Imbuido traza un umbral (con sal, con tiza,",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Imbuida traza | Imbuidas trazas",
+  "frag": "Imbuido traza"
+ },
+ {
+  "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+  "linea": 96,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "La mirada del Juez. El Imbuido clava los ojos en una criatura y le",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Imbuida clava | Imbuidas clavas",
+  "frag": "Imbuido clava"
+ },
+ {
+  "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+  "linea": 136,
+  "regla": "LT:CAPITALIZATION_AFTER_QUESTION_MARK",
+  "sev": "aviso",
+  "texto": "rpresa esa escena. «¡Al piso!» llega siempre justo a tiempo.",
+  "msg": "Falta una mayúscula o un signo de puntuación.",
+  "sug": ", llega |  Llega",
+  "frag": " llega"
+ },
+ {
+  "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+  "linea": 148,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "El pasado deja residuo. El Imbuido toca un objeto o un lugar y las im",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Imbuida toca | Imbuidas tocas",
+  "frag": "Imbuido toca"
+ },
+ {
+  "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+  "linea": 150,
+  "regla": "LT:COMMA_PERO",
+  "sev": "aviso",
+  "texto": "s; las visiones son verdaderas pero no vienen con contexto ni sub",
+  "msg": "En la mayoría de los casos la conjunción ‘pero’ va precedida de una coma.",
+  "sug": ", pero",
+  "frag": " pero"
+ },
+ {
+  "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+  "linea": 138,
+  "regla": "LT:AGREEMENT_ADJ_NOUN_AREA",
+  "sev": "aviso",
+  "texto": "s que ya terminaron de sonar. El Reconstructor arma el pasado de una escena pieza",
+  "msg": "Error de concordancia. Ante la palabra «arma» solo adoptan la forma masculina los determinantes ‘el’ y ‘un’ (y opcionalmente ‘algún’ y ‘ningún’).",
+  "sug": "La reconstructora arma",
+  "frag": "El Reconstructor arma"
+ },
+ {
+  "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+  "linea": 165,
+  "regla": "LT:DIACRITICS_VERB_N_ADJ",
+  "sev": "aviso",
+  "texto": " el Inhibidor y el Rastreador piden muestras y estudio previo: ca",
+  "msg": "Si es adjetivo o nombre, se escribe con tilde.",
+  "sug": "pidén",
+  "frag": "piden"
+ },
+ {
+  "archivo": "content/reglas/03-la-carne-templada.md",
+  "linea": 84,
+  "regla": "LT:AGREEMENT_POSTPONED_ADJ",
+  "sev": "aviso",
+  "texto": "lquier ataque). Si ese ataque falla, los espolones no se activan ",
+  "msg": "Revise la concordancia de «falla» con los nombres precedentes o revise la puntuación.",
+  "sug": "fallo",
+  "frag": "falla"
+ },
+ {
+  "archivo": "content/reglas/03-la-carne-templada.md",
+  "linea": 100,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "ue cazaba de noche. Cuando el Modificado clava los ojos en una criatura, est",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Modificada clava | Modificadas clavas",
+  "frag": "Modificado clava"
+ },
+ {
+  "archivo": "content/reglas/03-la-carne-templada.md",
+  "linea": 152,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "entos dejan en la materia. El Modificado toca, y el pasado le sube por el b",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Modificada toca | Modificadas tocas",
+  "frag": "Modificado toca"
+ },
+ {
+  "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 13,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ncia y un roce superficial de Protean y de Ofuscación. Ingeniería i",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Protejan | Provean | Plotean",
+  "frag": "Protean"
+ },
+ {
+  "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 25,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "y no gana pulseadas contra un Brujah. La versión mortal funciona, ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Brujas | Bruja | Brujan",
+  "frag": "Brujah"
+ },
+ {
+  "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 41,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Protean 1",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Protejan | Provean | Plotean",
+  "frag": "Protean"
+ },
+ {
+  "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 97,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Ojos de la Bestia (Protean 1)",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Protejan | Provean | Plotean",
+  "frag": "Protean"
+ },
+ {
+  "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 123,
+  "regla": "LT:AGREEMENT_POSTPONED_ADJ",
+  "sev": "aviso",
+  "texto": "la cara queda medio milímetro corrida. La matriz es de las primeras",
+  "msg": "Revise la concordancia de «corrida» con los nombres precedentes o revise la puntuación.",
+  "sug": "corridos",
+  "frag": "corrida"
+ },
+ {
+  "archivo": "content/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 137,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "o duro. Con Resistencia 3, un Modificado banca el Sentido Vestigial más una ",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Modificada banca | Modificadas bancas",
+  "frag": "Modificado banca"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 17,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " enfrentada normal. Con «Dif. N» no hay margen que sumar: el ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "",
+  "frag": "N"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 20,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Ocult.: dónde se esconde el arma. B",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Oculta | Oculto | Ocultó",
+  "frag": "Ocult"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 21,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Rec.: el nivel de Recursos que ha",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Rey | Red | Res",
+  "frag": "Rec"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 23,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "larga, solo rifles, −4 dados. Quemarropa es a un paso.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Quemar ropa",
+  "frag": "Quemarropa"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 27,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Ocult.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Oculta | Oculto | Ocultó",
+  "frag": "Ocult"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 27,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Rec.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Rey | Red | Res",
+  "frag": "Rec"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 42,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Ocult.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Oculta | Oculto | Ocultó",
+  "frag": "Ocult"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 42,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Rec.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Rey | Red | Res",
+  "frag": "Rec"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 45,
+  "regla": "LT:SPACE_UNITIES",
+  "sev": "aviso",
+  "texto": "Pistola pesada (9mm, .45)",
+  "msg": "Falta un espacio antes de la unidad.",
+  "sug": "9 mm",
+  "frag": "9mm"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 47,
+  "regla": "LT:SPACE_UNITIES",
+  "sev": "aviso",
+  "texto": "Escopeta (12g)",
+  "msg": "Falta un espacio antes de la unidad.",
+  "sug": "12 g",
+  "frag": "12g"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 56,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Rec.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Rey | Red | Res",
+  "frag": "Rec"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 59,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "2 agravado, fijo",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 61,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "3 agravado, fijo",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 63,
+  "regla": "LT:DIACRITICS_03",
+  "sev": "aviso",
+  "texto": "No lastima. Una línea de sal en un umbra",
+  "msg": "Si es adjetivo o nombre, se escribe con tilde.",
+  "sug": "lástima",
+  "frag": "lastima"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 71,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "no resta dados). Con éxito, 2 agravado a quien está en el punto de i",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 72,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "2, solo a corta. Con éxito, 3 agravado al objetivo y 1 a quien esté ",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 72,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": ". Con fallo total, explota: 2 agravado a quien lo empuña.",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 75,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "Sol: a la luz directa, 3 agravado por ronda a un vampiro; con l",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+  "linea": 29,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Contramano por la Alameda",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Contramando | Contramandó | Contramino",
+  "frag": "Contramano"
+ },
+ {
+  "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+  "linea": 104,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "do y usá el botón Subir en el HUD del token del vehículo; para ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "HUY | HUID | HD",
+  "frag": "HUD"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[marcos.poderes] entándose; liberarse cuesta 1 FV) y Resiliencia (todo el daño ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "FE | FU | FP",
+  "frag": "FV"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[marcos.poderes] iplina 1-2, cada uso cuesta 1 FV):",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "FE | FU | FP",
+  "frag": "FV"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[marcos.poderes] Aterrorizar (reserva 6) : el murmullo a través del vidr",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[marcos.poderes] u presencia salvo que gaste 1 FV).",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "FE | FU | FP",
+  "frag": "FV"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[marcos.poderes] Potencia 1 : +1 al daño de Pelea y fuerza ",
+  "msg": "Sobra un espacio.",
+  "sug": "1:",
+  "frag": "1 :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[marcos.debilidades] Vulnerabilidad (fuego) : el fuego lo quema como a un m",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[marcos.debilidades] ) retrocede salvo que gaste 1 FV.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "FE | FU | FP",
+  "frag": "FV"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[marcos.debilidades] Vulnerabilidad (luz solar 2) : la luz directa lo quema.",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[marcos.debilidades] bil (corazón, estaca de madera) : margen 5+ lo paraliza.",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[marcos.debilidades] Arrogancia : subestima a la célula; se tom",
+  "msg": "Sobra un espacio.",
+  "sug": "Arrogancia:",
+  "frag": "Arrogancia :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[marcos.notas] os del Capítulo Seis (Richard Tupaz, Físicos 6, Salud 7). La Pant",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Tupa | Aupás | Tapás",
+  "frag": "Tupaz"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.poderes] Aterrorizar (reserva 10) : al incorporarse en el relicar",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.poderes] erva 10) y Encanto (reserva 10) : «van a subir por esa escalera",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.poderes] Presciencia (reserva 10) : sabe lo que planean y a quién",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.poderes] Embestida : puede golpear a todos los que",
+  "msg": "Sobra un espacio.",
+  "sug": "Embestida:",
+  "frag": "Embestida :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.debilidades] Vulnerabilidad (fuego) .",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.debilidades] Vulnerabilidad (luz solar 3) : el amanecer es la única debil",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.debilidades] il (corazón, estaca de madera) .",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.debilidades] Letargo y apego al relicario : mientras está conectada no qu",
+  "msg": "Sobra un espacio.",
+  "sug": "relicario:",
+  "frag": "relicario :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[dra-salas.descripcion] ia Biotech y ex científica de Orpheus. Es quien diseñó el Compuesto",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Corpus | Orales | Opus",
+  "frag": "Orpheus"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[dra-salas.poderes] Autodosis del Compuesto A : una vez por",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "",
+  "frag": "Autodosis"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[dra-salas.poderes] Autodosis del Compuesto A : una vez por escena se inyecta",
+  "msg": "Sobra un espacio.",
+  "sug": "A:",
+  "frag": "A :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[dra-salas.poderes] La Operación : puede practicar la Operación ",
+  "msg": "Sobra un espacio.",
+  "sug": "Operación:",
+  "frag": "Operación :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[dra-salas.poderes] de La Carne Templada sobre un PJ (Resistencia + Atletismo dif.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[dra-salas.debilidades] Adicción a la sangre : sin Compuesto A, −2 dados a t",
+  "msg": "Sobra un espacio.",
+  "sug": "sangre:",
+  "frag": "sangre :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[dra-salas.debilidades] Culpa : frente a una víctima de sus e",
+  "msg": "Sobra un espacio.",
+  "sug": "Culpa:",
+  "frag": "Culpa :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:COMMA_SINO2",
+  "sev": "aviso",
+  "texto": "[elias-roca.descripcion] . No ofrece discursos heroicos sino reglas de supervivencia: fueg",
+  "msg": "En la mayoría de los casos la conjunción ‘sino’ va precedida de una coma.",
+  "sug": ", sino",
+  "frag": " sino"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[elias-roca.poderes] Segunda Vista (intacta) : ve el mundo oculto tal como e",
+  "msg": "Sobra un espacio.",
+  "sug": "):",
+  "frag": ") :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[elias-roca.poderes] Bordes silenciados : no puede usar ningún Borde Im",
+  "msg": "Sobra un espacio.",
+  "sug": "silenciados:",
+  "frag": "silenciados :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[elias-roca.poderes] Convicción alta : +2 dados para resistir Aterro",
+  "msg": "Sobra un espacio.",
+  "sug": "alta:",
+  "frag": "alta :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[elias-roca.debilidades] Desesperanza crónica : no puede usar dados de Desesp",
+  "msg": "Sobra un espacio.",
+  "sug": "crónica:",
+  "frag": "crónica :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[elias-roca.debilidades] Cuerpo gastado : rengo y con Salud 5; no aguan",
+  "msg": "Sobra un espacio.",
+  "sug": "gastado:",
+  "frag": "gastado :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[elias-roca.debilidades] Culpa del superviviente : ante la posibilidad de salvar",
+  "msg": "Sobra un espacio.",
+  "sug": "superviviente:",
+  "frag": "superviviente :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[durmiente.debilidades] Anemia y sedación : −2 dados a toda acción física",
+  "msg": "Sobra un espacio.",
+  "sug": "sedación:",
+  "frag": "sedación :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[durmiente.debilidades] Vínculo con Sor Anunciación : sus sueños la conectan a la p",
+  "msg": "Sobra un espacio.",
+  "sug": "Anunciación:",
+  "frag": "Anunciación :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_ADJ_NOUN",
+  "sev": "aviso",
+  "texto": "[ghoul-somnia.descripcion] os (o Compuesto A) y a cambio limpia rastros: hace desaparecer historias c",
+  "msg": "Posible error de concordancia.",
+  "sug": "limpio rastro | limpios rastros | limpia, rastros",
+  "frag": "limpia rastros"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[ghoul-somnia.debilidades] Adicción y vínculo de sangre : se lo puede sobornar o desest",
+  "msg": "Sobra un espacio.",
+  "sug": "sangre:",
+  "frag": "sangre :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "[maton-somnia.descripcion] prieta a los conocidos de los PJs.",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PJ",
+  "frag": "PJs"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[maton-somnia.notas] (sicaria humana 3/2, Salud 6, FV 4).",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "FE | FU | FP",
+  "frag": "FV"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[quimera-suelta.descripcion]  lo que puede llegar a ser un PJ que siga el camino de la Carn",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[quimera-suelta.descripcion] B — El Rápido (Injerto de Segun",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "",
+  "frag": "B"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[quimera-suelta.poderes] A — Osteoinjerto : +2 al daño de Pelea y sus gol",
+  "msg": "Sobra un espacio.",
+  "sug": "Osteoinjerto:",
+  "frag": "Osteoinjerto :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[quimera-suelta.poderes] B — Glándula de Sobremarcha : P",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "",
+  "frag": "B"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[quimera-suelta.poderes] B — Glándula de Sobremarcha : Prisa (como el poder de monst",
+  "msg": "Sobra un espacio.",
+  "sug": "Sobremarcha:",
+  "frag": "Sobremarcha :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[quimera-suelta.poderes] C — Olfato Quimérico : rastrea a quien haya sangrado",
+  "msg": "Sobra un espacio.",
+  "sug": "Quimérico:",
+  "frag": "Quimérico :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[quimera-suelta.debilidades] Sin régimen : −1 dado a todo por falta de i",
+  "msg": "Sobra un espacio.",
+  "sug": "régimen:",
+  "frag": "régimen :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[quimera-suelta.debilidades] El olor de la quimera : los sobrenaturales lo detecta",
+  "msg": "Sobra un espacio.",
+  "sug": "quimera:",
+  "frag": "quimera :"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[quimera-suelta.notas] Cifras: todas sugeridas. «poder» 1 indica el injerto; es mort",
+  "msg": "Esta frase no empieza con mayúscula.",
+  "sug": "Poder",
+  "frag": "poder"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_POSTPONED_ADJ",
+  "sev": "aviso",
+  "texto": "[rafa-vigilante.notas]  avisa por radio cuando Salas baja; tratado mal, llama a su cent",
+  "msg": "Revise la concordancia de «baja» con los nombres precedentes o revise la puntuación.",
+  "sug": "bajas",
+  "frag": "baja"
+ },
+ {
+  "archivo": "content/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[detenido-borracho.notas] aría: calabozo 3 (G16). Si un PJ termina detenido, es su compa",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "content/pjs.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_DET_ADJ",
+  "sev": "aviso",
+  "texto": "[informatico.determinacion] humanos y no piensa dejar que unos chupasangre con presupuesto corporativo l",
+  "msg": "Error de concordancia.",
+  "sug": "un chupasangre | unos chupasangres | una chupasangre",
+  "frag": "unos chupasangre"
+ },
+ {
+  "archivo": "content/pjs.json",
+  "linea": 0,
+  "regla": "LT:MIN_MESES",
+  "sev": "aviso",
+  "texto": "[limpiador.piedraDeToque] Su hija Abril, de nueve años, que vive con ",
+  "msg": "Los meses del año se escriben en minúsculas, excepto si forman parte de un nombre propio.",
+  "sug": "abril",
+  "frag": "Abril"
+ },
+ {
+  "archivo": "content/pjs.json",
+  "linea": 0,
+  "regla": "LT:MIN_MESES",
+  "sev": "aviso",
+  "texto": "[limpiador.piedraDeToque] puede encontrar la escuela de Abril o hacerlo deportar con una de",
+  "msg": "Los meses del año se escriben en minúsculas, excepto si forman parte de un nombre propio.",
+  "sug": "abril",
+  "frag": "Abril"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:SPACE_UNITIES",
+  "sev": "aviso",
+  "texto": "[pistola-pesada.nombre] Pistola pesada (9mm, .45)",
+  "msg": "Falta un espacio antes de la unidad.",
+  "sug": "9 mm",
+  "frag": "9mm"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:SPACE_UNITIES",
+  "sev": "aviso",
+  "texto": "[escopeta.nombre] Escopeta (12g)",
+  "msg": "Falta un espacio antes de la unidad.",
+  "sug": "12 g",
+  "frag": "12g"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "[molotov.notas] Daño: 2 agravado fijo a quien está en el punto",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "[lanzallamas.notas] Daño: 3 agravado fijo al objetivo y 1 a quien ",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "[lanzallamas.notas] ; con fallo total, explota: 2 agravado a quien lo empuña",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:DIACRITICS_03",
+  "sev": "aviso",
+  "texto": "[sal.regla] No lastima. Una línea de sal en un umbra",
+  "msg": "Si es adjetivo o nombre, se escribe con tilde.",
+  "sug": "lástima",
+  "frag": "lastima"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[martir-de-barrio.equipoLibre[0]] linterna pesada (improvisada +1)",
+  "msg": "Esta frase no empieza con mayúscula.",
+  "sug": "Linterna",
+  "frag": "linterna"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[peregrino.equipoLibre[0]] símbolo sagrado",
+  "msg": "Esta frase no empieza con mayúscula.",
+  "sug": "Símbolo",
+  "frag": "símbolo"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[investigador.equipoLibre[0]] kit de forense amateur",
+  "msg": "Esta frase no empieza con mayúscula.",
+  "sug": "Kit",
+  "frag": "kit"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[financista.equipoLibre[0]] auto confiable",
+  "msg": "Esta frase no empieza con mayúscula.",
+  "sug": "Auto",
+  "frag": "auto"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[taller.equipoLibre[0]] herramientas portátiles",
+  "msg": "Esta frase no empieza con mayúscula.",
+  "sug": "Herramientas",
+  "frag": "herramientas"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[distancias] larga, solo rifles, −4 dados. Quemarropa es a un paso.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Quemar ropa",
+  "frag": "Quemarropa"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_NUMERAL_PLURAL",
+  "sev": "aviso",
+  "texto": "[reglasRapidas] Sol: a la luz directa, 3 agravado por ronda a un vampiro; con l",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "agravados",
+  "frag": "agravado"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[comoLeer]  enfrentada normal. Con «Dif. N» no hay margen que sumar: el ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "",
+  "frag": "N"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[comoLeer] Ocult.: dónde se esconde el arma. B",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Oculta | Oculto | Ocultó",
+  "frag": "Ocult"
+ },
+ {
+  "archivo": "content/arsenal.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[comoLeer] Rec.: el nivel de Recursos que ha",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Rey | Red | Res",
+  "frag": "Rec"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[imbuido.poderes[0].nombreOriginal] Cleave",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Clave | Clavé",
+  "frag": "Cleave"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[imbuido.poderes[1].nombreOriginal] Ward",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "FARD | Gard | Wardo",
+  "frag": "Ward"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "[imbuido.poderes[1].intro] El Imbuido traza un umbral (con sal, con tiza,",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Imbuida traza | Imbuidas trazas",
+  "frag": "Imbuido traza"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[imbuido.poderes[2].nombreOriginal] Pierce",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Pierde | Pierre",
+  "frag": "Pierce"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "[imbuido.poderes[2].intro] La mirada del Juez. El Imbuido clava los ojos en una criatura y le",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Imbuida clava | Imbuidas clavas",
+  "frag": "Imbuido clava"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[imbuido.poderes[3].nombreOriginal] Illuminate",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Iluminate | Ilumínate",
+  "frag": "Illuminate"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[imbuido.poderes[5].nombreOriginal] Becalm",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Becala | Becale | Becalo",
+  "frag": "Becalm"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[imbuido.poderes[6].nombreOriginal] Foresee",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Foreste | Foresté",
+  "frag": "Foresee"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:CAPITALIZATION_AFTER_QUESTION_MARK",
+  "sev": "aviso",
+  "texto": "[imbuido.poderes[6].mejoras[0].texto] rpresa esa escena. «¡Al piso!» llega siempre justo a tiempo.",
+  "msg": "Falta una mayúscula o un signo de puntuación.",
+  "sug": ", llega |  Llega",
+  "frag": " llega"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[imbuido.poderes[7].nombreOriginal] Pinpoint",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Pingüino | Piñón | Pinzón",
+  "frag": "Pinpoint"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[imbuido.poderes[8].nombreOriginal] Delve",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Debe | Dele | Debé",
+  "frag": "Delve"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "[imbuido.poderes[8].intro] El pasado deja residuo. El Imbuido toca un objeto o un lugar y las im",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Imbuida toca | Imbuidas tocas",
+  "frag": "Imbuido toca"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PERO",
+  "sev": "aviso",
+  "texto": "[imbuido.poderes[8].sistema] s; las visiones son verdaderas pero no vienen con contexto ni sub",
+  "msg": "En la mayoría de los casos la conjunción ‘pero’ va precedida de una coma.",
+  "sug": ", pero",
+  "frag": " pero"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_ADJ_NOUN_AREA",
+  "sev": "aviso",
+  "texto": "[iluminado.poderes[8].intro] s que ya terminaron de sonar. El Reconstructor arma el pasado de una escena pieza",
+  "msg": "Error de concordancia. Ante la palabra «arma» solo adoptan la forma masculina los determinantes ‘el’ y ‘un’ (y opcionalmente ‘algún’ y ‘ningún’).",
+  "sug": "La reconstructora arma",
+  "frag": "El Reconstructor arma"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:DIACRITICS_VERB_N_ADJ",
+  "sev": "aviso",
+  "texto": "[iluminado.notas]  el Inhibidor y el Rastreador piden muestras y estudio previo: ca",
+  "msg": "Si es adjetivo o nombre, se escribe con tilde.",
+  "sug": "pidén",
+  "frag": "piden"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[modificado.origen.texto] l Defecto La marca de la carne . Fallo: sobrevive y recibe lo ",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[modificado.origen.texto] cto de 1 punto La marca de la carne : cada Modificación (incluido e",
+  "msg": "Sobra un espacio.",
+  "sug": "carne:",
+  "frag": "carne :"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[modificado.defecto.texto] cto de 1 punto La marca de la carne : cada Modificación (incluido e",
+  "msg": "Sobra un espacio.",
+  "sug": "carne:",
+  "frag": "carne :"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_POSTPONED_ADJ",
+  "sev": "aviso",
+  "texto": "[modificado.poderes[0].sistema] lquier ataque). Si ese ataque falla, los espolones no se activan ",
+  "msg": "Revise la concordancia de «falla» con los nombres precedentes o revise la puntuación.",
+  "sug": "fallo",
+  "frag": "falla"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "[modificado.poderes[2].intro] ue cazaba de noche. Cuando el Modificado clava los ojos en una criatura, est",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Modificada clava | Modificadas clavas",
+  "frag": "Modificado clava"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "[modificado.poderes[8].intro] entos dejan en la materia. El Modificado toca, y el pasado le sube por el b",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Modificada toca | Modificadas tocas",
+  "frag": "Modificado toca"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[modificado.foundry] l y el Defecto La marca de la carne ; el recargo de 1 punto de otra",
+  "msg": "Sobra un espacio.",
+  "sug": "carne;",
+  "frag": "carne ;"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.reglasComunes] y no gana pulseadas contra un Brujah. La versión mortal funciona, ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Brujas | Bruja | Brujan",
+  "frag": "Brujah"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[4].nombreOriginal] Protean 1",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Protejan | Provean | Plotean",
+  "frag": "Protean"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[4].emula] Protean 1",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Protejan | Provean | Plotean",
+  "frag": "Protean"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[5].nombreOriginal] Protean superficial",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Protejan | Provean | Plotean",
+  "frag": "Protean"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[6].nombreOriginal] Protean superficial",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Protejan | Provean | Plotean",
+  "frag": "Protean"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_POSTPONED_ADJ",
+  "sev": "aviso",
+  "texto": "[gen2.poderes[6].intro] la cara queda medio milímetro corrida. La matriz es de las primeras",
+  "msg": "Revise la concordancia de «corrida» con los nombres precedentes o revise la puntuación.",
+  "sug": "corridos",
+  "frag": "corrida"
+ },
+ {
+  "archivo": "content/caminos.json",
+  "linea": 0,
+  "regla": "LT:AGREEMENT_PARTICIPLE_NOUN",
+  "sev": "aviso",
+  "texto": "[gen2.notas] o duro. Con Resistencia 3, un Modificado banca el Sentido Vestigial más una ",
+  "msg": "Posible error de concordancia. Revise la puntuación.",
+  "sug": "Modificada banca | Modificadas bancas",
+  "frag": "Modificado banca"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[manos-ajenas.descripcion] lo construyó tira con −2 dados , y la falla catastrófica ocurr",
+  "msg": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[lente-no-equipada.descripcion]  el taller). Queda ciego a lo oculto : la Lente Espectral no funcion",
+  "msg": "Sobra un espacio.",
+  "sug": "oculto:",
+  "frag": "oculto :"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[ojo-compuesto-activo.descripcion] 2 dados para resistir ataques sensoriales ; un flash, una sirena o un gri",
+  "msg": "Sobra un espacio.",
+  "sug": "sensoriales;",
+  "frag": "sensoriales ;"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[malla-subdermica-activa.descripcion] Durante la escena: Armadura 2 . Cada turno convierte hasta 2 ",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[malla-subdermica-activa.descripcion] to fino y a Medicina sobre sí mismo ; si la malla convirtió 4+ punt",
+  "msg": "Sobra un espacio.",
+  "sug": "mismo;",
+  "frag": "mismo ;"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[malla-subdermica-activa.descripcion] rminar (salvo con Tejido Sordo ).",
+  "msg": "No se deja un espacio antes de un paréntesis derecho.",
+  "sug": ")",
+  "frag": " )"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sobremarcha-activa.descripcion] a reservas basadas en Destreza . Al terminar la escena, aplicá",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sobremarcha-activa.descripcion] ha (salvo con Aterrizaje Suave ).",
+  "msg": "No se deja un espacio antes de un paréntesis derecho.",
+  "sug": ")",
+  "frag": " )"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[miofibras-activas.descripcion] las reservas basadas en Fuerza , y proezas sin tirada que un h",
+  "msg": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[miofibras-activas.descripcion] ial propio (salvo con Anclajes ).",
+  "msg": "No se deja un espacio antes de un paréntesis derecho.",
+  "sug": ")",
+  "frag": " )"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[ojos-de-la-bestia-activos.descripcion] ón perfecta en oscuridad total , sin penalizadores. Contracara",
+  "msg": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/estados.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[ojos-de-la-bestia-activos.descripcion] a de un policía). Con Párpado Interno : oculta el brillo y +2 a resis",
+  "msg": "Sobra un espacio.",
+  "sug": "Interno:",
+  "frag": "Interno :"
+ },
+ {
+  "archivo": "content/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[furgoneta-ghoul.descripcion] Una Renault Trafic blanca con un rótulo medio de",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Tráfico | Trafico | Trafica",
+  "frag": "Trafic"
+ },
+ {
+  "archivo": "content/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[convento-desconsagrado.direccion] entre Carretería y San Felipe Neri",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Herí | Meri | Mery",
+  "frag": "Neri"
+ },
+ {
+  "archivo": "content/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[convento-desconsagrado.nota] ; la calle Gaona y San Felipe Neri son reales, el edificio no.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Herí | Meri | Mery",
+  "frag": "Neri"
+ },
+ {
+  "archivo": "content/en/cronica/01-acto-1.md",
+  "linea": 45,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " a murmur inside their heads (Dramatis Personae, “In the Hallway, Th",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/01-acto-1.md",
+  "linea": 72,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ad of him and says his lines (Dramatis Personae, “Cornering Them at ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/02-interludio.md",
+  "linea": 32,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "He suspects that someone above M",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "Furthermore, he | Likewise, he | Not only that, but he",
+  "frag": "He"
+ },
+ {
+  "archivo": "content/en/cronica/02-interludio.md",
+  "linea": 33,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "He doesn't know what Dr. Salas d",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "Furthermore, he | Likewise, he | Not only that, but he",
+  "frag": "He"
+ },
+ {
+  "archivo": "content/en/cronica/04-acto-2.md",
+  "linea": 23,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": " (below): the transfer happens and the table finds out late, in ",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/cronica/04-acto-2.md",
+  "linea": 33,
+  "regla": "LT:CONSECUTIVE_SPACES",
+  "sev": "aviso",
+  "texto": " 2) and a night at home, earns  and tells them how to separate",
+  "msg": "It seems like there are too many consecutive spaces here.",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/en/cronica/04-acto-2.md",
+  "linea": 46,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "asking for anything in return: . It costs: after two nights, S",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/cronica/04-acto-2.md",
+  "linea": 47,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": " study him and draw his blood: . With Intelligence + Medicine ",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/cronica/04-acto-2.md",
+  "linea": 81,
+  "regla": "LT:EN_A_VS_AN",
+  "sev": "aviso",
+  "texto": "notebook: a night of work and a Intelligence + Craft (Diff. 3",
+  "msg": "Use “an” instead of ‘a’ if the following word starts with a vowel sound, e.g. ‘an article’, ‘an hour’.",
+  "sug": "an",
+  "frag": "a"
+ },
+ {
+  "archivo": "content/en/cronica/05-acto-3.md",
+  "linea": 53,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "rm sounds. He says his piece (Dramatis Personae, “Bursting into the ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/05-acto-3.md",
+  "linea": 60,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "mooths her habit, and speaks (Dramatis Personae, “Upon Waking in the",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/05-acto-3.md",
+  "linea": 62,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "he doesn't fight: she offers (Dramatis Personae, “The Monstrous Barg",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/05-acto-3.md",
+  "linea": 67,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "rom her. Elías dies in grace (Dramatis Personae, “Brushing Elías Roc",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/06-epilogo.md",
+  "linea": 81,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " sleeping. Use her lines from Dramatis Personae and Dialogue (“The U",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/07-dramatis-personae.md",
+  "linea": 6,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Dramatis Personae and Dialogue",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/07-dramatis-personae.md",
+  "linea": 17,
+  "regla": "LT:GONNA",
+  "sev": "info",
+  "texto": "picture with you. Who are you gonna cry to tomorrow? The police? ",
+  "msg": "The word ‘gonna’ is informal.",
+  "sug": "going to",
+  "frag": "gonna"
+ },
+ {
+  "archivo": "content/en/cronica/07-dramatis-personae.md",
+  "linea": 25,
+  "regla": "LT:GONNA",
+  "sev": "info",
+  "texto": "ou sweat, you make noise. I'm gonna rip your throat out first, se",
+  "msg": "The word ‘gonna’ is informal.",
+  "sug": "going to",
+  "frag": "gonna"
+ },
+ {
+  "archivo": "content/en/cronica/07-dramatis-personae.md",
+  "linea": 33,
+  "regla": "LT:GONNA",
+  "sev": "info",
+  "texto": ", you pieces of shit. I'm not gonna kill you fast. I'm gonna take",
+  "msg": "The word ‘gonna’ is informal.",
+  "sug": "going to",
+  "frag": "gonna"
+ },
+ {
+  "archivo": "content/en/cronica/07-dramatis-personae.md",
+  "linea": 33,
+  "regla": "LT:GONNA",
+  "sev": "info",
+  "texto": " not gonna kill you fast. I'm gonna take you apart nice and slow ",
+  "msg": "The word ‘gonna’ is informal.",
+  "sug": "going to",
+  "frag": "gonna"
+ },
+ {
+  "archivo": "content/en/cronica/07-dramatis-personae.md",
+  "linea": 73,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE",
+  "sev": "aviso",
+  "texto": "“Don't move or you'll bleed out, kid. The st",
+  "msg": "Use a comma before ‘or’ if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", or",
+  "frag": " or"
+ },
+ {
+  "archivo": "content/en/cronica/07-dramatis-personae.md",
+  "linea": 89,
+  "regla": "LT:ANY_MORE",
+  "sev": "aviso",
+  "texto": "nd your human body can't take any more; the street's no use to you a",
+  "msg": "Did you mean the adverb “anymore”?",
+  "sug": "anymore",
+  "frag": "any more"
+ },
+ {
+  "archivo": "content/en/cronica/08-pantalla-del-narrador.md",
+  "linea": 64,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Dramatis Personae and Campaign Status",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/cronica/09-aviso-legal.md",
+  "linea": 22,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "© OpenStreetMap contributors, ODbL license).",
+  "msg": "Possible spelling mistake found.",
+  "sug": "DBL | ODB | ODBC",
+  "frag": "ODbL"
+ },
+ {
+  "archivo": "content/en/cronica/09-aviso-legal.md",
+  "linea": 26,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "e Spanish-language edition by Nosolorol), which the module neither in",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Nosology",
+  "frag": "Nosolorol"
+ },
+ {
+  "archivo": "content/en/salas/comisaria-interior.md",
+  "linea": 109,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": "tch Gálvez; the session is cut and the Cell has ten minutes befo",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/salas/comisaria-interior.md",
+  "linea": 261,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "s, says it was already there. He walks out at 07:00 with the d",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "Furthermore, he | Likewise, he | Not only that, but he",
+  "frag": "He"
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 16,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "r without asking for anything: . Using him to get information ",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 16,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "m to get information or blood: . Rules and cost are in Act 2 (",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 65,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " a cross, “† 1631,” the word “PRIORA,” and a line in Latin. Readin",
+  "msg": "Possible spelling mistake found.",
+  "sug": "PRIOR | PRIORY | PRIORS",
+  "frag": "PRIORA"
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 65,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "he cenotaph formula, “HIC NON IACET” (here lies no one), and the ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "FACET | IA CET | IAC ET",
+  "frag": "IACET"
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 103,
+  "regla": "LT:CONSECUTIVE_SPACES",
+  "sev": "aviso",
+  "texto": " heritage property, and grants  once they cross the great door",
+  "msg": "It seems like there are too many consecutive spaces here.",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/en/salas/convento-planta.md",
+  "linea": 177,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": "ight, the table is folded away and the alley wall is the way in:",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/salas/cripta.md",
+  "linea": 41,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": " Taking Mara's backpack grants .",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/cripta.md",
+  "linea": 54,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "leeper or at the first alarm (Dramatis Personae). If anyone touches ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/salas/cripta.md",
+  "linea": 54,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "h ; The Calculation ; The Mark .",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/cripta.md",
+  "linea": 67,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "ants ; saving the vials grants . Whatever's left burns.",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/cripta.md",
+  "linea": 69,
+  "regla": "LT:RETURN_IN_THE",
+  "sev": "aviso",
+  "texto": "e cell lets Salas escape, she returns in the Epilogue with her briefca",
+  "msg": "The usual collocation for “returns” is “to”, not “in”.",
+  "sug": "returns to",
+  "frag": "returns in"
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 14,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "idays the visitor list reads “Laboratorios Aldaia, floor 6”: that is Som",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Laboratories | Lab oratorios",
+  "frag": "Laboratorios"
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 28,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": " On a success, the car goes up and the trip is logged, and nobod",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 38,
+  "regla": "LT:MISSING_COMMA_AFTER_INTRODUCTORY_PHRASE",
+  "sev": "aviso",
+  "texto": "iver door has no camera. From outside it opens only with the servic",
+  "msg": "A comma is probably missing here.",
+  "sug": "outside,",
+  "frag": "outside"
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 84,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "h the photo, a nameplate: “M. Cano”; on the diploma, “Lucía, lev",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Can | Canon | Cane",
+  "frag": "Cano"
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 134,
+  "regla": "LT:WHITESPACE_RULE",
+  "sev": "aviso",
+  "texto": "someone naming the dead, gains  (once per hunter). On a failur",
+  "msg": "Possible typo: you repeated a whitespace",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 149,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": " Dexterity + Stealth (Diff. 2) , one minute with the PhD Stude",
+  "msg": "Put a space after the comma, but not before the comma.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 154,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE",
+  "sev": "aviso",
+  "texto": "he convent. If they let her go or she reaches the phone, she ca",
+  "msg": "Use a comma before ‘or’ if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", or",
+  "frag": " or"
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 164,
+  "regla": "LT:WHITESPACE_RULE",
+  "sev": "aviso",
+  "texto": "know what it feels like, gains  (once per hunter). The cut wri",
+  "msg": "Possible typo: you repeated a whitespace",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/en/salas/laboratorio-satelite.md",
+  "linea": 166,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": " with no resistance) and earns . If she reaches the street, th",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/piso-de-elias.md",
+  "linea": 17,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "yteller. The neighbor, Señora Pepa, is a useful and free source:",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Peña | Pea | Pep",
+  "frag": "Pepa"
+ },
+ {
+  "archivo": "content/en/salas/piso-de-elias.md",
+  "linea": 40,
+  "regla": "LT:ASK_THE_QUESTION",
+  "sev": "info",
+  "texto": " dawn, at this same table, he asks the Question (Interlude, “The Question”). ",
+  "msg": "Consider using “asks” instead.",
+  "sug": "asks",
+  "frag": "asks the Question"
+ },
+ {
+  "archivo": "content/en/salas/piso-de-elias.md",
+  "linea": 52,
+  "regla": "LT:CONSECUTIVE_SPACES",
+  "sev": "aviso",
+  "texto": "oever injects themselves gains  and spends the night with a fe",
+  "msg": "It seems like there are too many consecutive spaces here.",
+  "sug": " ",
+  "frag": "  "
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-nueva.md",
+  "linea": 39,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "ight's first physical evidence . The only exit is the door to ",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-nueva.md",
+  "linea": 63,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "old for the PhD Student's plan . The doctor's card opens nothi",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-nueva.md",
+  "linea": 106,
+  "regla": "LT:EN_COMPOUNDS_CART_WHEEL",
+  "sev": "aviso",
+  "texto": "lway with unpainted walls and cart-wheel marks on the floor. A single ",
+  "msg": "This word is normally spelled as one.",
+  "sug": "cartwheel",
+  "frag": "cart-wheel"
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-nueva.md",
+  "linea": 135,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ches them inside their heads (Dramatis Personae) and he leaves the w",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-nueva.md",
+  "linea": 163,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ad of him, and says his line (Dramatis Personae). The chain, the ent",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-vieja.md",
+  "linea": 71,
+  "regla": "LT:MISSING_HYPHEN",
+  "sev": "aviso",
+  "texto": "eet-metal doctor's desk and a second old exam table by the boarded-up ",
+  "msg": "When a number forms part of an adjectival compound, use a hyphen.",
+  "sug": "second-old",
+  "frag": "second old"
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-vieja.md",
+  "linea": 76,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": " notebook is concrete evidence .",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/salas/somnia-planta-vieja.md",
+  "linea": 88,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "las doesn't see anyone go down . On a failure, a silent alarm ",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/sectores/alameda-farmacia.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/alameda-farmacia.md",
+  "linea": 14,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "he south, the port and Muelle Uno; to the west, the bridge over",
+  "msg": "Possible spelling mistake found.",
+  "sug": "UNO | No | Unto",
+  "frag": "Uno"
+ },
+ {
+  "archivo": "content/en/sectores/cementerio-ingles.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/comisaria.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/comisaria.md",
+  "linea": 20,
+  "regla": "LT:GROUND_FIRST_FLOOR",
+  "sev": "aviso",
+  "texto": "n door leads to the station’s ground floor (scene “Inside the Provincial",
+  "msg": "This word is British English. Did you mean “first floor”?",
+  "sug": "first floor",
+  "frag": "ground floor"
+ },
+ {
+  "archivo": "content/en/sectores/convento-gaona.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/huelin-garaje.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/huelin-garaje.md",
+  "linea": 15,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "s cab. By day, the noise from Fali's shop—he sings coplas under ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fall | Fail | Mali",
+  "frag": "Fali"
+ },
+ {
+  "archivo": "content/en/sectores/huelin-plaza.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/huelin-plaza.md",
+  "linea": 16,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ght, two thugs in the car and Manolo, the guy with the dog, who ci",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Anglo | Manor | Manila",
+  "frag": "Manolo"
+ },
+ {
+  "archivo": "content/en/sectores/malagueta.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/malagueta.md",
+  "linea": 11,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": " sea. Below, the sand is black and the beach bars are lumps with",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/sectores/martiricos-laboratorio.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/martiricos-laboratorio.md",
+  "linea": 20,
+  "regla": "LT:GROUND_FIRST_FLOOR",
+  "sev": "aviso",
+  "texto": "r and the Satellite Lab”: the ground floor with Rafa, and Somnia's sixth",
+  "msg": "This word is British English. Did you mean “first floor”?",
+  "sug": "first floor",
+  "frag": "ground floor"
+ },
+ {
+  "archivo": "content/en/sectores/muelle-uno.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/muelle-uno.md",
+  "linea": 11,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "king, and the shops of Muelle Uno have their shutters down. The",
+  "msg": "Possible spelling mistake found.",
+  "sug": "UNO | No | Unto",
+  "frag": "Uno"
+ },
+ {
+  "archivo": "content/en/sectores/perchel-estacion.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/perchel-estacion.md",
+  "linea": 14,
+  "regla": "LT:THERE_THEIR",
+  "sev": "aviso",
+  "texto": ", but everything that goes in there gets recorded. The hostal's s",
+  "msg": "Did you mean “their”?",
+  "sug": "their",
+  "frag": "there"
+ },
+ {
+  "archivo": "content/en/sectores/somnia-carreteria.md",
+  "linea": 7,
+  "regla": "LT:EN_MULTITOKEN_SPELLING_TWO",
+  "sev": "aviso",
+  "texto": "La calle",
+  "msg": "Possible spelling mistake found.",
+  "sug": "La Salle",
+  "frag": "La calle"
+ },
+ {
+  "archivo": "content/en/sectores/somnia-carreteria.md",
+  "linea": 16,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "s pulls out at 3 a.m. By day, Loli from the newsstand: “Those gu",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Loki | Lola | Lori",
+  "frag": "Loli"
+ },
+ {
+  "archivo": "content/en/malaga/00-malaga.md",
+  "linea": 16,
+  "regla": "LT:HYPHEN_TO_EN",
+  "sev": "aviso",
+  "texto": "e night lines are left, every 30-60 minutes.",
+  "msg": "If specifying a range, consider using an en dash instead of a hyphen.",
+  "sug": "30–60",
+  "frag": "30-60"
+ },
+ {
+  "archivo": "content/en/malaga/00-malaga.md",
+  "linea": 52,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Hospital Clínico Universitario",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Universitarian",
+  "frag": "Universitario"
+ },
+ {
+  "archivo": "content/en/malaga/00-malaga.md",
+  "linea": 62,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Muelle Uno and the Port",
+  "msg": "Possible spelling mistake found.",
+  "sug": "UNO | No | Unto",
+  "frag": "Uno"
+ },
+ {
+  "archivo": "content/en/malaga/00-malaga.md",
+  "linea": 65,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Hermanos Ruiz Scrapyard",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Germans | Herman | Hermann",
+  "frag": "Hermanos"
+ },
+ {
+  "archivo": "content/en/malaga/archivo-municipal.md",
+  "linea": 12,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Begoña Cifuentes, archivist, meticul",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Begone | Begonia",
+  "frag": "Begoña"
+ },
+ {
+  "archivo": "content/en/malaga/archivo-municipal.md",
+  "linea": 12,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Begoña Cifuentes, archivist, meticulous and cu",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Diluents | Coquettes | Piquettes",
+  "frag": "Cifuentes"
+ },
+ {
+  "archivo": "content/en/malaga/archivo-municipal.md",
+  "linea": 24,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "les as the Somnia foundation, Begoña mentions it. +1 Danger if the",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Begone | Begonia",
+  "frag": "Begoña"
+ },
+ {
+  "archivo": "content/en/malaga/armeria-perchel.md",
+  "linea": 8,
+  "regla": "LT:MISSING_COMMA_AFTER_INTRODUCTORY_PHRASE",
+  "sev": "aviso",
+  "texto": "ls of gun oil and leather. In Spain you don’t buy a pistol over t",
+  "msg": "A comma is probably missing here.",
+  "sug": "Spain,",
+  "frag": "Spain"
+ },
+ {
+  "archivo": "content/en/malaga/armeria-perchel.md",
+  "linea": 30,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Ortega hunts in the Serranía and tells stories about “wolv",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Germania | Serrano | Serranos",
+  "frag": "Serranía"
+ },
+ {
+  "archivo": "content/en/malaga/atarazanas.md",
+  "linea": 8,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "tral market, housed in an old Nasrid shipyard with its horseshoe a",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Madrid | Arid | Astrid",
+  "frag": "Nasrid"
+ },
+ {
+  "archivo": "content/en/malaga/cementerio-ingles.md",
+  "linea": 12,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "them died of fever, you know. Muchos de fiebre.” By night, cats an",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Machos | Mucros",
+  "frag": "Muchos"
+ },
+ {
+  "archivo": "content/en/malaga/convento-desconsagrado.md",
+  "linea": 8,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "een Carretería and San Felipe Neri. It was deconsecrated decades",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Nero | NRI | Teri",
+  "frag": "Neri"
+ },
+ {
+  "archivo": "content/en/malaga/desguace-cadiz.md",
+  "linea": 12,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "The Ruiz brothers: Juanma, who does the haggling, and C",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Juana",
+  "frag": "Juanma"
+ },
+ {
+  "archivo": "content/en/malaga/ferreteria-velazquez.md",
+  "linea": 12,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Encarni, the manager, efficient and i",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Earn | Earns | Encased",
+  "frag": "Encarni"
+ },
+ {
+  "archivo": "content/en/malaga/ferreteria-velazquez.md",
+  "linea": 27,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " for an odd shopping list: if Encarni remembers the face, so will t",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Earn | Earns | Encased",
+  "frag": "Encarni"
+ },
+ {
+  "archivo": "content/en/malaga/garaje-huelin.md",
+  "linea": 12,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "er of the lockups, Antonio, a Renfe retiree who takes cash in han",
+  "msg": "Possible spelling mistake found.",
+  "sug": "RENFE | René | Rene",
+  "frag": "Renfe"
+ },
+ {
+  "archivo": "content/en/malaga/gibralfaro.md",
+  "linea": 8,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "The Nasrid fortress that crowns the hill",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Madrid | Arid | Astrid",
+  "frag": "Nasrid"
+ },
+ {
+  "archivo": "content/en/malaga/gibralfaro.md",
+  "linea": 12,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "By day, tourists and Rocío, the ticket clerk, who closes",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Rocco",
+  "frag": "Rocío"
+ },
+ {
+  "archivo": "content/en/malaga/hospital-clinico.md",
+  "linea": 8,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "The Hospital Clínico Virgen de la Victoria, on the Teatin",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Virgin",
+  "frag": "Virgen"
+ },
+ {
+  "archivo": "content/en/malaga/muelle-uno.md",
+  "linea": 8,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "side the white pergola of the Palmeral de las Sorpresas, with shops,",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Palmer | Palmyra | Palmira",
+  "frag": "Palmeral"
+ },
+ {
+  "archivo": "content/en/malaga/muelle-uno.md",
+  "linea": 8,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "ergola of the Palmeral de las Sorpresas, with shops, café terraces, a",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fortress | Suppress | Surprises",
+  "frag": "Sorpresas"
+ },
+ {
+  "archivo": "content/en/malaga/muelle-uno.md",
+  "linea": 8,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": "ght, the promenade empties out and the cargo docks keep working.",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/reglas/03-la-carne-templada.md",
+  "linea": 44,
+  "regla": "LT:WHETHER",
+  "sev": "info",
+  "texto": "ice they're not quite normal, whether or not they use their Modifications.",
+  "msg": "Consider shortening this phrase to just ‘whether’, unless you mean ‘regardless of whether’.",
+  "sug": "whether",
+  "frag": "whether or not"
+ },
+ {
+  "archivo": "content/en/reglas/03-la-carne-templada.md",
+  "linea": 45,
+  "regla": "LT:MISSING_COMMA_AFTER_INTRODUCTORY_PHRASE",
+  "sev": "aviso",
+  "texto": "ene to obtain and prepare. In Málaga it comes from Dr. Salas or fr",
+  "msg": "A comma is probably missing here.",
+  "sug": "Málaga,",
+  "frag": "Málaga"
+ },
+ {
+  "archivo": "content/en/reglas/03-la-carne-templada.md",
+  "linea": 65,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Osteograft",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/reglas/03-la-carne-templada.md",
+  "linea": 77,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Osteograft (≈ Cleave)",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/reglas/03-la-carne-templada.md",
+  "linea": 81,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "System. The Osteograft has no roll of its own: it ac",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/reglas/03-la-carne-templada.md",
+  "linea": 91,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE",
+  "sev": "aviso",
+  "texto": "at them with Resolve + Stamina or it can't cross this turn, and",
+  "msg": "Use a comma before ‘or’ if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", or",
+  "frag": " or"
+ },
+ {
+  "archivo": "content/en/reglas/03-la-carne-templada.md",
+  "linea": 99,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "dice are risked all the same. If they win, the creature holds ",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "",
+  "frag": "If"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 10,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": " Auspex, Fortitude, Celerity, Potence and a superficial brush with ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 22,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "the ceiling). A Modified with Myofibers is stronger than any human th",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 22,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "m-wrestling matches against a Brujah. The mortal version works, co",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Brutal | Brush | Brunei",
+  "frag": "Brujah"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 37,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Synthetic Myofibers",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 37,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Potence",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 82,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Synthetic Myofibers (Potence)",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 82,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Synthetic Myofibers (Potence)",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 88,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "l with no successes while the Myofibers are active costs 1 Superficia",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 108,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Chromatophores grafted into the exposed skin",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Chromatophoric | Chromophores",
+  "frag": "Chromatophores"
+ },
+ {
+  "archivo": "content/en/reglas/04-injertos-de-segunda-generacion.md",
+  "linea": 132,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "re, +2 dice don't win against Potence 3, and the invisibility lasts",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 17,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Conc.: where the weapon is hidden.",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Cone | Con | CNC",
+  "frag": "Conc"
+ },
+ {
+  "archivo": "content/en/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 24,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Conc.",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Cone | Con | CNC",
+  "frag": "Conc"
+ },
+ {
+  "archivo": "content/en/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 39,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Conc.",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Cone | Con | CNC",
+  "frag": "Conc"
+ },
+ {
+  "archivo": "content/en/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 63,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Treated Ammunition / Osteograft / Cleave",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 77,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "e until someone pulls it out. On a margin of 5+, it destroys a",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "",
+  "frag": "On"
+ },
+ {
+  "archivo": "content/en/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 117,
+  "regla": "LT:ALLY_ALLAY",
+  "sev": "aviso",
+  "texto": "Once per scene, one ally adds +1 die to a roll made wi",
+  "msg": "Did you mean “allay”?",
+  "sug": "allay",
+  "frag": "ally"
+ },
+ {
+  "archivo": "content/en/reglas/05-el-arsenal-de-la-vigilia.md",
+  "linea": 129,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "able rule: a Modified with an Osteograft passes any weapons pat-down. ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/reglas/06-vehiculos-y-persecuciones.md",
+  "linea": 39,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "Muelle Uno, cargo docks",
+  "msg": "Possible spelling mistake found.",
+  "sug": "UNO | No | Unto",
+  "frag": "Uno"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "[marcos.descripcion] guard three weeks on the job. He speaks in murmurs that drill ",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "Furthermore, he | Likewise, he | Not only that, but he",
+  "frag": "He"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[marcos.poderes] Potence 1 : +1 to Brawl damage and th",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[marcos.notas] pires in Chapter Six (Richard Tupaz, Physical 6, Health 7). The S",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Topaz | Tupac",
+  "frag": "Tupaz"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.descripcion] dry, ancient, crushing voice. She doesn't shout; she doesn't ne",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "Furthermore, she | Likewise, she | Not only that, but she",
+  "frag": "She"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.descripcion] t shout; she doesn't need to. She treats mortals like lambs in ",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "Furthermore, she | Likewise, she | Not only that, but she",
+  "frag": "She"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[sor-anunciacion.poderes] Elder-level Potence/Fortitude/Celerity: she brush",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.debilidades] Vulnerability (fire) .",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sor-anunciacion.debilidades] eak Spot (heart, wooden stake) .",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[dra-salas.poderes] Ghoul's vigor (Potence or Fortitude 1): +1 die to on",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[dra-salas.notas] h ending). Her dialogue is in Dramatis Personae.",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Dramatic | Dramatist | Dramatics",
+  "frag": "Dramatis"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "[elias-roca.descripcion] nd protective in his own way. He doesn't offer heroic speeches",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "Furthermore, he | Likewise, he | Not only that, but he",
+  "frag": "He"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "[elias-roca.descripcion] rypt without a plan for dawn. He keeps Mara's notebook, and th",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "Furthermore, he | Likewise, he | Not only that, but he",
+  "frag": "He"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[ghoul-somnia.poderes] Ghoul's vigor (Potence 1): +1 to melee damage and gr",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[quimera-suelta.descripcion] A — The Brute (Reinforcement, Osteograft): reinforced bones; hits like",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/pnjs.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[quimera-suelta.poderes] A — Osteograft : +2 to Brawl damage, and his",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/pjs.json",
+  "linea": 0,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE",
+  "sev": "aviso",
+  "texto": "[guardia.historia]  blackout, the cameras go down and he has to pull a double shift",
+  "msg": "Use a comma before ‘and’ if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/pjs.json",
+  "linea": 0,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": "[informatico.historia] ck and manipulates the cameras so the cell can go down unseen. ",
+  "msg": "Use a comma before ‘so’ if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", so",
+  "frag": " so"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[municion-tratada.nombre] Treated Ammunition / Osteograft / Cleave",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[martir-de-barrio.equipoLibre[0]] heavy flashlight (improvised +1)",
+  "msg": "This sentence does not start with an uppercase letter.",
+  "sug": "Heavy",
+  "frag": "heavy"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[peregrino.equipoLibre[0]] holy symbol",
+  "msg": "This sentence does not start with an uppercase letter.",
+  "sug": "Holy",
+  "frag": "holy"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[investigador.equipoLibre[0]] amateur forensics kit",
+  "msg": "This sentence does not start with an uppercase letter.",
+  "sug": "Amateur",
+  "frag": "amateur"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:ALLY_ALLAY",
+  "sev": "aviso",
+  "texto": "[financista.lineas[2]] Once per scene, one ally adds +1 die to a roll made wi",
+  "msg": "Did you mean “allay”?",
+  "sug": "allay",
+  "frag": "ally"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[financista.equipoLibre[0]] reliable car",
+  "msg": "This sentence does not start with an uppercase letter.",
+  "sug": "Reliable",
+  "frag": "reliable"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:ALLY_ALLAY",
+  "sev": "aviso",
+  "texto": "[financista.equipoLibre[3]] Once per scene, one ally adds +1 die to a roll made wi",
+  "msg": "Did you mean “allay”?",
+  "sug": "allay",
+  "frag": "ally"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[taller.equipoLibre[0]] portable tools",
+  "msg": "This sentence does not start with an uppercase letter.",
+  "sug": "Portable",
+  "frag": "portable"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[el-cuerpo.estilo] able rule: a Modified with an Osteograft passes any weapons pat-down. ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[el-cuerpo.lineas[1]] able rule: a Modified with an Osteograft passes any weapons pat-down. ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "[reglasRapidas] e until someone pulls it out. On a margin of 5+, it destroys a",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "",
+  "frag": "On"
+ },
+ {
+  "archivo": "content/en/arsenal.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[comoLeer] Conc.: where the weapon is hidden.",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Cone | Con | CNC",
+  "frag": "Conc"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": "[iluminado.poderes[0].reservas[0].nota]  on a failure the attack fails and the batch isn't spent",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": "[iluminado.poderes[0].reservas[1].nota]  on a failure the attack fails and the batch isn't spent",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[modificado.origen.texto] the Flaw The Mark of the Flesh . Failure: they survive and rec",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:WHETHER",
+  "sev": "info",
+  "texto": "[modificado.reglasComunes] ice they're not quite normal, whether or not they use their Modifications.",
+  "msg": "Consider shortening this phrase to just ‘whether’, unless you mean ‘regardless of whether’.",
+  "sug": "whether",
+  "frag": "whether or not"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:MISSING_COMMA_AFTER_INTRODUCTORY_PHRASE",
+  "sev": "aviso",
+  "texto": "[modificado.reglasComunes] ene to obtain and prepare. In Málaga it comes from Dr. Salas or fr",
+  "msg": "A comma is probably missing here.",
+  "sug": "Málaga,",
+  "frag": "Málaga"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[modificado.poderes[0].nombre] Osteograft",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[modificado.poderes[0].sistema] The Osteograft has no roll of its own: it ac",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Orthography | Stenography | Autograft",
+  "frag": "Osteograft"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE",
+  "sev": "aviso",
+  "texto": "[modificado.poderes[1].sistema] at them with Resolve + Stamina or it can't cross this turn, and",
+  "msg": "Use a comma before ‘or’ if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", or",
+  "frag": " or"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+  "sev": "aviso",
+  "texto": "[modificado.poderes[2].sistema] dice are risked all the same. If they win, the creature holds ",
+  "msg": "Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.",
+  "sug": "",
+  "frag": "If"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.reglasComunes] the ceiling). A Modified with Myofibers is stronger than any human th",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.reglasComunes] m-wrestling matches against a Brujah. The mortal version works, co",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Brutal | Brush | Brunei",
+  "frag": "Brujah"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[3].nombre] Synthetic Myofibers",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[3].nombreOriginal] Potence 1-2",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[3].emula] Potence 1-2",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[3].precioPropio] l with no successes while the Myofibers are active costs 1 Superficia",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.poderes[5].intro] Chromatophores grafted into the exposed skin",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Chromatophoric | Chromophores",
+  "frag": "Chromatophores"
+ },
+ {
+  "archivo": "content/en/caminos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[gen2.notas] re, +2 dice don't win against Potence 3, and the invisibility lasts",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Potency",
+  "frag": "Potence"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[manos-ajenas.descripcion]  who built it rolls at −2 dice , and Catastrophic Failure happ",
+  "msg": "Put a space after the comma, but not before the comma.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sin-regimen.descripcion] s and Grafts operate at −1 die , and the Storyteller can call ",
+  "msg": "Put a space after the comma, but not before the comma.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[malla-subdermica-activa.descripcion] For the scene: Armor 2 . Each turn, it converts up to ",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[malla-subdermica-activa.descripcion] less they have Deadened Tissue ).",
+  "msg": "Don’t put a space before the closing parenthesis.",
+  "sug": ")",
+  "frag": " )"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sobremarcha-activa.descripcion]  dice to Dexterity-based pools . When the scene ends, apply Ov",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[sobremarcha-activa.descripcion] (unless they have Soft Landing ).",
+  "msg": "Don’t put a space before the closing parenthesis.",
+  "sug": ")",
+  "frag": " )"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[miofibras-activas.nombre] Active Myofibers",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[miofibras-activas.descripcion] ce to all Strength-based pools , and feats without a roll that",
+  "msg": "Put a space after the comma, but not before the comma.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[miofibras-activas.descripcion] lves (unless they have Anchors ).",
+  "msg": "Don’t put a space before the closing parenthesis.",
+  "sug": ")",
+  "frag": " )"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[miofibras-activas.bonuses[0].source] Myofibers",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Fibers | Monikers | Profilers",
+  "frag": "Myofibers"
+ },
+ {
+  "archivo": "content/en/estados.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[ojos-de-la-bestia-activos.descripcion] rfect vision in total darkness , with no penalties. Permanent ",
+  "msg": "Put a space after the comma, but not before the comma.",
+  "sug": ",",
+  "frag": " ,"
+ },
+ {
+  "archivo": "content/en/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE",
+  "sev": "aviso",
+  "texto": "[utilitario-elias.descripcion] eeps its own rhythm. It's slow and it never lets him down: Elías",
+  "msg": "Use a comma before ‘and’ if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[seat-celula.notas]  above Mara's workbench, on a Virgen de la Victoria keychain. Elía",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Virgin",
+  "frag": "Virgen"
+ },
+ {
+  "archivo": "content/en/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:COMMA_COMPOUND_SENTENCE_2",
+  "sev": "aviso",
+  "texto": "[seat-celula.notas] arting it: the battery is dead and the tires are low. With jumpe",
+  "msg": "Use a comma before “and” if it connects two independent clauses (unless they are closely connected and short).",
+  "sug": ", and",
+  "frag": " and"
+ },
+ {
+  "archivo": "content/en/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:MISSING_COMMA_AFTER_INTRODUCTORY_PHRASE",
+  "sev": "aviso",
+  "texto": "[sedan-somnia-2.descripcion] oor facing the guardhouse. At night they use it to bring in Dr. S",
+  "msg": "A comma is probably missing here.",
+  "sug": "night,",
+  "frag": "night"
+ },
+ {
+  "archivo": "content/en/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[furgoneta-ghoul.descripcion] A white Renault Trafic with a half-peeled “Logística",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Traffic | Tragic",
+  "frag": "Trafic"
+ },
+ {
+  "archivo": "content/en/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[furgoneta-ghoul.descripcion] lt Trafic with a half-peeled “Logística Costa del Sol” decal. A Somni",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Logistics | Logistic | Logistical",
+  "frag": "Logística"
+ },
+ {
+  "archivo": "content/en/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:CURRENCY",
+  "sev": "aviso",
+  "texto": "[taxi-malaga.notas]  the station to Huelin, about 12 €; downtown, 8 €. Paco doesn't ",
+  "msg": "The currency mark is usually put at the beginning of the number.",
+  "sug": "€12",
+  "frag": "12 €"
+ },
+ {
+  "archivo": "content/en/vehiculos.json",
+  "linea": 0,
+  "regla": "LT:CURRENCY",
+  "sev": "aviso",
+  "texto": "[taxi-malaga.notas] Huelin, about 12 €; downtown, 8 €. Paco doesn't ask questions i",
+  "msg": "The currency mark is usually put at the beginning of the number.",
+  "sug": "€8",
+  "frag": "8 €"
+ },
+ {
+  "archivo": "content/en/sectores.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[muelle-uno.nombre] The Port · Muelle Uno",
+  "msg": "Possible spelling mistake found.",
+  "sug": "UNO | No | Unto",
+  "frag": "Uno"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[convento-desconsagrado.direccion] een Carretería and San Felipe Neri",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Nero | NRI | Teri",
+  "frag": "Neri"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[convento-desconsagrado.nota] l; Calle Gaona and San Felipe Neri are real, the building is not",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Nero | NRI | Teri",
+  "frag": "Neri"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[hospital-clinico.nombre] Hospital Clínico Universitario",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Universitarian",
+  "frag": "Universitario"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[comisaria-provincial.nota]  APPROXIMATE (south Perchel / Ayala area); verify before placing ",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Nyala | Ayla",
+  "frag": "Ayala"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[armeria-perchel.direccion] Calle Hilera, El Perchel",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Hitler | Cholera | Helena",
+  "frag": "Hilera"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[muelle-uno.nombre] Muelle Uno and the Port",
+  "msg": "Possible spelling mistake found.",
+  "sug": "UNO | No | Unto",
+  "frag": "Uno"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[muelle-uno.direccion] Muelle Uno, Paseo del Parque",
+  "msg": "Possible spelling mistake found.",
+  "sug": "UNO | No | Unto",
+  "frag": "Uno"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[malagueta.direccion] Paseo Marítimo Pablo Ruiz Picasso",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Maritime",
+  "frag": "Marítimo"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[hostal-perchel.direccion] Explanada de la Estación, across from M",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Esplanade | Empanada | Explanate",
+  "frag": "Explanada"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[hostal-perchel.direccion] Explanada de la Estación, across from María Zambrano",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Station | Gestation",
+  "frag": "Estación"
+ },
+ {
+  "archivo": "content/en/malaga/pois.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[desguace-cadiz.nombre] Hermanos Ruiz Scrapyard",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Germans | Herman | Hermann",
+  "frag": "Hermanos"
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:SIGLAS",
+  "sev": "aviso",
+  "texto": "[DVV.settings.idioma-cronica.Hint] ódulo en este mundo (diarios, PNJs, escenas, poderes, Arsenal). ",
+  "msg": "El plural de las siglas no se marca gráficamente.",
+  "sug": "PNJ",
+  "frag": "PNJs"
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[DVV.balizas.ajustado] Marcos: MarcosMarcos Marcos (Marcos). Fe Marcos · ",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Marcos Marcos",
+  "frag": "MarcosMarcos"
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[DVV.tresPuertas.otorgado] tis Marcos y el Defecto Marcos .",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[DVV.tresPuertas.comprado] Marcos adquiere Marcos (MarcosMarcos). Coste: Marcos.",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "Marcos Marcos",
+  "frag": "MarcosMarcos"
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[DVV.desesperacion.quemado] Marcos — Marcos : Marcos. La Desesperación de l",
+  "msg": "Sobra un espacio.",
+  "sug": "Marcos:",
+  "frag": "Marcos :"
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[DVV.desesperacion.recordatorio.camino] n Desesperanza, además: Marcos .",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:INCORRECT_SPACES",
+  "sev": "aviso",
+  "texto": "[DVV.arsenal.equipado] Marcos recibe el Marcos : Marcos.",
+  "msg": "Sobra un espacio.",
+  "sug": "Marcos:",
+  "frag": "Marcos :"
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[DVV.importar.idiomaPregunta] diarios, macros y música; los PJ de los jugadores y tus propio",
+  "msg": "Se ha encontrado un posible error ortográfico.",
+  "sug": "pH | PE | PI",
+  "frag": "PJ"
+ },
+ {
+  "archivo": "lang/es.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[DVV.vehiculos.bajaron] Marcos bajan de Marcos .",
+  "msg": "No se deja un espacio antes del punto.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "lang/en.json",
+  "linea": 0,
+  "regla": "LT:BY_DEFAULT_COMMA",
+  "sev": "aviso",
+  "texto": "[DVV.settings.subir-danger-automatico.Hint] also raise the Cell's Danger. By default it is only logged for the end",
+  "msg": "Did you mean: “By default,”?",
+  "sug": "By default,",
+  "frag": "By default"
+ },
+ {
+  "archivo": "lang/en.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[DVV.balizas.ajustado] Marcos: MarcosMarcos Marcos (Marcos). Faith Marcos",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Marcos Marcos",
+  "frag": "MarcosMarcos"
+ },
+ {
+  "archivo": "lang/en.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[DVV.tresPuertas.otorgado] s for free and the Flaw Marcos .",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "lang/en.json",
+  "linea": 0,
+  "regla": "LT:NOMBRE_DESCONOCIDO",
+  "sev": "info",
+  "texto": "[DVV.tresPuertas.comprado] Marcos acquires Marcos (MarcosMarcos). Cost: Marcos.",
+  "msg": "Possible spelling mistake found.",
+  "sug": "Marcos Marcos",
+  "frag": "MarcosMarcos"
+ },
+ {
+  "archivo": "lang/en.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[DVV.desesperacion.recordatorio.camino]  ends in Despair, also: Marcos .",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ },
+ {
+  "archivo": "lang/en.json",
+  "linea": 0,
+  "regla": "LT:UPPERCASE_SENTENCE_START",
+  "sev": "aviso",
+  "texto": "[DVV.tirada.dificultad] diff. Marcos",
+  "msg": "This sentence does not start with an uppercase letter.",
+  "sug": "Diff",
+  "frag": "diff"
+ },
+ {
+  "archivo": "lang/en.json",
+  "linea": 0,
+  "regla": "LT:COMMA_PARENTHESIS_WHITESPACE",
+  "sev": "aviso",
+  "texto": "[DVV.vehiculos.bajaron] Marcos get out of Marcos .",
+  "msg": "Don’t put a space before the full stop.",
+  "sug": ".",
+  "frag": " ."
+ }
+]

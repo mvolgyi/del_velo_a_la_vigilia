@@ -1,0 +1,39 @@
+{
+  "_id": "2LSvIr9eUPNxktQH",
+  "_key": "!items!2LSvIr9eUPNxktQH",
+  "name": "Voluntary Pattern",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Dermal Mimicry.</em></p><p>Fine control: they can form patches, fake tattoos, or identifying marks at will, useful for infiltration.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-mimetismo-dermico",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-mimetismo-dermico",
+      "camino": "gen2",
+      "mejora": "patron-voluntario",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "unidad": "EPI",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 4.0,
+    "agencia": 4.0,
+    "voz": 4.0,
+    "tono": 4.0,
+    "ritmo": 3.0,
+    "coherencia": 4.0
+  },
+  "nota": 7.38,
+  "notas_por_juez": [
+    7.38,
+    7.38
+  ],
+  "spread": 0.0,
+  "pasa": true,
+  "motivos": [],
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        76,
+        91
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La escena de la Carne Templada es la única sin caja de lectura: abre con «Dónde» y «Quién opera» y pasa directo a las tiradas. Es justo donde llega Salas con el maletín y la bata manchada (l. 82), la escena con más para mostrar, y el Narrador tiene que inventar lo que ve la mesa.",
+        "La escena de la Carne es la única de los cuatro caminos sin caja de lectura: abre con «Dónde» y «Quién opera», con cuatro variantes del operador, y el Narrador tiene que inventar en vivo lo que ve la mesa en la mesa de operaciones. Tampoco dice qué quiere Salas cuando opera (sólo remite a frases de otra página), ni cómo es la operación cuando el que opera es una Quimera o el propio cazador."
+      ],
+      "arreglo": [
+        "Agregar una caja de 60–100 palabras, genérica en el lugar (trastero, cocina) y con el detalle de quien opera (maletín, olor a antiséptico, luz de una lámpara de obra, una mesa cubierta con una sábana), sin decir qué siente el cazador y terminando con la oferta o el primer gesto de quien opera.",
+        "Agregar una caja de 50-80 palabras neutra respecto del operador (el maletín abierto, la luz, el olor a alcohol y a cocina, las manos que no tiemblan) y una línea por variante con lo que quiere quien opera (Salas: algo a cambio; Quimera: que alguien le agradezca; el propio cazador: nadie que lo ate)."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        58,
+        74
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Escena del Método: «Dónde» describe un cuarto con mesa; luego el cuaderno pasa por Elías en su cocina o por Paco en el bar; después el cazador «lo abre sobre su mesa». Son dos momentos en dos lugares y el texto no los separa ni dice cuál se juega. La condición de Elías («Ponele su nombre…») aparece suelta, sin saber quién la dice cuando entrega Paco.",
+        "En el Método, el cuaderno se «da» como algo nuevo («Se lo da en la cocina…»; «Leé, cuando el cazador lo abre sobre su mesa»), pero la célula usó el piso de Elías como base todo el Acto 2 y el Interludio le hizo estudiar el cuaderno de Mara (+1 Método). Además la escena arranca en «un cuarto con una mesa y mala luz» y salta a ir a buscar a Elías al piso, sin decir cuál es el escenario: ¿Elías en su cocina o el taller? Y si Elías murió, Paco entrega «un sobre con la letra de Elías» sin decir que el cuaderno está dentro o es el cuaderno mismo."
+      ],
+      "arreglo": [
+        "Dividir en dos beats: «Entrega» (Elías en la cocina o Paco con el sobre, con la frase de Elías dicha o escrita en una nota) y «El banco» (la caja y la tirada).",
+        "Aclarar que el cuaderno ya lo conocían: Elías se lo cede para siempre, con la condición («Ponele su nombre…»), y que la escena del taller es después. Con Elías muerto: «Paco le entrega el cuaderno y, en el sobre, la nota con la condición, de puño y letra de Elías». Y abrir con una frase de ubicación (primero la cocina de Elías, después el taller)."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        129,
+        129
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«El diario trae su esquela, con una foto de carnet. Nadie en la mesa sabe cómo se llamaba; el cazador que lo desconectó lo reconoce igual.» Una esquela lleva el nombre: la mesa lo lee. La frase se contradice a sí misma y el Narrador no sabe si dar o no un nombre."
+      ],
+      "arreglo": [
+        "Decidir: «La esquela trae un nombre y apellido que ninguno había oído; el cazador que lo desconectó reconoce la cara de la foto». Si hace falta un nombre, tomarlo de los pacientes del Acto 3 o darle uno de reserva."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        143,
+        143
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Elías, como faro o como recuerdo. La caza recién empieza.» Es el cierre del tablero y es una frase de clima: no dice qué le da Elías vivo a la célula (reglas, contactos, techo) ni qué deja muerto (el piso, el corcho, la seña de la puerta). El Narrador se queda sin el gancho que la página promete."
+      ],
+      "arreglo": [
+        "Dos líneas concretas: vivo, qué ofrece y qué le cuesta seguir (Somnia lo busca a él también; de día no sale); muerto, qué queda de él (el piso, el corcho, la caja de zapatos con los cinco rostros) y quién lo hereda."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        123,
+        128
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La escala de durmientes («Ninguno / Uno o dos / De tres a cinco / Los seis») no prevé el caso en que el reloj de la Vigilia se cumplió y sólo hay cinco: «Los seis» no se puede alcanzar y el reportaje habla de «seis pacientes». Con cinco que salgan, el DM cae en «de tres a cinco» y pierde el reportaje que es el mejor momento del cierre."
+      ],
+      "arreglo": [
+        "Cambiar la última viñeta a «Todos los que había (seis, o cinco si el reloj de la Vigilia se cumplió)» y ajustar el número del reportaje según el caso, o escribir «seis (cinco)»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        129,
+        139
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El tablero y el apartado de los que quedaron abajo suponen que «conectado» significa «hubo trato». No cubre la célula que huye al llegar el sol sin trato y deja durmientes conectados: «Los que siguen conectados (si hubo trato) no salen en ningún lado» y «si no, Sor Anunciación ya no tiene a quién transferir» se contradicen con «se quedó sin los que la célula sacó y despierta con hambre» cuando quedaron algunos abajo. El DM no sabe qué dice el diario ni qué hace Sor Anunciación."
+      ],
+      "arreglo": [
+        "Decir qué pasa con los conectados sin trato (siguen conectados y Sor Anunciación los conserva; el reloj de la Vigilia sigue corriendo) y corregir «ya no tiene a quién transferir» a «tiene a los que quedaron conectados, y el reloj sigue»."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        83,
+        83
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«salió a la semana (Gálvez perdió los papeles)» y, en el tablero, «en la comisaría, Gálvez pierde los papeles» (l. 138). «Perder los papeles» es perder los estribos; el sentido que hace falta es otro (los papeles se pierden o Gálvez la suelta). El Narrador no sabe por qué sale Salas ni qué papel tiene Somnia."
+      ],
+      "arreglo": [
+        "Decirlo: «Gálvez deja que el expediente se pierda y la suelta a la semana: Somnia la necesita». Misma redacción en las dos líneas."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        84,
+        84
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«opera una de las Quimeras sueltas (Carmen Fajardo, Antonio Ruiz o Iván Sotelo), que conoce el procedimiento porque se lo hicieron». Un paciente no sabe operar. Además las Quimeras son criaturas sueltas y sin cuidador (l. 138): no se dice cómo se las trata en la escena ni qué quiere quien opera."
+      ],
+      "arreglo": [
+        "Escribir qué quiere esa Quimera (compañía, que alguien más pase por lo mismo, un trato) y cómo sabe hacerlo («repite lo que vio en los cuadernos y en la mesa de Salas»), o dejar sólo el caso del propio cazador con los cuadernos y poner una tirada con dificultad más alta."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        25,
+        30
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "En el cuadro de caminos, «Después compra Bordes; los de su Virtud (Celo, Misericordia o Visión), al precio normal» y luego «Cada Borde… nuevo cuesta lo mismo en los tres caminos: 3 puntos de Ventaja, o 6 PX». No se dice qué cuesta un Borde que no es de su Virtud, y la Virtud sólo se define en la escena de la Fe (l. 48), después de que el jugador ya eligió «con el cuadro a la vista»."
+      ],
+      "arreglo": [
+        "Poner en el cuadro una línea: «Su Virtud la fija la respuesta que dé en su escena» y decir qué pasa con un Borde de otra Virtud (más caro, o no se compra)."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        52,
+        52
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El éxito de la Fe es «el Imbuimiento de siempre. El cazador acepta el peso»: no dice qué ve la mesa ni qué pasa en la escena. Sólo el crítico y el fallo tienen un hecho concreto. En la Carne («la Operación de siempre») pasa lo mismo. El Narrador tiene que improvisar justo el resultado más probable."
+      ],
+      "arreglo": [
+        "Dar un hecho para cada éxito: Fe, «la voz se calla sin pedir nada; en el vidrio queda, por un momento, el reflejo de la señora con otra cara»; Carne, «el injerto agarra; la vena oscura se ve al segundo día»."
+      ]
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        105,
+        143
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La escena común, que cierra la crónica, es la parte más pasiva: Elías «no pregunta nada», no dice nada y no reacciona a los gestos de los caminos («Lo que eligieron se ve… Nadie lo explica»), y el entierro es una caja y un contador de durmientes. Después viene el tablero, de ocho viñetas sin orden de importancia, que no sugiere por dónde seguir. La mesa sale con la contabilidad y sin un gesto final propio, aparte de la pregunta del cierre."
+      ],
+      "arreglo": [
+        "Dar a Elías (vivo) 2-3 frases de voz propia ante la elección de cada camino, o un detalle final (un papel con un número, el mate que se enfría). En el tablero, subrayar el hilo más fuerte según cómo terminó el Acto 3 («si sólo vas a usar uno: Gálvez o los financistas») para que el DM sepa por dónde abrir."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        89,
+        89
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "«una cicatriz… y una historia para contar»: el cierre del fallo en la Carne es un guiño del texto sobre una pérdida permanente (1 casilla de daño agravado que no se cura).",
+        "Tres remates con gracia propia del texto, no de un personaje: «una historia para contar» (89), «un problema que come, duerme y negocia» (138) y «Elías, como faro o como recuerdo. La caza recién empieza.» (143), que es frase de afiche y no información."
+      ],
+      "arreglo": [
+        "Cambiar por un detalle concreto y serio: «la cicatriz de la costura sigue abierta bajo el vendaje».",
+        "Cambiar por hechos: 1 casilla agravada «que se nota cuando hace frío»; Salas «en manos de la célula, sigue pidiendo cosas»; cerrar el tablero con el hilo concreto por el que arranca la caza."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        126,
+        140
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "En la escena común, Gálvez «lo archiva» (el expediente de pacientes desaparecidos); en el tablero tiene «un expediente que no cierra». Parecen cosas distintas pero el Narrador puede leerlas como contradicción."
+      ],
+      "arreglo": [
+        "Aclarar: «archiva el de los pacientes y guarda aparte el que le interesa: el de los matones»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        11,
+        38
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El canon del Interludio dice que quien se inyectó el Compuesto A oye de más y cierra sus heridas el doble «hasta el Epílogo», pero la página no dice qué pasa con ese efecto (si termina, si pasa a la Carne, qué hace el cazador que se inyectó y elige otro camino)."
+      ],
+      "arreglo": [
+        "Una línea en «Cómo se juega» o en el camino de la Carne: «El efecto del Compuesto A termina con esta escena; si el cazador elige la Carne, el injerto lo recoge y no se acumula»."
+      ]
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        84,
+        84
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Las Quimeras aparecen con apellido incompleto («Carmen Fajardo, Antonio Ruiz o Iván Sotelo») cuando el canon pide nombre y apellido en el Epílogo (Fajardo Gil, Ruiz Medina, Sotelo Ramos). Y la línea 138 («Muerta, deja tres Quimeras sueltas») sugiere que las Quimeras existen sólo si Salas muere, cuando el canon las tiene injertadas desde antes del incendio y la línea 84 ya las usa."
+      ],
+      "arreglo": [
+        "Usar los nombres completos en la primera mención y, en el tablero, decir que las tres Quimeras siguen sueltas en todos los casos y que lo que cambia es quién las cuida (Salas libre, presa, muerta)."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        138,
+        143
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El tablero mezcla datos con adjetivos y estilo literario para el Narrador: «culpable y brillante», «un problema que come, duerme y negocia», «como faro o como recuerdo». La voz del módulo pide que esto sea información."
+      ],
+      "arreglo": [
+        "Reemplazar por lo que hace cada uno («Salas, libre: retoma las transferencias desde un piso de alquiler y busca a los cuatro como candidatos»)."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        127,
+        127
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Los seis: …» da por hecho seis durmientes, pero el reloj de la Vigilia, si se cumplió, deja cinco (l. 139; canon). El Narrador tiene que reinterpretar el escalón superior."
+      ],
+      "arreglo": [
+        "Cambiar «Los seis» por «Todos los que quedaban conectados al relicario (seis, o cinco si se cumplió el reloj)»."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        17,
+        18
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La apertura con la Piedra de Toque vive sólo en la introducción (paso 3); ninguna de las cuatro escenas la recuerda, y quien está en medio de la sesión en la sección 2 no la ve. Además la frase del escalón 3 («le pregunta al cazador algo que él no puede contestar») es ambigua (¿quién pregunta, la Piedra o el matón?) y los ejemplos dependen de detalles de las plantillas (el sedán, la curita) que los trasfondos reescritos pueden no tener."
+      ],
+      "arreglo": [
+        "Agregar al comienzo de cada escena «Abrí con su Piedra de Toque (ver arriba)» y reescribir el escalón 3 como «su Piedra de Toque le hace una pregunta que el cazador no sabe contestar»; marcar los ejemplos como ejemplos."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        48,
+        48
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Proteger o castigar es Celo; amparar, Misericordia; entender, Visión»: «proteger» y «amparar» son casi sinónimos y caen en Virtudes distintas, así que el DM no sabe a cuál asignar «cuidar a mi hermana»."
+      ],
+      "arreglo": [
+        "Diferenciar con verbos que no se pisen: Celo = castigar, Misericordia = cuidar/perdonar, Visión = entender/ver lo que otros no ven."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        37,
+        103
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Los otros tres caminos siguen abiertos» y el «Imbuimiento, Avance u Operación, cuando lo decidís vos» aparece tres veces (cuadro, «¿Y si…?» y sección 4), y los «Qué gana» de cada sección repiten el cuadro del principio."
+      ],
+      "arreglo": [
+        "Dejar la regla una sola vez (en el «¿Y si…?») y que los «Qué gana» de cada camino sean una línea que remita al cuadro."
+      ]
+    }
+  ],
+  "sha": "8129ffa9c4443370",
+  "lo_mejor": [
+    "La escena común: Elías que esta vez abre sin mirar por la mirilla, la taza cachada que era de Mara y el sedán que ya no está afuera, o el nicho de la cuarta fila con la corona de Paco y la cinta que dice «Elías» y nada más. Y el diseño: la elección es del jugador, la tirada decide el precio, el cuadro de caminos y los ¿Y si? (cazador muerto, jugador ausente, cambio de opinión) dejan correr media sesión sin improvisar la estructura.",
+    "La estructura de elección: nadie asignado, la tirada decide el precio y no si cruza, y un fracaso que da algo que hacer (el pedido de los Heraldos, la descarga que quema las yemas). El nombre «Mara» con eme mayúscula como condición del cuaderno, el «¿a quién llamás para avisar que llegás tarde?» que cuela la Piedra de Toque en la escena del mortal, y los detalles del entierro (nicho en la cuarta fila, escalera, corona sin más palabras, lápida pagada con el nicho vacío) hacen el epílogo humano. Los «¿Y si…?» de caído, ausente y cambio de camino son útiles en la mesa."
+  ]
+}

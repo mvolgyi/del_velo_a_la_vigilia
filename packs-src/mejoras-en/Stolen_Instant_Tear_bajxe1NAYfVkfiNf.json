@@ -1,0 +1,39 @@
+{
+  "_id": "bajxe1NAYfVkfiNf",
+  "_key": "!items!bajxe1NAYfVkfiNf",
+  "name": "Stolen Instant (Tear)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Overdrive Gland.</em></p><p>By Tearing, once per scene the Modified takes an additional physical action on their turn (move and attack, attack twice, pull someone out of the line of fire and shoot). It is the mortal copy of true Celerity.</p><p><em>Tear: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-glandula-de-sobremarcha",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-glandula-de-sobremarcha",
+      "camino": "gen2",
+      "mejora": "instante-robado",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

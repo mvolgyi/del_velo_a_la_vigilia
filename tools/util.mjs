@@ -8,6 +8,14 @@ export const RAIZ = path.resolve(import.meta.dirname, "..");
 export const MODULO = "del-velo-a-la-vigilia";
 export const STATS = { coreVersion: "14.365", systemId: "wod5e", systemVersion: "5.3.28" };
 
+/**
+ * Idioma de la pasada del build (tools/idioma.mjs). En inglés los packs van a
+ * packs-src/<pack>-en y los enlaces @UUID apuntan a esos packs; los _id son
+ * los mismos en los dos idiomas.
+ */
+export const SUFIJO = process.env.DVV_IDIOMA === "en" ? "-en" : "";
+export const packDe = pack => `${pack}${SUFIJO}`;
+
 const ALFABETO = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
 
 /**
@@ -47,7 +55,7 @@ export const nombreArchivo = (nombre, id) =>
   `${nombre.replace(/[^\p{L}\p{N}]+/gu, "_").replace(/^_|_$/g, "")}_${id}.json`;
 
 /** UUID de compendio de este módulo. */
-export const uuid = (pack, tipo, id) => `Compendium.${MODULO}.${pack}.${tipo}.${id}`;
+export const uuid = (pack, tipo, id) => `Compendium.${MODULO}.${packDe(pack)}.${tipo}.${id}`;
 export const enlace = (pack, tipo, id, etiqueta) => `@UUID[${uuid(pack, tipo, id)}]{${etiqueta}}`;
 
 /** Borra solo lo que generó el build, para no pisar lo que baje de Foundry con unpack. */
@@ -65,7 +73,7 @@ export function limpiarGenerados(dir) {
 
 /** Escribe un documento de compendio en packs-src/<pack>/. */
 export function escribirDoc(pack, doc) {
-  const dir = path.join(RAIZ, "packs-src", pack);
+  const dir = path.join(RAIZ, "packs-src", packDe(pack));
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, nombreArchivo(doc.name, doc._id)), JSON.stringify(doc, null, 2) + "\n");
 }
@@ -75,6 +83,9 @@ export function escribirDoc(pack, doc) {
  * puede contener JournalEntry. Se crean a demanda y se escriben al final.
  */
 export class Carpetas {
+  /** Nombre visible de una carpeta a partir de su nombre castellano (lo fija el build en inglés). */
+  static nombreVisible = nombre => nombre;
+
   constructor(pack, tipo) {
     this.pack = pack;
     this.tipo = tipo;
@@ -88,8 +99,9 @@ export class Carpetas {
     const clave = `${padre ?? ""}/${nombre}`;
     if (!this.mapa.has(clave)) {
       this.mapa.set(clave, {
+        // El _id sale del nombre CASTELLANO: es el mismo en los dos idiomas.
         _id: idEstable(`carpeta:${this.pack}:${clave}`),
-        name: nombre,
+        name: Carpetas.nombreVisible(nombre),
         type: this.tipo,
         folder: padre ? this.id(padre) : null,
         sorting: "m",

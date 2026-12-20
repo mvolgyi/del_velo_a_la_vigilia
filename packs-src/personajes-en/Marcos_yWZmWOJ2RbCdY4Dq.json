@@ -1,0 +1,102 @@
+{
+  "_id": "yWZmWOJ2RbCdY4Dq",
+  "_key": "!actors!yWZmWOJ2RbCdY4Dq",
+  "name": "Marcos",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/marcos.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Marcos",
+    "actorLink": false,
+    "disposition": -1,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/marcos.webp"
+    }
+  },
+  "system": {
+    "spcType": "vampire",
+    "headers": {
+      "concept": "Somnia security, young and arrogant vampire"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 6
+      },
+      "social": {
+        "value": 4
+      },
+      "mental": {
+        "value": 3
+      }
+    },
+    "exceptionaldicepools": {
+      "brawl": {
+        "value": 8,
+        "active": true
+      },
+      "athletics": {
+        "value": 7,
+        "active": true
+      },
+      "intimidation": {
+        "value": 7,
+        "active": true
+      },
+      "firearms": {
+        "value": 6,
+        "active": true
+      },
+      "awareness": {
+        "value": 6,
+        "active": true
+      },
+      "stealth": {
+        "value": 6,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 7,
+      "value": 7,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 4,
+      "value": 4,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 2
+    },
+    "generaldifficulty": {
+      "normal": 3,
+      "strongest": 5
+    },
+    "description": "<p>Night security chief of Somnia Biotech and its armed fist. A young vampire, recently turned: he still dresses like a well-paid employee (suit, lanyard badge, shoes he takes care of) and he still enjoys being what he is a little too much. He feeds on the sleepers in the clinical trials wing straight from the mouth, no syringes, no IV lines.</p><p>He's arrogant and sadistic: he doesn't run, he walks behind his prey like a predator playing with its food, convinced no one will believe a research fellow, an IT intern, a cleaner, and a guard three weeks on the job. He speaks in murmurs that drill into your head and mocks his victims (“You’re food, boys. Food that walks”).</p><p>He doesn't defend Somnia out of loyalty: the clinic gives him territory, easy blood, and a license to hunt. In the Crypt, he comes to hunt, not to protect.</p><p><strong>After the chronicle:</strong> the cell burned him twice (Elías's flare in Act 1 and the Crypt in Act 3). He's left with a grotesque burn scar across his face and shattered pride, and he's obsessed with tracking down the cell for a personal reckoning.</p>",
+    "biography": "<h3>Powers</h3><p>Vampire traits from the core book: <strong>Bite</strong> (after a grapple, 2 Aggravated damage and 1 per turn if he keeps feeding; breaking free costs 1 Willpower) and <strong>Resilience</strong> (all damage is Superficial except vulnerabilities).</p><p>Suggested powers (Discipline level 1–2, each use costs 1 Willpower):</p><ul><li><strong>Daunt (pool 6)</strong>: the murmur through the glass. Resisted with Composure + Resolve; whoever fails is daunted (−2 dice in his presence unless they spend 1 Willpower).</li><li><strong>Haste</strong> (Celerity 1): closes distance in a heartbeat or withdraws with a turn's head start. Ideal for appearing “around the corner” at the loading dock.</li><li><strong>Potence 1</strong>: +1 to Brawl damage and the strength to force open doors jammed without power.</li></ul><h3>Weaknesses</h3><ul><li><strong>Vulnerability (fire)</strong>: fire burns him as it would a mortal, and he's terrified of it. Faced with an open flame (flare, Molotov, burning drum), he backs off unless he spends 1 Willpower.</li><li><strong>Vulnerability (sunlight 2)</strong>: direct light burns him.</li><li><strong>Weak Spot (heart, wooden stake)</strong>: a margin of 5+ paralyzes him.</li><li><strong>Arrogance</strong>: he underestimates the cell; he takes his time, monologues, and plays with his prey instead of finishing it.</li></ul>",
+    "privatenotes": "<p><strong>Act 1:</strong> he's the monster of the Veil Scene and the chase. He doesn't have to kill anyone: he walks, intimidates, and corners. Elías's flare drives him back (first burn).</p><p><strong>Act 2:</strong> if the infiltration on Salas fails, he visits Elías's hideout that night; the salt Ward only holds if someone scores a success on Resolve + Occult.</p><p><strong>Act 3:</strong> he bursts into the Crypt as a chaos factor, his face still marked; a frenzied fight among fragile medical equipment. He wants the cell, not Somnia.</p><p><strong>Afterward:</strong> a recurring antagonist obsessed with the cell.</p><p><em>Numbers:</em> neither the narrative nor the Screen gives numbers. All of this NPC's numbers are suggested, based on the vampires in Chapter Six (Richard Tupaz, Physical 6, Health 7). The Screen calls him a “ghoul”: that's an error; Marcos is a young vampire.</p>",
+    "settings": {
+      "enableDisciplines": true
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "marcos"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

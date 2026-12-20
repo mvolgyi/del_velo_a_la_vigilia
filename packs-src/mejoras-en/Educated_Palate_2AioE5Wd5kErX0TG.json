@@ -1,0 +1,39 @@
+{
+  "_id": "2AioE5Wd5kErX0TG",
+  "_key": "!items!2AioE5Wd5kErX0TG",
+  "name": "Educated Palate",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "H5pPGrjjNT6cYCsV",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Vestigial Sense.</em></p><p>If the Modified has faced that type of creature before, a success also tells them what kind it is.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-sentido-vestigial",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-mod-sentido-vestigial",
+      "camino": "modificado",
+      "mejora": "paladar-educado",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "dfEgCu0eNe51Z2qM",
+  "_key": "!items!dfEgCu0eNe51Z2qM",
+  "name": "Pecking Order",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "H5pPGrjjNT6cYCsV",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Predator's Gaze.</em></p><p>If the Modified wins the contest by 3+ successes, the creature must also spend 1 Willpower to attack them directly during this scene.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-mirada-de-depredador",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-mod-mirada-de-depredador",
+      "camino": "modificado",
+      "mejora": "jerarquia",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

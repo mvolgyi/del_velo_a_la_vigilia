@@ -1,0 +1,144 @@
+{
+ "unidad": "REG6",
+ "juez": "j2",
+ "criterios": {
+  "mesa": {
+   "nota": 3,
+   "motivo": "Se puede correr, pero el Narrador improvisa varias cosas clave: la persecución no dice cuántas ventajas lleva cada bando ni con qué valor arranca, ni qué pasa con el empate; los modificadores de dificultad de la tabla de Conducir no se aplican a una contienda (que no tiene dificultad); embestir no dice qué pasa si el que embiste pierde; la tirada de seguir sin ser visto está en dif. 0 sin resultado; el fuego en un coche no dice qué le pasa a los ocupantes; el utilitario de Elías (el coche de los Actos 1 y 2) falta en la tabla."
+  },
+  "agencia": {
+   "nota": 3,
+   "motivo": "Hay opciones reales (huir, cerrar el paso, embestir, apuntar a neumáticos, robar con o sin GPS, la tensión Peligro/velocidad), y el GPS convertido en regalo es una buena decisión con costo. Pero la elección de vehículo es casi toda de números chicos, hay pocas opciones al volante que cuesten algo (no hay ni una maniobra arriesgada que gaste Desesperación o Peligro por decisión del jugador) y la Desesperación sólo aparece por Credo, sin dar al jugador la palanca de buscarla."
+  },
+  "voz": {
+   "nota": 4,
+   "motivo": "Voseo correcto donde habla al Narrador y al jugador («poné tu token»), el resto impersonal y limpio; sin prosa de novela. Detalle menor: alterna «coche», «auto» y «sedán» para lo mismo («un auto negro aparece detrás»)."
+  },
+  "tono": {
+   "nota": 3,
+   "motivo": "Hay destellos propios de la crónica (la calle entera mira, Contramano por la Alameda, el GPS que lleva a Salas, «una patrulla en camino»), pero el resto del capítulo es una tabla de reglas genérica de coches; las Extralimitaciones espectaculares («semáforos en rojo, terrazas arrasadas») suenan más a película de acción que a horror urbano y corporativo, y casi no hay detalle de Málaga ni de Somnia fuera de la tabla final."
+  },
+  "ritmo": {
+   "nota": 4,
+   "motivo": "El orden es lógico y rápido de consultar (conducir, persecución, embestir, disparar, daño, subir, tabla, robar), pero el capítulo es corto para lo que promete y las secciones clave (persecución, daño) quedan más escuetas que las periféricas (subir y bajar, robar); la tabla de vehículos aparece lejos de donde se usan sus columnas."
+  },
+  "coherencia": {
+   "nota": 3,
+   "motivo": "Dos usos opuestos de «ventaja»: aquí se suma hasta 3 y gana quien la alcanza; en la persecución a pie del Acto 1 (contexto-6) es un contador de 0 a 4 que baja y a 0 alcanza Marcos; además «Ventaja» de creación y «ventaja en el Acto 3». El utilitario de Elías, coche de los Actos 1 y 2 según el canon, no está en la tabla. Dos reglas distintas para el daño a ocupantes al embestir (la mitad como superficial / 1 superficial). Cámaras y Peligro sin base en otras páginas."
+  }
+ },
+ "nota_global": 6.3,
+ "defectos": [
+  {
+   "categoria": "HUECO",
+   "severidad": "A",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    31,
+    36
+   ],
+   "descripcion": "La persecución no define el estado inicial ni quién lleva la ventaja: «El que gana suma su margen a una ventaja acumulada; el que pierde no resta» y «3 de ventaja para el que huye: escapa / 3 de ventaja para el perseguidor: alcanza». No dice si es un solo contador compartido o uno por bando, con qué valor arranca, qué pasa en un empate (margen 0), ni si el margen se acumula sin tope (un solo turno con margen 4 ya acaba la persecución). Además «si saca fallo total, su rival gana 2 de ventaja gratis» no aclara cuánto se suma si el rival también gana la tirada.",
+   "arreglo": "Un solo contador de 0 a 3 que arranca en 1 (o en un valor por situación), el margen del ganador lo mueve hacia su lado con un máximo de 2 por turno; empate = no se mueve. Añadí un ejemplo de un turno completo con números y un tope de turnos (por ejemplo, 6) a partir del cual el Narrador decide si la persecución sigue o se corta."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "A",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    15,
+    27
+   ],
+   "descripcion": "La tabla de Conducir mezcla «Dificultad / penalizador» (dificultad 2, +1 dif., −2 extra a furgoneta y ambulancia), pero las tiradas de la persecución y de embestir son contiendas (dif. 0, sin dificultad fija) y los botones del texto usan |0|. No dice cómo se aplican «+1 dif.» o «+2 dif.» a una tirada enfrentada, ni qué da cada resultado de Astucia + Conducir («seguir sin ser visto o leer el tráfico»). El «fallo total» tampoco se define: el daño de 2 es de la estructura, pero no se dice si es en cada tirada fallada o sólo con 0 éxitos.",
+   "arreglo": "Separar dos casos: tirada sola (dificultad de la tabla, éxito/fallo) y contienda (los modificadores restan dados al que los sufre). Escribir el resultado de Astucia + Conducir (éxito: no te ven; fallo: te ven; crítico: lo que aprendés). Definir «fallo total» (0 éxitos) en la primera aparición."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    72,
+    82
+   ],
+   "descripcion": "El brief y el canon (contexto-7, Acto 2: «hasta que saquen el Seat, el coche es el utilitario viejo de Elías») piden el utilitario de Elías, pero la tabla de vehículos no lo incluye: Estructura, plazas y maniobra no están, y es el coche de la primera noche y de todo el Acto 2 hasta el garaje. Tampoco hay una línea para el sedán que sigue a la célula en el Acto 1.",
+   "arreglo": "Agregar una fila `utilitario-elias` (5 plazas, estructura 6, maniobra 0, blindaje 0; «lo maneja Elías, no entra a Somnia») y decir en una línea que los sedanes del Acto 1 usan la fila de los sedanes."
+  },
+  {
+   "categoria": "CANON",
+   "severidad": "B",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    11,
+    12
+   ],
+   "descripcion": "«Estas reglas siguen la lógica de H5» usa una sigla del libro que el módulo no usa en otro lado (la guía dice «Cazador 5ª»). Además, la persecución a pie del Acto 1 (ventaja de 0 a 4 que baja con cada turno y a 0 alcanza Marcos) y esta ventaja (sube hasta 3 y gana quien la alcanza) usan el mismo nombre con sentido opuesto sin avisarlo; el Narrador que use ambas en una noche se confunde.",
+   "arreglo": "Cambiar «H5» por «Cazador 5ª» (o quitarlo) y llamar a este contador **distancia** o **ventaja de persecución**, con una nota: «La persecución a pie del Acto 1 usa su propio contador (Acto 1, escena 4); no es éste.»"
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    45,
+    53
+   ],
+   "descripcion": "Embestir: no dice qué pasa si pierde el que embiste, ni qué conductor decide. «Contra otro coche, el daño va a su estructura y sus ocupantes reciben la mitad como superficial» y luego «El propio vehículo recibe la mitad del daño... y sus ocupantes 1 superficial»: para el que embiste el daño de los ocupantes es fijo, para el embestido, la mitad del daño; «la mitad» de un número que ya es la estructura, no la Salud, no se entiende. El peatón: «agravado lanzado (huesos rotos)» es una expresión que el DM tiene que interpretar. La fila «Taxi, coche, sedán, patrulla +2» repite «taxi» y «coche», y el Seat (que no es nada de eso por nombre) no figura.",
+   "arreglo": "Reescribir en tres líneas: gana el que embiste (daño margen+N; el otro coche pierde estructura; ocupantes: 1 superficial cada uno, 2 si margen ≥ 3), pierde (el que embiste recibe el margen del otro como daño). Para peatón: «a velocidad de ciudad, superficial; si el coche venía lanzado (persecución con ventaja 2 o más), agravado». Fila de la tabla: «Coche (taxi, sedán, patrulla, Seat) +2»."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    57,
+    59
+   ],
+   "descripcion": "Disparar desde un vehículo: «Compostura + Armas de fuego a dificultad 3» para apuntar a una rueda es una tirada rara sin explicar (en el resto de la crónica se dispara con Destreza); «Quien está adentro se defiende con su reserva completa» no dice qué reserva, qué da el éxito del atacante ni cuánto cubre el coche («es cobertura» sin valor). El −3 «a ambas cosas» para el conductor que dispara sólo aparece aquí.",
+   "arreglo": "Usar Destreza + Armas de fuego si es la regla de la crónica, o decir por qué es Compostura; y escribir: «Cobertura del coche: el atacante pierde 2 dados contra quien está adentro; el blindaje resta al daño.»"
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    63,
+    64
+   ],
+   "descripcion": "Daño al vehículo: «y si el daño fue de fuego, arde en dos turnos» no dice qué les pasa a los ocupantes (¿bajan sin tirada? ¿daño por turno?). La molotov «daña la estructura» sin cantidad. «Pierde un paso de velocidad» no se explica (rápido → normal → lento; de lento a qué). Averiado a la mitad sin importar que la estructura sea 6 o 10.",
+   "arreglo": "Dar el daño de la molotov (por ejemplo 3 de estructura y 1 agravado a los ocupantes con ventanillas abiertas), decir «arde en dos turnos: los ocupantes bajan o reciben 2 de daño por turno» y explicar la escala de velocidad en la sección de persecución."
+  },
+  {
+   "categoria": "TONO",
+   "severidad": "C",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    42,
+    42
+   ],
+   "descripcion": "«Las Extralimitaciones al volante son espectaculares: semáforos en rojo, terrazas arrasadas y una patrulla en camino.» Es el único momento donde el capítulo se pone a contar y el registro es de película de acción, no de horror urbano y corporativo; además «espectaculares» es un adjetivo que la guía de estilo desaconseja.",
+   "arreglo": "Cambiarlo por el costo: «Una Extralimitación al volante deja un testigo con nombre: la terraza del Perchel con sus mesas, la patrulla que anota la matrícula, la cámara de la Alameda. Sumá +1 Peligro.»"
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "C",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    37,
+    41
+   ],
+   "descripcion": "«Desesperación por Credo» da dos Credos (Marciales, Clandestinos) y deja «Otros Credos, solo si la persecución sirve a su causa directa», una regla en blanco que el Narrador tiene que decidir cada vez. Para los otros Credos no se dice si el dado entra siempre o con el permiso del Narrador.",
+   "arreglo": "Listar los cinco o seis Credos con una línea cada uno, o decir: «Los demás Credos: no entran por defecto; si el jugador explica cómo la persecución sirve a su Credo, el Narrador decide.»"
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "C",
+   "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+   "lineas": [
+    87,
+    89
+   ],
+   "descripcion": "«Si la célula se lleva uno sin encontrarlo (Astucia + Tecnología, dif. 2)»: la tirada no tiene botón, no dice quién tira ni cuánto cuesta si se ignora el GPS. «Un auto negro aparece detrás en veinte minutos» no dice si cuenta como la presión de Somnia del Acto 2. «Cada coche robado en zona con cámaras suma +1 Peligro» no explica qué zonas tienen cámaras.",
+   "arreglo": "Agregar el botón @tirada y el resultado (éxito: lo desactivan; fallo: Somnia lo sigue); aclarar «sedán negro = un matón con el sedán, no cuenta como escalón de presión»; listar «Cámaras: Alameda, Larios, la estación María Zambrano.»"
+  }
+ ],
+ "lo_mejor": "El GPS de flota convertido en regalo (su historial de rutas lleva a los portales vigilados y al garaje de Salas) es una idea de mesa que cuesta y da a la vez, y la tabla de vehículos de la crónica con dónde está cada coche es directamente utilizable."
+}

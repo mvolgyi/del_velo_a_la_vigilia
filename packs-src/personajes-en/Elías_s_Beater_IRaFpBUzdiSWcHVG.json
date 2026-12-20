@@ -1,0 +1,90 @@
+{
+  "_id": "IRaFpBUzdiSWcHVG",
+  "_key": "!actors!IRaFpBUzdiSWcHVG",
+  "name": "Elías's Beater",
+  "type": "spc",
+  "img": "icons/svg/anchor.svg",
+  "folder": "SBb8tzJiywySVLxM",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Elías's Beater",
+    "actorLink": false,
+    "disposition": 0,
+    "width": 2,
+    "height": 4,
+    "texture": {
+      "src": "icons/svg/anchor.svg",
+      "fit": "contain"
+    },
+    "displayName": 30,
+    "lockRotation": false
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Vehicle · 5 seats"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 0
+      },
+      "social": {
+        "value": 0
+      },
+      "mental": {
+        "value": 0
+      }
+    },
+    "exceptionaldicepools": {},
+    "health": {
+      "max": 6,
+      "value": 6,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 0,
+      "value": 0,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 0,
+      "strongest": 0
+    },
+    "description": "<p>A dirty-white hatchback fifteen years old, with a dent in the rear door and rags in the trunk that still smell of gasoline. Five seats, an engine that coughs when cold, and a windshield wiper that keeps its own rhythm. It's slow and it never lets him down: Elías knows every one of its noises.</p><p><strong>Glove compartment:</strong> a pack of tissues, a flashlight that works, and a plastic rosary tangled in the keys.</p><table class=\"dvv-ficha\"><tbody><tr><th>Seats</th><td>5</td></tr><tr><th>Structure</th><td>6</td></tr><tr><th>Handling</th><td>+0</td></tr><tr><th>Armor</th><td>0</td></tr><tr><th>Speed</th><td>slow</td></tr></tbody></table>",
+    "privatenotes": "<p>The cell uses it in Act 1 and in Act 2 until they get the @UUID[Actor.zidUsRA9JbyBVyY9]{Seat} out of the garage. Elías drives it: he takes them and waits a block away, but he doesn't go into the tower or into Somnia.</p><p>It's slow: against a Somnia sedan it can't win a chase on a straight, but in the downtown alleys it does as well as anything.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "vehiculo",
+      "vehiculo": {
+        "id": "utilitario-elias",
+        "tipo": "coche",
+        "plazas": 5,
+        "estructura": 6,
+        "maniobra": 0,
+        "blindaje": 0,
+        "velocidad": "lenta",
+        "ancho": 2,
+        "largo": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

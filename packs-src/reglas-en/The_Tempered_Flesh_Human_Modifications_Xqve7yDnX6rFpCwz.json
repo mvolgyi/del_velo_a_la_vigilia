@@ -1,0 +1,175 @@
+{
+  "_id": "Xqve7yDnX6rFpCwz",
+  "_key": "!journal!Xqve7yDnX6rFpCwz",
+  "name": "The Tempered Flesh — Human Modifications",
+  "folder": "xga5vFHstdau9DJL",
+  "sort": 30,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/reglas/03-la-carne-templada.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "DIzZDQ3XqKLzpGWJ",
+      "_key": "!journal.pages!Xqve7yDnX6rFpCwz.DIzZDQ3XqKLzpGWJ",
+      "name": "Human Modifications for Hunter: The Reckoning 5th Edition",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The third path, sibling to The Mark of the Heralds and The Science of the Threshold. The Imbued received a gift. The Enlightened built a machine. The Modified did something simpler: they opened themselves up with a scalpel and sewed the weapon in.</p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "HMDLGk7I3PhXEiMf",
+      "_key": "!journal.pages!Xqve7yDnX6rFpCwz.HMDLGk7I3PhXEiMf",
+      "name": "1. The Concept",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Grafts of tissue a human body shouldn&#39;t accept. Glands cultured from samples of something a cell managed to bring down. Experimental compounds running through the blood in doses no ethics committee would ever approve. Surgeries performed in nameless clinics, or worse, performed on oneself with a mirror and a lot of local anesthetic.</p>\n<p>No chrome, no robotic arms. This is the World of Darkness: modifications look like surgical scars, plausible medical prostheses, tattoos covering sutures. A Modified on the street is a guy with scars, not a cyborg; only when the impossible kicks in does it become clear there&#39;s something else under the skin, and even then it can be explained away as adrenaline, training, luck. The question this path puts on the table, and that the chronicle never fully answers: if you graft enough of the monster into yourself to hunt it, at what point do you stop being on the side of the mortals?</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "JQPQTH1hTah9Bpop",
+      "_key": "!journal.pages!Xqve7yDnX6rFpCwz.JQPQTH1hTah9Bpop",
+      "name": "2. The Operation",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>A character becomes Modified through their first procedure, in play, never at character creation (with the usual exception of chronicles that start there).</p>\n<p><strong>Narrative trigger.</strong> The hunter survived the supernatural with a broken body or with the certainty that next time won&#39;t be enough. And they had access: biological material from a creature, a contact at an underground clinic, or their own medical knowledge and enough desperation to use it on themselves. In Málaga, the nearest door is Dr. Salas&#39;s hands; if the chronicle doesn&#39;t get there, any nameless clinic in El Perchel will do.</p>\n<p><strong>Mechanical trigger (optional).</strong> After a scene in which the cell obtained a creature&#39;s remains, a player whose character was badly wounded or has 3 or more in Medicine or Science can propose their Operation. The Storyteller decides; it&#39;s a narrative reward, like the Imbuing and the Breakthrough.</p>\n<p><strong>The procedure.</strong> Whoever knows how operates: Dr. Salas, a back-alley clinic surgeon, or the hunter themselves with the vials and notebooks that survived. The hunter always rolls, whoever operates: Stamina + Athletics (Diff. 2; Diff. 3 if they operate on themselves). The surgeon&#39;s skill only counts in the difficulty. The roll doesn&#39;t decide whether they cross over: it decides the price. Critical: the graft takes on the first try and the first Modification bought costs 2 points instead of 3 (4 XP instead of 6). Success: they receive the Vestigial Sense and the Flaw <em>The Mark of the Flesh</em>. Failure: they survive and receive the same, but the first night&#39;s rejection leaves them with 1 permanent Health box of Aggravated damage: neither rest nor Medicine heals it, it aches in the cold, and in practice maximum Health drops by 1.</p>\n<p><strong>Cost.</strong> The Operation grants the Vestigial Sense (section 4) for free. Each additional Modification is bought as a 3-point Advantage (or 6 XP in play) and is grafted in a short surgery scene, with no roll, narrated by the Storyteller. Perks cost the same as a normal Perk. The purchase price is the same as on the other two paths; the rest is paid in the body (regimen, limit, rejection).</p>\n<p><strong>The Mark of the Flesh.</strong> With the Operation the character gains a 1-point Flaw, <em>The Mark of the Flesh</em>: each Modification (including the Vestigial Sense) leaves a permanent physical mark that a medical exam would detect instantly and that looks noticeably odd to the naked eye (scars that never fully close, a dark vein, a faint hospital smell). The player chooses the trait (can&#39;t take their shirt off in public, dogs bark at them, medical checkups are a problem) with the Storyteller&#39;s approval, and the Storyteller makes it weigh once per session like any Flaw. There is a single Flaw no matter how many Modifications you have; each new Modification adds a visible mark the Storyteller describes, with no mechanical effect of its own.</p>\n<p><strong>The limit.</strong> A human body can hold up to (Stamina) Modifications in addition to the Vestigial Sense. Perks don&#39;t count. The Line (section 5) is fixed by the first Modification the Modified buys. Going past the limit isn&#39;t a purchase option; it&#39;s a chronicle arc, and probably one that ends badly. This rule is unique to this path: the other two don&#39;t have it.</p>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "7RKrTxiSdpmfy8z5",
+      "_key": "!journal.pages!Xqve7yDnX6rFpCwz.7RKrTxiSdpmfy8z5",
+      "name": "3. Common Mechanic: Demand the Flesh",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Modifications share these rules, parallel to Kindle the Spark and Push the Prototype:</p>\n<ul>\n<li><strong>Activation.</strong> Using a Modification&#39;s anomalous function requires demanding it of the flesh: the player must include the cell&#39;s Desperation dice in the roll. Grafted tissue doesn&#39;t work for free. A scene-long Modification is demanded only once, on the roll that activates it; the Desperation dice from that roll are the ones that count for the Rejection Crisis. With the cell&#39;s Desperation at 0 there are no dice to add: the Modification comes out clean, with no Rejection Crisis; the price that remains is Danger and the regimen.</li>\n<li><strong>Difficulty and failure.</strong> A Modification that doesn&#39;t say otherwise is Diff. 2. If the roll fails (or the contest is lost), the Modification doesn&#39;t work, the turn is lost, and the Desperation dice are risked all the same.</li>\n<li><strong>Total Desperation.</strong> The roll fails (or the contest is lost) and at least one of the Modified&#39;s Desperation dice shows a 1.</li>\n<li><strong>Rejection Crisis.</strong> For the Flesh, total Desperation doesn&#39;t send anyone into Hopelessness: the Rejection Crisis takes its place. The body rebels: the Modified suffers 1 Aggravated damage (fever, local necrosis, the suture that splits open) and that Modification goes inert until it receives a scene of care (Intelligence + Medicine, Diff. 3, their own or someone else&#39;s; on a failure, it stays inert until the next dawn). The flesh version of the Heralds&#39; silence and of the burnt prototype.</li>\n<li><strong>Tear.</strong> Effects marked Tear also require reducing the cell&#39;s Desperation by 1. It is paid after rolling, and only if the Modification works. The Modified demands more of the graft than the body can sustain, and that margin comes out of the shared well. With Desperation at 0, there&#39;s no Tear.</li>\n<li><strong>The scent of the Chimera.</strong> A Modification used in front of a supernatural being who survives the scene adds +1 Danger at the end of the session (one per session, not per scene).</li>\n<li><strong>Those who can smell it.</strong> Supernatural beings with heightened senses (a werewolf&#39;s sense of smell, Auspex, etc.) who actively examine the Modified gain +1 die to notice they&#39;re not quite normal, whether or not they use their Modifications. The grafted flesh smells of what it was.</li>\n<li><strong>The regimen.</strong> The Modified depends on immunosuppressants and maintenance compounds: one dose per game week, which costs a short scene to obtain and prepare. In Málaga it comes from Dr. Salas or from a late-night pharmacy in El Perchel with a dubious prescription. With no supplier, Intelligence + Medicine (Diff. 2) to improvise one; on a failure, the dose is useless, it can be retried after another scene, and each failed attempt adds +1 Danger from the mess with suppliers. Once the week is up with no dose, every active demand operates at −1 die (the Vestigial Sense doesn&#39;t) and at the end of each session Stamina + Athletics (Diff. 2) is rolled: on a failure, 1 Superficial damage from rejection symptoms. Taking the dose sets everything right. The equivalent of the Enlightened&#39;s workshop, but inside the body.</li>\n<li><strong>Can&#39;t be lent or stolen.</strong> Unlike an Artifact, nobody can take a Modification away from the Modified without an operating room. Unlike an Edge, Hopelessness doesn&#39;t silence it: only the body can switch it off, through the Rejection Crisis or the regimen.</li>\n<li><strong>One Modification demanded per turn.</strong> The passive Vestigial Sense doesn&#39;t count.</li>\n</ul>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "bjorow6S8ZImgorg",
+      "_key": "!journal.pages!Xqve7yDnX6rFpCwz.bjorow6S8ZImgorg",
+      "name": "4. The Vestigial Sense",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Every Modified receives it for free with the Operation. The third twin of Second Sight and the Spectral Lens.</p>\n<p>A sensory graft cultured from supernatural tissue: an optic nerve that didn&#39;t come from a human donor, an inner ear rebuilt with cartilage from something else. The hidden world isn&#39;t seen: it&#39;s felt. A directional chill, a metallic taste when the vampire walks into the bar, goosebumps pointing toward the hallway where the ghost is standing.</p>\n<p><strong>System.</strong> Passive and always on, like Second Sight, without needing a device like the Lens. Faced with a disguised, hidden, or immaterial supernatural being, the Storyteller calls for Resolve + Awareness (Diff. 2; Diff. 3 or 4 if a power conceals it, in which case it&#39;s a contest against the concealment pool). It doesn&#39;t demand the flesh. The difference from its twins: the Vestigial Sense is visceral, not informative. A success says there&#39;s something and where; it never says what it is, not even on a critical. On a failure, nothing is felt. Identifying it takes investigating like everyone else.</p>\n<p><strong>Perk — Educated Palate.</strong> If the Modified has faced that type of creature before, a success also tells them what kind it is.</p>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "dG24jWwq2EwO0556",
+      "_key": "!journal.pages!Xqve7yDnX6rFpCwz.dG24jWwq2EwO0556",
+      "name": "5. Modifications by Line",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Each Modified is defined by a Line according to what they first asked of their body: Reinforcement (the body as a weapon), Support (the body in service of others), and Sensorium (the body as an instrument of perception). Modifications of the Line itself are bought at normal cost; those of other Lines cost 1 point/2 XP more.</p>\n<table>\n<thead>\n<tr>\n<th>Modification</th>\n<th>Line</th>\n<th>Pool</th>\n<th>Diff.</th>\n<th>Duration</th>\n<th>Tear Perk</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Osteograft</td>\n<td>Reinforcement</td>\n<td>Strength + Brawl (the attack)</td>\n<td>—</td>\n<td>Scene</td>\n<td>Visceral Thrust: another +2 damage on the next blow (+4 in total)</td>\n</tr>\n<tr>\n<td>Apotropaic Gland</td>\n<td>Reinforcement</td>\n<td>Resolve + Athletics</td>\n<td>2</td>\n<td>Scene</td>\n<td>Vigil of the Skin: the barrier lasts until dawn</td>\n</tr>\n<tr>\n<td>Predator&#39;s Gaze</td>\n<td>Reinforcement</td>\n<td>Resolve + Intimidation</td>\n<td>Contest</td>\n<td>Scene</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Calming Pheromones</td>\n<td>Support</td>\n<td>Charisma + Leadership</td>\n<td>2</td>\n<td>Scene</td>\n<td>Pack: reaches the cell</td>\n</tr>\n<tr>\n<td>Universal Plasma</td>\n<td>Support</td>\n<td>Resolve + Medicine</td>\n<td>2</td>\n<td>Instant</td>\n<td>Last Reserve: up to 2 Aggravated</td>\n</tr>\n<tr>\n<td>Suppressing Touch</td>\n<td>Support</td>\n<td>Composure + Medicine</td>\n<td>Contest</td>\n<td>Scene</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Anticipatory Reflex</td>\n<td>Sensorium</td>\n<td>Wits + Awareness</td>\n<td>2</td>\n<td>Scene</td>\n<td>Shove: covers the cell</td>\n</tr>\n<tr>\n<td>Chimeric Scent</td>\n<td>Sensorium</td>\n<td>Resolve + Survival</td>\n<td>2</td>\n<td>Until dawn</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Tactile Memory</td>\n<td>Sensorium</td>\n<td>Resolve + Awareness</td>\n<td>2</td>\n<td>Instant</td>\n<td>—</td>\n</tr>\n</tbody></table>\n<h3>Reinforcement</h3>\n<h4>Osteograft (≈ Cleave)</h4>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.tBLyCLwVCJbIbZO0]{Strength + Brawl}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.A3vfdB2A6jgEhhBo]{Visceral Thrust} · @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.9uTkvkulTEjnNzuB]{Retractable}</p>\n<p>Spurs of dense bone and biological ceramic under the forearms, treated with the same compounds as the Enlightened&#39;s Treated Ammunition, but alive.</p>\n<p><strong>System.</strong> The Osteograft has no roll of its own: it activates with the attack, like Cleave. The flesh is demanded on the first attack of the scene (Strength + Brawl, with no difficulty of its own, like any attack). If that attack fails, the spurs don&#39;t activate and the next attack demands the flesh again. Once active, for the scene the spurs attack with Strength + Brawl and add +2 damage (margin of successes + 2). Against supernatural creatures the damage is Aggravated, and they cannot apply supernatural healing to those wounds until the end of the scene. The spurs can&#39;t be disarmed. Against mortals the damage is Superficial and leaves wounds that are very hard to explain at a police station.</p>\n<p><strong>Perk — Visceral Thrust (Tear).</strong> By Tearing, the next attack that hits adds another +2 damage (+4 in total).</p>\n<p><strong>Perk — Retractable.</strong> The spurs hide completely under the skin at rest: not even a pat-down finds them. Without this perk, they can be felt as hard ridges to the touch.</p>\n<h4>Apotropaic Gland (≈ Ward)</h4>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.RJ93yQLPby2rPPhW]{Resolve + Athletics}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.i0UqynN5txqla498]{Vigil of the Skin}</p>\n<p>A gland cultured from supernatural tissue that secretes a compound the creatures of the night can&#39;t stand. The Modified sweats it, smears it, marks territory with it.</p>\n<p><strong>System.</strong> One turn to mark the threshold of a room or vehicle with the secretion, and Resolve + Athletics (Diff. 2) while demanding the flesh. The successes become a pool; each supernatural being that tries to cross must beat them with Resolve + Stamina or it can&#39;t cross this turn, and it knows something rejected it. It lasts for the scene or until the Modified crosses outward.</p>\n<p><strong>Perk — Vigil of the Skin (Tear).</strong> By Tearing when marking, the barrier lasts until dawn and protects mortals sleeping inside from nightmares and supernatural mental powers.</p>\n<h4>Predator&#39;s Gaze (≈ Pierce)</h4>\n<p>An iris grafted from something that hunted at night. When the Modified locks eyes with a creature, it recognizes another predator, and masks don&#39;t work between predators.</p>\n<p><strong>System.</strong> Contest: the Modified&#39;s Resolve + Intimidation (flesh demanded) against the target&#39;s Composure + Subterfuge. If the Modified wins, for the scene the target can&#39;t maintain supernatural disguises in front of the Modified and their cell, and suffers +1 Difficulty on Social rolls against them. If they lose (this roll&#39;s failure), the creature takes no notice, the turn is lost, and the Desperation dice are risked all the same. If they win, the creature holds that gaze and understands that on the other side is something that is no longer prey.</p>\n<p><strong>Perk — Pecking Order.</strong> If the Modified wins the contest by 3+ successes, the creature must also spend 1 Willpower to attack them directly during this scene.</p>\n<h3>Support</h3>\n<h4>Calming Pheromones (≈ Illuminate)</h4>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.lCbkKHceabjR01nL]{Charisma + Leadership}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.r1QTxIN0XNmYK7ds]{Pack}</p>\n<p>Modified glands that saturate the nearby air with something the mammalian brain reads as “we&#39;re safe, follow this one.”</p>\n<p><strong>System.</strong> Charisma + Leadership (Diff. 2) while demanding the flesh. Mortals present (up to successes × 2 people) become immune to mass panic and supernatural terror for the scene, and follow the Modified&#39;s reasonable instructions to evacuate without arguing. It doesn&#39;t affect the cell or control minds.</p>\n<p><strong>Perk — Pack (Tear).</strong> By Tearing, the chemical signal also reaches the cell: for the scene, teammates can reroll a failed roll against fear, induced frenzy, or supernatural terror.</p>\n<h4>Universal Plasma (≈ Donate)</h4>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.zGgTVD4pCnJG8FOK]{Resolve + Medicine}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.fYy5dFMlg4ucc3WC]{Last Reserve}</p>\n<p>The Modified&#39;s blood, saturated with clotting factors and regenerative compounds, is a walking trauma serum. The problem is that it has to be drawn out.</p>\n<p><strong>System.</strong> One turn of field transfusion (the kit fits in a pocket) and Resolve + Medicine (Diff. 2) while demanding the flesh. For each success, heal 1 level of the target&#39;s Superficial damage, and the Modified suffers 1 level of Superficial damage for each level healed: somebody has to pay for it, and here it&#39;s paid in blood. It doesn&#39;t work on oneself.</p>\n<p><strong>Perk — Last Reserve (Tear).</strong> By Tearing, the transfusion can convert up to 2 levels of the target&#39;s Aggravated damage to Superficial, and the Modified suffers those same levels as Aggravated.</p>\n<h4>Suppressing Touch (≈ Becalm)</h4>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.JOZbRtBu1NRk9sxO]{Composure + Medicine}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.kPrFkw9K6TWF2KYu]{Chemical Confessor}</p>\n<p>Glands in the palms that synthesize a neuroinhibitor distilled from the monster&#39;s own biology. One sustained contact, and the fury goes out.</p>\n<p><strong>System.</strong> Requires a Touch dose, separate from the regimen&#39;s: preparing one takes a short scene and a sample of that type of creature (blood, tissue), it is good for a single use, and up to 2 can be carried prepared. The Modified needs to touch the target (contact, or a grapple) and rolls Composure + Medicine while demanding the flesh, in a contest against the target&#39;s Resolve + Composure. If the Modified wins, the active supernatural fury is suppressed for the scene: the frenzy breaks, the creature is lucid, not docile. If they lose (this roll&#39;s failure), the dose is spent, the turn is lost, and the Desperation dice are risked all the same.</p>\n<p><strong>Perk — Chemical Confessor.</strong> If the Touch took effect, lucidity comes with lowered defenses: the Modified can ask a single question that the creature answers truthfully. What the creature does with that moment afterward is its own business.</p>\n<h3>Sensorium</h3>\n<h4>Anticipatory Reflex (≈ Foresee)</h4>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.8tRgvxCoEmnoaNZc]{Wits + Awareness}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.evLeJWt4383asooh]{Shove}</p>\n<p>Nerve tissue grafted along the spine that reacts to things that haven&#39;t finished happening yet. The Modified doesn&#39;t see the future: their body has already moved by the time the mind asks why.</p>\n<p><strong>System.</strong> The flesh is demanded at the start of the scene with Wits + Awareness (Diff. 2). On a success, for the scene the Modified can&#39;t be ambushed or surprised, and once per scene can reroll a roll that was just resolved, their own or an ally&#39;s, keeping the second result (like Foresee, it doesn&#39;t reach enemy rolls). On a failure, the reflex doesn&#39;t kick in that scene.</p>\n<p><strong>Perk — Shove (Tear).</strong> By Tearing, the reflex is enough to get others out of the way: the whole cell is covered against surprise that scene.</p>\n<h4>Chimeric Scent (≈ Pinpoint)</h4>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.vTjQYdHxz0u0tBsP]{Resolve + Survival}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.dKfL5rN4UQFneD9i]{Scent Archive}</p>\n<p>An olfactory epithelium rebuilt with tissue from a nocturnal tracker. The whole world is a map of smells, and supernatural creatures reek of what they are.</p>\n<p><strong>System.</strong> Requires having smelled the creature before or having a sample of it (blood, tissue, saturated clothing). Resolve + Survival (Diff. 2) while demanding the flesh. Success: general direction and a sense of distance. Critical: the specific trail, street by street, for as long as it&#39;s followed. Failure: the scent is lost among others and can&#39;t be tried again until the next scene. The trail degrades at dawn, or sooner if the creature crosses running water, leaves the city, or dies.</p>\n<p><strong>Perk — Scent Archive.</strong> The Modified never forgets a scent: they automatically recognize any creature they&#39;ve already tracked if they cross paths with it again within smelling range, without a roll and through mundane disguises.</p>\n<h4>Tactile Memory (≈ Delve)</h4>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.xuqsI5JiQR2E8Nxa]{Resolve + Awareness}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.jX1Y66InxAuWNkWW]{Callus}</p>\n<p>Nerve endings grafted into the fingertips that read the residue violent events leave in matter. The Modified touches, and the past climbs up their arm.</p>\n<p><strong>System.</strong> Physical contact with the object or the scene and Resolve + Awareness (Diff. 2) while demanding the flesh. If the place or object holds a violent event, attempting the reading costs 1 Willpower from the somatic impact, whether it succeeds or not. Success: a flash of the most emotionally charged event linked to it (seconds of sensation: pressure, temperature, a sound, a smell). Critical: the nearly complete sequence, with faces. Failure: only the blow, with no image. The impressions are true but arrive without context and through the body: the Modified feels the blow the victim took, without taking damage.</p>\n<p><strong>Perk — Callus.</strong> Violent readings no longer cost Willpower.</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "aMgDniAEGTKl4BXC",
+      "_key": "!journal.pages!Xqve7yDnX6rFpCwz.aMgDniAEGTKl4BXC",
+      "name": "6. Balance and Tone Notes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li><strong>The distinctive price is the body.</strong> The Imbued loses their Edges in Hopelessness; the Enlightened loses the burnt or stolen Artifact; the Modified loses nothing external, but pays in flesh: the Rejection Crisis, the regimen, and the scent.</li>\n<li><strong>The limit.</strong> When the Stamina limit is crossed, the Storyteller doesn&#39;t sell the dot: they play it out. What happens to a human body with too much chimera inside is exactly the kind of question this line exists to ask.</li>\n<li><strong>Samples as a shared economy.</strong> Suppressing Touch requires creature material, just like the Enlightened&#39;s Treated Ammunition (Chimeric Scent, only when there&#39;s no prior trail). With an Enlightened and a Modified in the same cell, they&#39;re going to fight over the corpse, and that&#39;s a scene, not a problem.</li>\n<li><strong>Suspicion is playable.</strong> The rest of the cell has the right to wonder how much of the Modified is still human. The Storyteller doesn&#39;t resolve it: they let it breathe in the small, intimate scenes.</li>\n<li><strong>Scale.</strong> Like the other two documents: levels 1-2 of the old edition. No instant regeneration, no visible superhuman strength, no leaping between rooftops.</li>\n</ul>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "YlF8iF0XucPu4rxg",
+      "_key": "!journal.pages!Xqve7yDnX6rFpCwz.YlF8iF0XucPu4rxg",
+      "name": "7. Foundry Implementation (wod5e System)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>Each Modification goes in as an Edge-type item with its Perks as Perk items, same as Edges and Artifacts. Demanding the flesh means including the Desperation dice in the roll. The Line is noted in the description of each Edge, and the Storyteller keeps count of the Stamina limit.</li>\n<li>The Vestigial Sense goes in as a separate passive Edge. The Storyteller Panel&#39;s <em>Grant path</em> button sets the Vestigial Sense and the Flaw <em>The Mark of the Flesh</em>; the 1-point surcharge for other Lines is applied by hand on purchase.</li>\n<li>The Rejection Crisis is best tracked as an active effect on the item (inert Modification) plus the Aggravated damage applied by hand; the regimen and its penalties, as an active effect on the actor. The permanent Aggravated box from a failed Operation is noted on the sheet and subtracted from maximum Health.</li>\n<li>Tear: same as Burn (The Mark of the Heralds) and Overload (The Science of the Threshold), lower Desperation by hand on the cell&#39;s tracker, after the roll and only if the Modification worked, and leave a record in chat.</li>\n<li>The +1 Danger goes in the chronicle notes; the +1 die for those who can smell it is a situational bonus when applicable.</li>\n</ul>\n"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

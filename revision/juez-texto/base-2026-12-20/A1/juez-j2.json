@@ -1,0 +1,178 @@
+{
+  "unidad": "A1",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {
+      "nota": 3,
+      "motivo": "Las salas están bien armadas (caja, Qué hay, Qué pasa, Para el Narrador) y se encuentran rápido, pero el Narrador improvisa más de cuatro cosas: la persecución no tiene estructura (qué pasa si Marcos alcanza a alguien, cuánto dura, qué cuenta un «turno»), casi ninguna tirada dice qué da el fallo, la llave de la consola de recepción queda sin destino, y el acto termina en «Fin del Acto 1» sin decir cómo se suben al coche de Elías ni qué pasa si no lo hacen. La página del acto es un resumen de trama, no una herramienta de mesa."
+    },
+    "agencia": {
+      "nota": 3,
+      "motivo": "Hay decisiones reales en casi todas las salas (romper el vidrio y salir solos, esconderse, armar fuego, el extintor, el hacha, llevarse el disco o las hojas) y Marcos responde distinto a cada una; es lo mejor del capítulo. Pero faltan los «¿Y si…?» de las salidas más probables (cruzar a la planta vieja, atacar a Marcos, separarse, no confiar en Elías), los fracasos no mueven nada y la persecución no tiene reglas, así que lo que se elige no cambia nada medible."
+    },
+    "voz": {
+      "nota": 3,
+      "motivo": "Las salas llevan voseo directo y corto («describilos», «dejalo», «usalo»). La página del acto no: está en tercera persona descriptiva y con 'debe tirar', con adjetivos de novela («persecución mundana, caótica y desesperante», «sonrisa gélida y absoluta»). La caja de la Escena del Velo explica lo que piensa Marcos y quién es cada jugador, y no termina abierta. Las demás cajas son plurales, presentes y sensoriales, con alguna comparación hecha («como una boca», «como si los mirara»)."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "Muy buen horror corporativo por acumulación: los lectores con su ojito rojo, el pulsador de emergencia desconectado, el libro de visitas con entradas sin salida, las tres camisas blancas idénticas con la mancha lavada mil veces, Marcos abriendo todos los casilleros menos el último. La empresa es la amenaza tanto como el vampiro. Se resiente por el costo humano sin nombre (los voluntarios y durmientes no tienen nombre ni pulsera), por unos pocos adjetivos («la trampa más cruel») y por el guiño meta de A10 («la primera vez que esa sigla aparece en la crónica»)."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "Hay escalada implícita (Marcos pasa, golpea la puerta, aparece en el marco, se sienta a esperar, abre los casilleros, llega antes de lo que debería) y los remates de sala varían, pero nadie la ordena: las salas siguen el plano y no la persecución, no hay clock ni orden de beats, y la fase de convergencia son cuatro viñetas sueltas sin juego. Varias salas (A5, A6, A7, A8, A10) son el mismo molde: cuarto sin salida, una tirada, una visita de Marcos. El Velo, la escena central, queda repartido entre tres páginas."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "Las semillas del resto de la crónica están todas y cierran con el canon (PV-07, el rack, CA-, el cartel de Marcos, el rezo, el fuego). Hay inconsistencias menores que el Narrador puede salvar pero tropieza en la mesa: el vidrio «insonorizado» frente al sonido húmedo «amortiguado», qué puerta lleva al muelle, la «única llave física» frente a las llaves del Limpiador y de recepción, el estacionamiento frente a la calle del sector, el folleto con voseo en una empresa malagueña."
+    }
+  },
+  "nota_global": 5.9,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [42, 49],
+      "descripcion": "La persecución es el corazón del acto y no tiene reglas: «Marcos no corre; camina tras ellos como un depredador jugando con su comida». No dice qué pasa si un PJ lo ataca, lo toca o queda al alcance de Marcos; ni por qué no los mata (el canon: cuatro muertos traen policía, Salas los quiere candidatos, él disfruta el juego); ni cuánto dura ni qué mide un «turno» (A3: «lleva un turno»; A8: «dos turnos»; A9: «gana un turno»). El Narrador tiene que inventar en vivo la primera vez que alguien se pone a tiro.",
+      "arreglo": "Agregar al acto un bloque corto «La persecución»: Marcos juega, no mata esta noche (por qué, en una línea para el Narrador); si alcanza a un PJ lo agarra, le dice algo, lo suelta y +1 Desesperación o Peligro según la regla de la crónica, sin dañarlo; si lo atacan, el golpe lo enfurece pero no lo frena; qué es un «turno» (cada acción de una sala) y cuántos turnos hasta que Marcos 'ya está en el muelle'. Un contador de cercanía de 3–4 pasos que escala sala por sala."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [48, 51],
+      "descripcion": "El acto termina en «Les grita de forma áspera que corran hacia afuera… Fin del Acto 1.» No hay «Después»: no dice cómo salen (la sala A13 y el sector lo suponen: «Si escapan en el coche de Elías»), qué les dice Elías para que suban con un desconocido, ni qué hace el Narrador si lo más probable ocurre: se niegan, se van a casa, llaman a la policía o se separan. La función declarada del acto es llevarlos al Interludio y esa transición no está escrita.",
+      "arreglo": "Agregar «Después» y «¿Y si no se suben?»: Elías abre el Seat, dice una frase concreta (en su voz) con un dato que sólo alguien que sabe puede dar; si se niegan, qué pasa en la calle (los sedanes, la persecución de dos calles que ya describe el sector) y cómo los encuentra Elías al día siguiente; si se separan, cuál es el hilo mínimo que los junta en el Interludio."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [14, 174],
+      "descripcion": "Casi todas las tiradas dan el éxito y callan el fallo: vidrio dif. 4 (A1), forzar el control o abrir la cerradura (A2), grabador (A3), impresiones (A5), consola (A6), camisas (A7), molotov (A8), extintor (A9), cajas y escondite (A10), cadena dif. 4 (A13, «no deberían lograrlo a tiempo» sin decir qué da el éxito). Con Marcos encima, un fallo sin consecuencia no tiene costo y el Narrador inventa cada vez.",
+      "arreglo": "Una línea por tirada: «Con fallo, Marcos se acerca un paso (+1 al contador)» o «con fallo, se hace ruido y Marcos sabe dónde están», más la consecuencia propia de A13 (con éxito crítico en la cadena: se ganan un turno, pero Elías llega igual)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [26, 26],
+      "descripcion": "«El Guardia sabe que la consola de recepción tiene un desbloqueo mecánico con llave… y la llave no está en su gancho.» La pista promete algo y nadie la cierra: no se dice dónde está la llave, ni si Marcos la tiene, ni si aparece en otra sala. Ninguna otra sala la menciona.",
+      "arreglo": "Decidir dónde está (en el casillero de Marcos, A7, con una tirada; o en poder de Marcos y se la ve colgar de su cinto) o quitar la frase."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [134, 138],
+      "descripcion": "La puerta que baja al muelle desde el pasillo de cristal queda confusa. A11 dice «junto a la puerta del ala (trabada) hay otra puerta que baja al muelle de carga»; después, «sale del ala por la puerta del sur» y «la puerta del ala está entre los PJs y el muelle». A12 (línea 151) agrega «la puerta del muelle no se abre». ¿Esa otra puerta abre o no? Si abre, los PJs corren al muelle apenas ven a Marcos, y toda la ruta A2–A9 sobra; si no abre, hay que decirlo.",
+      "arreglo": "Decir en A11 qué es esa puerta: «trabada como todas, el lector pita en rojo» o «sin lector pero Marcos está parado en el cruce», y alinear A12 («la puerta del ala no se abre»). Una sola ruta corta, y por qué no sirve."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [30, 30],
+      "descripcion": "La caja de lectura dice «El sonido húmedo llega amortiguado a través del cristal», pero A11 (leer, línea 131) lo fija como «El vidrio no deja pasar ningún sonido… No oyen nada» y A11 Qué hay lo llama insonorizado, mientras que A11 Qué pasa dice que Marcos «habla a través del vidrio». El Narrador lee dos cajas seguidas que se contradicen.",
+      "arreglo": "Elegir: el cristal no deja pasar sonido y Marcos se hace oír de una forma antinatural (en la cabeza; ya lo dice Dramatis personae), o el sonido llega amortiguado y A11 deja de ser «no oyen nada». Conviene lo primero: sube el miedo y evita tocar la caja del acto."
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [29, 31],
+      "descripcion": "La caja de la Escena del Velo explica lo que Marcos piensa y lo que los PJ son, no lo que ven: «la certeza de un monstruo que sabe que nadie en el mundo le va a creer a un becario, un pasante de IT, un empleado de limpieza y un guardia de tres semanas». Además usa adjetivos («gélida y absoluta») y no termina en algo que invite a actuar sino en una explicación. Es la caja más importante de la unidad.",
+      "arreglo": "Cortar la última oración y cerrar con una acción de Marcos: «Se pasa la lengua por la barbilla. Levanta la mano y los saluda con los dedos». Quitar «monstruo» y «certeza»."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [11, 22],
+      "descripcion": "La página del acto no habla al Narrador: está en tercera persona, narra («El apagón parcial fuerza a estos cuatro personajes a abandonar sus rutinas aisladas…», «Diseñada como un solo plano ininterrumpido», «Cada jugador debe tirar…»). No hay voseo ni imperativo, no hay línea de situación (dónde, cuándo, tipo de escena) y la sección «La Convergencia» describe qué hace cada oficio sin decir cómo se juega ese tramo ni cuánto debe durar.",
+      "arreglo": "Reescribir en voseo: «Arrancá con cuatro escenas cortas, una por oficio, de un minuto cada una: …». Línea de situación al inicio (planta nueva, la noche del apagón, escena de apertura y persecución). Indicar cuándo cortar las viñetas y juntar a la mesa."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [13, 22],
+      "descripcion": "La Convergencia son cuatro viñetas de una línea que dicen por qué cada PJ está donde está, pero no hay nada que jugar ni tirar (salvo lo que ofrecen A3, A5, A6, A8 dispersas por el edificio). Es el tramo donde la mesa conoce a sus personajes y la página lo despacha. A4 dice que el encuentro es «antes de la Escena del Velo» en el pasillo central; el acto dice que es «en el pasillo de cristal».",
+      "arreglo": "Dar a cada oficio una escena corta con un dato y una pequeña decisión (el Guardia ve algo en A3, el Informático en A6, el Doctorando en A5, el Limpiador en A14), y fijar un lugar y un momento de encuentro único."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [74, 95],
+      "descripcion": "A6: el Informático «lleva la única llave física de cilindro del edificio». A8: el cuarto de limpieza «se abre con una llave que solo tiene el Limpiador». A2: la consola de recepción tiene un «desbloqueo mecánico con llave». No puede ser la única llave.",
+      "arreglo": "Cambiar A6 a «la llave de cilindro de la sala de servidores» y dejar que el resto tenga la suya."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/somnia-carreteria.md",
+      "lineas": [16, 20],
+      "descripcion": "La calle es «la meta de la huida» y lista a un ghoul en la garita y dos matones fumando en un auto, pero no dice qué hacen esa noche cuando los PJ salen al callejón con Elías y una bengala (en el Acto 1 sólo hay que mover a Marcos). Tampoco encaja con A1 («Afuera, el estacionamiento brilla bajo la lluvia»): el sector no tiene estacionamiento, sino sedanes en la acera de enfrente. Y A1 permite que un PJ salga solo por el vidrio: ¿y los matones?",
+      "arreglo": "En «Qué pasa» del Acto 1: el ghoul y los matones se quedan quietos o llaman a alguien, y por qué (órdenes de Marcos de no intervenir; el juego es suyo); decir qué ve un PJ que sale solo por la puerta principal. Cambiar «estacionamiento» por la acera y los sedanes."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [174, 176],
+      "descripcion": "La salida inesperada más probable del acto es cruzar la puerta abierta de la planta vieja, y el Narrador sólo recibe «que el murmullo se detenga de golpe» y, en A13 (línea 164), «Marcos los sigue sin apuro; Elías entra igual por esta puerta y los saca de ahí». No dice cuánto pueden avanzar, qué ven (B1 se juzga con otra unidad pero lo mínimo se promete aquí), ni qué pierde la mesa; «por esta puerta» además es ambiguo (Elías entra por la de servicio, no por la de la planta vieja).",
+      "arreglo": "Un «¿Y si cruzan?»: tramo de 2–3 turnos, una cosa que ven y una cosa que oyen, el murmullo se corta, +1 Peligro o la baliza que corresponda, y Elías los saca por el mismo pasillo que usa en el Acto 3; corregir «por esta puerta»."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [122, 141],
+      "descripcion": "El costo humano está a la vista pero sin nombre: «bolsas de recolección rotuladas con nombres», «una credencial de visitante con el nombre de un voluntario que nunca salió», «varios nombres tienen entrada pero no salida», seis durmientes sin pulsera. La guía pide que los durmientes tengan pulsera y cama; son el punto donde la mesa se pregunta por qué le importa.",
+      "arreglo": "Dar uno o dos nombres reales (en la credencial de A7, en la pulsera de la camilla del este de A12) y, previo cambio al canon, hacerlos los mismos que retoma el Acto 3."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [86, 86],
+      "descripcion": "«El del Limpiador tiene su ropa de calle y un rosario de su madre.» El canon dice que los trasfondos de los jugadores se reescribieron: la sala le inventa una madre y una fe al personaje de Javo.",
+      "arreglo": "«Una foto o un objeto que el jugador elige» o dejarlo como objeto genérico, sin madre ni creencia."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [14, 14],
+      "descripcion": "El folleto de Somnia dice «Dormí mejor. Viví más. Sumate a nuestros estudios remunerados» en voseo, pero Somnia es una empresa de Málaga y la guía fija castellano de España para la gente de la ciudad.",
+      "arreglo": "«Duerme mejor. Vive más. Únete a nuestros estudios remunerados»."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [136, 136],
+      "descripcion": "La tirada de Compostura + Resolución y las balizas del Velo están escritas dos veces, en el acto (líneas 36-41) y en A11 (línea 136), con redacción distinta (en el acto: fallo = parálisis; en A11 sin descripción). El Narrador no sabe cuál manda ni si tira una o dos veces.",
+      "arreglo": "Dejar la tirada completa en un solo lugar (A11, donde se juega) y en el acto sólo la remisión."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [124, 124],
+      "descripcion": "«el código CA- (Compuesto A) es la primera vez que esa sigla aparece en la crónica» rompe la cuarta pared en un texto de mesa, y obliga al Narrador a explicar al jugador lo que el jugador no sabe.",
+      "arreglo": "Cortar la frase; dejar «el código CA- aparece en las etiquetas; ya van a volver a verlo»."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [112, 126],
+      "descripcion": "Los efectos de combate sin mecánica: el extintor «sirve para cegar a Marcos un instante… gana un turno»; el hacha «lo enfurece más de lo que lo frena»; el fuego «hace retroceder»; no hay una regla de Desesperación, Peligro o Voluntad en toda la noche (sólo +1 Peligro en el sector). La noche que enseña la mecánica del juego no usa la mecánica.",
+      "arreglo": "Elegir dos o tres ganchos de reglas (Desesperación al fallar el Velo, +1 Peligro si Marcos los ve de cerca, fuego como Impedimento de Marcos con N rondas) y decirlos una vez en el acto."
+    }
+  ],
+  "lo_mejor": "Cada sala le da a Marcos un gesto distinto y concreto que muestra al monstruo jugando sin gritar: pasa despacio arrastrando los dedos por la pared, golpea dos veces la puerta y saluda por el nombre, abre todos los casilleros menos el último, se sienta en el pasillo a esperar. Junto con lo cotidiano que construye el horror corporativo (el pulsador de emergencia desenchufado, el libro de visitas con entradas sin salida, las tres camisas idénticas con la mancha lavada mil veces) es lo que un editor no tocaría."
+}

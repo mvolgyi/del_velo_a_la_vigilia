@@ -1,0 +1,156 @@
+{
+  "_id": "J38TvT5rAoDJAhBs",
+  "_key": "!journal!J38TvT5rAoDJAhBs",
+  "name": "Act 3 — The Crypt",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 40,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/05-acto-3.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "zZUvuf4QU0SS0t79",
+      "_key": "!journal.pages!J38TvT5rAoDJAhBs.zZUvuf4QU0SS0t79",
+      "name": "Introduction",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where and when.</strong> The crypt beneath the deconsecrated convent, in the small hours of the night the cell chose in the Plan (Act 2). You go down through Somnia&#39;s old wing (B1–B12) or through the convent sacristy (D2), and you always come out through the side passage (E6), the old wing, and the loading dock. <strong>What&#39;s played.</strong> One long session, or two: the Descent, the reliquary chamber with Marcos, Sister Anunciación, and Elías&#39;s Gesture, Crossroads III, and the escape against the dawn clock.</p>\n<p>By the end, this has to be true: the plan they made mattered, the crypt is bigger than they are, everything they carry out costs something, and walking out into the sun is a victory.</p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "e4snMkrU2zKtloF4",
+      "_key": "!journal.pages!J38TvT5rAoDJAhBs.e4snMkrU2zKtloF4",
+      "name": "What the Cell Has at Stake",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>@UUID[Actor.eBmvQ8uA5fSN65xZ]{Sister Anunciación} can&#39;t be beaten, and you decide Elías&#39;s Gesture: don&#39;t let that make the table feel the ending is already written. The cell wins or loses on three things, and they should know it through the fiction before they go down (Elías says it at the apartment: “We&#39;re not going to kill anything. We&#39;re going to get people out”):</p>\n<ul>\n<li><strong>How many sleepers they get out alive:</strong> of six gurneys (five if the Vigil clock ran out), the ones that reach the street.</li>\n<li><strong>What they take with them:</strong> Salas&#39;s hard drive, the vials, Mara&#39;s device, the key to the stone door.</li>\n<li><strong>Who gets out:</strong> the hunters, Elías, Salas herself.</li>\n</ul>\n<p>@UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} can be destroyed (see “The Reliquary and the Clock”). If the plan was good, let them do it: it&#39;s the reward for preparing the descent.</p>\n<p><strong>What the Plan brings.</strong> Before you start, check which approaches the cell prepared at Crossroads II (Act 2, “The Plan”) and keep them in view:</p>\n<ul>\n<li><strong>Fire, Faith, and Sacrifice:</strong> the stone door in the side passage (E6) holds one extra turn with no roll.</li>\n<li><strong>Data, Gadgets, and Chemistry:</strong> Somnia&#39;s alarms don&#39;t go off, and the reinforcement ghouls (the two in the antechamber, E2, and the one on the stairs down, B12) reach the chamber in four rounds instead of two. With Salas&#39;s notebooks studied, disconnecting a sleeper needs no roll (E4).</li>\n<li><strong>Our Own Weapon:</strong> whoever injected Compound A carries a sleeper with no roll and holds Marcos in melee without being pushed back.</li>\n<li><strong>Mara&#39;s device,</strong> finished (Act 2, the garage): whoever carries it hears Marcos coming a round early; no surprise.</li>\n<li><strong>No plan for dawn:</strong> the clock starts at 8 rounds instead of 6. The clock is what they have to hold out against, not a deadline: more rounds are more rounds of being hunted.</li>\n</ul>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "43hGtO0s6ubOMEkd",
+      "_key": "!journal.pages!J38TvT5rAoDJAhBs.43hGtO0s6ubOMEkd",
+      "name": "1. The Descent",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The way down puts the Plan to the test. Each hunter has a job; these roles follow the templates&#39; trades, and if the players&#39; backgrounds change, hand them out by what each one knows how to do.</p>\n<ul>\n<li><strong>Through the old wing:</strong> you enter through Somnia&#39;s loading dock (A13) into the old wing. The IT Guy isolates the rack (B7): the roll and the beacon are there. On a success, the cameras and alarms die and the stone door at the head of the stairs (B12) comes loose by itself. The Cleaner guides: he knows which tile creaks (B1), where the camera&#39;s blind spot is (B2), and how to open the stone door without the rack (the ring beside the frame, B12).</li>\n<li><strong>Through the convent:</strong> you enter the convent at night over the wall and into the sacristy (D2); the lock on the stone door can be picked (D2). The bar on the stone door can only be lifted from below: it has to be broken (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.strength skills.athletics\" data-dificultad=\"4\" data-label=\"Strength + Athletics (Diff. 4)\"><i class=\"fa-solid fa-dice-d10\"></i> Strength + Athletics (Diff. 4)</a>; the ghouls in E2 hear it and wait up) or someone has to go first through the old wing to lift it.</li>\n<li><strong>The Guard</strong> takes point and covers the rear. At each flight of stairs he rolls <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 2)</a>: on a success, no one in the group is surprised (not by the stairway ghoul, not by the ones in the antechamber); on a failure, whoever rounds the corner first meets them head-on.</li>\n<li><strong>The PhD Student</strong> is the one who understands what they see below: the ossuary remains (E3), the sleepers (E4), Salas&#39;s desk (E5).</li>\n<li><strong>Elías</strong> goes down with them, last: it&#39;s the only time he sets foot in Somnia, and he does it at night. He goes with the jerrycan and an unlit flare. He disconnects no one. Passing the side passage (E6), he sprinkles diesel across the threshold of its stone door: in the escape, lighting it is a way to hold the door with no roll. When Marcos bursts in, he lights the flare: as long as Elías is on his feet with it, Marcos attacks no one within a step of him. Facing the ossuary he says one thing, low: “Here they are.” In the escape he can carry a sleeper. If the table leaves him up top (in the car, at the cloister well), the Gesture doesn&#39;t happen.</li>\n</ul>\n<p><strong>How you get there.</strong> Through the old wing, the stairs down (B12) end in the side passage (E6), and their stone door opens onto the chamber (E4): you reach the reliquary without passing the antechamber. The two ghouls in E2 hear whatever happens in the chamber and arrive in two rounds. Through the convent, the stairs (E1) go down to the antechamber (E2), with its ghouls, and from there to the ossuary (E3) and the chamber.</p>\n<p><strong>What time.</strong> Marcos goes down to the crypt every night at 3:00 (Marcos&#39;s rounds logbook in B2 says so). If the cell goes down before three, Marcos isn&#39;t there: he arrives at 3 by the old wing&#39;s stairs and bursts in wherever they are (if they have the ghouls&#39; radio, they hear him announced). If they go down after, he is waiting for them in the ossuary.</p>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "tmDukiopBbwDNUXZ",
+      "_key": "!journal.pages!J38TvT5rAoDJAhBs.tmDukiopBbwDNUXZ",
+      "name": "2. The Reliquary and the Clock",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>In the chamber (E4), six gurneys ring the reliquary and the tubes disappear into it. The rolls for each room are in the rooms: this page is the order of the night.</p>\n<p><strong>The dawn clock.</strong> It starts when the cell disconnects the first sleeper, or when Marcos appears, whichever comes first; if the table enters the chamber and two rounds go by without anyone touching a sleeper, start it anyway: the sun doesn&#39;t wait. <strong>6 rounds</strong> (8 with no plan for dawn). It is what the cell has to hold out against: until it hits 0, Marcos and the ghouls chase them wherever they go, up the stairs too. Show it at the table (a die, a count in the chat) and lower it at the end of each round. A round is one turn for each player:</p>\n<ul>\n<li><strong>Disconnecting a sleeper</strong> is one action (E4: with a roll, unless they studied Salas&#39;s notebooks). On a failure, the sleeper goes into shock: disconnected, but they only leave carried, and their monitor alarm sounds.</li>\n<li><strong>Fighting, carrying, guiding, choosing</strong> (Salas&#39;s desk, E5) is one action each.</li>\n<li><strong>Climbing from the chamber to the street</strong> costs <strong>two rounds</strong> carrying or guiding someone, <strong>one</strong> without a load.</li>\n<li>While Sister Anunciación speaks, the clock doesn&#39;t run.</li>\n</ul>\n<p><strong>Marcos bursts in</strong> (if he&#39;s already down) from the ossuary at the third disconnected sleeper, or earlier if someone enters the ossuary or an alarm sounds. He says his piece (<em>Dramatis Personae</em>, “Bursting into the Crypt”) and fights: his stat block has his numbers. Defending Somnia isn&#39;t why he came; he&#39;s here to hunt. He can be destroyed three ways:</p>\n<ul>\n<li><strong>Fire or a stake:</strong> it&#39;s an opposed roll, like every attack in Hunter: The Reckoning 5th: the hunter&#39;s attack (with fire: Molotov, flare, Salas&#39;s lab in flames; or with a stake to the heart) against Marcos&#39;s defense (his Dexterity + Athletics pool, on his stat block). If the hunter scores <strong>5 successes more than Marcos</strong>, he is destroyed on the spot. It&#39;s hard on purpose: add the Desperation dice if the hunter fights for their Creed, and fight as a group: each hunter who holds him that round (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.strength skills.athletics\" data-dificultad=\"0\" data-label=\"Strength + Athletics\"><i class=\"fa-solid fa-dice-d10\"></i> Strength + Athletics</a>, opposed to his) takes 1 die off that defense. With a smaller margin, the fire deals the damage on his stat block and drives him back one round.</li>\n<li><strong>The sun:</strong> if when the clock hits 0 Marcos is at the top of the old wing&#39;s stairs (B12), chasing them, the light coming in through the dock burns him. Luring him up there is a plan.</li>\n<li><strong>The cloister well:</strong> the bottom of the convent&#39;s dry well (D5) is a grated hole in the chamber&#39;s vault (E4). Someone who stays up top (Elías, or a hunter who doesn&#39;t go down) can drop fire or diesel down it, just once, when Marcos passes underneath: it counts as a fire attack that can&#39;t be dodged.</li>\n</ul>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "jdnKmnXu8gC81pPB",
+      "_key": "!journal.pages!J38TvT5rAoDJAhBs.jdnKmnXu8gC81pPB",
+      "name": "3. Anunciación and Elías's Gesture",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>When she wakes.</strong> If anyone touches the reliquary, or at the end of the third round of fighting with Marcos still standing. The lid slides open on its own; Sister Anunciación sits up slowly, smooths her habit, and speaks (<em>Dramatis Personae</em>, “Upon Waking in the Reliquary”). While she speaks, no one acts and the clock doesn&#39;t run.</p>\n<p><strong>The bargain.</strong> She doesn&#39;t fight: she offers (<em>Dramatis Personae</em>, “The Monstrous Bargain”). The terms are three: they take the ones they&#39;ve already freed, they go up now and don&#39;t come back, and this year no one else “donates.” Marcos withdraws to her side without a word: that night he no longer hunts them, nor do the ghouls. The clock keeps running and decides the same as always: disconnected sleepers who don&#39;t make it upstairs before sunrise don&#39;t survive the day.</p>\n<ul>\n<li><strong>If they accept,</strong> there&#39;s no Gesture and no Crossroads III: Elías goes up with them, and Marcos is left for another night. She lies back down, the tubes of the sleepers still connected throb again, and the clock keeps running. They go up with the ones they have. No one tells them it was a victory.</li>\n<li><strong>If they attack her or keep disconnecting,</strong> she rises from the bed. No roll can hurt her: fire burns her habit and nothing else. Standing, she doesn&#39;t leave the chamber (E4) or run: at the end of each round she takes whoever is closest to the reliquary, with one hand, like someone lifting a child, and deals <strong>4 Aggravated damage</strong>, with no roll to dodge. If no one is left in the chamber, she lies back down. The only thing that can be done against her is to leave.</li>\n</ul>\n<p><strong>Elías&#39;s Gesture.</strong> When Sister Anunciación rises, or at the worst moment of the fight with Marcos, @UUID[Actor.O2GuehcZV88rKsKt]{Elías Roca} steps forward, orders them to fall back, and puts himself in the way, shouting at a heaven that has been silent for nine years. You decide whether the Heralds answer; decide it by what happened at the table, not before: if the cell protected others without asking anything in return (Faith beacons), it&#39;s easier for them to answer. The two options below are for Elías. <strong>If a hunter offers to do it in his place,</strong> let them: the Gesture belongs to that hunter, and Elías gets out alive, carrying a sleeper. For the hunter, the rule is different: if the Heralds answer, they stop Sister Anunciación for a full round and survive, and their player marks The Flash beacon (E4); if there is silence, they take the blow, 4 Aggravated damage.</p>\n<ul>\n<li><strong>If they answer:</strong> the letters of fire return, Elías&#39;s Edges ignite with a light that fills the chamber, and they stop Sister Anunciación for a full round: that round no one takes damage from her. Elías dies in grace (<em>Dramatis Personae</em>, “Brushing Elías Roca Aside”).</li>\n<li><strong>If there is silence:</strong> nothing happens. Sister Anunciación knocks him aside with one blow, like a broken chair. Elías falls, and the cell loses that round staring at him.</li>\n</ul>\n<p>After that, Sister Anunciación speaks one more time: the bargain still stands. Let the table decide again.</p>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "oddQpKsyfftZKylO",
+      "_key": "!journal.pages!J38TvT5rAoDJAhBs.oddQpKsyfftZKylO",
+      "name": "4. Crossroads Moment III — The Desperate Act",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>With Elías down (or, if there was no Gesture, as soon as a hunter falls or Sister Anunciación rises), the players are on their own. Each one can make a breaking-point gesture: it&#39;s the action they were already going to take (protect, resolve, hold out), rolled with their normal pool <strong>plus the cell&#39;s Desperation dice</strong>, against the difficulty that action already has (2 or 3). On a failure, the action fails like any other; a 1 on the Desperation dice brings Despair (<em>Storyteller Screen</em>). The beacons are the usual ones: they record which door was touched, they decide nothing.</p>\n<ul>\n<li><strong>The Flash:</strong> whoever throws themselves in to protect another with no tactical chance of winning (stepping in the way: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.athletics\" data-dificultad=\"2\" data-label=\"Dexterity + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Athletics (Diff. 2)</a>) and rolls a critical success feels the Heralds touch them: an instant of Second Sight and just enough strength to shove Marcos back or withstand a blow. The beacon is in E4.</li>\n<li><strong>The Calculation:</strong> whoever resolves the worst moment with what they know (closing the lines in the right order, cutting the rack&#39;s cables from below, using Mara&#39;s device: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"3\" data-label=\"Intelligence + Technology (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 3)</a> or whatever skill fits) and succeeds sees the mechanism behind the horror. The beacon is in E4.</li>\n<li><strong>The Mark:</strong> it isn&#39;t a roll. Whoever takes severe Aggravated damage (a short circuit, a blow from Sister Anunciación) or fights hand to hand with Compound A in their veins survives wounds that should have killed them. Their bones knit fast; they know the monster is already inside. The beacon is in E4.</li>\n</ul>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "da5gY9uQZMoWzwdW",
+      "_key": "!journal.pages!J38TvT5rAoDJAhBs.da5gY9uQZMoWzwdW",
+      "name": "5. Dawn (the Escape)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The escape runs out through the side passage (E6), up the old wing&#39;s stairs (B12), and across the threshold (B1) to the dock and the street. It exacts three costs, which the table splits among itself:</p>\n<ul>\n<li><strong>Someone holds:</strong> one hunter stays an extra turn, blocking the stone door in the side passage (E6) with their body so Marcos or the @UUID[Actor.nSObabU1QRNcyMnw]{ghouls} can&#39;t get through. The roll is in E6 (no roll with the Fire approach). They go up last.</li>\n<li><strong>Someone carries:</strong> every sleeper who gets out is carried or guided. Carrying one up the stairs calls for <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.stamina skills.athletics\" data-dificultad=\"2\" data-label=\"Stamina + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Stamina + Athletics (Diff. 2)</a>; on a failure, they still get up, but it takes one more round. A disconnected sleeper can also walk if someone guides them by the hand (a guide can lead two), and it takes one more round. The ones left disconnected below won&#39;t survive the day.</li>\n<li><strong>Someone chooses:</strong> one or two stand in front of Dr. Salas&#39;s desk (E5) and get one action: the hard drive or the vials. The beacons are in E5. Whatever&#39;s left burns.</li>\n</ul>\n<p><strong>When the clock hits 0,</strong> the sun comes up. Anyone who has already climbed the old wing&#39;s stairs (B12) is safe (from below, its stone door opens with a push: the magnetic lock only holds toward the crypt): the light comes in through the dock to the top of those stairs, and Marcos and the ghouls don&#39;t climb them. Anyone still in the crypt is in the dark with them: tell the table how many rounds are left from the first one, so each can choose knowing. Count the sleepers who reached the street: that&#39;s the number the chronicle is playing for.</p>\n<p>When the last one crosses the dock, read:</p>\n<section class=\"dvv-leer\"><p>The service door opens onto an alley that is no longer black. The sky over Carretería is gray, and the green dumpster has a stripe of light across its lid. A garbage truck backs up at the far end, beeping. It smells of rain and of bread from a bakery that opened early. Behind you, on the old wing&#39;s stairs, nothing climbs.</p>\n</section><p>Then ask each player what their hunter does in that alley, and who is beside them.</p>\n<p>That&#39;s where the session ends. The next step is the Epilogue, where each player chooses what kind of hunter their character becomes.</p>\n<p><strong>What if the table does something else?</strong></p>\n<ul>\n<li><strong>What if they kill Marcos before he bursts in?</strong> (ambushed in the ossuary, burned on the stairs at three) It&#39;s the reward for the Plan: the chamber is theirs, and Sister Anunciación wakes only if someone touches the reliquary.</li>\n<li><strong>What if no one holds the door?</strong> Marcos and the ghouls get through the side passage door (E6) in the same round as the last one climbing: they catch them on the stairs.</li>\n<li><strong>What if they all fall?</strong> Sister Anunciación leaves them where they fell. They wake at noon in the side passage, without the sleepers and with the door open: Somnia wants them to understand. <strong>+2 Desperation.</strong> The Epilogue is played anyway.</li>\n<li><strong>What if they capture Salas?</strong> She doesn&#39;t fight; she negotiates. Getting her to the street counts as carrying someone. What happens to her afterward is for the Epilogue (E5). If they killed her or took her in Act 2, the table in E5 stands empty: whatever is left burns all the same.</li>\n<li><strong>What if they go down by day?</strong> (forcing the sacristy, D2) This act is played by day, with changes. Marcos isn&#39;t there: he spends the day far from the crypt. The two @UUID[Actor.nSObabU1QRNcyMnw]{ghouls} in E2 heard the door and wait awake. Sister Anunciación sleeps lightly: the first sleeper disconnected wakes her, and she offers the deal on the spot. There is no dawn clock: Julián hears the blow, calls the foundation, and by the fourth round there are two @UUID[Actor.9iZfEE32ZgK1g9mi]{thugs} in the chapel. The sleepers go out through the sacristy and the main door, in broad daylight and in front of anyone passing: <strong>+2 Danger</strong> and the Policía Local. Elías doesn&#39;t go out by day, so there is no Gesture from Elías.</li>\n</ul>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

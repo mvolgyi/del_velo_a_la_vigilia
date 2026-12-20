@@ -18,11 +18,13 @@ Málaga. **Somnia Biotech**, una clínica de ensayos del sueño, alimenta en sec
 2. **Interludio — El Superviviente:** el piso de Elías, sus reglas y las Tres Puertas.
 3. **Acto 2 — La Vigilia:** escenas modulares de preparación y el Plan.
 4. **Acto 3 — La Cripta:** el relicario bajo el convento y la huida al amanecer.
-5. **Epílogo:** dos semanas después, cada personaje recibe su destino.
+5. **Epílogo:** dos semanas después, cada jugador elige el camino de su cazador.
 
-## Las tres balizas
+## Las tres balizas y el camino de cada cazador
 
-Las decisiones clave suman a una baliza por personaje: **Fe** (proteger sin cálculo, escuchar a los Heraldos), **Método** (datos, cuadernos, aparatos) o **Carne** (el terror en el cuerpo, el Compuesto A). En el Epílogo la baliza dominante decide el camino: Marca de los Heraldos, Ciencia del Umbral o Carne Templada. Quien no carga ninguna queda como cazador mortal con el Arsenal de la Vigilia.
+Las decisiones clave suman a una baliza oculta por personaje: **Fe** (proteger sin cálculo, escuchar a los Heraldos), **Método** (datos, cuadernos, aparatos) o **Carne** (el terror en el cuerpo, el Compuesto A). Las balizas no deciden el final: registran qué puertas tocó cada cazador durante la crónica.
+
+En el Epílogo **cada jugador elige el camino de su personaje**: la Marca de los Heraldos, la Ciencia del Umbral, la Carne Templada o seguir como cazador mortal con el Arsenal de la Vigilia. Lo que elige, eso es. Ningún personaje tiene un final asignado, y varios pueden elegir el mismo camino. El Narrador usa las balizas para darle color a la escena de cada uno.
 
 ## Personajes no jugadores
 

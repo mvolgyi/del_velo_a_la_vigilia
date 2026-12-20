@@ -1,0 +1,12 @@
+{
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/base-2026-12-20/LAB",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/LAB",
+  "orden-1": {
+    "X": "A",
+    "Y": "B"
+  },
+  "orden-2": {
+    "X": "B",
+    "Y": "A"
+  }
+}

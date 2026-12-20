@@ -1,0 +1,46 @@
+{
+  "_id": "BW4Hc7tLZt5hNqyC",
+  "_key": "!items!BW4Hc7tLZt5hNqyC",
+  "name": "Inhibitor — Composure + Science",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "INScTYsqQGcEdcCX",
+  "sort": 600,
+  "system": {
+    "description": "<p><em>≈ Becalm</em></p>\n<p>A dart, an aerosol, a pulse. Distilled from the monster's own biology, it shuts off the fury without shutting off the creature.</p>\n<p><strong>System.</strong></p><p>Requires having previously studied material from that type of creature (a sample, an autopsy, hours of footage). The Enlightened must be at short range or within reach of the target, and rolls once: Composure + Science, pushing the prototype, in a contest against the target's Resolve + Composure (the roll includes applying the dart, aerosol, or pulse; there's no separate attack). If they lose, the dose is wasted and the creature knows who did it. If they win, the Inhibitor suppresses active supernatural fury for the scene: the frenzy cuts off, the ghoul lowers her weapon. The creature isn't left docile; it's left lucid.</p>\n<p><em>Activation — Push the Prototype: add the Cell's Desperation dice to the roll.</em></p><p><em>Contest against the target's Resolve + Composure; the roll includes applying the dose.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-inhibidor",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.composure"
+      },
+      "d2": {
+        "path": "skills.science"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-ilu-inhibidor",
+      "camino": "iluminado",
+      "dificultad": 0,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

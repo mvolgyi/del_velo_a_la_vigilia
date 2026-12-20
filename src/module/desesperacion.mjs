@@ -265,6 +265,23 @@ export class Desesperacion {
       type: String,
       default: ""
     });
+    game.settings.register(DVV.ID, DVV.SETTINGS.IDIOMA_CRONICA, {
+      name: "DVV.settings.idioma-cronica.Name",
+      hint: "DVV.settings.idioma-cronica.Hint",
+      scope: "world",
+      config: true,
+      type: String,
+      choices: DVV.IDIOMAS,
+      // Por defecto, el idioma de Foundry de quien crea el mundo.
+      default: game.i18n.lang === "en" ? "en" : "es",
+      onChange: () => Hooks.callAll("dvvIdioma")
+    });
+    game.settings.register(DVV.ID, DVV.SETTINGS.IDIOMA_IMPORTADO, {
+      scope: "world",
+      config: false,
+      type: String,
+      default: ""
+    });
     game.settings.register(DVV.ID, DVV.SETTINGS.RECORDATORIOS, {
       name: "DVV.settings.recordatorios-desesperacion.Name",
       hint: "DVV.settings.recordatorios-desesperacion.Hint",

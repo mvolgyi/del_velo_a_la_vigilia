@@ -19,6 +19,10 @@
       "registro-peligro": {
         "Name": "Registro de Peligro",
         "Hint": "Anotaciones de +1 Peligro de la sesión."
+      },
+      "idioma-cronica": {
+        "Name": "Idioma de la crónica",
+        "Hint": "Idioma de los compendios y de los datos del módulo en este mundo (diarios, PNJs, escenas, poderes, Arsenal). Cambiarlo ofrece reimportar la crónica en ese idioma. Los botones y menús siguen el idioma de Foundry de cada usuario."
       }
     },
     "caminos": {
@@ -106,7 +110,7 @@
       "aplicarTodo": "Aplicar todo a la Célula",
       "limpiar": "Limpiar registro",
       "limpiarConfirmar": "Se borra el registro de Peligro de la sesión. ¿Seguir?",
-      "epilogo": "Epílogo probable",
+      "epilogo": "Lo que más lo marcó",
       "epilogos": {
         "fe": "El Despertar (Imbuido)",
         "metodo": "El Heredero del Taller (Iluminado)",
@@ -125,14 +129,17 @@
     },
     "importar": {
       "titulo": "Importar la crónica Somnia Biotech",
-      "pregunta": "Este mundo todavía no tiene la crónica. ¿La importamos ahora? Crea escenas, actores, journals y macros con sus carpetas. Podés hacerlo después desde el compendio «Somnia Biotech — Importar la crónica» o con la macro.",
+      "pregunta": "Este mundo todavía no tiene la crónica. ¿La importamos ahora? Crea escenas, actores, diarios y macros con sus carpetas. Podés hacerlo después desde el compendio «Somnia Biotech — Importar la crónica» o con la macro.",
       "si": "Importar ahora",
       "no": "Más tarde",
       "hecho": "Crónica importada: {n} documentos creados.",
       "sinAventura": "No se encontró la Aventura en el compendio del módulo.",
       "actualizarTitulo": "Actualizar la crónica Somnia Biotech",
-      "actualizarPregunta": "La crónica de este mundo se importó con la versión {importada} del módulo y ahora está la {version}. ¿La actualizamos? Reemplaza escenas, actores, journals, macros y música por los de la versión nueva sin duplicar nada. Lo que hayas editado a mano en esos documentos se pierde; tus propios documentos no se tocan.",
-      "actualizarSi": "Actualizar ahora"
+      "actualizarPregunta": "La crónica de este mundo se importó con la versión {importada} del módulo y ahora está la {version}. ¿La actualizamos? Reemplaza escenas, actores, diarios, macros y música por los de la versión nueva sin duplicar nada. Lo que hayas editado a mano en esos documentos se pierde; tus propios documentos no se tocan.",
+      "actualizarSi": "Actualizar ahora",
+      "idioma": "Idioma de la crónica",
+      "idiomaTitulo": "Cambiar el idioma de la crónica",
+      "idiomaPregunta": "La crónica importada en este mundo está en otro idioma. ¿La actualizamos en {idioma}? Se actualizan escenas, actores, diarios, macros y música; los PJ de los jugadores y tus propios documentos no se tocan."
     },
     "vehiculos": {
       "subir": "Subir",

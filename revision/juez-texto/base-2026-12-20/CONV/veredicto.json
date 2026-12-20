@@ -1,0 +1,694 @@
+{
+  "unidad": "CONV",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 3.0,
+    "agencia": 3.0,
+    "voz": 3.5,
+    "tono": 4.0,
+    "ritmo": 3.0,
+    "coherencia": 3.0
+  },
+  "nota": 6.06,
+  "notas_por_juez": [
+    6.25,
+    5.88
+  ],
+  "spread": 0.37,
+  "pasa": false,
+  "motivos": [
+    "nota 6.06 < 7.0",
+    "3 defecto(s) A acordado(s) de CANON/CONTRADICCION/HUECO"
+  ],
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        60,
+        67
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "El brief pide que la unidad diga qué cambia si la mesa vuelve de noche, y no hay una sola línea. Peor: D5 dice «un PJ que se quede acá durante el Acto 3 puede oír lo que pasa en la cámara del relicario y avisar por radio», pero la página no dice cómo se entra al convento de noche (el sector pone un ghoul que hace ronda del portón cada media hora, una cámara sobre el dintel y +1 Peligro si lo ven), quién queda, a qué hora, ni qué cambia en cada sala (D1 sin durmiente, D13 sin conserje, matones, etc.). El pozo, la sacristía y la bajada son justo lo que se usa de noche.",
+        "El pozo es «una oportunidad táctica para un plan de Fe o de Método» (nombres de balizas, no de enfoques del Plan), no dice cómo se abre la tapa «remachada» sin que lo vea Julián o los turistas, ni qué hay al fondo (el canon: una reja en la bóveda de la cámara, y se puede dejar caer fuego una vez), ni qué pasa si se arroja algo. «Con un crítico … el Limpiador distingue» deja afuera a los demás sin razón."
+      ],
+      "arreglo": [
+        "Agregar al principio de la unidad (o en el encabezado de D1) un bloque «De noche» breve: cómo se entra (portón con ronda, cerradura, tapia), cuántos ghouls andan y dónde, qué salas están cerradas o con luz, +1 Peligro si los ven, y una línea por sala que cambie (D1 vacía, D2 con ghoul que sube a las once). Que D5 remita a eso para el vigía del pozo.",
+        "Cambiar «Fe o de Método» por los enfoques reales («Fuego, Fe y Sacrificio» o «Datos, Aparatos y Química»). Añadir: la tapa se levanta con Fuerza + Atletismo dif. 2 o con una palanca, y de día sólo se puede mirar; fondo con reja a la bóveda; qué da dejar caer una bengala una vez. Cambiar «el Limpiador» por «quien tire»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        29,
+        43
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La salida inesperada más probable de una célula de cazadores es forzar la puerta (dif. 4) y bajar ya. D2 dice que forzarla «hace un ruido que se oye en toda la cripta» y que «esa noche el convento amanece vigilado», y D3 cierra con «Si alguien quiere bajar ya, que se encuentre con el frío y con los rezos cada vez más claros, y que decida». No dice qué pasa si deciden bajar de día: qué hay abajo a esa hora (ghouls, durmientes, Marcos que baja a las 3:00), si hay riesgo del sol, qué cuesta (+1 Peligro del lugar de Málaga no aparece), cuándo se despierta algo. Y forzar sin éxito no tiene consecuencia.",
+        "La información que el Plan necesita («la cerradura se puede ganzuar, pero la barra sólo se levanta desde abajo») no se puede descubrir de día: D2 sólo da gotas de cera y olor a desinfectante con Investigación, y la rutina del ghoul en D3 exige haber forzado la puerta. «Es mejor que la mesa lo sepa como información para el Plan» queda sin mecanismo. Además la lógica no cierra: si alguien «la usa» y «sube y baja todas las noches» y un ghoul cambia cirios en los peldaños, la barra no puede estar siempre puesta; si la ganzúa abre la cerradura y la barra traba igual, la mesa necesita saber qué siente al empujar."
+      ],
+      "arreglo": [
+        "En D3 agregar «¿Y si bajan ahora?»: quién hay abajo de día, qué ve la célula, cuál es el costo (+1 Peligro, ghouls avisados, Somnia vigila el convento esa noche) y que ni Marcos ni Sor Anunciación están despiertos de día, o lo contrario. Agregar el resultado de la tirada de D2: con éxito se rompe la barra y el ruido avisa; con fallo, ruido igual y los visitantes o Julián oyen.",
+        "En D2, que un éxito de Investigación (o de la ganzúa, dif. 3) dé el dato: la cerradura cede y la puerta se detiene contra algo pesado del otro lado, una barra. Decir cómo sube y baja el ghoul (por el pasillo lateral y la cripta; la barra se pone y se saca desde abajo). Mover la rutina de las once a un dato obtenible desde D2 (cera fresca, hora del olor a desinfectante) para que no haga falta forzar la puerta."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        8,
+        163
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Ninguna sala tiene un «¿Y si…?» y varias no dicen adónde llevan (D2, D5, D7, D9–D12 sin «Salidas»). Los efectos de las balizas no dicen si se pueden repetir (¿se gana +1 Fe cada vez que se reza, o una?).",
+        "La visita de día, que es el núcleo de la unidad, no tiene andamiaje en las salas. Julián no aparece en ninguna sala (en D13 hay un «jubilado municipal» sin nombre), la cámara del portón no se menciona en D1 ni en D13, y no se dice cuánto tiempo están solos, qué se ve desde la nave ni qué cuenta como sospechoso. D1 pone a un durmiente en el último banco a la hora de la visita y no dice nada de los otros visitantes, ni de Julián, ni del límite de «cinco minutos» del Acto 2."
+      ],
+      "arreglo": [
+        "Agregar «¿Y si…?» en D1 (se lleva al durmiente), D2 (Julián los sorprende), D3 (bajan) y D13 (los matones los siguen). Decir que las balizas de D1 y D7 se ganan una vez por cazador.",
+        "Una línea en D1 («Julián, el conserje, abre a las diez y los deja solos cinco minutos; la cámara del portón graba todo, pero nadie la mira salvo que esa noche pase algo») y en D13 dar a Julián nombre, tic de voz y castellano de España, con qué consigue la mesa. Añadir en D2, D3, D5, D7 y D11 una frase sobre quién puede verlos y qué hace Julián si los encuentra donde no deben."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        21,
+        44
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El brief pide «si la mesa vuelve de noche, decir qué cambia» y la unidad no lo dice en ninguna sala: nada sobre el portón cerrado, el ghoul que hace la ronda cada media hora, los cirios de las once, qué pasa con la cámara, cuándo está Julián, si se puede entrar. Sólo D2 insinúa «esa noche el convento amanece vigilado» sin decir cómo."
+      ],
+      "arreglo": [
+        "Añadir un párrafo «De noche» en D1 o en D13 (puerta cerrada, ronda del ghoul del portón, el ghoul de las once en D3, +1 Peligro si los ven) y una línea de noche en D2, D3 y D5 (el pozo suena distinto, los rezos se oyen sin apoyar la oreja)."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        159,
+        162
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "D13 describe al conserje como «un jubilado municipal que cobra la entrada y lee el diario», con una mesa plegable junto a una puerta del claustro. El canon y el resto de la crónica (Acto 2, sector Gaona, lugar de Málaga) tienen a Julián, conserje de la fundación vinculada a Somnia, que abre a las diez, barre la puerta y deja a quien reza solo cinco minutos. D13 ni lo nombra, no da su tic, y le atribuye un permiso distinto («quedarse después de hora, solos» con Persuasión dif. 1, contra los cinco minutos del Acto 2). Los matones del auto negro tampoco se mencionan en el sector de día.",
+        "El conserje es «un jubilado municipal que cobra la entrada»; en el Acto 2, el sector y el lugar de Málaga es Julián, el conserje de la fundación (de Somnia), que abre a las diez y deja rezar cinco minutos. En D13 «les deja quedarse después de hora, solos»; en D6 hay guía y visitas guiadas cada hora, que ni Julián ni el Acto 2 mencionan; en D7 un «guarda» que nadie presenta. Cuatro figuras para un convento con un conserje."
+      ],
+      "arreglo": [
+        "Nombrarlo en D13 («Julián, el conserje: jubilado, cobra la entrada, lee el diario»), dar su tic en castellano de España («Si queréis ver la capilla, a las diez»), y alinear el permiso con el Acto 2 (cinco minutos solos; si lo tratan bien, un rato más). Decir que la cámara del portón graba.",
+        "Unificar: Julián es el conserje y el guía de la visita (o hay una guía con nombre y de la fundación). Quitar «jubilado municipal» y «guarda». Decir que «después de hora» son diez minutos más como mucho, coherente con los cinco del Acto 2."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        99,
+        103
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "D8: «La puerta tapiada no se puede abrir… es la prueba física de que el convento y la clínica fueron el mismo edificio». El sector de la calle (contexto) también tiene una «puerta tapiada con ladrillo más nuevo» que los ghouls «abren desde adentro para sacar los durmientes transferidos». No dice si son la misma o dos: si es la misma, el «no se puede abrir» de D8 se contradice; si son dos, falta aclararlo.",
+        "En D8 la puerta tapiada «no se puede abrir»; en el sector de la calle, los ghouls «la abren desde adentro» para sacar los durmientes. No queda claro si es la misma puerta o dos distintas (la de la tapia de la calle y la del muro de la galería este); la mesa va a preguntar."
+      ],
+      "arreglo": [
+        "Decir que son dos puertas (la del callejón, que usan los ghouls desde el lado de Somnia, y la de la galería este, tapiada de verdad) o que es una sola y que de día está bloqueada del lado de acá.",
+        "Decir en D8 «no es la de la calle: ésta da a un patio de la planta vieja y está tapiada de verdad» o unificar las dos."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        52,
+        55
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La lápida de D4 es «sin nombre: solo una cruz y una fecha, 1631», pero la tirada revela que «la inscripción dice que debajo descansa la priora»: si no hay nombre ni texto, no hay inscripción. La misma tirada deduce que «es un cenotafio, sin enterramiento» sin explicar cómo (¿por el peso?, ¿por el sello?). Y el Narrador propone cruzarlo con el registro de D7, que dice que la firma de la priora aparece «durante más de un siglo» sin decir que sigue después de 1631, que es lo que probaría la edad de lo que duerme abajo.",
+        "«no tiene nombre: solo una cruz y una fecha, 1631. Leerla … dice que debajo descansa la priora». Una lápida sin nombre no puede decir quién descansa debajo; el Narrador no sabe qué leer ni qué da la tirada de Academicismo, y sin la tirada la lápida no dice nada (el fallo no está)."
+      ],
+      "arreglo": [
+        "D4: la lápida lleva una cruz y «† 1631 · PRIORA»; la tirada revela que la piedra está suelta y no hay nada debajo. D7: «la firma de la priora Anunciación sigue en los libros hasta 1749, mucho después de la fecha de su lápida».",
+        "«solo una cruz, una fecha, 1631, y una palabra: PRIORA». Con éxito en Academicismo se lee que el cenotafio se alzó para una priora que «descansa en paz» sin que nadie viera su cuerpo; con fallo, es una lápida más. Decirlo en dos líneas."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        27,
+        32
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "D2 es la sala que tiene que darle a la mesa lo que necesita para el Plan, y no se entiende cómo lo averigua. Ganzuar la cerradura (dif. 3) no abre nada porque «la barra solo se levanta desde abajo»; no dice qué pasa al tener éxito (¿la puerta se mueve un dedo y topa con la barra?, que es como la mesa se enteraría), ni cómo se descubre la barra de otro modo. La frase «Es mejor que la mesa lo sepa como información para el Plan» es confusa. Tampoco dice si la sacristía está abierta a los visitantes y si Julián anda cerca mientras investigan la puerta."
+      ],
+      "arreglo": [
+        "Escribir la secuencia: «Con éxito en la cerradura, la puerta cede un dedo y topa: algo la traba del otro lado. Con fallo, la ganzúa rasca y Julián pregunta desde el claustro». Decir que la barra se lee como «hay una barra del otro lado» aunque no se abra. Agregar si la sacristía está cerrada al público y cómo se entra sin que Julián la vea."
+      ]
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        15,
+        19
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "D1 tiene un durmiente «dado de alta» rezando en el último banco y un token propio. El canon (y el Acto 2) dicen que los dados de alta son tres personas distintas (estación María Zambrano, Atarazanas, calabozo 1). El de la capilla sería un cuarto, y el Acto 2 no lo recoge: ofrece «Usá el que la mesa encuentre primero» sin el convento. Además la página no dice qué hace Julián con un hombre que reza en el banco todas las mañanas, ni qué dice el durmiente (el Acto 2 le da «Ella reza. Me pide que vuelva»), ni adónde lo llevan «a su casa», cuando no sabe su nombre."
+      ],
+      "arreglo": [
+        "Decidir: o es uno de los tres (cambiar el canon/Acto 2 para que el de la estación sea el de la capilla), o se agrega un cuarto y se corrige el canon. Dar al durmiente una frase de diálogo y qué sabe Julián («lo ve desde hace semanas, cree que es un vagabundo piadoso»)."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        147,
+        151
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "D12 deja cabos sueltos: la piedra floja tapa «una caja de luz con un interruptor» sin decir para qué sirve; el Informático «puede desconectar la cámara o usarla más tarde para meter ruido en la red de la planta vieja», sin tirada ni efecto, aunque es la única entrada concreta al rack del plan de Datos; no dice si desconectarla avisa a Somnia (un feed que se corta). Si nadie la detecta, «la presión sobre sus Piedras de Toque sube un escalón» sin decir de quién (¿todos?). El que sale de la celda para rezar en D1 deja a Julián sin explicación."
+      ],
+      "arreglo": [
+        "Decir qué enciende el interruptor (luz roja de la cámara / el cable de red), la dificultad de enganchar la red desde acá (Astucia + Tecnología dif. 3) y qué da (acceso al rack para el Plan), y si cortar el cable avisa. Precisar que sube la presión del PJ cuyo rostro captó."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        43,
+        44
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Si alguien quiere bajar ya, que se encuentre con el frío y con los rezos cada vez más claros, y que decida.» No dice qué pasa si deciden bajar en pleno Acto 2: las rondas del amanecer, Marcos a las 3:00, los ghouls y los durmientes del Acto 3 están pensados para el Plan; aquí el Narrador tiene que inventar toda una escena."
+      ],
+      "arreglo": [
+        "Añadir un «¿Y si bajan ahora?»: abajo los esperan Sor Anunciación dormida y los ghouls de turno; se juega el Acto 3 sin enfoque (reloj en 8 rondas) o los frena Elías antes. Una frase y un destino."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        60,
+        64
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La caja de lectura dice que el pozo «exhala un aliento frío»; «Qué hay» dice que sube «una corriente de aire tibio con olor a desinfectante». Las dos no pueden ser verdad en la misma mesa, y la caja es lo que los jugadores oyen primero."
+      ],
+      "arreglo": [
+        "Elegir una. Si es frío con olor a desinfectante, bajar «tibio» a «frío» en «Qué hay»; si es tibio, cambiar la caja a «un aliento tibio, fuera de lugar bajo este sol»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        86,
+        91
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "D7 es la sala que da el dato clave para el Plan (el hospital era la planta vieja) y todo se resuelve con una sola tirada sin fallo. D4 remite a «el registro del refectorio (D7)» para entender la edad de lo que duerme, pero D7 sólo dice que la firma aparece «durante más de un siglo», sin decir que sigue después de 1631, que es lo que hace el efecto. El baliza metodo por «llevarse los libros» choca con la nota «robo de patrimonio; un guarda puede pararlos»: no hay guarda ni dice qué pasa si los paran, ni si fotografiar da la misma baliza."
+      ],
+      "arreglo": [
+        "Con éxito: las firmas siguen de 1560 a 1790 (más allá de 1631). Con fallo: encuentran los libros pero no la parte útil, y pueden volver a probar con más tiempo (cuesta otra visita). Decidir si fotografiar da la baliza (sí, la mitad: la baliza sólo con llevárselos) y quién los para (Julián, que llama a la policía local, +1 Peligro)."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        119,
+        126
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La manta es «nueva» y «alguien dormía acá hace poco», pero según «Qué pasa» la dejó Elías «cuando volvió solo, años después» de la célula. Una manta nueva no es de hace años; la mesa puede pensar que hay alguien durmiendo ahora en la celda. Además la lista y el ticket de hace nueve años están bajo la almohada sin que nadie los haya movido, en una celda que los guías enseñan."
+      ],
+      "arreglo": [
+        "Cambiar «nueva» por «gruesa, descolorida, doblada con cuidado militar» y quitar «alguien dormía acá hace poco». Explicar en una línea por qué sigue ahí la lista (la manta y la lista están en un hueco bajo el catre que sólo se ve con un éxito de Consciencia)."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        15,
+        18
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Acto 2 y el canon dicen que hay tres durmientes dados de alta en la ciudad (estación, Atarazanas, calabozo 1). Acá aparece un cuarto en la capilla («el que reza en la capilla salió de acá», D12) con las mismas balizas del Acto 2 («Cuidar al durmiente sin pedir nada», «Tratar al durmiente como sujeto de estudio»), con idéntico texto. No dice si es el mismo, si se acumulan ni cómo se compagina con la ambulancia a las dos noches. «Algo lo trae todas las mañanas» no tiene quién ni cómo; D12 sugiere que sale de la celda 4."
+      ],
+      "arreglo": [
+        "Decidir si el de la capilla reemplaza a uno de los tres (el del calabozo o Atarazanas) o si es el cuarto y entonces actualizar canon y Acto 2. Que las balizas se den una sola vez por durmiente y que D1 remita a las reglas del Acto 2 en vez de repetirlas. Aclarar quién lo trae: «un ghoul lo deja en el banco a las nueve y lo retira a las doce»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        159,
+        163
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Los matones del auto negro: «Si los matones los vieron entrar, siguen a uno de los PJs al salir. Perderlos exige Astucia + Callejeo (dif. 2).» No dice cómo saben los matones de la visita, qué pasa si no los pierden (¿los llevan al piso de Elías? ¿+Peligro?) ni qué hacen si los PJs no los ven. También D13 es la sala más tensa de la visita y está al final de un recorrido que la mesa puede no hacer en ese orden."
+      ],
+      "arreglo": [
+        "Fallo en Callejeo: los matones anotan dónde duerme el PJ, escalón de presión +1 sobre su Piedra de Toque. Poner un resumen de «Al salir» en D1 o en una nota de la unidad. Aclarar que el auto puede estar ahí o no, según el Peligro de la Célula."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        52,
+        52
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La mayoría de las tiradas no dicen qué da el fallo: D4 Academicismo, D5 Consciencia, D6 Ocultismo y Persuasión con la guía, D7 Academicismo, D8 Investigación, D9, D11 traducir, D12 Investigación/Tecnología, D13 Consciencia y Callejeo (perder a los matones). La guía de estilo lo marca como un hueco. D7, que da el dato clave del Plan (el hospital unido a la cripta), no dice si se puede reintentar ni qué pasa si fallan. D13: perder a los matones no dice qué cuesta fallar."
+      ],
+      "arreglo": [
+        "Agregar en cada tirada una frase de fallo: «Con fallo, es una lápida más; se puede releer con más tiempo a costa de una visita guiada», «con fallo en D13, los matones los siguen hasta la parada: +1 Peligro y no se puede ir al piso de Elías esa noche». Marcar cuándo se reintenta."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        13,
+        20
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Dónde entran los visitantes no cierra. D1: «El portón cede… la luz de la calle»; D13: la entrada habitual de los visitantes es una «puerta de madera claveteada que da a la calle» desde la galería sur, con mesa de entradas. El sector dice que el portón tiene la cámara sobre el dintel y que Julián barre «la puerta». D6 y D9 hablan de visitas guiadas y de guías que cuentan la leyenda, y D7 de «un guarda»; ninguno aparece en D13 ni en el canon. No hay dato de cuántos turistas hay ni si D2 y las celdas están abiertas al público."
+      ],
+      "arreglo": [
+        "Un bloque inicial «La visita de día» con: por dónde se entra (cuál puerta tiene la cámara), quién hay (Julián, el guía de las doce, turistas), qué salas se pueden recorrer libremente y cuáles están vedadas (D2, D12). Unificar guía/guarda/jubilado con Julián o con un segundo PNJ con nombre."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        60,
+        67
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "D5: la caja de lectura dice que el pozo «exhala un aliento frío», pero Qué hay dice «una corriente de aire tibio con olor a desinfectante». La tapa es «de hierro oxidada» (leer) y «remachada» (Qué hay), y el texto propone «arrojar algo por la boca del pozo» y dejar caer cosas sin decir cómo se abre la tapa, ni qué tirada. La radio no figura en ninguna parte del equipo. El crítico da «seis respiraciones dormidas»: el canon dice que son seis (cinco con la transferencia), el texto no lo recuerda."
+      ],
+      "arreglo": [
+        "Unificar «frío» o «tibio». Agregar que la tapa se levanta con Fuerza + Atletismo (dif. 2) y qué ruido hace de día y de noche, o que tiene una trampilla chica. Decir que se necesita una radio o un cable. Añadir «cinco si ya corrió la transferencia»."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        123,
+        126
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "D10: la celda tiene «cientos de pequeñas marcas en grupos de siete, una cuenta de semanas» y una «manta nueva». La página atribuye la celda a la célula de Huelin antes de bajar (una noche) y a Elías «cuando volvió solo, años después», pero las marcas son de años y la manta es reciente: ni una cosa ni la otra explica quién rayó la cal. El canon dice además que Elías de día no sale, ni al convento; una manta «nueva» de alguien que durmió ahí hace poco no cierra con Elías."
+      ],
+      "arreglo": [
+        "Decidir quién rayó la cal (la célula espiando durante semanas, o Mara, o una novicia) y quién dejó la manta (Elías de madrugada, o un durmiente de Somnia que se esconde); quitar «dormía acá hace poco» o explicarlo."
+      ]
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        64,
+        160
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Casi todas las salas siguen el mismo esquema: una tirada de dif. 2 que «revela un detalle». No hay orden sugerido de recorrido, ni reloj de la visita, ni presión creciente (visitantes, Julián, matones). La revelación central (la madre no duerme, el hospital pegado) llega a mitad de recorrido y no escala. Las cuatro celdas pesan como D2 y D3, que son las que sostienen el Plan. Falta una sala con tensión real: nada de lo que pasa de día pone en riesgo a la célula salvo el auto negro de D13, la última sala."
+      ],
+      "arreglo": [
+        "Proponer un recorrido de 3 o 4 salas para una visita de media hora (D1, D2, D5, D7) y dejar las celdas como extra. Poner un reloj liviano (Julián vuelve a los cinco minutos; la visita guiada de las doce) y mover la presencia de los matones al principio (D13 al lado de la entrada). Acortar D9 a D12 o fundirlas en una sala de paso."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        28,
+        32
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Forzar la puerta de día (Fuerza + Atletismo dif. 4): «hace un ruido que se oye en toda la cripta» y «esa noche el convento amanece vigilado». No dice cuántos ghouls, si hay Peligro (el lugar «Convento» da +1 Peligro y esta sala no), qué hacen la noche siguiente ni qué pasa con el fallo de la tirada ni con la ganzúa fallida."
+      ],
+      "arreglo": [
+        "Fijar: +1 Peligro, dos ghouls en el portón y uno en la sacristía esa noche, y la visita de día siguiente es imposible (Julián la cancela). Con el fallo de Atletismo, el ruido igual se oye; con la ganzúa fallida, sólo se pierde tiempo."
+      ]
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        119,
+        121
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La caja de D10 empieza «Idéntica a la anterior, pero más fría». Si la mesa entra primero en la celda 2 o la caja se lee suelta, no dice nada; depende de una caja ajena. Además «doblada con cuidado militar» interpreta en lugar de describir."
+      ],
+      "arreglo": [
+        "Reescribirla autosuficiente: «Otro cubículo de cal, más frío. La pared está descascarada en franjas verticales, como si alguien la hubiera rascado durante años. En el catre, una manta de lana gruesa, doblada en cuatro.» y terminarla en un detalle que invite a tocar algo."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        147,
+        152
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La minicámara de D12 promete más de lo que da: «dejarla y usarla más tarde para meter ruido en la red de la planta vieja» no tiene tirada ni efecto (el enfoque «Datos, Aparatos y Química» del Plan pide aislar el rack). Dos tiradas se pisan (Investigación para el cable, Tecnología para la cámara). Desconectarla no dice si Somnia lo nota. «La presión … sube un escalón esa semana» no dice sobre quién (¿todos?) ni cómo encaja en la escalera del Acto 2."
+      ],
+      "arreglo": [
+        "Una sola tirada (Astucia + Tecnología dif. 2) con: éxito, la ven y deciden; fallo, la cámara los graba. Si la dejan, ahorra una tirada del Plan de Datos (aislar el rack sin tirada). Si la desconectan, Somnia ve el corte y +1 Peligro. La presión sube sobre los PJ cuya cara quedó grabada, un escalón."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        27,
+        163
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Casi todas las tiradas de información (D2 Investigación, D4, D5, D6, D7, D8, D9, D12, D13) sólo dicen qué da el éxito; el fallo y el crítico no están. Para datos que sostienen el Plan (D7, D2) la mesa se queda sin la información si falla, y no se dice si puede reintentar. La regla del proyecto es «un fallo que no dice qué pasa es un hueco»."
+      ],
+      "arreglo": [
+        "Una línea por tirada clave: «Con fallo, lo encuentran igual pero [coste]» o «pueden probar otra visita». Pensar el fallo como pérdida de tiempo (Julián vuelve) o de sigilo en vez de nada."
+      ]
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        45,
+        104
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "D4, D6, D7 y D8 funcionan igual: la caja, una tirada dif. 2 y un dato de lore sobre la priora o el hospital. Cinco salas sin amenaza, sin PNJ vivo y sin elección con costo entre las salas útiles para el Plan (D2, D3, D5) y las dos mejores escenas (D10, D12). Tampoco hay ningún «¿Y si…?» en toda la unidad."
+      ],
+      "arreglo": [
+        "Unir D4 con D6 en un solo dato («la priora que no envejece»), poner un PNJ vivo en el claustro (Julián que barre, la guía con su grupo) con una elección con coste y añadir al menos tres «¿Y si…?» (matan a un matón, atacan a Julián, bajan de día)."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        19,
+        19
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Si un PJ la reconoce, que se le erice la piel» y «este capitel le devuelve el escalofrío» (79) dicen qué siente el PJ y suenan a prosa de novela para el Narrador. «Este hallazgo es oro para el Plan» (89) es floritura."
+      ],
+      "arreglo": [
+        "«Si un PJ la reconoce, pedile una tirada de Compostura» o simplemente «Describí el escalofrío». «Este hallazgo confirma que hay dos accesos a la cripta.»"
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        43,
+        43
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Recordale a la mesa, por boca de Elías o de un recuerdo…»: Elías no está en el convento de día (canon), así que sólo puede ser un recuerdo. Además «la regla de sangre» no está definida."
+      ],
+      "arreglo": [
+        "«Recordale a la mesa lo que dijo Elías: nunca se baja sin un plan para el amanecer.»"
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        115,
+        115
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La medalla de plata «puede tener valor más adelante en la crónica» y «en manos de un Imbuido futuro» son vaguedades sin decisión: no dice cómo se funde la bala, ni quién, ni cuánto cuesta, ni si sirve contra Marcos."
+      ],
+      "arreglo": [
+        "Cerrar con una regla: «Con ella y un banco de trabajo se hace una bala de plata (Artesanía, dif. 3), pero no sirve contra Marcos» o quitar el comentario."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        135,
+        139
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La inscripción «La madre no duerme. La madre bebe» y el comentario «Sor Anunciación se alimenta desde hace siglos» chocan con el canon, que la deja en letargo dentro de un relicario conectado a los durmientes durante cuatrocientos años. Puede leerse como que se alimentaba de las novicias antes del letargo, pero no se aclara. D11 además leer: «Cuando la luz de la linterna recorre la madera» supone que los PJ llevan linterna."
+      ],
+      "arreglo": [
+        "Aclarar: «antes de dormirse, se alimentó de las novicias; Somnia sólo la despertó con otro método». En la caja: «Con la luz de una linterna, ven…» o «Si alguien alumbra, ven…»."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        53,
+        137
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Mezcla «acá» y «aquí» en el texto para el Narrador (D4: «Desde aquí se ve casi todo el patio», «Aquí encerraban»). «1 de Voluntad superficial» usa «Voluntad» donde el término del proyecto es Fuerza de Voluntad. «No hay daño, pero le cuesta 1 de Voluntad» se contradice a sí mismo."
+      ],
+      "arreglo": [
+        "Un solo «acá». Escribir «1 punto de Fuerza de Voluntad superficial» y «no hay daño de Salud»."
+      ]
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        130,
+        133
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La caja de D11 da por hecho que el grupo tiene linterna («cuando la luz de la linterna recorre la madera, ven …»). Si nadie llevó, la caja no funciona y el Narrador no puede dar los arañazos, que son la pista."
+      ],
+      "arreglo": [
+        "«En la penumbra, al fondo de la celda, la cara interior de la puerta se ve llena de arañazos» o «con luz, se ven»."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        105,
+        116
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "D9: tirada a dif. 1 para encontrar una medalla (trivial); «@item{antorcha|antorcha}, si se combinan con alcohol o aerosol» no se entiende; «puede tener valor más adelante» no promete nada. La sala no ofrece nada que hacer salvo «esconder algo»."
+      ],
+      "arreglo": [
+        "Cortar la tirada (la medalla está a la vista bajo el catre) o ligarla a algo del Acto 3. Decir en una frase para qué sirven los cirios (+1 dado con fuego en la cripta o antorchas sin tirada)."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [
+        77,
+        78
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La guía de D6 y el durmiente de D1 no tienen tic de voz ni una frase de ejemplo; es lo único que el Narrador tiene que inventar para dos PNJ que hablan en escena. Sólo la frase de Elías en D10 suena a persona."
+      ],
+      "arreglo": [
+        "Una frase de cada uno: el durmiente («Ella reza. Me pide que vuelva»), la guía («Eso lo dicen los libros; yo os cuento lo que me contó mi abuela»)."
+      ]
+    }
+  ],
+  "sha": "09478b68055386e8",
+  "lo_mejor": [
+    "Los objetos con historia y costo humano: la lista de la celda 2 con el «¿plan para el sol?» que Elías reconoce como letra de Mara, el colchón con etiqueta de inventario y las marcas de camilla de la celda 4, el cirio de la bajada que todavía guarda el calor y las huellas de zapatilla en los peldaños. Los capiteles con la mujer que no envejece, el arañazo en la puerta de la celda 3 y el efecto de Voluntad por quedarse solo adentro dan ganchos jugables y construyen el tono por acumulación, sin adjetivos.",
+    "D10 y D12 son las mejores salas: la lista de Mara «¿plan para el sol?» y la reacción de Elías («Lo escribió con signo de pregunta. Nunca lo contestamos») son humanas y útiles para la regla del amanecer, y el colchón con la etiqueta de inventario de Somnia ata el convento con la clínica sin un monólogo. También funcionan el durmiente que reza un latín «que no sabe hablar», los capiteles de la mujer que no envejece y la celda de castigo con «La madre no duerme. La madre bebe»."
+  ]
+}

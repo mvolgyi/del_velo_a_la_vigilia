@@ -14,7 +14,7 @@
       "nombre": "Artefacto quemado",
       "camino": "iluminado",
       "icono": "icons/svg/explosion.svg",
-      "descripcion": "<p>La tirada de un Artefacto terminó en Desesperación total y el prototipo se quemó. <strong>Anotá en el nombre del estado qué Artefacto es.</strong> Queda inservible hasta una escena de taller completa y una tirada de Inteligencia + Tecnología o Artesanía (dif. 3). Si el fallo ocurrió en manos del Iluminado, la cronista puede añadir 1 de daño superficial.</p>",
+      "descripcion": "<p>La tirada de un Artefacto terminó en Desesperación total y el prototipo se quemó. <strong>Anotá en el nombre del estado qué Artefacto es.</strong> Queda inservible hasta una escena de taller completa y una tirada de Inteligencia + Tecnología o Artesanía (dif. 3). Si el fallo ocurrió en manos del Iluminado, el Narrador puede añadir 1 de daño superficial.</p>",
       "bonuses": []
     },
     {
@@ -58,7 +58,7 @@
       "nombre": "Sin el régimen",
       "camino": "modificado",
       "icono": "icons/svg/degen.svg",
-      "descripcion": "<p>El Modificado no consiguió o no preparó sus inmunosupresores entre historias. <strong>Todas las Modificaciones e injertos operan a −1 dado</strong> y la cronista puede pedir chequeos de Resistencia + Aguante ante síntomas de rechazo.</p>",
+      "descripcion": "<p>El Modificado no consiguió o no preparó sus inmunosupresores entre historias. <strong>Todas las Modificaciones e injertos operan a −1 dado</strong> y el Narrador puede pedir chequeos de Resistencia + Atletismo ante síntomas de rechazo.</p>",
       "bonuses": [
         { "source": "Sin régimen", "value": "-1", "paths": ["dvv-mod", "dvv-gen2"], "displayWhenInactive": false, "activeWhen": { "check": "always", "path": "", "value": "" } }
       ]
@@ -68,7 +68,7 @@
       "nombre": "Ojo Compuesto activo",
       "camino": "gen2",
       "icono": "icons/svg/eye.svg",
-      "descripcion": "<p>Durante la escena: <strong>+2 dados a Percepción</strong> (lee labios, oye a través de paredes finas, reconoce perfumes). El precio propio: <strong>−2 dados para resistir ataques sensoriales</strong>; un flash, una sirena o un grito cercano aturden un turno (Compostura + Aguante, dif. 2). Con la mejora <em>Filtro</em> el penalizador desaparece.</p>",
+      "descripcion": "<p>Durante la escena: <strong>+2 dados a Percepción</strong> (lee labios, oye a través de paredes finas, reconoce perfumes). El precio propio: <strong>−2 dados para resistir ataques sensoriales</strong>; un flash, una sirena o un grito cercano aturden un turno (Compostura + Atletismo, dif. 2). Con la mejora <em>Filtro</em> el penalizador desaparece.</p>",
       "bonuses": [
         { "source": "Ojo Compuesto", "value": "2", "paths": ["skills.awareness"], "displayWhenInactive": false, "activeWhen": { "check": "always", "path": "", "value": "" } }
       ]
@@ -78,7 +78,7 @@
       "nombre": "Malla Subdérmica activa",
       "camino": "gen2",
       "icono": "icons/svg/shield.svg",
-      "descripcion": "<p>Durante la escena: <strong>Armadura 2</strong>. Cada turno convierte hasta 2 puntos de daño entrante de agravado a superficial, o de superficial a nada. Se apila con chaleco (cronista mediante). Precio propio: dolor amortiguado, <strong>−1 dado a tacto fino y a Medicina sobre sí mismo</strong>; si la malla convirtió 4+ puntos en la escena, 1 de daño superficial al terminar (salvo con <em>Tejido Sordo</em>).</p>",
+      "descripcion": "<p>Durante la escena: <strong>Armadura 2</strong>. Cada turno convierte hasta 2 puntos de daño entrante de agravado a superficial, o de superficial a nada. Se apila con chaleco (si el Narrador lo permite). Precio propio: dolor amortiguado, <strong>−1 dado a tacto fino y a Medicina sobre sí mismo</strong>; si la malla convirtió 4+ puntos en la escena, 1 de daño superficial al terminar (salvo con <em>Tejido Sordo</em>).</p>",
       "bonuses": [
         { "source": "Malla Subdérmica", "value": "-1", "paths": ["skills.medicine"], "displayWhenInactive": false, "activeWhen": { "check": "always", "path": "", "value": "" } }
       ]

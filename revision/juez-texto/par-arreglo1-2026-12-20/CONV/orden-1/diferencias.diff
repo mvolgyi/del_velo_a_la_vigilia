@@ -1,0 +1,211 @@
+--- X.md
++++ Y.md
+@@ -4,5 +4,5 @@
+ prefijo: D
+ nombre: El convento desconsagrado
+-intro: El viejo convento de la orden en el casco antiguo de Málaga, abierto a visitas de día y vacío de culto desde hace décadas (Acto 2, escena "La Capilla, de Día"). Debajo, detrás de una puerta de piedra en la sacristía, duerme la cripta del Acto 3.
++intro: El viejo convento de la orden en el casco antiguo de Málaga, abierto a visitas de día y vacío de culto desde hace décadas (Acto 2, escena «La capilla, de día»). Debajo, detrás de una puerta de piedra en la sacristía, duerme la cripta del Acto 3.
+ ---
+ 
+@@ -11,12 +11,18 @@
+ 
+ :::leer
+-El portón cede con un quejido y la luz de la calle se queda en el umbral. Adentro hace frío, aunque afuera el sol rompe las piedras. Doce filas de bancos oscuros miran a un altar de piedra pelado, sin mantel ni imagen. En el último banco, una sola persona reza en voz baja, sin levantar la cabeza.
++El portón cede con un quejido y la luz de la calle se queda en el umbral. Adentro hace frío, aunque afuera el sol rompe las piedras. Doce filas de bancos de madera ennegrecida miran a un altar de piedra sin mantel ni imagen. En el último banco, una sola persona reza en voz baja, sin levantar la cabeza.
+ :::
+ 
+-**Qué hay.** La nave, los bancos, una pila de agua bendita seca junto al portón y el altar desnudo al norte. La persona del último banco es un @npc{durmiente|durmiente dado de alta}: pálido, con marcas de vías en los brazos, repite una oración en un latín que no sabe hablar. No recuerda cómo llegó; "algo" lo trae todas las mañanas.
++**Qué hay.** La nave, los bancos, una pila de agua bendita seca junto al portón y el altar desnudo al norte. En el último banco está el @npc{durmiente|durmiente dado de alta}: el mismo que duerme frente a la estación María Zambrano. Viene cada mañana, solo, sin saber por qué, y vuelve a la estación antes del mediodía. Pálido, con marcas de vías y la pulsera de Somnia, repite una oración en un latín que no sabe hablar. No recuerda su nombre. Si le hablan: «Ella reza. Me pide que vuelva».
+ 
+-**Qué pasa.** El Limpiador siente el peso del lugar apenas cruza el portón. Quien se quede a solas frente al altar y rece puede tirar @tirada{attributes.resolve+skills.occult|2|Resolución + Ocultismo (dif. 2)}: con un éxito gana ⚑{fe|+1|Rezar a solas en el altar}; con un crítico, una vela apagada sobre el altar se enciende por un segundo y vuelve a apagarse, un guiño de los Heraldos. Ayudar al durmiente sin pedir nada a cambio (llevarlo a su casa, a un hospital) cuenta como cuidarlo: ⚑{fe|+1|Cuidar al durmiente sin pedir nada}. Usarlo para sacarle información o sangre, ⚑{metodo|+1|Tratar al durmiente como sujeto de estudio}.
++**Qué pasa.** El Limpiador reconoce el olor a cera y piedra húmeda apenas cruza el portón, sin tirada. Quien rece a solas frente al altar tira @tirada{attributes.resolve+skills.occult|2|Resolución + Ocultismo (dif. 2)}: con éxito, ⚑{fe|+1|Rezar a solas en el altar}; con fallo, silencio y la sensación de que alguien escucha desde abajo. Con un crítico, una vela apagada del altar se enciende un segundo: un guiño de los Heraldos. Cuidar al durmiente sin pedir nada: ⚑{fe|+1|Cuidar al durmiente sin pedir nada}. Usarlo para sacarle información o sangre: ⚑{metodo|+1|Tratar al durmiente como sujeto de estudio}. Reglas y costo, en el Acto 2 («El durmiente dado de alta»). Las balizas del convento se ganan una vez por cazador.
+ 
+-**Para el Narrador.** El durmiente reza la misma oración que el Limpiador escuchó detrás de la puerta de piedra de Somnia. Si un PJ la reconoce, que se le erice la piel. Salidas: el portón al sur, la sacristía al este y la puerta lateral a la galería oeste.
++**Para el Narrador.** El durmiente reza la misma oración que el Limpiador oyó detrás de la puerta de piedra de Somnia: si un PJ la reconoce, describí el escalofrío y nada más. Salidas: el portón al sur, la sacristía al este y la puerta lateral a la galería oeste (D4).
++
++**De día.** Julián, el conserje de la fundación, abre a las diez, no cobra entrada ni pide documentos y deja abiertos la capilla, el claustro y las celdas. Al que pide rezar lo deja solo cinco minutos y sale a barrer la puerta (D13). La cámara del dintel graba a todos, pero nadie mira la grabación salvo que esa noche alguien toque el portón. Julián cree que el durmiente es un vagabundo piadoso.
++
++**De noche.** Cerrado y vacío: ni Julián ni el durmiente. Un ghoul de la fundación, con chaleco, mira el portón desde la calle cada media hora; la cámara graba la calle, no el interior. Se entra por la tapia del callejón (D13). Una visita de noche antes del Acto 3 es una salida para el reloj de la Vigilia; si el ghoul los ve, +1 Peligro. A las once, el ghoul de los cirios sube hasta detrás de la puerta de piedra (D3).
++
++**¿Y si se llevan al durmiente?** Va sin resistirse. Julián no pregunta («Mejor, pobre hombre»), pero Somnia sí: la ambulancia a las dos noches del Acto 2.
+ 
+ # D2. Sacristía {sala: Sacristía}
+@@ -26,9 +32,11 @@
+ :::
+ 
+-**Qué hay.** La cómoda de ornamentos guarda casullas comidas por la polilla, cabos de cirio y, en el último cajón, una botella de vidrio con agua bendita de antes de la desacralización (@item{agua-bendita|agua bendita}). La puerta de piedra tiene, contra toda lógica, una cerradura moderna de seguridad. Investigarla con @tirada{attributes.intelligence+skills.investigation|2|Inteligencia + Investigación (dif. 2)} revela gotas de cera fresca en el umbral y un olor a desinfectante de hospital que se cuela por la rendija: alguien la usa.
++**Qué hay.** La cómoda guarda casullas comidas por la polilla y, en el último cajón, una botella de vidrio con agua bendita de antes de la desacralización (@item{agua-bendita|agua bendita}). La puerta de piedra tiene, contra toda lógica, una cerradura moderna de seguridad. La sacristía no tiene llave y Julián no la vigila.
+ 
+-**Qué pasa.** Quien apoye la oreja en la piedra oye los rezos: una voz de mujer, seca, en latín, que no respira entre frase y frase. El Limpiador la reconoce sin dudar. La puerta está cerrada con llave y, además, trabada desde abajo con una barra; forzarla de día exige @tirada{attributes.strength+skills.athletics|4|Fuerza + Atletismo (dif. 4)} y hace un ruido que se oye en toda la cripta.
++**Qué pasa.** Quien apoye la oreja en la piedra oye una voz de mujer, seca, en latín, que no respira entre frase y frase: el Limpiador la reconoce. Mirar la puerta con @tirada{attributes.intelligence+skills.investigation|2|Inteligencia + Investigación (dif. 2)}: con éxito, cera fresca en el umbral y olor a desinfectante por la rendija (alguien la usa); con fallo, una puerta vieja con cerradura nueva. Ganzuarla con @tirada{attributes.dexterity+skills.larceny|3|Destreza + Latrocinio (dif. 3)}: con éxito, la cerradura cede, la puerta se mueve un dedo y topa con algo pesado del otro lado, una barra puesta desde abajo, que desde arriba no se levanta; es lo que necesita saber el Plan. Con fallo, la ganzúa rasca y suena. Forzarla con @tirada{attributes.strength+skills.athletics|4|Fuerza + Atletismo (dif. 4)}: con éxito, la barra salta y la puerta cede; con fallo, no cede, pero el golpe se oye igual. Forzarla, con o sin éxito, es +1 Peligro: los @npc{ghoul-somnia|ghouls} de abajo la oyen, Julián llama a la fundación, esa noche hay dos ghouls en el portón y uno en la sacristía, y no hay visita al día siguiente.
+ 
+-**Para el Narrador.** Abrirla de día alerta a los @npc{ghoul-somnia|ghouls} que custodian la cripta; esa noche el convento amanece vigilado. Es mejor que la mesa lo sepa como información para el Plan: la cerradura se puede ganzuar (@tirada{attributes.dexterity+skills.larceny|3|Destreza + Latrocinio (dif. 3)}), pero la barra solo se levanta desde abajo.
++**Para el Narrador.** Salidas: la capilla (D1), la galería oeste (D4) y, al este, la puerta de piedra que baja a D3. De noche los rezos se oyen sin apoyar la oreja; a las once se oyen pasos que suben y cirios que se cambian durante diez minutos: esa es la ventana.
++
++**¿Y si Julián los sorprende?** No grita: los saca por las buenas («Eh, que eso no se toca, hijos, que esto es BIC»). Una excusa creíble, @tirada{attributes.manipulation+skills.subterfuge|2|Manipulación + Subterfugio (dif. 2)}, lo calma; con fallo, avisa a la fundación: +1 Peligro y no hay visita al día siguiente.
+ 
+ # D3. Bajada a la cripta {sala: Bajada a la cripta}
+@@ -38,33 +46,35 @@
+ :::
+ 
+-**Qué hay.** La escalera de piedra que baja a la cripta (transición a la escena de la cripta, sala E1). La barra de hierro que traba la puerta descansa en dos ganchos del lado de abajo. En los peldaños, las huellas de zapatillas de goma de alguien que sube y baja todas las noches.
++**Qué hay.** La escalera de piedra que baja a la cripta (transición a la escena de la cripta, sala E1). La barra de hierro que traba la puerta descansa en dos ganchos del lado de abajo, o rota en el piso si la forzaron. En los peldaños, huellas de zapatillas de goma de alguien que sube y baja todas las noches.
+ 
+-**Qué pasa.** De día solo se llega acá si se forzó la puerta de la sacristía; en el Acto 3 es una de las dos entradas posibles a la cripta (la otra es el pasillo lateral desde la planta vieja de Somnia). Contar las marcas de cera y las huellas con @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación (dif. 2)} revela la rutina: un ghoul cambia los cirios cada noche cerca de las once. Saberlo da a la célula una ventana para bajar sin cruzarse con él.
++**Qué pasa.** De día solo se llega acá si se forzó la puerta de la sacristía (D2); en el Acto 3 es una de las dos entradas posibles a la cripta (la otra es el pasillo lateral desde la planta vieja de Somnia). Contar las marcas de cera y las huellas con @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación (dif. 2)}: con éxito, la rutina: un ghoul sube hasta detrás de la puerta y cambia los cirios cada noche cerca de las once; con fallo, las huellas están pisadas. Saber la hora da una ventana para bajar sin cruzarse con él.
+ 
+-**Para el Narrador.** Recordale a la mesa, por boca de Elías o de un recuerdo, la regla de sangre: nunca se baja a la cripta sin un plan para el amanecer. Si alguien quiere bajar ya, que se encuentre con el frío y con los rezos cada vez más claros, y que decida.
++**Para el Narrador.** Recordale a la mesa lo que dijo Elías: nunca se baja a la cripta sin un plan para el amanecer. Salidas: la puerta de piedra, arriba (D2); la cripta, abajo (E1).
++
++**¿Y si bajan de día?** Es jugar el Acto 3 de día y sin reloj del amanecer. Marcos no está, pero los ghouls de E2 oyeron la puerta y esperan. Sor Anunciación tiene el sueño liviano: el primer durmiente desconectado la despierta, con el trato en la boca. Julián llama a la fundación y a la cuarta ronda hay dos matones en la capilla. Salir con los durmientes por el portón, a plena luz, es +2 Peligro y la Policía Local. Elías no baja. Desarrollo en el Acto 3 («¿Y si bajan de día?»).
+ 
+ # D4. Galería oeste {sala: Galería oeste}
+ 
+ :::leer
+-La galería del claustro se abre a la luz del patio por una arcada de piedra blanca. El piso está hecho de lápidas lisas, con nombres borrados por siglos de pasos. Desde la capilla y la sacristía salen dos puertas bajas que dan acá.
++La galería del claustro se abre a la luz del patio por una arcada de piedra blanca. El piso está hecho de lápidas lisas, con los nombres borrados por siglos de pasos. Desde la capilla y la sacristía salen dos puertas bajas que dan acá.
+ :::
+ 
+-**Qué hay.** El tramo que une la capilla y la sacristía con el claustro. Bajo los pies, las lápidas de las monjas de la orden. Una de ellas, frente a la puerta de la sacristía, no tiene nombre: solo una cruz y una fecha, 1631. Leerla con atención exige @tirada{attributes.intelligence+skills.academics|2|Inteligencia + Academicismo (dif. 2)}: la inscripción dice que debajo descansa la priora, pero la lápida es un cenotafio, sin enterramiento.
++**Qué hay.** El tramo que une la capilla y la sacristía con el claustro. Bajo los pies, las lápidas de las monjas de la orden. Una de ellas, frente a la puerta de la sacristía, no tiene nombre: solo una cruz, «† 1631», la palabra «PRIORA» y una línea en latín. Leerla con @tirada{attributes.intelligence+skills.academics|2|Inteligencia + Academicismo (dif. 2)}: con éxito, la línea es la fórmula de los cenotafios, «HIC NON IACET» (aquí no yace), y la losa, floja en una esquina, no tapa nada. Con fallo, es una lápida más; se puede volver a leer con más tiempo en otra visita.
+ 
+-**Qué pasa.** Es el corredor natural para moverse sin pasar por la nave. Un PJ que quiera vigilar la sacristía sin ser visto puede apostarse acá, a la sombra de la arcada (@tirada{attributes.dexterity+skills.stealth|2|Destreza + Sigilo (dif. 2)}). Desde aquí se ve casi todo el patio. Salidas: capilla, sacristía, patio y las esquinas hacia las galerías norte y sur.
++**Qué pasa.** Es el corredor natural para moverse sin pasar por la nave. Quien quiera vigilar la sacristía sin ser visto puede apostarse en la sombra de la arcada con @tirada{attributes.dexterity+skills.stealth|2|Destreza + Sigilo (dif. 2)}: con éxito, nadie lo nota; con fallo, Julián, que barre cerca, lo saluda y se queda charlando.
+ 
+-**Para el Narrador.** El cenotafio de 1631 es de @npc{sor-anunciacion|Sor Anunciación}. La orden la dio por muerta ese año; ella nunca se fue. Si la mesa cruza este dato con el registro del refectorio (D7), entiende la edad de lo que duerme abajo.
++**Para el Narrador.** El cenotafio de 1631 es de @npc{sor-anunciacion|Sor Anunciación}: la orden la dio por muerta ese año y ella nunca se fue. El dato pesa junto al registro del refectorio (D7). Desde acá se ve casi todo el patio. Salidas: la capilla, la sacristía, el patio (D5) y las esquinas hacia las galerías norte (D6) y sur (D13).
+ 
+ # D5. Patio del claustro {sala: Patio del claustro}
+ 
+ :::leer
+-Grava blanca que cruje, el cielo cuadrado recortado por los tejados y, en el centro, un pozo seco con una tapa de hierro oxidada. Hace calor acá; es el único lugar del convento donde el sol pega de lleno. Aun así, el pozo exhala un aliento frío.
++Grava blanca que cruje, el cielo cuadrado recortado por los tejados y, en el centro, un pozo seco con una tapa de hierro oxidada. Hace calor acá: es el único lugar del convento donde el sol pega de lleno. Aun así, el pozo exhala un aliento tibio, fuera de lugar bajo este sol.
+ :::
+ 
+-**Qué hay.** El patio abierto del claustro y el pozo, con su tapa remachada. La grava muestra senderos de turistas. Quien se acerque al brocal y preste atención nota con @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)} que del pozo sube una corriente de aire tibio con olor a desinfectante, y que al fondo, muy lejos, se oye el pitido intermitente de un monitor médico.
++**Qué hay.** El patio abierto del claustro y el pozo, con su tapa remachada. La grava muestra senderos de turistas. Quien se acerque al brocal y preste atención tira @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)}: con éxito, nota que sube una corriente de aire tibio con olor a desinfectante y, muy al fondo, oye el pitido intermitente de un monitor y cuenta las respiraciones: seis durmientes (cinco, si ya corrió la transferencia de Salas). Con fallo, solo el aire y un pitido que no sabe ubicar.
+ 
+-**Qué pasa.** El pozo es un antiguo respiradero de la cripta, demasiado angosto para un adulto. No sirve para bajar, pero sirve para escuchar y para dejar caer cosas: un PJ que se quede acá durante el Acto 3 puede oír lo que pasa en la cámara del relicario y avisar por radio, o arrojar algo por la boca del pozo. Con un crítico en la tirada anterior, el Limpiador distingue entre los pitidos el ritmo de seis respiraciones dormidas: seis durmientes.
++**Qué pasa.** El pozo es un antiguo respiradero de la cripta, demasiado angosto para un adulto. La tapa se levanta con @tirada{attributes.strength+skills.athletics|2|Fuerza + Atletismo (dif. 2)} o con una palanca. De día no vale la pena: desde la galería se oye el golpe y Julián se asoma. De noche, tapa levantada, el pozo sirve para escuchar la cámara del relicario (con una radio de mano, para avisar a los que bajan) y para dejar caer fuego o gasoil por la reja de la bóveda: el fondo da sobre la cámara (E4), y lo que baje cae sobre quien pase debajo. Qué da el fuego, en el Acto 3.
+ 
+-**Para el Narrador.** El pozo es una oportunidad táctica para un plan de Fe o de Método. Que sirva para una sola jugada, no para ganar la pelea desde arriba.
++**Para el Narrador.** El pozo encaja en «Fuego, Fe y Sacrificio» (alguien arriba con fuego) y en «Datos, Aparatos y Química» (un oído en la cámara con la radio). Que sirva para una sola jugada, no para ganar la pelea desde arriba. De noche, en silencio, los pitidos se oyen desde el brocal sin levantar la tapa. Salidas: las galerías oeste (D4), norte (D6), este (D8) y sur (D13).
+ 
+ # D6. Galería norte {sala: Galería norte}
+@@ -74,21 +84,21 @@
+ :::
+ 
+-**Qué hay.** El paso entre la galería oeste, la este y el refectorio, cuya puerta está a mitad de recorrido. Los capiteles cuentan la historia de la orden en piedra. Examinarlos con @tirada{attributes.intelligence+skills.occult|2|Inteligencia + Ocultismo (dif. 2)} revela un detalle que los guías no mencionan: la mujer de la lámpara aparece en todos los capiteles, desde la fundación hasta el último, tallado un siglo después, sin envejecer.
++**Qué hay.** El paso entre las galerías oeste y este, con la puerta del refectorio a mitad de recorrido. Los capiteles cuentan la historia de la orden en piedra. Examinarlos con @tirada{attributes.intelligence+skills.occult|2|Inteligencia + Ocultismo (dif. 2)}: con éxito, un detalle que la visita no menciona: la mujer de la lámpara aparece en todos los capiteles, desde la fundación hasta el último, tallado un siglo después, sin envejecer; con fallo, pájaros, cruces y una monja repetida.
+ 
+-**Qué pasa.** Es un tramo tranquilo, ideal para que la célula hable sin que la escuchen desde la capilla. Si hay visitas guiadas, el grupo pasa por acá cada hora y la guía cuenta la leyenda oficial: "la priora que rezaba de noche por las almas de la ciudad". Un PJ con @tirada{attributes.charisma+skills.persuasion|2|Carisma + Persuasión (dif. 2)} consigue que la guía le cuente la versión no oficial: las novicias que "se secaban" en el siglo XVII.
++**Qué pasa.** Es un tramo tranquilo, ideal para que la célula hable sin que la oigan desde la capilla. Si le piden a Julián que les cuente el convento, hace de guía y da la leyenda oficial: «La priora que rezaba de noche por las almas de la ciudad». Con @tirada{attributes.charisma+skills.persuasion|2|Carisma + Persuasión (dif. 2)} cuenta la otra versión: «Eso lo dicen los libros; yo os cuento lo que me contó mi abuela: las novicias se secaban». Con fallo, se queda con la oficial y los mira un rato más de lo necesario.
+ 
+-**Para el Narrador.** La lámpara apagada es la vela que se enciende en la capilla con un crítico. Si alguien la vio, este capitel le devuelve el escalofrío.
++**Para el Narrador.** La lámpara apagada es la vela que se enciende en la capilla (D1) con un crítico; si alguien la vio, este capitel se la devuelve. Salidas: las galerías oeste (D4) y este (D8), el refectorio (D7) y el patio (D5).
+ 
+ # D7. Refectorio {sala: Refectorio}
+ 
+ :::leer
+-Una sala larga de techo abovedado, con una mesa de roble oscuro de punta a punta y dos bancos a los lados. En la pared del fondo, un púlpito de piedra desde donde una monja leía durante las comidas. Polvo, silencio, y el eco de los propios pasos.
++Una sala larga de techo abovedado, con una mesa de roble oscuro de punta a punta y dos bancos a los lados. En la pared del fondo, un púlpito de piedra desde donde una monja leía durante las comidas. Polvo, silencio y el eco de los propios pasos.
+ :::
+ 
+-**Qué hay.** La mesa fija, los bancos y, bajo el púlpito, un arcón con el archivo de la orden que nadie se llevó: libros de profesiones, cuentas y un registro de enfermos. Revisarlo con @tirada{attributes.intelligence+skills.academics|2|Inteligencia + Academicismo (dif. 2)} da dos datos. Primero, que la firma de la priora Anunciación aparece en los libros durante más de un siglo. Segundo, que el convento tenía un hospital de la orden pegado al muro este, unido a la cripta por un pasillo: ese hospital es hoy la planta vieja de Somnia Biotech.
++**Qué hay.** La mesa fija, los bancos y, bajo el púlpito, un arcón con el archivo de la orden que nadie se llevó: libros de profesiones, cuentas y un registro de enfermos. Revisarlo con @tirada{attributes.intelligence+skills.academics|2|Inteligencia + Academicismo (dif. 2)} da dos datos. Primero, que la firma de la priora Anunciación aparece en los libros de 1512 a 1631: ciento diecinueve años, y el último año es el de su lápida. Segundo, que el convento tenía un hospital de la orden pegado al muro este, unido a la cripta por un pasillo: ese hospital es hoy la planta vieja de Somnia Biotech. Con fallo, encuentran los libros, pero no la parte útil; pueden volver en otra visita o fotografiarlos y estudiarlos en el piso de Elías, sin riesgo.
+ 
+-**Qué pasa.** Este hallazgo es oro para el Plan: confirma que hay dos accesos a la cripta y que la huida por el lado de Somnia es posible. Si la mesa ya lo sabe por el corcho de Elías, el archivo aporta el detalle de que el pasillo lateral tiene su propia puerta de piedra, que se abre hacia la cripta y se puede sostener desde el pasillo. Llevarse los libros para estudiarlos a fondo da ⚑{metodo|+1|Estudiar el archivo de la orden}.
++**Qué pasa.** Este hallazgo confirma que hay dos accesos a la cripta y que la huida por el lado de Somnia es posible. Si la mesa ya lo sabe por el corcho de Elías, el archivo agrega que el pasillo lateral tiene su propia puerta de piedra, que se abre hacia la cripta y se puede sostener desde el pasillo. Fotografiar el archivo es discreto y no da baliza. Llevarse los libros da ⚑{metodo|+1|Estudiar el archivo de la orden}, aunque es un robo de patrimonio: sacarlos sin que Julián lo vea pide @tirada{attributes.dexterity+skills.stealth|2|Destreza + Sigilo (dif. 2)}; con fallo, Julián los para en la puerta y llama a la Policía Local: +1 Peligro y los libros vuelven al arcón.
+ 
+-**Para el Narrador.** Sacar el archivo del convento sin permiso es un robo de patrimonio; un guarda puede pararlos en la puerta. Fotografiarlo es más discreto.
++**Para el Narrador.** La baliza se gana una vez por cazador. Salida: la puerta a la galería norte (D6).
+ 
+ # D8. Galería este {sala: Galería este}
+@@ -98,9 +108,9 @@
+ :::
+ 
+-**Qué hay.** El corredor de las celdas de las monjas: cuatro puertas, numeradas a cincel del uno al cuatro. Las mirillas se abren desde afuera, no desde adentro. El muro del fondo de esta galería es el que daba al antiguo hospital; donde hoy hay un muro ciego, se nota con @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación (dif. 2)} el contorno de una puerta tapiada con piedra más nueva.
++**Qué hay.** El corredor de las celdas de las monjas: cuatro puertas, numeradas a cincel del uno al cuatro. Las mirillas se abren desde afuera, no desde adentro. El muro del fondo de esta galería daba al antiguo hospital: con @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación (dif. 2)} se distingue donde hoy hay un muro ciego el contorno de una puerta tapiada con piedra, no con ladrillo. Con fallo, un muro con el revoque distinto, y nada más.
+ 
+-**Qué pasa.** Desde acá se accede a las celdas (D9 a D12) y a las esquinas hacia las galerías norte y sur. La puerta tapiada no se puede abrir, pero es la prueba física de que el convento y la clínica fueron, alguna vez, el mismo edificio. Un PJ que apoye la mano en el muro siente que está tibio, como si del otro lado hubiera una sala de máquinas.
++**Qué pasa.** La puerta tapiada no es la de la calle: es la del viejo hospital, cerrada con piedra hace un siglo y tapiada de verdad. La de la calle Gaona (sector) es otra, de ladrillo, y la abren los ghouls desde adentro. Esta es la prueba física de que el convento y la clínica fueron el mismo edificio. La piedra del muro está tibia al tacto, como si del otro lado hubiera una sala de máquinas.
+ 
+-**Para el Narrador.** Del otro lado del muro está, efectivamente, la planta vieja de Somnia. Si el Informático lleva algún aparato que capte señales, acá levanta el ruido de los racks de la clínica.
++**Para el Narrador.** Del otro lado del muro está la planta vieja de Somnia. Si el Informático lleva algún aparato que capte señales, acá levanta el ruido de los racks de la clínica. Salidas: las celdas (D9 a D12) y las esquinas hacia las galerías norte (D6) y sur (D13).
+ 
+ # D9. Celda 1 {sala: Celda 1}
+@@ -110,33 +120,33 @@
+ :::
+ 
+-**Qué hay.** El catre, el nicho con los cirios y una cruz marcada en la cal con hollín, a la altura de la cabecera. Los cirios son de buena cera y arden bien: cualquiera puede llevárselos como fuente de luz y de fuego para la cripta (@item{antorcha|antorcha}, si se combinan con alcohol o aerosol). Debajo del catre, polvo y una medalla de la orden, de plata, que un PJ encuentra con @tirada{attributes.wits+skills.awareness|1|Astucia + Consciencia (dif. 1)}.
++**Qué hay.** El catre, el nicho con los cirios y una cruz marcada en la cal con hollín, a la altura de la cabecera. Los cirios son de buena cera y arden bien: llevados a la cripta dan luz sin linterna, y atados a un palo con trapo y alcohol sirven de @item{antorcha|antorcha}. Debajo del catre, entre el polvo, una medalla de plata de la orden, a la vista.
+ 
+-**Qué pasa.** Es la celda más cercana al claustro y la que usan los guías para mostrar "cómo vivían las hermanas". Un buen lugar para esconder algo o a alguien durante una visita: con la puerta entornada, nadie mira adentro.
++**Qué pasa.** Es la celda más cercana al claustro y la que Julián muestra para enseñar cómo vivían las hermanas. Es buen lugar para esconder algo o a alguien durante una visita: con la puerta entornada, nadie mira adentro. La medalla alcanza para una sola @item{municion-plata|bala de plata}; fundirla pide un banco de trabajo y una noche, sin tirada.
+ 
+-**Para el Narrador.** La medalla de plata es pequeña pero real. En manos de un Imbuido futuro, o como pieza para fundir una @item{municion-plata|bala de plata}, puede tener valor más adelante en la crónica.
++**Para el Narrador.** Es una sala de paso con un premio chico. Llevarse cirios y medalla no cuenta como robo: Julián no los cuenta. Salidas: la galería este (D8).
+ 
+ # D10. Celda 2 {sala: Celda 2}
+ 
+ :::leer
+-Idéntica a la anterior, pero más fría. La cal de las paredes está descascarada en franjas verticales, como si alguien la hubiera rascado durante años. En el catre hay una manta de lana gruesa, nueva, doblada con cuidado militar.
++Otro cubículo de cal, más frío que el anterior. La pared está descascarada en franjas verticales, como si alguien la hubiera rascado durante años. En el catre hay una manta de lana gruesa, descolorida, doblada en cuatro. Detrás de la cabecera, la cal se abre en una grieta.
+ :::
+ 
+-**Qué hay.** Rayas en la cal: cientos de pequeñas marcas en grupos de siete, una cuenta de semanas. La manta nueva desentona: alguien dormía acá hace poco. Debajo de la almohada, un ticket de una farmacia de guardia de Huelin, con fecha de hace nueve años, y una lista escrita a mano: "linterna, sal, bengalas, estacas, ¿plan para el sol?".
++**Qué hay.** Rayas en la cal: cientos de marcas en grupos de siete, una cuenta de días y semanas. La célula del garaje de Huelin vigiló la puerta de piedra desde esta celda durante semanas, hace nueve años, y la manta es suya. En la grieta de la cal, detrás del catre, un ticket de una farmacia de guardia de Huelin, de hace nueve años, y una lista escrita a mano: «linterna, sal, bengalas, estacas, ¿plan para el sol?». Encontrarlos pide @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)}; con fallo, solo marcas y manta, y se puede volver a buscar en otra visita.
+ 
+-**Qué pasa.** Esta celda fue el puesto de observación de la célula del garaje de Huelin antes de bajar a la cripta. La manta la dejó Elías cuando volvió solo, años después, a mirar la puerta de piedra sin animarse a abrirla. Si los PJs le muestran la lista a @npc{elias-roca|Elías}, él reconoce la letra de Mara y se quiebra: "Lo escribió con signo de pregunta. Nunca lo contestamos".
++**Qué pasa.** Si le muestran la lista (el papel o una foto) a @npc{elias-roca|Elías}, en el piso, reconoce la letra de Mara y se quiebra: «Lo escribió con signo de pregunta. Nunca lo contestamos». Elías no sale de día y no va al convento: sin la lista en la mano, no hay escena.
+ 
+-**Para el Narrador.** La lista es una advertencia directa sobre la regla del amanecer, escrita por los muertos. Usala si la mesa está por bajar a la cripta sin plan de huida.
++**Para el Narrador.** La lista es una advertencia directa sobre la regla del amanecer, escrita por los muertos. Usala si la mesa está por bajar a la cripta sin un plan para el sol. Salidas: la galería este (D8).
+ 
+ # D11. Celda 3 {sala: Celda 3}
+ 
+ :::leer
+-La puerta de esta celda pesa más que las otras: tiene refuerzos de hierro del lado de adentro. Adentro no hay ventana. Cuando la luz de la linterna recorre la madera, ven que la cara interior de la puerta está llena de arañazos.
++La puerta de esta celda pesa más que las otras: tiene refuerzos de hierro del lado de adentro. Adentro no hay ventana y la penumbra se come el fondo. La cara interior de la puerta, aun así, está rayada de arriba abajo: cientos de arañazos.
+ :::
+ 
+-**Qué hay.** Una celda de castigo. Los arañazos son de uñas humanas, antiguos, y entre ellos alguien grabó en latín, con algo filoso, una frase. Traducirla pide @tirada{attributes.intelligence+skills.academics|2|Inteligencia + Academicismo (dif. 2)}: "La madre no duerme. La madre bebe". En una esquina, el catre tiene correas de cuero podridas.
++**Qué hay.** Una celda de castigo. Con luz (una linterna, la pantalla de un móvil) se ve que los arañazos son de uñas humanas, antiguos, y que entre ellos alguien grabó en latín, con algo filoso, una frase y, debajo, un nombre y una fecha: «Inés, 1612». Traducirla pide @tirada{attributes.intelligence+skills.academics|2|Inteligencia + Academicismo (dif. 2)}: con éxito, «La madre no duerme. La madre bebe»; con fallo, se entiende una sola palabra, «madre», y nada más. En una esquina, el catre tiene correas de cuero podridas.
+ 
+-**Qué pasa.** Aquí encerraban a las novicias que "oían" a la priora de noche. Un PJ que se quede solo adentro con la puerta cerrada y tire @tirada{attributes.resolve+skills.occult|2|Resolución + Ocultismo (dif. 2)} oye durante un instante, muy cerca, la misma voz seca de la sacristía. Con un fallo, se descubre arañando la puerta sin recordar cuándo empezó: no hay daño, pero le cuesta 1 de Voluntad superficial.
++**Qué pasa.** Acá encerraban a las novicias que «oían» a la priora de noche. Quien se quede solo adentro con la puerta cerrada oye, un instante y muy cerca, la misma voz seca de la sacristía, y tira @tirada{attributes.resolve+skills.occult|2|Resolución + Ocultismo (dif. 2)} para no arañar la puerta: con éxito, nada; con fallo, se descubre arañando sin recordar cuándo empezó, y pierde 1 punto de Fuerza de Voluntad (daño superficial; no hay daño de Salud).
+ 
+-**Para el Narrador.** Esta celda le confirma a la mesa que Sor Anunciación se alimenta desde hace siglos y que Somnia solo industrializó una costumbre. Es una buena escena para el Limpiador, que conoce esa voz.
++**Para el Narrador.** Antes de dormirse, Sor Anunciación se alimentó de las novicias; Somnia solo la despertó con otro método y lo industrializó. Es una buena escena para el Limpiador, que conoce esa voz. Salidas: la galería este (D8).
+ 
+ # D12. Celda 4 {sala: Celda 4}
+@@ -146,20 +156,22 @@
+ :::
+ 
+-**Qué hay.** El colchón de hospital es de Somnia: lleva una etiqueta de inventario de la clínica. Las marcas de ruedas son de una camilla, que llegó hasta acá y se fue por donde vino. Con @tirada{attributes.intelligence+skills.investigation|2|Inteligencia + Investigación (dif. 2)} encuentran, en la junta de la pared, una piedra floja que tapa una caja de luz con un interruptor y un cable de red que se pierde hacia el muro tapiado.
++**Qué hay.** El colchón de hospital es de Somnia: lleva una etiqueta de inventario de la clínica. Las marcas de ruedas son de una camilla, que llegó hasta acá y se fue por donde vino. Los durmientes «dados de alta» pasan por esta celda antes de soltarlos en la calle; el de la capilla, como los otros dos, salió de acá.
+ 
+-**Qué pasa.** Somnia usa esta celda como sala de recuperación para durmientes "dados de alta" antes de soltarlos en la calle; el que reza en la capilla salió de acá. El cable es una cámara: hay una minicámara en el marco de la puerta, apuntando al catre. El Informático la detecta con @tirada{attributes.wits+skills.technology|2|Astucia + Tecnología (dif. 2)} y puede desconectarla, o dejarla y usarla más tarde para meter ruido en la red de la planta vieja.
++**Qué pasa.** En el marco de la puerta hay una minicámara apuntada al catre. Se detecta con @tirada{attributes.wits+skills.technology|2|Astucia + Tecnología (dif. 2)}: con éxito, ven la cámara, y en una junta del muro una piedra floja que tapa una caja de luz con un interruptor y un cable de red que se pierde hacia la puerta tapiada. Apagar el interruptor o cortar el cable la desconecta, pero Somnia ve el corte: +1 Peligro. Dejarla y engancharse al cable da, desde acá, el plano de la red de la planta vieja: la mesa sabe dónde está el rack que hay que aislar para «Datos, Aparatos y Química». Con fallo, la cámara los graba: la @npc{dra-salas|Dra. Salas} ve sus caras y la presión sobre la Piedra de Toque de cada PJ que entró sube un escalón.
+ 
+-**Para el Narrador.** Si nadie detecta la cámara, la @npc{dra-salas|Dra. Salas} ve las caras de quien entró. La presión sobre sus Piedras de Toque sube un escalón esa semana.
++**Para el Narrador.** Es la sala más cercana al plan de Datos. Si nadie revisa el marco, la cámara los graba igual: es el fallo. Salidas: la galería este (D8).
+ 
+ # D13. Galería sur {sala: Galería sur}
+ 
+ :::leer
+-La galería sur desemboca en una puerta de madera claveteada que da a la calle. Por las rendijas se cuela el ruido de motos y la voz de un vendedor. Junto a la puerta, sobre una mesa plegable, un talonario de entradas y un cartel de horario de visitas.
++La galería sur desemboca en una puerta de madera claveteada que da al callejón. Por las rendijas se cuela el ruido de motos y la voz de un vendedor. Junto a la puerta, sobre una mesa plegable, un cartel con el horario de visitas, un termo y un diario abierto.
+ :::
+ 
+-**Qué hay.** La puerta del claustro a la calle, la entrada habitual de los visitantes, y la mesa del conserje: un jubilado municipal que cobra la entrada y lee el diario. Desde la puerta se ve el callejón. Un PJ que mire con @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)} detecta un auto negro estacionado en la esquina, con dos @npc{maton-somnia|matones de Somnia} adentro.
++**Qué hay.** La puerta de servicio al callejón, siempre trancada por dentro, y la mesa de Julián: un jubilado de la fundación que no cobra entrada, lee el diario y barre la puerta del portón. Dice: «Si queréis ver la capilla, a las diez, que antes no abro». Mirando por la rendija con @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia (dif. 2)}, con éxito se ve un auto negro en la esquina, con dos @npc{maton-somnia|matones de Somnia} adentro; con fallo, solo la esquina. El auto está si el Peligro de la Célula ya subió; si no, la esquina está vacía.
+ 
+-**Qué pasa.** El conserje es la puerta legal del convento: si lo tratan bien (@tirada{attributes.charisma+skills.persuasion|1|Carisma + Persuasión (dif. 1)}) les deja quedarse después de hora, solos, lo que facilita rezar en el altar o revisar la sacristía. Si los matones los vieron entrar, siguen a uno de los PJs al salir. Perderlos exige @tirada{attributes.wits+skills.streetwise|2|Astucia + Callejeo (dif. 2)}.
++**Qué pasa.** Julián es la puerta legal: si lo tratan bien (@tirada{attributes.charisma+skills.persuasion|1|Carisma + Persuasión (dif. 1)}) les deja diez minutos más a solas, no más; con fallo, vuelve a los tres minutos con la escoba. Si los matones los vieron entrar, siguen a uno de los PJ al salir. Perderlos exige @tirada{attributes.wits+skills.streetwise|2|Astucia + Callejeo (dif. 2)}: con éxito, los pierden; con fallo, los matones los siguen hasta la parada, anotan dónde duerme el PJ (+1 Peligro y un escalón de presión sobre su Piedra de Toque) y no se puede volver al piso de Elías esa noche sin rodear.
+ 
+-**Para el Narrador.** Los matones no saben qué hay debajo del convento; vigilan porque les pagan. Si los PJs los enfrentan, son mortales y se retiran ante testigos.
++**Para el Narrador.** Los matones no saben qué hay debajo del convento; vigilan porque les pagan. Salidas: las galerías este (D8) y oeste (D4), y el callejón, por la puerta de servicio. De noche, la mesa está plegada y la tapia del callejón es la entrada: trepar pide @tirada{attributes.dexterity+skills.athletics|2|Destreza + Atletismo (dif. 2)} entre ronda y ronda del ghoul del portón. Con fallo, hace ruido y el ghoul los ve: +1 Peligro.
+ 
++**¿Y si los matones los siguen?** Son mortales y se retiran ante testigos. Si los PJ matan a uno, Somnia deja de fingir: +2 Peligro (Acto 2) y la presión de todos sube un escalón.
++

@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 6,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y convierte un esquema descriptivo en un epílogo que el DM puede correr: orden de juego, escenas con 'dónde', cajas de lectura, tiradas con dificultad, ramas por el resultado del Acto 3 y cierre con pregunta a los jugadores. X queda como resumen de ideas con huecos de mesa y un tablero que desmiente las consecuencias posibles del Acto 3. Lo único a vigilar en Y es la ventaja inventada del Arsenal y los nombres nuevos.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          2
+        ],
+        "voz": [
+          "B",
+          2
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          2
+        ],
+        "coherencia": [
+          "B",
+          1
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "X es una página jugable: estructura, cajas de lectura, tiradas con dificultad y grados, ramas del Acto 3, escena común y tablero condicionado. Y es un resumen recortado que pierde la escena común, las cajas, los durmientes y las condiciones, y que decide el tablero por la mesa.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          3
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          3
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/base-2026-12-20/EPI",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/EPI"
+}

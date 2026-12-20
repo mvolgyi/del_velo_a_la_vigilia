@@ -1,0 +1,210 @@
+{
+  "unidad": "REG3",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {
+      "nota": 3,
+      "motivo": "Casi todo está, pero el Narrador improvisa cosas que la página debería dar: la Operación (el acto que define el camino) no tiene tirada ni fracaso, cinco de las nueve Modificaciones tiran sin dificultad y sin dificultad por defecto (Glándula, Feromonas, Plasma, Olfato, Memoria, más el Sentido Vestigial con una dificultad confusa), el daño de Osteoinjerto no tiene número, y el régimen no dice cada cuánto ni qué pasa al pasarse. Bien resueltos: costo, límite, Desgarro, crisis de rechazo y la implementación en Foundry de lo central."
+    },
+    "agencia": {
+      "nota": 4,
+      "motivo": "Decisiones reales: tres Líneas con recargo para salirse, nueve Modificaciones distintas, Desgarro como apuesta sobre el pozo compartido, régimen y sospecha de la célula, y un límite que se puede cruzar jugándolo. Ninguna Modificación es obligatoria ni inútil. Pierde un punto porque la Operación misma (el momento de más peso) no tiene decisión ni riesgo escrito, y la crisis de rechazo no prevé qué pasa si el cuidado falla o si no hay quién cuide."
+    },
+    "voz": {
+      "nota": 3,
+      "motivo": "Voseo y registro de reglas correctos casi siempre, pero hay cuatro «cronista» (término que el proyecto no usa; es el Narrador), el texto salta entre el impersonal, el «te injertás» al jugador y el imperativo al Narrador («no le vendas el punto», «no lo resuelvas») en una página marcada para jugadores, y arrastra prosa de novela en las Mejoras («El cuerpo recuerda lo que casi lo mató», «El manotazo que te tira al piso»). Un «obviamente» y un «terrible» que la guía prohíbe."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "Detalles propios y cotidianos que construyen la carne por acumulación: cicatrices que no cierran, perros que ladran, controles médicos, hambre de sal, el callo en las yemas, tatuajes que tapan suturas. La regla «un tipo con cicatrices, no un cíborg» es buena. No es un 5 porque casi nada ata el capítulo a Málaga, Somnia o las Quimeras (podría estar en cualquier crónica), hay un «terrible» en la apertura, y «años juntos» y «mató hace seis meses» no son esta célula."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "El orden es lógico (concepto, Operación, mecánica común, Sentido, Líneas, notas, Foundry) y cada Modificación sigue el mismo molde, lo que ayuda a encontrarlas. Pero no hay tabla de consulta rápida (Modificación, reserva, dificultad, duración, Desgarro) para usar en mitad de la sesión, y la sección 6 repite lo de las secciones 2 y 3 (límite de Resistencia dos veces, el precio del cuerpo, la paridad). El concepto, de cuatro párrafos, es más largo que lo que ayuda al Narrador."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "Cierra con el modelo hermano (Marca) en la economía y en la estructura, pero: el Defecto se gana «con la primera Modificación» cuando el canon y el Epílogo lo dan con el Sentido Vestigial; usa «Aguante» y «Ciencias» (que no existen en la hoja) en la prosa de las reglas; Plasma Universal cuesta menos que el Bálsamo que dice reflejar «exacto»; dice que es «el más confiable en combate» a la vez que «de concepto, no de optimización»; y no recoge lo que el canon da por hecho de la Operación (puede salir mal; sin Salas, dif. 3)."
+    }
+  },
+  "nota_global": 6.3,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        23,
+        35
+      ],
+      "descripcion": "La Operación, que da nombre al camino, no tiene mecánica: «Un personaje se convierte en Modificado mediante su primera intervención» y el disparador es sólo narrativo («La cronista decide»). El canon dice que es «Una Operación que puede salir mal» (Epílogo, cuadro de los cuatro caminos) y que «Sin Salas, el cazador puede operarse solo (dif. 3)»; el camino de la Carne en el Epílogo se tira con Resistencia + Atletismo, y el fallo es «1 casilla de Salud con daño agravado que no se cura». Nada de eso está acá: no hay tirada, ni quién opera, ni dificultad, ni qué pasa si sale mal, ni cuántas escenas dura. Un jugador que elige el camino y un Narrador que tiene que correr la escena no tienen reglas. Además el disparador habla de «restos de una criatura», no del Compuesto A ni de la Dra. Salas, que son la puerta en la crónica.",
+      "arreglo": "Agregar un párrafo «La intervención» con la tirada (Resistencia + Atletismo, dif. 2 con cirujano competente como Salas; dif. 3 si se opera solo con Medicina o Ciencia), el resultado del éxito, del crítico (primera Modificación a 2 puntos / 4 PX, según el canon) y del fallo (1 de daño agravado que no se cura, o lo que decida el canon), y una línea sobre la puerta de la crónica (Salas, Compuesto A, Quimeras) para que el Epílogo y esta página digan lo mismo."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        79,
+        139
+      ],
+      "descripcion": "Varias tiradas no tienen dificultad ni dificultad por defecto: Glándula Apotropaica («Resolución + Aguante exigiendo la carne»), Feromonas de Calma («Carisma + Aguante»), Plasma Universal («Resolución + Medicina»), Olfato Quimérico («Resolución + Supervivencia») y Memoria Táctil («Resolución + Consciencia»). La guía de estilo exige «toda tirada con su dificultad». Sólo Reflejo Anticipatorio dice «dif. 2». El Narrador tiene que inventar la dificultad en cada uso, y el modelo hermano (la Marca) ya traía las mismas lagunas.",
+      "arreglo": "Fijar una dificultad por defecto del capítulo («si no dice otra, dif. 2») o ponerla en cada Sistema: Glándula dif. 2, Feromonas dif. 2, Plasma dif. 2, Olfato dif. 2 (3 si el rastro tiene más de una noche), Memoria Táctil dif. 2. Mejor, una tabla de consulta (ver defecto de RITMO)."
+    },
+    {
+      "categoria": "COHERENCIA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        33,
+        33
+      ],
+      "descripcion": "El Defecto «La marca de la carne» se gana «Con la primera Modificación», pero antes dice que el Sentido Vestigial es una Modificación que deja marca y que llega gratis con la Operación. No queda claro si el Defecto llega con la Operación (como dicen el Epílogo y el botón Otorgar camino: «la pasiva gratis, el Defecto y la descripción») o con la primera comprada. Tampoco dice quién lo elige (en la Marca lo elige el Narrador) ni que su nombre sea «La marca de la carne», que el canon sí usa. «No se acumulan Defectos por cada mod, pero las marcas sí» no dice qué efecto tienen las marcas acumuladas.",
+      "arreglo": "Escribir: «Con la Operación (y el Sentido Vestigial) el personaje gana el Defecto La marca de la carne, de 1 punto, a elección del Narrador y del jugador: ...». Decir qué pasa con las marcas acumuladas (por ejemplo, +1 dado al Narrador en una revisión médica o un cacheo por Modificación a la vista) o quitar la frase."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        55,
+        55
+      ],
+      "descripcion": "El Sentido Vestigial, que todos los Modificados tienen, trae una tirada mal explicada: «Resolución + Consciencia (contra poderes de ocultamiento, enfrentada contra el poder del monstruo)». El paréntesis no distingue cuándo hay dificultad y cuándo es enfrentada; no dice la dificultad si no hay ocultamiento (un fantasma inmaterial, por ejemplo); no dice qué da el fallo; y «la cronista pide» deja la tirada a decisión del Narrador sin criterio. Es la regla que más va a usarse.",
+      "arreglo": "Reescribir: «Si lo que hay es ocultamiento por un poder, tirada enfrentada contra la reserva del monstruo; si no (un fantasma, un monstruo quieto), dif. 2. Éxito: sabe que hay algo y dónde. Fallo: nada, y el Narrador no avisa.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        45,
+        45
+      ],
+      "descripcion": "El régimen no tiene cadencia ni consecuencia clara: «una escena breve de conseguir/preparar dosis entre historias, no entre sesiones». No se sabe cada cuánto hay que hacerlo (¿por historia?, ¿por semana de juego?), cuándo se considera que se lo saltó, ni qué pasa cuando fallan los proveedores. «Chequeos de Resistencia + Aguante ante síntomas de rechazo» no tiene dificultad ni dice qué se pierde si falla. Es una de las dos mitades del costo del camino (junto con la crisis), y la que más puede quedar sin jugar.",
+      "arreglo": "Decir: una escena de régimen por historia (o cada N días de juego), con tirada si es difícil conseguir los compuestos; el que se la saltó opera a −1 dado; Resistencia + Atletismo dif. 2 al final de la escena; el fallo es 1 daño superficial o una Modificación inerte hasta el próximo régimen. Y quién lo provee en la crónica sin Salas."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        105,
+        107
+      ],
+      "descripcion": "Plasma Universal no es «el espejo exacto del Bálsamo»: Bálsamo cura 1 nivel por éxito y el Imbuido recibe esos mismos niveles; acá se cura «por cada éxito» pero el Modificado sufre «1 nivel de daño superficial por la extracción», una vez. Con 3 éxitos cura 3 y paga 1. Última Reserva convierte hasta 2 agravados en superficiales y cuesta 1 agravado; el Bálsamo mejorado transfería 2 agravados. Es más barato que el original, contra la promesa de paridad de la sección 6 («efectos espejados uno a uno»). También la frase «por la extracción» no dice si es por éxito o por tirada.",
+      "arreglo": "Igualar el costo: «Por cada éxito, cura 1 nivel de daño superficial del objetivo y el Modificado sufre 1 nivel de daño superficial». Para la Mejora, «hasta 2 niveles de agravado se convierten en superficial y el Modificado sufre 2 de daño superficial más 1 agravado», o lo que decida el proyecto, pero que sea explícito."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        45,
+        97
+      ],
+      "descripcion": "Aparece «Aguante» como habilidad en las reglas: «Resistencia + Aguante» (línea 45), «Resolución + Aguante» (79) y «Carisma + Aguante» (97). La guía dice que Aguante no existe en Cazador 5ª y que en la etiqueta se escribe la habilidad real (Atletismo). Para los jugadores es un nombre que no está en su hoja. «Carisma + Aguante» para calmar a una multitud no tiene lógica (en la Marca, la reserva equivalente era Carisma + Empatía, que tampoco existe: sería Perspicacia o Liderazgo).",
+      "arreglo": "Cambiar por habilidades de la hoja: Resistencia + Atletismo en el régimen, Resolución + Atletismo (o Ocultismo, como la Custodia de la Marca) en la Glándula, y Carisma + Liderazgo o Persuasión en las Feromonas."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        70,
+        70
+      ],
+      "descripcion": "Osteoinjerto no dice cuánto daño hace: «daño como arma cuerpo a cuerpo ligera y agravado contra criaturas sobrenaturales» y «daño de arma común» contra mortales. Ni «ligera» ni «común» se resuelven con un número, y no se sabe si es la misma cosa (¿ligera es común?). Tampoco dice qué tira el ataque (Pelea) ni que el +2 de Estocada Visceral suma al daño base de qué. Para el Modificado de combate, que es el camino «más confiable en combate», es lo primero que se pregunta.",
+      "arreglo": "Dar el daño: «Pelea + Destreza; los espolones suman +1 al daño (como una daga), agravado contra sobrenaturales, y +2 con Estocada Visceral», o el valor que corresponda en wod5e. Sacar «obviamente»."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        21,
+        56
+      ],
+      "descripcion": "«Cronista» aparece en las líneas 21 («la cronista nunca responde del todo»), 30 («La cronista decide»), 45 («la cronista puede pedir chequeos») y 55 («la cronista pide Resolución + Consciencia»). El proyecto llama Narrador a quien dirige y la guía no admite «cronista». El mismo texto mezcla registros: «si te injertás lo suficiente» (a un jugador, línea 21), reglas impersonales, «no le vendas el punto: jugalo» y «No lo resuelvas: dejalo respirar» (al Narrador, líneas 147 y 149) en una página con `jugadores: si`. El jugador lee consejos del Narrador sobre cómo no resolverle su sospecha y que su camino «probablemente termina mal».",
+      "arreglo": "Reemplazar «cronista» por «Narrador» en las cuatro menciones. Dejar el cuerpo de reglas en impersonal o en voseo al jugador y mover la sección 6 a un bloque marcado «Para el Narrador» (o poner ese bloque aparte para que los jugadores no lo lean)."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        13,
+        13
+      ],
+      "descripcion": "«se convirtió a sí mismo en el arma» está bien, pero «algo más simple y más terrible» usa justo el adjetivo que la guía prohíbe como apoyo del miedo («terrible»). Es la frase de apertura del capítulo.",
+      "arreglo": "Cortar el adjetivo y mostrar: «hizo algo más simple: se abrió con un bisturí y se cosió lo que la célula había matado». Verificar de paso el «obviamente» de la línea 70 (el humor del texto no existe)."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        17,
+        17
+      ],
+      "descripcion": "«Glándulas cultivadas a partir de muestras de algo que la célula mató hace seis meses» y, en la Mejora Manada (línea 99), «Después de años juntos, el cuerpo de la célula también reconoce el...» no encajan con la célula de la crónica: son cuatro empleados de Somnia que se conocen de unas semanas y que no han matado nada antes de la crónica. El jugador de la Carne en esta crónica tiene una pista falsa. Y todo el capítulo habla de «una clínica sin nombre» y ni una vez de las Quimeras, de la Dra. Salas o del Compuesto A, que son la puerta al camino según el canon.",
+      "arreglo": "Reescribir las dos frases con detalles de la crónica («la sangre que Somnia destila», «después de unas semanas de huir juntos») o en genérico («una criatura que la célula cazó»; «después de unas noches juntos»). Agregar una nota breve: en esta crónica la Operación la hace Salas, el Compuesto A es el primer paso, las Quimeras son el costo."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        145,
+        146
+      ],
+      "descripcion": "La sección 6 dice a la vez «Heraldo, taller o quirófano: la elección es de concepto, no de optimización» y «Es el camino más confiable en combate y el más caro de vivir»; el segundo juicio invalida el primero. También dice «el Modificado no pierde nada externo» y a continuación que «el régimen lo ata a proveedores»; y el límite de (Resistencia) Modificaciones (línea 35) no existe en los otros dos caminos, aunque la sección 6 afirma «Paridad con los otros dos caminos. Mismos costes».",
+      "arreglo": "Cambiar «más confiable en combate» por «no se apaga, pero cobra en carne», decir que el límite de Resistencia es propio de este camino y anotar que los otros dos no lo tienen, y reformular «no pierde nada externo» por «no pierde equipo, pero le deben el régimen»."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        35,
+        147
+      ],
+      "descripcion": "El límite de Resistencia se explica dos veces (línea 35 y línea 147), el precio del cuerpo dos veces (líneas 21 y 146) y la paridad de costes tres (31, 145, 146). Los cuatro párrafos del concepto (17-21) suman unas 250 palabras antes de la primera regla, en un capítulo que se consulta en la mesa.",
+      "arreglo": "Dejar el límite en la sección 2 y en la 6 sólo el consejo de qué hacer cuando se cruza; juntar el concepto en dos párrafos; borrar la repetición de la paridad."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        39,
+        49
+      ],
+      "descripcion": "No hay tabla de consulta. Para usar una Modificación en mitad de una pelea hay que leer la ficha de cada una para saber reserva, dificultad, duración y qué cuesta el Desgarro. Además «Desesperación total» (líneas 42), que dispara la crisis de rechazo, no se define acá (en la Marca sí: «falla con 1s en los dados de Desesperación»), y «el +1 de Peligro» del olor no dice si es una vez por sesión o por cada escena donde se usa.",
+      "arreglo": "Agregar al final de la sección 5 una tabla de nueve filas (Modificación, Línea, reserva, dificultad, duración, Desgarro) y definir en la crisis «falla con 1s en los dados de Desesperación» y «+1 de Peligro por sesión, no por escena»."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        29,
+        29
+      ],
+      "descripcion": "«tenga 3+ en Medicina o Ciencias»: en la hoja de Foundry la habilidad se llama Ciencia (singular), no «Ciencias». Además la frase mezcla «un jugador cuyo personaje quedó gravemente herido o tenga 3+...» en dos tiempos verbales.",
+      "arreglo": "«un jugador cuyo personaje quedó gravemente herido o tiene 3 o más en Medicina o Ciencia»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        153,
+        158
+      ],
+      "descripcion": "La implementación en Foundry no menciona cómo se registra el Defecto «La marca de la carne», que el botón Otorgar camino del Panel del Narrador da junto con el Sentido Vestigial, ni la Línea de cada Modificación, ni el contador de Modificaciones frente al límite de Resistencia. Usa «bonus» (anglicismo) en la línea 158.",
+      "arreglo": "Agregar una línea: «El Defecto La marca de la carne y el Sentido Vestigial los pone el botón Otorgar camino del Panel; anotá la Línea en la descripción de cada Facultad y llevá la cuenta del límite». Cambiar «bonus» por «bonificación»."
+    }
+  ],
+  "lo_mejor": "Las Modificaciones son concretas y reconocibles como carne más que como magia (el epitelio olfativo, las yemas con callo, la sangre que hay que sacarse), y la mecánica común (exigir la carne, Desgarro, crisis de rechazo con escena de cuidados, régimen, el olor de la quimera) le da a este camino un precio propio y legible que no es una copia de los otros dos. La regla «un Modificado en la calle es un tipo con cicatrices» define el tono en una línea."
+}

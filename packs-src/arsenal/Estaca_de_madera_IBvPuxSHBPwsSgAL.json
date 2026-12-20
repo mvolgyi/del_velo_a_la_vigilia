@@ -7,7 +7,7 @@
   "folder": "vg9D2hi3tw8xzwvf",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Fuerza + Cuerpo a cuerpo</td></tr><tr><th>Daño</th><td>+0</td></tr><tr><th>Dif. / regla</th><td>Ver regla de estacar (§5)</td></tr><tr><th>Ocultamiento</th><td>Campera</td></tr><tr><th>Recursos</th><td>—</td></tr></tbody></table><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Fuerza + Cuerpo a cuerpo</td></tr><tr><th>Daño</th><td>+0</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>Campera</td></tr><tr><th>Recursos</th><td>—</td></tr></tbody></table><p>Ver Estacar (§5)</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

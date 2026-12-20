@@ -14,7 +14,7 @@ De día, Julián, el conserje de la fundación, que abre la capilla para visitas
 
 ## Qué se consigue
 
-- Visita legal de día (escena "La Capilla, de Día" del Acto 2). Quien rece a solas en el altar tira @tirada{attributes.resolve+skills.occult|2|Resolución + Convicción}.
+- Visita legal de día (escena "La Capilla, de Día" del Acto 2). Quien rece a solas en el altar tira @tirada{attributes.resolve+skills.occult|2|Resolución + Ocultismo}.
 - Planos de la capilla y la sacristía: @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación}.
 
 ## Riesgo

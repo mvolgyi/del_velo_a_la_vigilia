@@ -1,0 +1,592 @@
+{
+  "unidad": "REG3",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 3.0,
+    "agencia": 4.0,
+    "voz": 3.5,
+    "tono": 4.0,
+    "ritmo": 3.0,
+    "coherencia": 3.0
+  },
+  "nota": 6.44,
+  "notas_por_juez": [
+    6.62,
+    6.25
+  ],
+  "spread": 0.37,
+  "pasa": false,
+  "motivos": [
+    "nota 6.44 < 7.0"
+  ],
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        42,
+        45
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "«Con fallo, la Modificación no funciona… los dados de Desesperación se arriesgan igual» y «Desesperación total. La tirada falla y al menos un dado de Desesperación sale 1» no dicen qué pasa en las enfrentadas. Mirada de Depredador y Toque Supresor son enfrentadas: la Marca aclara «(o se pierde la enfrentada)», acá no. El Narrador no sabe si perder la enfrentada con un 1 de Desesperación dispara la crisis de rechazo.",
+        "El Desgarro dice 'exigen además reducir la Desesperación de la célula en 1', pero no dice cuándo se paga (¿antes o después de tirar?, ¿sólo si la Modificación funciona?). El capítulo hermano lo resuelve ('Se paga después de tirar, y solo si el Borde funciona'). Tampoco dice qué pasa si la Desesperación está en 0 al exigir la carne sin Desgarro (sin dados, sin riesgo de rechazo): el capítulo hermano lo dice y aquí se pierde el equilibrio que la guía promete."
+      ],
+      "arreglo": [
+        "Agregar a «Dificultad y fallo»: «En una enfrentada, perderla cuenta como fallar la tirada» y que la Desesperación total se evalúa sobre la tirada del Modificado.",
+        "Agregar: 'Se paga después de tirar y sólo si la Modificación funciona.' Y en Activación: 'Con la Desesperación de la célula en 0 no hay dados que sumar: la Modificación sale limpia, sin riesgo de rechazo; el precio que queda es el Peligro y el régimen.'"
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        45,
+        45
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "El Desgarro exige «reducir la Desesperación de la célula en 1», pero no dice cuándo se paga (antes de tirar, después, sólo si funciona) ni qué pasa si la tirada falla. La Marca resuelve esto («Se paga después de tirar, y solo si el Borde funciona»).",
+        "El régimen: 'Inteligencia + Medicina (dif. 2) para improvisarla' no dice qué pasa con el fallo (¿se reintenta?, ¿se gasta una escena más?, ¿sale una dosis mala?). Tampoco dice quién la provee ni qué cuesta en Recursos; sin eso, la regla que ata al Modificado a un proveedor no genera tensión: es un trámite. Y 'al final de cada sesión se tira Resistencia + Atletismo' mezcla un cómputo por semana de juego con uno por sesión."
+      ],
+      "arreglo": [
+        "Agregar: «Se paga después de tirar y sólo si la Modificación funciona», copiando la Marca.",
+        "Fallo: 'la dosis sale floja y no cuenta hasta la próxima semana; el Peligro sube 1 por el lío con proveedores' o similar. Nombrar la fuente en Málaga (Salas, las Quimeras, el Perchel) y fijar si el chequeo es por sesión o por semana."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        29,
+        29
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Fallo de la Operación: «1 casilla de Salud con daño agravado que no se cura y que se nota cuando hace frío». No dice si es permanente, si se cura con descanso o con Medicina, o si reduce la Salud máxima. En V5 el agravado se cura; «no se cura» sin condición deja al Narrador decidir en la mesa.",
+        "La Operación: 'La tirada es Resistencia + Atletismo (dif. 2; dif. 3 si el cazador se opera solo)'. No dice quién tira (¿el cazador, aunque opere la Dra. Salas?). El fallo deja '1 casilla de Salud con daño agravado que no se cura y que se nota cuando hace frío': no dice si la casilla se pierde para siempre (¿se reduce la Salud máxima?), si se puede curar con una cirugía o con un arco, ni si la Operación igual otorga el Sentido Vestigial y la marca (se infiere, no se dice). 'Éxito: la Operación de siempre' no dice qué da."
+      ],
+      "arreglo": [
+        "Escribir si queda como cicatriz permanente (casilla bloqueada hasta que se gaste XP o termine la crónica) o si se cura como cualquier agravado en X sesiones.",
+        "'Tira el cazador, opere quien opere.' Fallo: 'sobrevive, recibe igualmente el Sentido Vestigial y la marca, y 1 casilla de Salud queda con daño agravado hasta el final de la crónica (o hasta una cirugía de otro arco).' Éxito: 'recibe el Sentido Vestigial y la marca.'"
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        25,
+        71
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Las etiquetas de rol (Disparador narrativo, Disparador mecánico, La intervención, Coste, La marca de la carne, El límite, Activación, Sistema, Mejora) están en texto plano, sin negrita, a diferencia de las de La Marca de los Heraldos. En mitad de la sesión el Narrador no distingue dónde empieza cada regla en las viñetas de la sección 3 ni en cada Sistema. La Línea se menciona en la sección 2 (línea 35) antes de definirse en la 5.",
+        "Las etiquetas de párrafo (Disparador narrativo., Disparador mecánico., La intervención., Coste., La marca de la carne., El límite., Sistema., Mejora —) están en texto plano, sin negrita, mientras el capítulo hermano las lleva en negrita. En una sección 2 de más de 600 palabras en párrafos largos, el Narrador no encuentra en mitad de la sesión dónde está la tirada, cuánto cuesta ni cuál es el límite. 'Línea' se usa en la 35 antes de definirse en la 64."
+      ],
+      "arreglo": [
+        "Poner en negrita cada etiqueta, como en la Marca; añadir «(ver sección 5)» en la primera mención de Línea.",
+        "Poner en negrita todas las etiquetas de párrafo, como en La Marca de los Heraldos y La Ciencia del Umbral; remitir a la sección 5 en la primera mención de la Línea (línea 35) o mover la definición antes. Considerar una lista corta con Tirada / Costo / Límite al comienzo de la sección 2."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        44,
+        45
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Si la tirada resulta en Desesperación total, además de las consecuencias normales el cuerpo se rebela» y, tres frases después, «No suma Desesperanza». En Cazador 5ª la consecuencia normal de la Desesperación total es entrar en Desesperanza; así el texto dice a la vez que se aplican y que no."
+      ],
+      "arreglo": [
+        "Decidir y escribirlo: «En vez de caer en Desesperanza, el Modificado sufre la crisis de rechazo», o bien quitar «además de las consecuencias normales» y explicar que la crisis sustituye a la Desesperanza."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        41,
+        45
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "No dice qué pasa cuando la Desesperación de la célula está en 0: sin dados de Desesperación no hay Desesperación total ni crisis de rechazo, y sólo quedan Peligro y régimen. La Marca lo explicita («el Borde sale limpio y sin riesgo»); acá el Narrador tiene que deducirlo, y es un caso frecuente al inicio de una crónica."
+      ],
+      "arreglo": [
+        "Agregar una línea en «Activación»: «Con la Desesperación en 0 no hay dados que sumar: la Modificación sale limpia, sin crisis; el precio que queda es el Peligro y el régimen»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        31,
+        35
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Sólo se describe una Operación (la primera). Cada Modificación adicional «se compra», pero no dice si requiere otra intervención, otra tirada, tiempo, ni quién la hace. El jugador compra con PX un injerto sin cirugía en la ficción, y el tope de Resistencia no se liga con ninguna escena."
+      ],
+      "arreglo": [
+        "Agregar una línea: cada Modificación nueva se injerta en una escena breve de cirugía sin tirada (o con la de la Operación a dif. 2), y que lo cuente el Narrador; o decir que se paga a lo largo de la crónica sin escena."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        102,
+        102
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Si pierde, la criatura no se da por enterada y el turno se pierde. La criatura sostiene esa mirada y entiende que del otro lado hay algo que ya no es presa.» La segunda frase contradice la primera y está colocada en el caso de derrota: ¿la criatura se entera o no? Parece una frase de la victoria pegada al final."
+      ],
+      "arreglo": [
+        "Mover la última frase a la victoria («Si gana…, la criatura sostiene esa mirada…») o quitarla."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        84,
+        84
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Osteoinjerto: «Se exige la carne al declarar el primer ataque de la escena» y los espolones «atacan con Fuerza + Pelea». No dice qué pasa si ese primer ataque falla (¿se enciende igual?, ¿se vuelve a exigir en el siguiente?), ni si falla con Desesperación total mientras se tira el daño. Hendir tiene estas reglas explícitas."
+      ],
+      "arreglo": [
+        "Copiar la regla de Hendir: «Si el primer ataque falla, el injerto no se activa y el siguiente vuelve a exigir la carne»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        48,
+        48
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El régimen no dice de dónde sale la dosis, qué cuesta ni qué hace falta para «conseguirla». «Si faltan proveedores» no nombra ninguno (¿Somnia?, ¿una farmacia?, ¿las Quimeras?). Con Salas muerta o presa, la dosis semanal deja de ser una escena breve y pasa a ser una trama; el texto no lo prevé. Tampoco queda claro cuándo se tira Resistencia + Atletismo la primera vez."
+      ],
+      "arreglo": [
+        "Nombrar al proveedor por defecto (la Dra. Salas, el Perchel) y qué pasa cuando no está: tabla de 2 filas con costo y riesgo; o aclarar que sin proveedor siempre se tira Inteligencia + Medicina (dif. 2)."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        138,
+        138
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Reflejo Anticipatorio permite repetir «una tirada recién resuelta, propia, de un aliado o de un enemigo», mientras que la nota de la Marca (línea 158 de su capítulo) dice que Presagio «es el más fuerte. Por eso se limita a las tiradas propias o de un aliado». El gemelo de la Carne es más fuerte que el original sin pagar más ni tener contrapartida, y rompe «cuesta lo mismo que los otros caminos»."
+      ],
+      "arreglo": [
+        "Limitarlo a propias y aliadas, como Presagio, o justificar la ampliación con un costo (por ejemplo, la repetición enemiga sólo con Desgarro)."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        128,
+        128
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Toque Supresor: «Requiere una dosis preparada con muestras de ese tipo de criatura (se prepara con el régimen y sirve para un uso)». No se entiende si la dosis es la misma dosis semanal del régimen (línea 48), si se prepara aparte, cuánto cuesta ni de dónde salen las muestras. «Se prepara con el régimen» es ambiguo. La nota de equilibrio (línea 162) también dice que lo piden «material de criaturas»."
+      ],
+      "arreglo": [
+        "Separar: «Una dosis de Toque (no la del régimen): una escena breve de preparar con una muestra, para un solo uso»; dar un ejemplo de muestra."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        68,
+        86
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La tabla da al Osteoinjerto 'Fuerza + Pelea (ataque)' con Dif. 2 y 'Desgarro: +2 al daño del próximo golpe'. El texto (84) habla de 'margen de éxitos + 2' y no dice qué dificultad lleva el ataque; el Desgarro (86) suma '+2 más al daño (+4 en total)'. La columna Desgarro de la tabla contradice la Mejora y la dificultad del ataque no coincide con cómo funciona un ataque en wod5e (Hendir, en el capítulo hermano, no tiene dificultad). No se dice qué pasa si el primer ataque falla (Hendir sí lo dice)."
+      ],
+      "arreglo": [
+        "Quitar la dificultad de la fila del Osteoinjerto (como en Hendir) o decir que el ataque se tira normal y que dif. 2 es el mínimo para exigir la carne. Cambiar la celda Desgarro por '+2 más al daño del próximo golpe (+4 en total)'. Agregar: 'Si el primer ataque falla, los espolones no se activan; el siguiente ataque vuelve a exigir la carne'."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        128,
+        128
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Toque Supresor: 'Requiere una dosis preparada con muestras de ese tipo de criatura (se prepara con el régimen y sirve para un uso)'. El régimen (48) es una dosis semanal de inmunosupresores y no tiene que ver con muestras; no se dice cuánto cuesta preparar la dosis, cuántas se pueden tener a la vez, ni dónde se consiguen las muestras (la sección 6 sólo dice que son 'economía compartida')."
+      ],
+      "arreglo": [
+        "Separar: 'Preparar una dosis lleva una escena breve y una muestra de la criatura (sangre, tejido); se prepara junto con la dosis de la semana. Se pueden llevar hasta 2 preparadas.'"
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        29,
+        29
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Quién opera no cambia nada en la tirada: Resistencia + Atletismo del paciente sale igual con la Dra. Salas, una Quimera o uno mismo salvo la dif. 3. El texto no explica que la habilidad del cirujano no se tira ni cuál es la diferencia mecánica entre Salas y una Quimera (el Epílogo sólo dice que ésta pide no quedarse sola)."
+      ],
+      "arreglo": [
+        "Aclarar que la destreza del cirujano sólo cuenta en la dificultad (dif. 2 con cirujano, dif. 3 solo), y poner una diferencia por cirujano (precio que pide, riesgo de Peligro)."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        50,
+        50
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«No se presta, no se roba, no se apaga… la Desesperanza no la silencia» choca con la crisis de rechazo (la Modificación queda inerte) y el −1 del régimen: sí se apaga, sólo que por otra vía. La sección 6 repite «No se apaga, pero cobra en carne»."
+      ],
+      "arreglo": [
+        "Decir «No la silencia la Desesperanza ni se la pueden sacar; sólo el cuerpo puede apagarla» o cambiar el título de la viñeta."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        20,
+        160
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El «precio distintivo» (paga con carne) se dice en la sección 1 (línea 20), otra vez en la viñeta «No se presta» (línea 50) y de nuevo en la sección 6 (línea 160). Tres veces la misma idea; la mitad de la sección 6 repite lo que ya dijeron la 3 y la 4."
+      ],
+      "arreglo": [
+        "Quitar la repetición en 1 y dejar el comparativo (con Imbuido e Iluminado) sólo en la sección 6."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        67,
+        76
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La columna «Desgarro» de la tabla mezcla efectos sin nombrar la Mejora («+2 al daño del próximo golpe», «Dura hasta el amanecer», «Alcanza a la célula», «Cubre a la célula»). Para Osteoinjerto dice «+2» y el texto dice «+2 más (+4 en total)»; el que consulta la tabla duda."
+      ],
+      "arreglo": [
+        "Renombrar la columna «Mejora de Desgarro» con el nombre (Estocada Visceral, Vigilia de la Piel…) y el efecto completo («+2 más, +4 en total»)."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        33,
+        33
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«No se acumulan Defectos por cada Modificación; las marcas sí, y no tienen otro efecto que lo que la ficción les haga.» No se entiende qué cuentan las marcas ni qué quiere decir «lo que la ficción les haga»; el Defecto está pensado como un único rasgo que pesa una vez por sesión."
+      ],
+      "arreglo": [
+        "Reescribir: «Hay un solo Defecto, sin importar cuántas Modificaciones se tengan; cada Modificación nueva suma una marca visible que el Narrador describe, sin efecto mecánico propio»."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        146,
+        163
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La sección 6 dice que el Toque Supresor y el Olfato Quimérico «piden material de criaturas, igual que la Munición Tratada», pero el Olfato acepta «haber olido antes a la criatura» o una muestra, así que no depende de material. Sólo el Toque lo exige."
+      ],
+      "arreglo": [
+        "Corregir la nota: «El Toque Supresor pide material de criaturas (y el Olfato, si no hay rastro previo)»."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        86,
+        123
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Frases de novela dentro de las Mejoras («El injerto sabe dónde morder porque alguna vez fue parte de algo que mordía», «Hay noches en que volver a casa con todos cuesta un pedazo de uno», «El Modificado amanece deshidratado y con hambre de sal», «Las yemas de los dedos también hacen callo»). La guía dice que el clima va en las cajas de lectura. La de la sal es además un efecto sin mecánica."
+      ],
+      "arreglo": [
+        "Pasar la nota de clima a una frase corta o quitarla; si «hambre de sal» importa, darle un efecto (−1 dado hasta que coma/beba, por ejemplo)."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        18,
+        26
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El capítulo apenas ancla en Málaga y en Somnia: la Dra. Salas y el Compuesto A en un párrafo, el Perchel en un inciso. Las clínicas son «sin nombre» y los compuestos «experimentales» sin lugar ni olor propio; podría estar en cualquier crónica de Cazador."
+      ],
+      "arreglo": [
+        "Dar al menos tres anclas concretas: dónde se consiguen los inmunosupresores en Málaga, cómo reconoce el cuerpo la marca de Somnia (una pulsera, un código), qué ve el médico de urgencias."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        155,
+        155
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Memoria Táctil: «el Modificado siente el golpe que recibió la víctima» no dice si hace daño y «el costo se paga igual» no dice cuál es el costo si el evento no era violento; el 1 de Fuerza de Voluntad de «violento» se aplica incluso con fallo, algo que choca con el espíritu de Sondear (donde sólo cuesta al recibir la visión)."
+      ],
+      "arreglo": [
+        "Aclarar que el golpe no suma daño, y que la Fuerza de Voluntad se paga al intentar leer un lugar violento, haya o no éxito."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        44,
+        44
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "'Si la tirada resulta en Desesperación total, además de las consecuencias normales el cuerpo se rebela… No suma Desesperanza.' Si las consecuencias normales de la Desesperación total en Cazador 5ª incluyen la Desesperanza, la frase se contradice a sí misma; si no la incluyen, 'además de las consecuencias normales' no dice cuáles son. En la nota de equilibrio (49) se dice 'la Desesperanza no la silencia', lo que sugiere que la Desesperanza sí existe en la crónica y se puede dar por otras vías."
+      ],
+      "arreglo": [
+        "Decir qué reemplaza a qué: 'En la Carne la Desesperación total no cae en Desesperanza: la crisis de rechazo ocupa su lugar.' O 'además de las consecuencias normales (Desesperanza, si corresponde)'."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        102,
+        102
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "'La criatura sostiene esa mirada y entiende que del otro lado hay algo que ya no es presa.' Va dentro del bloque Sistema, justo después del 'Si pierde', y se lee como si fuera una regla (¿ocurre sólo si pierde?, ¿si gana?). Es una frase de novela metida en un texto para el Narrador, sin tirada ni efecto, y confunde dónde termina la mecánica."
+      ],
+      "arreglo": [
+        "Moverla al párrafo descriptivo (línea 100) o borrarla; dejar 'Si pierde, la criatura no se da por enterada y el turno se pierde.' como cierre del Sistema."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        156,
+        156
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "'Las yemas de los dedos también hacen callo.' Es un juego de palabras del texto sobre el nombre de la Mejora (Callo): humor del texto, no de un personaje, contra la regla de la guía. Lo mismo, más leve, en 'va a pelearse por el cadáver, y eso es una escena, no un problema'."
+      ],
+      "arreglo": [
+        "Cerrar la Mejora con la regla y sin comentario: 'Las lecturas violentas ya no cuestan Fuerza de Voluntad.'"
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        48,
+        160
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La sección 6 repite lo de la 3: el régimen que ata a proveedores y los monstruos que huelen (160 repite 47 y 48), 'No se apaga, pero cobra en carne' (160 repite 49). La nota de 'Escala' (164) y la de Foundry (172) repiten reglas ya explicadas."
+      ],
+      "arreglo": [
+        "Reducir la nota de equilibrio a lo que añade (el precio comparado con los otros dos caminos) y dejar las reglas en la sección 3."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        31,
+        31
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "'Misma economía que los otros dos caminos, a propósito.' El costo en PX y puntos es igual, pero la Carne suma Operación con riesgo permanente, límite de Resistencia, régimen semanal, Los que huelen y crisis física, y los otros dos caminos no tienen ninguna de esas cuatro. La afirmación no es verdad como está y el Narrador tiene una explicación en la 49 que la matiza solo a medias."
+      ],
+      "arreglo": [
+        "Decir en el mismo párrafo qué paga la Carne de más y qué no paga (no se apaga, no se roba): 'Mismo precio de compra; el resto del precio se paga en el cuerpo (régimen, límite, rechazo).'"
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        25,
+        29
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La página es para jugadores (jugadores: si) y nombra a la Dra. Salas como cirujana, el Compuesto A como puerta y las Quimeras como alumnas de ella. Las Quimeras y el papel de Salas se descubren en el Acto 2 y el 3: un jugador que lea el capítulo antes de la Operación recibe un spoiler. No hay aviso para el Narrador sobre cuándo entregarlo."
+      ],
+      "arreglo": [
+        "Mover la referencia a Somnia, Salas y las Quimeras a un recuadro 'Para el Narrador' o decir 'quien sabe (en esta crónica, la Dra. Salas)', sin nombrar a las Quimeras ni al Compuesto A."
+      ]
+    }
+  ],
+  "sha": "8badc8439c7634f9",
+  "lo_mejor": [
+    "El cuerpo como costo, contado con detalles concretos: el agravado que duele con el frío, los perros que ladran, la marca que no se puede mostrar, el cadáver que se pelean el Iluminado y el Modificado y la pregunta sobre cuánto de humano queda. Casi todas las Modificaciones traen reserva, dificultad, resultado, duración y una Mejora con precio; la mecánica común (exigir, Desgarro, olor, régimen) es un buen espejo de la Marca y la Ciencia, y la implementación en Foundry es precisa y corta.",
+    "El concepto del camino (injerto, cicatriz, 'se cosió el arma adentro') y el contrato de tono ('un tipo con cicatrices, no un cíborg') son precisos y propios, y la tabla de Modificaciones por Línea más el molde repetido (Sistema / Mejora) hacen el capítulo fácil de consultar. La crisis de rechazo, el régimen y 'no se presta, no se roba, no se apaga' dan al camino un precio con peso y carácter, distinto del de los otros dos."
+  ]
+}

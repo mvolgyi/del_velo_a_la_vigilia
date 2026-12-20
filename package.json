@@ -7,6 +7,7 @@
   "scripts": {
     "contenido": "node tools/construir-contenido.mjs",
     "verificar": "node tools/verificar.mjs",
+    "texto": "node tools/texto/revisar.mjs && node tools/verificar-traduccion.mjs",
     "pack:reservas": "fvtt package pack reservas --id del-velo-a-la-vigilia --type Module --in packs-src/reservas --out packs",
     "pack:mejoras": "fvtt package pack mejoras --id del-velo-a-la-vigilia --type Module --in packs-src/mejoras --out packs",
     "pack:estados": "fvtt package pack estados --id del-velo-a-la-vigilia --type Module --in packs-src/estados --out packs",
@@ -17,7 +18,7 @@
     "pack:personajes": "fvtt package pack personajes --id del-velo-a-la-vigilia --type Module --in packs-src/personajes --out packs",
     "pack:escenas": "fvtt package pack escenas --id del-velo-a-la-vigilia --type Module --in packs-src/escenas --out packs",
     "pack:macros": "fvtt package pack macros --id del-velo-a-la-vigilia --type Module --in packs-src/macros --out packs",
-    "pack": "npm run contenido && npm run verificar && npm run pack:reservas && npm run pack:mejoras && npm run pack:estados && npm run pack:rasgos && npm run pack:arsenal && npm run pack:reglas && npm run pack:cronica && npm run pack:personajes && npm run pack:escenas && npm run pack:macros && npm run pack:playlists && npm run pack:aventura",
+    "pack": "npm run contenido && npm run verificar && npm run pack:reservas && npm run pack:mejoras && npm run pack:estados && npm run pack:rasgos && npm run pack:arsenal && npm run pack:reglas && npm run pack:cronica && npm run pack:personajes && npm run pack:escenas && npm run pack:macros && npm run pack:playlists && npm run pack:aventura && npm run pack:en",
     "unpack:escenas": "fvtt package unpack escenas --id del-velo-a-la-vigilia --type Module --out packs-src/escenas --clean",
     "arte": "node tools/generar-arte.mjs",
     "planos": "node tools/construir-planos.mjs",
@@ -31,12 +32,31 @@
     "pack:playlists": "fvtt package pack playlists --id del-velo-a-la-vigilia --type Module --in packs-src/playlists --out packs",
     "musica": "node tools/generar-musica.mjs",
     "tiles": "node tools/tiles.mjs",
-    "guia": "node tools/construir-guia.mjs",
-    "duotono": "node tools/duotono.mjs"
+    "guia": "node tools/construir-guia.mjs --idioma es && node tools/construir-guia.mjs --idioma en",
+    "libro": "node tools/construir-libro.mjs --idioma es && node tools/construir-libro.mjs --idioma en",
+    "duotono": "node tools/duotono.mjs",
+    "traducir": "node tools/traducir.mjs",
+    "verificar:traduccion": "node tools/verificar-traduccion.mjs",
+    "pack:reservas-en": "fvtt package pack reservas-en --id del-velo-a-la-vigilia --type Module --in packs-src/reservas-en --out packs",
+    "pack:mejoras-en": "fvtt package pack mejoras-en --id del-velo-a-la-vigilia --type Module --in packs-src/mejoras-en --out packs",
+    "pack:estados-en": "fvtt package pack estados-en --id del-velo-a-la-vigilia --type Module --in packs-src/estados-en --out packs",
+    "pack:rasgos-en": "fvtt package pack rasgos-en --id del-velo-a-la-vigilia --type Module --in packs-src/rasgos-en --out packs",
+    "pack:arsenal-en": "fvtt package pack arsenal-en --id del-velo-a-la-vigilia --type Module --in packs-src/arsenal-en --out packs",
+    "pack:reglas-en": "fvtt package pack reglas-en --id del-velo-a-la-vigilia --type Module --in packs-src/reglas-en --out packs",
+    "pack:cronica-en": "fvtt package pack cronica-en --id del-velo-a-la-vigilia --type Module --in packs-src/cronica-en --out packs",
+    "pack:personajes-en": "fvtt package pack personajes-en --id del-velo-a-la-vigilia --type Module --in packs-src/personajes-en --out packs",
+    "pack:escenas-en": "fvtt package pack escenas-en --id del-velo-a-la-vigilia --type Module --in packs-src/escenas-en --out packs",
+    "pack:macros-en": "fvtt package pack macros-en --id del-velo-a-la-vigilia --type Module --in packs-src/macros-en --out packs",
+    "pack:playlists-en": "fvtt package pack playlists-en --id del-velo-a-la-vigilia --type Module --in packs-src/playlists-en --out packs",
+    "pack:aventura-en": "fvtt package pack aventura-en --id del-velo-a-la-vigilia --type Module --in packs-src/aventura-en --out packs",
+    "pack:en": "npm run pack:reservas-en && npm run pack:mejoras-en && npm run pack:estados-en && npm run pack:rasgos-en && npm run pack:arsenal-en && npm run pack:reglas-en && npm run pack:cronica-en && npm run pack:personajes-en && npm run pack:escenas-en && npm run pack:macros-en && npm run pack:playlists-en && npm run pack:aventura-en"
   },
   "devDependencies": {
     "@foundryvtt/foundryvtt-cli": "^3.0.4",
     "marked": "^18.0.7",
     "playwright-core": "^1.64.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.3.0"
   }
 }

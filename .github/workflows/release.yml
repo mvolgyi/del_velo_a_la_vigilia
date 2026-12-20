@@ -26,17 +26,30 @@ jobs:
           npm run contenido
           npm run guia
           npm run verificar || true
+          # Doce packs por idioma: <pack> (castellano) y <pack>-en (inglés).
           for p in reservas mejoras estados rasgos arsenal reglas cronica personajes escenas macros playlists aventura; do
-            npx fvtt package pack "$p" --id del-velo-a-la-vigilia --type Module --in "packs-src/$p" --out packs
+            for s in "" "-en"; do
+              npx fvtt package pack "$p$s" --id del-velo-a-la-vigilia --type Module --in "packs-src/$p$s" --out packs
+            done
           done
+
+      # El libro PDF (tools/construir-libro.mjs): Chromium de Playwright, pdftotext e ImageMagick.
+      # Si falla, la release sale igual, sin los PDF (se pueden subir a mano con npm run libro).
+      - name: Libro PDF
+        continue-on-error: true
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils imagemagick
+          command -v magick || sudo ln -s "$(command -v convert)" /usr/local/bin/magick
+          npx playwright-core install chromium
+          npm run libro
 
       - name: Fijar versión y download en module.json
         run: node tools/release.mjs "${GITHUB_REF_NAME}"
 
       - name: Empaquetar
         run: |
-          zip -r module.zip module.json README.md LICENSE src lang templates content packs assets guia \
-            -x "content/muros/*" "assets/mapas/*.svg" "*.DS_Store"
+          zip -r module.zip module.json README.md LICENSE src lang templates content data packs assets guia \
+            -x "content/muros/*" "assets/mapas/*.svg" "assets/libro/*" "assets/libro-crudo/*" "*.DS_Store"
 
       - name: Publicar release
         uses: softprops/action-gh-release@v2
@@ -44,3 +57,5 @@ jobs:
           files: |
             module.json
             module.zip
+            libro/del-velo-a-la-vigilia.pdf
+            libro/from-veil-to-vigil.pdf

@@ -1,0 +1,168 @@
+{
+  "unidad": "INT",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {"nota": 3, "motivo": "Las salas siguen la plantilla y casi todas tienen tirada, pero faltan resultados de fallo (C1 pelo, C6 Medicina, plaza Sigilo, Consciencia) y la mecánica del único acto con peso (inyectarse). La página del Interludio no da orden de escena, duración ni el «Después». La Pregunta, que es el remate de la unidad, no dice qué hacer con un «no», un «sí» o un silencio. Sin una sección de qué sabe Elías, el Narrador improvisa todas las respuestas a las preguntas de la mesa."},
+    "agencia": {"nota": 3, "motivo": "Hay decisiones reales en las salas: revolver el dormitorio o preguntar con respeto, inyectarse delante de Elías, encarar o esquivar el sedán, y las reacciones de Elías están bien previstas. Pero la página supone las reacciones de la mesa («las respuestas evasivas del informático o el miedo legítimo del limpiador»), la Pregunta no tiene ramas, la información clave del corcho va detrás de una tirada sin plan B, y los caminos Método y Fe no tienen cómo tocarse."},
+    "voz": {"nota": 3, "motivo": "Las salas están en voseo directo y las cajas de las salas son breves, en plural y abren a la acción. La página 02 es prosa de novela impersonal («El contraste debe ser absoluto», «los jugadores deben asimilar», «el impacto de la realidad oculta los aplaste») y sólo vira al voseo en la última sección. El handout carga adjetivos y narra el interior de Elías, que no se puede leer en voz alta tal cual. Elías suena a Elías, con su registro constante."},
+    "tono": {"nota": 3, "motivo": "Los detalles de las salas construyen bien lo doméstico y cansado: el pelo con saliva en el marco, el crucifijo vuelto a clavar, el frasco de pickles delante de los viales, la estampita quemada, la canilla a ritmo de reloj, el termo y la frazada del día siguiente. La página 02 y el handout recaen en el cliché y el adjetivo: «silencio opresivo», «obsesión enfermiza», «calma aterradora», «un fantasma de dolor», «esquizofrénicas», «te come vivo por dentro». El costo humano casi sin nombres: sólo Mara."},
+    "ritmo": {"nota": 3, "motivo": "El arco es el correcto (llegada, reglas, objetos, Pregunta, presión), pero la unidad es todo conversación: un monólogo de 900 palabras sin cortes, dos cajas que describen lo mismo, y la página 02 repite tres veces las Tres Puertas (página, handout, C3/C4). No hay un momento de acción o de tensión física antes de la Pregunta (el sedán de la plaza podría serlo) y la presión de Somnia no tiene calendario. La extensión acompaña en las salas; la escena clave (la Pregunta) es la que queda más corta."},
+    "coherencia": {"nota": 3, "motivo": "Casi todo cierra con el canon (fecha, Marcos, nueve años, tres viales, el papel, las razones de que no los maten), pero hay varias inconsistencias menores entre páginas: la sal y los rezos frente a «fuego y sol es lo único que respetan», el crucifijo, cuatro o cinco caras en la caja de fotos, bengala encendida contra pistola de bengalas, que Elías «no sale nunca de día» contra su café de las seis, el orden de los celulares, «si le preguntan» contra el relato espontáneo, «sin cartel» contra un monólogo que señala cada puerta. Ninguna rompe la sesión, pero juntas obligan al Narrador a elegir versión."}
+  },
+  "nota_global": 5.5,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [36, 38],
+      "descripcion": "La Pregunta («¿Volverían a entrar?») es el remate de la unidad y el texto no dice qué hacer con la respuesta. Sólo da por hecho cómo reaccionarán («las respuestas evasivas del informático o el miedo legítimo del limpiador son exactamente el combustible»). No hay «¿Y si dicen que no?», «¿y si se van?», «¿y si dicen que sí?», ni «Después». C3 repite «No apures la Pregunta» sin salida. La página tampoco dice cuándo termina la sesión ni con qué evento arranca el Acto 2 (los hechos de la presión de Somnia no tienen día ni orden). El brief pide que puedan negarse y que Somnia no les deje.",
+      "arreglo": "Agregar un bloque «Después» con tres ramas cortas. Si aceptan: Elías les da la primera tarea y la entrada al Acto 2. Si dudan o piden tiempo: Elías los deja dormir en el piso, y el primer golpe de Somnia llega «mañana» (dar uno concreto por oficio). Si se niegan o se van: Elías no los retiene, y a los dos días el sedán está frente a la casa de alguno y el papel con la dirección vuelve a aparecer. Una línea sobre qué cuenta como «sí» a efectos del Acto 2, y un calendario mínimo de la presión (noche 1, noche 2)."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "A",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [53, 53],
+      "descripcion": "La única decisión mecánica del Interludio, inyectarse el Compuesto A, da «⚑{carne|+2}» y «fiebre violenta, audición agudizada y moretones que cierran en horas», sin tirada ni números. No dice cuántos viales hay para cuatro jugadores (tres), qué cuesta (Salud, Desesperación, una tirada de Resistencia), cuánto dura la ventaja, ni si la fiebre es un efecto sobre las reservas esa noche. En C6 la fiebre «pasa bajo el agua fría», pero tampoco hay efecto. Es un +2 a una baliza oculta por una acción sin riesgo real, y Elías mismo la llama «veneno puro».",
+      "arreglo": "Dar el efecto en reglas: por ejemplo, tirada de Resistencia + Resolución dif. 2 al inyectarse; fallo = Salud perdida o –1 dado hasta la mañana; éxito = ventaja cualitativa que dura la noche (o hasta el Acto 2). Decir qué pasa si dos PJ quieren el mismo vial, y qué cambia si se inyecta un tercero. Aclarar si el +2 es por hacerlo, por el efecto o por sobrevivir."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [39, 41],
+      "descripcion": "Las Tres Puertas no son simétricas. Carne tiene baliza y efecto. Método (el cuaderno de Mara) y Fe (lo que cuenta Elías «si le preguntan») no tienen cómo tocarse: no hay tirada para leer el cuaderno, ni qué se descubre, ni ⚑ que registre que alguien lo abrió, ni qué se gana escuchando a Elías. El Narrador no tiene con qué llevar la cuenta de qué puertas tocó cada cazador, que es la función de las balizas.",
+      "arreglo": "Agregar en C3 una tirada para estudiar el cuaderno (Inteligencia + Tecnología o Ciencia, dif. 2: éxito = identifica un aparato que sirve contra Marcos; ⚑ metodo +1) y una escena opcional de Fe (preguntarle por los Heraldos con Perspicacia o Ocultismo, ⚑ fe +1). Sin forzar a nadie: son botones que el Narrador mueve si alguien lo hace."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/03-interludio-monologo-de-elias.md",
+      "lineas": [38, 46],
+      "descripcion": "La página 02 y el brief dicen que las puertas están «sin ningún cartel» y que Elías las deja «a disposición». Pero el handout las señala una a una y las ofrece: «Si alguno acá tiene medio cerebro para la electrónica… capaz sirve de algo», «fíjese bien al fondo, atrás del todo. Hay tres viales… Si alguno está tan desesperado… ahí lo tiene». Además C3 dice que Elías cuenta lo de los Heraldos «si le preguntan», mientras el handout lo cuenta sin que nadie pregunte. Y C4 dice que Elías «los menciona una vez»: sí, pero con cartel.",
+      "arreglo": "Decidir la versión. Si el monólogo es el que manda, quitar «sin cartel» y «si le preguntan» de la página 02, C3 y C4. Si se quiere discreción, recortar del handout las líneas que señalan el cuaderno y la heladera, y dejar que la mesa los encuentre (el cuaderno está sobre la mesa; los viales los menciona Elías sólo si alguien abre la heladera)."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [28, 30],
+      "descripcion": "Elías enseña que lo único que respetan «esas cosas» es «Fuego y sol» (handout, l. 26), pero C2 monta una Custodia con sal y rezos que resiste el «empujón antinatural» de Marcos y se tira con Resolución + Ocultismo (dif. 1). La sal, la estampita y el crucifijo se contradicen con su propia regla y con el canon (a Marcos lo quema el fuego). La dificultad 1 con un éxito de cualquiera del grupo no es una decisión. C2 tampoco dice qué es la Custodia, quién la hace ni cómo la aprenden.",
+      "arreglo": "O bien Elías dice en el handout que la sal sólo gana tiempo, no detiene, y que el fuego es lo que respetan. O bien la Custodia no es un poder: la puerta resiste un turno por los cerrojos y la sal es un lastre de superstición. Definir Custodia en una línea, dar la dificultad que tenga sentido (2 o 3), y decir qué pasa en un fallo (Marcos entra a la sala, no empuja más)."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [63, 65],
+      "descripcion": "Cantidad de amigos muertos: el handout dice «mis cuatro mejores amigos», la página 02 «sus cuatro amigos» y C5 «nombra a sus cuatro amigos uno por uno», pero la caja de zapatos tiene «cuatro caras jóvenes y una mujer de anteojos… Mara» (cinco). La pistola de bengalas de C5 («pistola de bengalas… dos cartuchos») no es lo que Elías usa en el Acto 1 (una «bengala encendida» en una mano y el bidón de gasoil en la otra), y C2 pone el bidón de nafta contra el gasoil del Acto 1.",
+      "arreglo": "Fijar la cifra (Mara más tres, o cuatro con Mara) y escribirla igual en las tres páginas. Cambiar la pistola por «bengalas de socorro, tres, de las de barco» (que es lo que usó) o ajustar el Acto 1. Decir si el bidón de C2 es de nafta y el del muelle de gasoil a propósito."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [65, 65],
+      "descripcion": "«Elías nombra a sus cuatro amigos uno por uno y cuenta cómo murió cada uno en la cripta. Es la mejor manera de que la mesa entienda la regla del amanecer.» Es la escena que enseña la regla central y el costo humano de la crónica, y la página no da ni un nombre ni una muerte. El Narrador tiene que inventar cuatro nombres y cuatro muertes en vivo, y con ellos el canon (la cripta, el amanecer, Sor Anunciación).",
+      "arreglo": "Dar los cuatro nombres con una línea cada uno (oficio en la célula, cómo murió, qué dijo Elías ese día) y que al menos una muerte ilustre la regla del amanecer: por ejemplo, quién se quedó para tapar la salida y vio salir el sol por la rendija. Reconciliar con Mara y su cuaderno."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/sectores/huelin-plaza.md",
+      "lineas": [16, 16],
+      "descripcion": "«De día, jubilados en los bancos, Paco y, a las seis, Elías rumbo a su café.» C1 (l. 18) dice que la vecina cuenta que Elías «no sale nunca de día», y el handout y C5 pintan a un hombre atrincherado. La hora «las seis» tampoco indica si es de la mañana o de la tarde, y entonces no se sabe si es de día.",
+      "arreglo": "Elegir: Elías sale a las seis de la tarde, ya de noche (en diciembre) y la vecina lo sabe, o no sale nunca. Escribir la hora «seis de la tarde» y ajustar la frase de Pepa («sale al anochecer, siempre al mismo café»)."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [36, 36],
+      "descripcion": "La caja de C3 repite la del handout (que se lee al llegar): el corcho «reventado de fotos, recortes de diarios, planos manchados de café y… hilo rojo que unen caras con fechas», las «tazas cachadas», el «tabaco negro y… humedad». Si el Narrador lee las dos, la mesa escucha dos veces la misma descripción; la página 02 la hace tres. Lo mismo pasa con las Tres Puertas, descritas en la página 02, en el handout y en C3/C4.",
+      "arreglo": "Que la caja de C3 empiece donde el handout termina o que se saque la descripción del corcho del handout. Dejar un solo sitio con el detalle del corcho y marcar en el otro «ver C3». Recortar la página 02 a lo que no está en otro lado (las salidas y la presión)."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [13, 39],
+      "descripcion": "La página es prosa de novela impersonal, no un texto para el Narrador. «El contraste debe ser absoluto: del terror estroboscópico… al silencio opresivo», «dominado por un corcho gigante», «el impacto de la realidad oculta los aplaste», «Los cazadores de verdad nacen de dudar», «la inacción se cobra en la sangre de los seres queridos». Habla de «los jugadores deben asimilar» como si los PJ fueran alumnos. Sólo la sección «¿Por qué no los matan?» está en voseo con consecuencia pegada («Tené la respuesta…», «Mostralo así»). No tiene línea de situación (dónde, cuándo, qué tipo de escena).",
+      "arreglo": "Reescribir a voseo y a lo que pasa: una línea de situación («Piso de Elías, esa noche o la noche siguiente; una escena de conversación; 45–60 minutos»), después qué hacer en cada momento («Dejá que se sienten antes de leer el handout. Si alguien interrumpe, dejalo: Elías contesta cortito y vuelve»). Los adjetivos van a las cajas de lectura, no a la página del Narrador."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [23, 23],
+      "descripcion": "La página promete «Biología del depredador: les explica cómo se mueve un vampiro y qué es exactamente un ghoul». El handout nunca dice «vampiro» («bichos», «esas cosas») ni explica cómo se mueven; sólo define ghoul y dice «no les entran las balas». Falta la contrapartida que el Narrador necesita: qué sabe Elías sobre Somnia, la Dra. Salas, los durmientes, Marcos y la planta vieja, y qué calla o no sabe. La mesa va a preguntar, y la página sólo dice «si le preguntan».",
+      "arreglo": "Agregar un bloque «Lo que sabe Elías» con 5–6 respuestas cortas a las preguntas probables (qué es Marcos, por qué la clínica, qué son los que duermen, por qué él no hizo nada en nueve años), con voz de Elías, y una línea de lo que no sabe o no dice. Si lo de «cómo se mueve» no se da, sacarlo de la página."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [14, 16],
+      "descripcion": "Entrada a Huelin: C1 trata la llegada con Elías («los hace subir rápido y en silencio») y dice «Si alguien toca el timbre, Elías no abre: hay que golpear tres veces, despacio». Pero la entrada alternativa del canon es que toquen el timbre con el papel que Elías les dio, y el papel (Acto 1) no trae el golpe. Un PJ que llega solo, o la mesa partida, queda frente a una puerta que no abre sin pista. No hay qué pasa si llegan en momentos distintos.",
+      "arreglo": "Decir que Elías espera a quien tenga el papel: abre con la cadena y mira por la mirilla (o pone «golpear tres veces» en el papel). Una línea para quien llega separado de los demás y para la mesa partida."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/03-interludio-monologo-de-elias.md",
+      "lineas": [30, 30],
+      "descripcion": "Elías manda apagar los celulares y sacarles el chip en el segundo punto, ya en la mesa del living. Pero C2 (l. 28) dice que no deja pasar a nadie del pasillo con el celular encendido y lo pide en la mano. El orden es contradictorio: o ya lo entregaron a la entrada, o la regla se da dos veces.",
+      "arreglo": "En el handout: «Ya les saqué los celulares en la puerta; a partir de ahora, ni encenderlos». O sacar la exigencia de C2 y dejar que sea Elías quien lo dicte en la mesa."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [39, 39],
+      "descripcion": "Información central del Acto 2 detrás de una tirada sin plan B: que «la planta vieja de Somnia y el convento desconsagrado están unidos por debajo» (es lo que explica las dos entradas de la cripta y la huida por el pasillo lateral) sale sólo con Inteligencia + Investigación dif. 2, y la foto de la Dra. Salas (la semilla de «Seguir a Salas») sólo con crítico. Si fallan, el Narrador no tiene qué dar, y Elías, que miró el edificio nueve años, no lo cuenta. El crítico sin fallo también significa que quien no lo logre no encuentra la misión del Acto 2.",
+      "arreglo": "Dar la conexión planta vieja y convento sin tirada (Elías la sabe y la dice en el momento en que la mesa pregunta por la cripta) y dejar la tirada para el detalle (la fecha, el rastro de la foto, quién la sacó). Si Salas es la semilla del Acto 2, que el éxito normal dé la foto y el crítico dé además el horario."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/sectores/huelin-plaza.md",
+      "lineas": [14, 18],
+      "descripcion": "Las tiradas de la plaza no dicen qué dan ni qué pasa al fallar: «Descubrir quién mira desde el sedán» (¿qué se descubre?), «Entrar al portal sin que lo noten» (¿y si lo notan?), «Encararlos… los hace arrancar» (¿vuelven?). «El sedán aparece dos noches seguidas (+1 Peligro)» no dice si son +1 por noche o +1 en total, ni si es automático. Además, hacerlos arrancar choca con la propia página: «Que los matones no se escondan: es el mensaje».",
+      "arreglo": "Para cada tirada: éxito, fallo y, si importa, crítico. Ejemplo: Consciencia dif. 2 = ven a dos matones, uno con un teléfono en la mano y la matrícula de empresa; fallo = sólo ven el coche y ellos ven a quien mira. Intimidación: arrancan, pero vuelven a la noche siguiente con otro coche y el Narrador suma +1 Peligro por el desafío. Aclarar que el Peligro sube +1 por noche en que la célula es vista entrar o salir."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [75, 75],
+      "descripcion": "«Un PJ puede atender heridas superficiales con Inteligencia + Medicina (dif. 2)» no dice qué da el éxito (cuánta Salud), qué pasa en un fallo ni si se puede repetir. Tampoco dice qué hace el espejo cubierto: «(@item{espejo-camara-grabadora|espejo})» enlaza a una ficha cuyo nombre sugiere una cámara y la frase «revisa con él… si hay ‘algo’ detrás de él en la habitación» es ambigua (¿un truco de vampiros? ¿una cámara escondida?).",
+      "arreglo": "Éxito: se recuperan N de Salud superficial; fallo: sin efecto, pero no empeora. Una línea para el espejo: qué es y qué ve Elías (o qué ven los PJ si lo descubren). Revisar el vínculo del item."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "C",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [36, 36],
+      "descripcion": "«las respuestas evasivas del informático o el miedo legítimo del limpiador son exactamente el combustible…» da por hecho cómo reaccionará cada jugador. También C6 («el Guardia mirándose las manos que no paran de temblar, el Doctorando vomitando en silencio») y «escucha con espanto».",
+      "arreglo": "Condicionales: «Si alguien se queda mirando el vidrio de la ventana…», «un PJ que lo necesite puede ir al baño». Dejar que la mesa elija cómo reacciona."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [23, 26],
+      "descripcion": "El crucifijo: la caja dice «clavado al revés y vuelto a clavar al derecho» (¿está al derecho?), «Qué hay» dice «El crucifijo dado vuelta». El «chiste privado» además es humor del texto («un hombre al que Dios dejó de contestarle» no es chiste: es costo humano).",
+      "arreglo": "Un solo estado: «clavado al revés una vez; ahora está al revés»; y cambiar «chiste privado» por «el gesto de un hombre…»."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/cronica/03-interludio-monologo-de-elias.md",
+      "lineas": [14, 50],
+      "descripcion": "El handout carga adjetivos y lugares comunes que la guía de estilo prohíbe o desaconseja: «Nueve años de obsesión enfermiza», «anotaciones esquizofrénicas», «un fantasma de dolor», «una calma aterradora, pesada, definitiva», «ese puto silencio te come vivo». Además narra lo que Elías piensa («Sabe que Somnia Biotech no se va a quedar de brazos cruzados…»), que no se puede leer en voz alta como acción visible. «Tienen a un amigo ahí adentro» (l. 52) no tiene referente en el Acto 1 (los PJ son cuatro y salen los cuatro).",
+      "arreglo": "Cambiar lo interior por lo visible (qué hace, qué toca, qué mira). Sacar los adjetivos de cierre. Decidir quién es «el amigo ahí adentro» (un durmiente que conozcan, un compañero que no salió) o reemplazarlo por «Tienen a gente ahí adentro»."
+    }
+  ],
+  "lo_mejor": "Los detalles de las salas del piso: el pelo pegado con saliva a la altura de la rodilla, el crucifijo vuelto a clavar, los viales atrás de un táper junto al frasco de pickles, la estampita quemada de la noche en que callaron los Heraldos, la reacción de Elías ante quien se inyecta (sale de la cocina y al otro día deja un termo y una frazada). Y la sección «¿Por qué no los matan?», que da al Narrador una respuesta en la ficción y cómo mostrarla."
+}

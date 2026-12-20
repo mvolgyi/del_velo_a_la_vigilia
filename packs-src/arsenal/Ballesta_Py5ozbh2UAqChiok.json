@@ -7,7 +7,7 @@
   "folder": "aWbs3Zkyb7u1gkto",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Compostura + Armas de fuego</td></tr><tr><th>Daño</th><td>+2</td></tr><tr><th>Dif. / regla</th><td>1 turno recargar; silenciosa; acepta virotes especiales (§4)</td></tr><tr><th>Ocultamiento</th><td>Bolso</td></tr><tr><th>Recursos</th><td>2</td></tr></tbody></table><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Compostura + Armas de fuego</td></tr><tr><th>Daño</th><td>+2</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>Bolso</td></tr><tr><th>Recursos</th><td>2</td></tr></tbody></table><p>1 ronda para recargar; silenciosa; acepta virotes especiales (§4)</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

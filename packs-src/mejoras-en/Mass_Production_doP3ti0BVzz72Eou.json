@@ -1,0 +1,39 @@
+{
+  "_id": "doP3ti0BVzz72Eou",
+  "_key": "!items!doP3ti0BVzz72Eou",
+  "name": "Mass Production",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "OfRFmL1eZGRDgg7u",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Treated Ammunition.</em></p><p>The Enlightened can prepare a second batch per workshop scene and entrust it to a Cell mate, who uses it without the other-hands penalty (the ammunition is a consumable, not a delicate prototype). The Cell mate still has to include the Desperation dice.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-municion-tratada",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-ilu-municion-tratada",
+      "camino": "iluminado",
+      "mejora": "produccion-en-serie",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

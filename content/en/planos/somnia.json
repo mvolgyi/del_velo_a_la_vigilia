@@ -1,0 +1,69 @@
+{
+  "_fuente": {
+    "somnia-planta-nueva": "8e1e75a0da41f3d1",
+    "somnia-planta-vieja": "f45e01d1547123ef"
+  },
+  "planos": {
+    "somnia-planta-nueva": {
+      "nombre": "Act 1 · Somnia Biotech — New Wing (The Blackout)",
+      "nota": "Blackout: only the red emergency lights in the hallways. With no power, the magnetic locks leave the main entrance, the reception access control, the server room, the clinical trials wing, and the loading dock shutter LOCKED: the readers only beep red; the Storyteller unlocks them by hand. The glass of the clinical trials wing is thick and soundproofed: you can see everything, hear nothing, and can't get through (glass wall). The heavy door to the old wing (east of the loading dock) stands wide open, just as the Cleaner finds it. Elías comes in through the loading dock's service door with the jerrycan and the flare (“bengala” light preset in tools/iluminacion.mjs).",
+      "luces": [
+        {
+          "nombre": "Emergency light · west central hallway"
+        },
+        {
+          "nombre": "Emergency light · east central hallway"
+        },
+        {
+          "nombre": "Emergency light · north glass hallway"
+        },
+        {
+          "nombre": "Emergency light · south glass hallway"
+        },
+        {
+          "nombre": "Emergency light · service hallway"
+        }
+      ],
+      "regiones": [
+        {
+          "nombre": "To the old wing"
+        },
+        {
+          "nombre": "Arrival from the street (Carretería · the Somnia facade)"
+        },
+        {
+          "nombre": "Exit to the street (Carretería · the Somnia facade)"
+        },
+        {
+          "nombre": "Arrival from the street (Carretería · the Somnia facade)"
+        },
+        {
+          "nombre": "Exit to the street (Carretería · the Somnia facade)"
+        }
+      ]
+    },
+    "somnia-planta-vieja": {
+      "nombre": "Acts 1 and 3 · Somnia Biotech — The Old Wing",
+      "nota": "The clinic's old wing: worn terrazzo, exposed pipes, abandoned exam rooms. The entrance is on the west side, through the heavy door from the new wing (region). During the blackout the only light comes from the forbidden rack, which is still running at full power. The Cleaner knows which tiles creak and which maintenance corridors have no cameras. To the south, the stone door the prayers were coming from: behind it, the stairs lead down to the side passage of the Crypt (region).",
+      "luces": [
+        {
+          "nombre": "Emergency light · north hallway"
+        },
+        {
+          "nombre": "Emergency light · south hallway"
+        },
+        {
+          "nombre": "Emergency light · old lobby"
+        }
+      ],
+      "regiones": [
+        {
+          "nombre": "To the new wing"
+        },
+        {
+          "nombre": "Stone stairway to the Crypt"
+        }
+      ]
+    }
+  }
+}

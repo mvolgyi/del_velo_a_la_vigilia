@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 6,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y corre mejor en la mesa: cierra los huecos de cronología de Marcos, de la amenaza de Sor Anunciación, de los fallos y de las tiradas de la Encrucijada III, prevé las desviaciones probables y alinea las salas con el Acto 3. Además agrega detalle humano y una caja de cierre. Los costos son leves: más texto y un pequeño riesgo con el Acto 2.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          1
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          1
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "X es la versión que un DM llevaría a la mesa: la noche tiene reloj, hora de Marcos, números para destruirlo, efecto concreto de Anunciación, salidas previstas y un cierre con voz. Y adelgaza el texto pero quita justo lo que el DM tendría que improvisar (qué hace Anunciación, la dificultad de los gestos, las contingencias, el cierre), y reemplaza detalles específicos por adjetivos.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          2
+        ],
+        "tono": [
+          "B",
+          3
+        ],
+        "ritmo": [
+          "B",
+          2
+        ],
+        "coherencia": [
+          "A",
+          1
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/A3",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo2-2026-12-20/A3"
+}

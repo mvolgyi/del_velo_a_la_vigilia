@@ -1,0 +1,265 @@
+{
+ "unidad": "LAB",
+ "juez": "j1",
+ "criterios": {
+  "mesa": {
+   "nota": 3,
+   "motivo": "Casi toda tirada tiene dificultad y resultado, y las salas abren con situación; pero el Narrador tiene que improvisar unas cuantas cosas: cómo se neutraliza a Rafa, cuándo mira Salas las cámaras, el margen real de F11 (10 contra 8 minutos), qué cuesta el éxito de llevarse los cuadernos, qué pasa si se llevan a Salas. El reloj y las reglas de Ruido y detectados están enterrados en F5 y F1."
+  },
+  "agencia": {
+   "nota": 4,
+   "motivo": "Tres entradas reales (vestíbulo, ascensor, escalera), cada oficio con algún uso salvo el Guardia, fracasos que cambian la noche (detectados, matón en el cuello), y salidas con y sin Salas. Falta la salida de Rafa neutralizado, no hay balizas de Fe ni de Carne y el desvío más fuerte (llevarse a Salas) está sin resolver."
+  },
+  "voz": {
+   "nota": 4,
+   "motivo": "Voseo directo y corto («Anunciáselo así», «congelala», «Contá»), cajas en plural y presente, que no deciden por los PJ; Rafa suena a malagueño y Salas a rioplatense. Quitan puntos el telegrafismo («lo es lo que ve u oye arriba», «ruta rápida, con las caras en cámara un mes») y la caja de F11 que sólo vale con Salas."
+  },
+  "tono": {
+   "nota": 4,
+   "motivo": "Horror corporativo con detalles propios: el diploma de natación de Lucía, el cartel plastificado del lavado, «Huele a lejía, y no alcanza», la nevera con «Para la Priora», el vigilante con el crucigrama. Los técnicos con nombre ponen el costo humano. En F2, F3 y F9 se vuelve manual de instrucciones sin imagen propia."
+  },
+  "ritmo": {
+   "nota": 3,
+   "motivo": "Escalada posible (vestíbulo, rellano, esclusa, sala de técnicos, laboratorio, cámara fría, despacho), pero las doce salas siguen la misma plantilla de lectura, tirada y resultado y la única tensión es el reloj; la revelación fuerte (F10/F12) llega sin un momento de presión y la unidad termina en una sala vacía con una pulsera."
+  },
+  "coherencia": {
+   "nota": 3,
+   "motivo": "Cuadra con el canon (martes y viernes, rondas 23:30/00:00/00:30, +1 Peligro, Marcos, +2 por matarla), pero hay varias inconsistencias internas que el Narrador tiene que salvar: ventana de F11 de 10 contra 8 minutos, F8/F10 sobre el escondite, la llave del cuarto de contadores, el recuento de viales, la columna «Quimera» a la vista, la caja de F11 que sólo vale con Salas."
+  }
+ },
+ "nota_global": 6.6,
+ "defectos": [
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    15,
+    19
+   ],
+   "descripcion": "Rafa es el primer obstáculo y lo más probable es neutralizarlo (atarlo, noquearlo, sobornarlo, que el Guardia lo trate de colega), pero F1 sólo prevé tornos, excusa, Persuasión y tarjeta. F5 (l. 67) da por hecho «si Rafa está atado» sin que F1 diga cómo se llega ahí ni qué cambia (¿deja de haber Ruido en el mostrador? ¿cuándo lo echan de menos?). Casi no hay «¿Y si…?» en toda la unidad (sólo el de los viales, l. 103).",
+   "arreglo": "Agregar a F1 un «¿Y si lo reducen?»: tirada o sin tirada, qué pasa con el mostrador, cuánto tarda en faltarle a la central, y qué pasa si Salas lo encuentra. Sumar un «¿Y si…?» para la salida más probable de F3 (que Rafa baje a mirar) y de F4 (que se enfrenten al matón)."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    15,
+    17
+   ],
+   "descripcion": "El Guardia casi no tiene qué hacer en la torre: sólo +2 dados a la Persuasión de F1. El brief pide que cada oficio sea útil en algún lado; el Informático (F3, F4, F5, F9), el Doctorando (F6, F8, F11, F12) y el Limpiador (F3, F7, F12) sí lo son.",
+   "arreglo": "Dar al Guardia un uso propio: p. ej. leer el protocolo del vigilante (qué mira Rafa y cuándo se relaja), saber hablar con el matón o reducirlo, o entender el ritmo de las rondas de Salas."
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    19,
+    19
+   ],
+   "descripcion": "La regla central de toda la torre (Ruido contra detectados) está enterrada en un párrafo de «Para el Narrador» de F1 y la frase clave no se entiende: «Detectados: llegó a Salas (lo es lo que ve u oye arriba y todo Ruido que Rafa le confirma por radio)». El Narrador la necesita en cada sala.",
+   "arreglo": "Sacarla a la intro o a una caja al comienzo de F1, en dos líneas separadas: «Ruido = llega al mostrador de Rafa… / Detectados = llega a Salas… (qué lo causa, qué cuesta)». Reescribir la frase sin el «lo es lo que»."
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "C",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    17,
+    17
+   ],
+   "descripcion": "«Ruta rápida, con las caras en cámara un mes: si hay detectados, Somnia las pide y sube un escalón la presión sobre quien salga». Telegráfico: no queda claro qué es la ruta rápida ni sobre quién sube el escalón. Y «con fallo los hace firmar» no dice qué cuesta firmar.",
+   "arreglo": "Una frase por idea: «Si pasan por el vestíbulo, quedan en las cámaras de la administración durante un mes. Con detectados, Somnia pide esas grabaciones: sube un escalón la presión sobre cada PJ que se vea en ellas.» Decir si firmar deja un nombre y qué nombre."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    29,
+    29
+   ],
+   "descripcion": "El registro del ascensor promete un domingo a las 04:10 «sin Rafa de guardia» y dice que es una cirugía (F12). Es un gancho que la mesa va a querer usar (sin Rafa, con Salas operando) y la página no tiene nada: ni quién está en F12, ni el paciente, ni cómo cambia la torre.",
+   "arreglo": "O bien dar tres líneas para el domingo (quién está, qué pasa si los ven, qué cambia en F12), o bien quitar la hora del domingo del registro y dejarlo como «una vez al mes sube a otra hora»."
+  },
+  {
+   "categoria": "CONTRADICCION",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    39,
+    41
+   ],
+   "descripcion": "La llave de servicio está «en el cuarto de contadores, detrás de la puerta de metal», que comunica con el vestíbulo y con la escalera: sólo se llega desde adentro, o sea ya habiendo entrado. El Limpiador «abre sin Latrocinio» una puerta que, para llegar a la llave, ya tiene que haber pasado. Además «se abre por fuera solo con la llave de servicio» choca con el «si no tienen la llave» forzado por Latrocinio, y el contacto es una alarma que suena al abrir: no se ve cómo la evita una tirada de Sigilo.",
+   "arreglo": "Decidir cómo llega la llave a manos de la célula: o el Limpiador sabe dónde la escondió la empresa de limpieza «fuera» (bajo el cuadro eléctrico del paseo), o es un objeto que se consigue en F1 o en otra escena. Cambiar «solo con la llave» por «con la llave o forzándola» y aclarar que Sigilo es no mover la puerta lo bastante para cerrar el contacto."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    53,
+    53
+   ],
+   "descripcion": "F4 dice qué pasa si fallan al congelar las cámaras de F4/F5, pero no qué pasa si no se intenta o no hay Informático: ¿qué significa estar en cámara en F4 o F5 con Salas arriba? F7 sí lo dice («si Salas mira la pantalla… detectados»), F4 y F5 no, y F5 además deja la bata como camuflaje que «no engaña a Salas».",
+   "arreglo": "Una regla única al principio: «cámara sin congelar: +1 Peligro al final; si Salas está sentada y es minuto de revisión, detectados». Citarla en F4, F5 y F7."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    67,
+    67
+   ],
+   "descripcion": "«Sentada, mira las cámaras cada diez minutos» y F7: «si Salas mira la pantalla en ese momento»: el Narrador no tiene en qué minuto exactamente mira. Todo el reloj (rondas de diez minutos, cuatro minutos en F8, tres en F10) vive en un párrafo de «Para el Narrador» de la sala F5, que la mesa cruza una sola vez, y sin una tabla. Además el vidrio esmerilado de F8 (l. 84) y los pasos de ella por el pasillo no se tienen en cuenta cuando la célula cruza mientras Salas está en F8.",
+   "arreglo": "Poner el reloj en una tabla corta en la intro o al comienzo de F5 (hora, dónde está Salas, qué oye o ve quien está en el pasillo), con los minutos de revisión de cámara explícitos (p. ej. 23:15, 23:25, 23:45…). Decir qué ve ella a través del vidrio de F8."
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    67,
+    67
+   ],
+   "descripcion": "«01:00 baja por acá con su notebook y la agenda; si Rafa está atado, ahí lo encuentra: detectados». Ella baja por F5 pero a Rafa lo encuentra en el vestíbulo; el «ahí» confunde y no queda claro qué pasa con la célula que sigue en F5 o en F4 cuando ella pasa.",
+   "arreglo": "Separar: «A la una baja por F5 y F4: quien siga ahí, ver «Detectados». Cuando llega al vestíbulo, si Rafa está atado, lo ve: detectados.»"
+  },
+  {
+   "categoria": "CONTRADICCION",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    103,
+    103
+   ],
+   "descripcion": "F8 dice «F10 no es escondite: ella entra al minuto 5», pero F10 (l. 127) da una tirada de Sigilo 3 para esconderse tras las neveras y la presenta como posibilidad. El Narrador no sabe cuál vale.",
+   "arreglo": "Unificar: o F10 no es escondite (quitar la tirada de F10), o lo es y F8 dice «F10 sirve de escondite si se llega antes del minuto 5; después, no»."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    101,
+    101
+   ],
+   "descripcion": "«Llevarse viales es posible, pero Salas los cuenta: cada uno que falta es +1 Peligro (una sola vez) y se nota al día siguiente». No se entiende si es +1 por vial o +1 en total, y «los cuenta» sugiere que lo nota ya, mientras que quien se inyecta uno, «Salas cuenta el vial al volver: detectados». Dos reglas de recuento distintas en la misma frase.",
+   "arreglo": "Un solo criterio: «Faltar un vial: +1 Peligro mañana (no importa cuántos). Inyectarse en la sala: ella lo nota al volver en la ronda siguiente: detectados»."
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    115,
+    115
+   ],
+   "descripcion": "«Contá las noches que ya marcaste y decile a la mesa cuántas faltan. No dice qué es; la agenda de F11 lo explica, y junto a las iniciales de esa tabla (o la libreta de B6) se aclara». Se contradice a sí misma (¿decir cuántas faltan o no decir qué es?) y el último tramo no se puede seguir. La cama marcada «TC» no tiene nombre: es el durmiente al que la mesa le toma cariño y el costo humano queda anónimo.",
+   "arreglo": "Reescribir en tres frases: qué dice la marca, qué sabe la mesa al leerla y qué le dice el Narrador (cuántas noches). Darle nombre y apellido al durmiente de la cama TC."
+  },
+  {
+   "categoria": "LEER",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    133,
+    140
+   ],
+   "descripcion": "La caja de F11 es sólo válida con Salas: «La lámpara del escritorio sigue encendida… La silla guarda el calor de quien se levantó… una hoja con una tabla de fechas y nombres». «Sin Salas» (l. 140) dice «lámpara apagada, silla fría, sin agenda». El Narrador tiene que reescribir la caja en vivo. Lo mismo, en menor medida, F6 (cafetera encendida siempre, tibia sólo con Salas).",
+   "arreglo": "Dar una caja para «con Salas en la ronda» y una para «sin Salas» (o dejar la caja neutra y pasar la lámpara, la silla y la hoja a «Qué hay» con sus variantes)."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    138,
+    140
+   ],
+   "descripcion": "La ventana de F11 se anuncia como «diez minutos desde la llave», pero Salas vuelve al minuto 8 («Anunciá el minuto 8 con pasos en F7: quien siga adentro la encuentra») y la célula no entra al minuto 0 sino cuando ella está en F8 (minuto 1 o más). El margen real es de unos seis o siete minutos: con 1 (abrir) + 3 (cuadernos sin Doctorando) + 1 (foto) + 2 (entender) ya se pasan. Esos números se juegan a mano.",
+   "arreglo": "Corregir «diez» por «unos siete minutos» y dar una tabla de costos que sume contra ese tope; decir qué elige cada cazador si no alcanza el tiempo."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    138,
+    138
+   ],
+   "descripcion": "Llevarse los cuadernos (Destreza + Sigilo 2) con éxito no dice qué impide que Salas note su falta cuando vuelva al minuto 8: los cuadernos son «el objetivo» y están en su escritorio. Con fallo, «se los llevan igual», que hace del éxito casi irrelevante. La agenda, en cambio, sí dice «que falte cuenta como detectados».",
+   "arreglo": "Decir qué diferencia el éxito: p. ej. con éxito dejan en su lugar los cuadernos de contabilidad y ella no lo nota hasta mañana (+1 Peligro diferido); con fallo ella lo nota al volver."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    142,
+    142
+   ],
+   "descripcion": "«Cortarle el paso: Destreza + Atletismo (dif. 3)» sin éxito ni fallo; «Llevársela (seis tramos, el matón subiendo)» no tiene ninguna tirada ni escena. Es el desvío más dramático de la unidad y queda sin resolver; la canon agrega que, al ser ghoul, «la segunda noche se escapa», y la página no lo dice.",
+   "arreglo": "Dar éxito/fallo del corte de paso y una mini escena de la bajada (p. ej. 3 tiradas de Atletismo o un reloj de 3 rondas con el matón subiendo) y una línea: «Si se la llevan al piso de Elías, se escapa la segunda noche»."
+  },
+  {
+   "categoria": "CONTRADICCION",
+   "severidad": "C",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    136,
+    138
+   ],
+   "descripcion": "F11 «Qué hay» muestra una agenda con «una columna «Quimera» (C. F. G., A. R. M., I. S. R.)», pero «Qué pasa» dice que sólo con el éxito en Investigación aparece la palabra «Quimera» y con fallo hay «una tabla de iniciales». Con la columna rotulada a la vista, no hay fallo posible.",
+   "arreglo": "Aclarar en «Qué hay» que la columna no está rotulada («tres columnas de iniciales y fechas») y que el rótulo «Quimera» lo pone quien entiende la tabla."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    121,
+    127
+   ],
+   "descripcion": "El brief pide tocar las Tres Puertas por lo que la mesa elige. La unidad sólo tiene un botón de baliza (Método +1 en F11, l. 138). F10 («Para la Priora», bolsas de sangre, camas en fila) y F12 están hechas para Fe y Carne: nada ofrece ⚑ de Fe ni de Carne, así que la mesa no puede mostrar qué clase de cazador es (acá sólo se roba y se lee).",
+   "arreglo": "Dar dos ocasiones: Fe (p. ej. no dejar a Rafa sin protección, o desconectar nada, o rezar ante la nevera de la cruz) y Carne (probar un vial en F8, ya parcialmente cubierto por C4, o beber de la bolsa de la cruz)."
+  },
+  {
+   "categoria": "RITMO",
+   "severidad": "B",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    144,
+    154
+   ],
+   "descripcion": "La unidad cierra en F12 con «Que cada jugador diga qué hace su cazador ante la camilla, sin un empujón de tu parte» y una pulsera que va al corcho. Es el cierre más flojo de las doce salas: una sola tirada de Medicina y una frase de reconocimiento. La revelación más pesada (qué le hacen a los voluntarios) queda en una habitación vacía, y la unidad en conjunto no tiene ningún momento de presión que no sea un reloj: no hay un set piece (el matón, Salas acorralada, Rafa) que pida a los jugadores actuar contra reloj.",
+   "arreglo": "Dar a F12 una decisión (documentar o llevarse la pulsera, dejar o no la sala, qué hacer con lo que huele el Limpiador) y mover una escena de presión de verdad al final (p. ej. que Salas vuelva antes a F12). Cerrar con un «Después» que diga cómo se sale y adónde se va."
+  },
+  {
+   "categoria": "CONTRADICCION",
+   "severidad": "C",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    63,
+    75
+   ],
+   "descripcion": "F5: la bata hace que una cámara los tome por «personal de noche»; F6 dice que los técnicos «trabajan de día»: no hay personal nocturno al que parecerse. F6: la cafetera la «prendió ella a las once», pero F5 dice que a las 23:05 sube directo a F11.",
+   "arreglo": "Cambiar «personal de noche» por «de limpieza o mantenimiento» y fijar que Salas prende la cafetera al pasar (23:05-23:10)."
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "C",
+   "archivo": "content/salas/laboratorio-satelite.md",
+   "lineas": [
+    87,
+    123
+   ],
+   "descripcion": "F7 lista F10 entre las puertas con cerradura que da el pasillo, pero F10 está tras F8; F10 dice «con la cerradura de F7», que no es una cerradura sino una regla.",
+   "arreglo": "En F7 decir «F10, por dentro de F8, con la misma credencial o Latrocinio (dif. 2)»."
+  }
+ ],
+ "lo_mejor": "Las salas pequeñas con personas dentro: F6 (la placa «M. Cano», el diploma de «Lucía, nivel 3», los pedidos de anticoagulante que sólo tienen sentido si se entiende qué se hace con los durmientes) y F10 («Para la Priora», números de bolsa que son los de las pulseras). El esquema de los dos niveles Ruido/detectados con la patrulla, Rafa y el matón da una torre con consecuencias legibles, y la ronda de Salas dentro de F5, F8, F10 y F11 convierte el laboratorio en un puzle de tiempos."
+}

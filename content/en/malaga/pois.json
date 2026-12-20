@@ -1,0 +1,130 @@
+{
+  "_fuente": {
+    "escena": "2eaef25250a06a0b",
+    "somnia-biotech": "1b9a38bcc4fc557f",
+    "piso-elias": "60cac5de863dd30c",
+    "garaje-huelin": "b8dacd3dbc467d9d",
+    "bar-huelin": "9f0127726067c091",
+    "convento-desconsagrado": "df233af647af3ec0",
+    "laboratorio-salas": "90105a9ef6180964",
+    "hospital-clinico": "b4e990d15dccbe1e",
+    "comisaria-provincial": "33e1306a221ac173",
+    "armeria-perchel": "a99686b63eb3e05c",
+    "ferreteria-velazquez": "754f5a25a709fb1a",
+    "farmacia-guardia": "4ca7f7796fc05607",
+    "cementerio-ingles": "ac6c03ef7bc13831",
+    "gibralfaro": "52ffec15e9d6d44d",
+    "iglesia-santiago": "46512902d434424c",
+    "atarazanas": "5bcedad8ccccdbc6",
+    "archivo-municipal": "eaa5ec661d5fa81f",
+    "muelle-uno": "ae6b3040510f356c",
+    "malagueta": "5e50b56e3606bba2",
+    "hostal-perchel": "315d89d6bdb96887",
+    "desguace-cadiz": "d5b9d19f3ac57e54"
+  },
+  "escena": {
+    "nombre": "Málaga"
+  },
+  "pois": {
+    "somnia-biotech": {
+      "nombre": "Somnia Biotech",
+      "direccion": "Calle Carretería at the corner of Gaona, historic center",
+      "nota": "Fictional. The new wing occupies a renovated office building on Carretería; the old wing is the order's former hospital, right up against the deconsecrated convent on Calle Gaona: the Crypt connects the two."
+    },
+    "piso-elias": {
+      "nombre": "Elías's Apartment",
+      "direccion": "Backstreet two blocks from Parque de Huelin",
+      "nota": "Fictional; coordinate within the Huelin neighborhood."
+    },
+    "garaje-huelin": {
+      "nombre": "The Huelin Garage",
+      "direccion": "Lockup-garage alley beside the Carretera de Cádiz, Huelin",
+      "nota": "Fictional; west Huelin, near the Carretera de Cádiz."
+    },
+    "bar-huelin": {
+      "nombre": "Bar Casa Paco",
+      "direccion": "Corner of the Plaza de Huelin, sixty meters from Elías's front door",
+      "nota": "Fictional bar; the square and the neighborhood are real, the coordinate is approximate."
+    },
+    "convento-desconsagrado": {
+      "nombre": "The Deconsecrated Convent",
+      "direccion": "Calle Gaona, between Carretería and San Felipe Neri",
+      "nota": "Fictional; Calle Gaona and San Felipe Neri are real, the building is not."
+    },
+    "laboratorio-salas": {
+      "nombre": "Salas's Satellite Lab",
+      "direccion": "Avenida de Martiricos, office tower beside the Guadalmedina",
+      "nota": "Fictional; Martiricos office district, near La Rosaleda. Approximate coordinate."
+    },
+    "hospital-clinico": {
+      "nombre": "Hospital Clínico Universitario",
+      "direccion": "Campus de Teatinos s/n",
+      "nota": "Real. Approximate coordinate (±300 m) within the Campus de Teatinos."
+    },
+    "comisaria-provincial": {
+      "nombre": "Provincial Police Headquarters (Policía Nacional)",
+      "direccion": "Plaza de Manuel Azaña, 3",
+      "nota": "Real, but the coordinate is APPROXIMATE (south Perchel / Ayala area); verify before placing the pin."
+    },
+    "armeria-perchel": {
+      "nombre": "Perchel Gun Shop",
+      "direccion": "Calle Hilera, El Perchel",
+      "nota": "Generic name (there are real gun shops in Málaga; none of them is used); approximate coordinate."
+    },
+    "ferreteria-velazquez": {
+      "nombre": "Velázquez Industrial Hardware",
+      "direccion": "Avenida de Velázquez (Carretera de Cádiz)",
+      "nota": "Generic business; the avenue is real, the coordinate is approximate."
+    },
+    "farmacia-guardia": {
+      "nombre": "Alameda All-Night Pharmacy",
+      "direccion": "Alameda Principal, at the corner of Calle Larios",
+      "nota": "There is a historic 24-hour pharmacy at this spot on the Alameda; verify its current name and hours. Good coordinate."
+    },
+    "cementerio-ingles": {
+      "nombre": "English Cemetery",
+      "direccion": "Avenida de Pries, 1",
+      "nota": "Real. Entrance on Avenida de Príes."
+    },
+    "gibralfaro": {
+      "nombre": "Gibralfaro Castle",
+      "direccion": "Camino de Gibralfaro",
+      "nota": "Real. Good coordinate (the castle; the Alcazaba lies about 300 m to the southwest)."
+    },
+    "iglesia-santiago": {
+      "nombre": "Church of Santiago",
+      "direccion": "Calle Granada, 78",
+      "nota": "Real. Good coordinate."
+    },
+    "atarazanas": {
+      "nombre": "Atarazanas Market",
+      "direccion": "Calle Atarazanas, 10",
+      "nota": "Real. Good coordinate."
+    },
+    "archivo-municipal": {
+      "nombre": "Municipal Archive",
+      "direccion": "Alameda Principal, 23",
+      "nota": "Real. Approximate coordinate (±100 m)."
+    },
+    "muelle-uno": {
+      "nombre": "Muelle Uno and the Port",
+      "direccion": "Muelle Uno, Paseo del Parque",
+      "nota": "Real. Good coordinate; includes the Paseo del Parque to the north."
+    },
+    "malagueta": {
+      "nombre": "La Malagueta Beach",
+      "direccion": "Paseo Marítimo Pablo Ruiz Picasso",
+      "nota": "Real. Good coordinate; La Farola lies to the southwest."
+    },
+    "hostal-perchel": {
+      "nombre": "Hostal Andalucía and Call Shop",
+      "direccion": "Explanada de la Estación, across from María Zambrano",
+      "nota": "Generic hostal and call shop; the María Zambrano station (real) is across the street. Approximate coordinate."
+    },
+    "desguace-cadiz": {
+      "nombre": "Hermanos Ruiz Scrapyard",
+      "direccion": "Backstreet off the Carretera de Cádiz, toward La Misericordia",
+      "nota": "Fictional; workshop area west of the Carretera de Cádiz. Approximate coordinate."
+    }
+  }
+}

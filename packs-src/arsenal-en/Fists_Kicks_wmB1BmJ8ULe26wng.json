@@ -1,0 +1,52 @@
+{
+  "_id": "wmB1BmJ8ULe26wng",
+  "_key": "!items!wmB1BmJ8ULe26wng",
+  "name": "Fists / Kicks",
+  "type": "weapon",
+  "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+  "folder": "vg9D2hi3tw8xzwvf",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Strength + Brawl</td></tr><tr><th>Damage</th><td>+0</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>—</td></tr><tr><th>Resources</th><td>—</td></tr></tbody></table><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "weaponType": "melee",
+    "weaponvalue": 0,
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {
+      "d1": {
+        "path": "attributes.strength"
+      },
+      "d2": {
+        "path": "skills.brawl"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "arma",
+      "arma": "punos",
+      "categoria": "cuerpo",
+      "agravado": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

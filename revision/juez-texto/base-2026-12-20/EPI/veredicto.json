@@ -1,0 +1,457 @@
+{
+  "unidad": "EPI",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 2.0,
+    "agencia": 3.0,
+    "voz": 3.0,
+    "tono": 2.5,
+    "ritmo": 2.5,
+    "coherencia": 2.0
+  },
+  "nota": 4.38,
+  "notas_por_juez": [
+    4.0,
+    4.75
+  ],
+  "spread": 0.75,
+  "pasa": false,
+  "motivos": [
+    "nota 4.38 < 7.0",
+    "criterio ≤ 2: mesa, coherencia",
+    "4 defecto(s) A acordado(s) de CANON/CONTRADICCION/HUECO"
+  ],
+  "defectos": [
+    {
+      "categoria": "CANON",
+      "severidad": "A",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        52,
+        52
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Da por hecho el resultado de dos tiradas del Acto 3: «La Dra. Salas opera en las sombras como una aliada culposa» y «Marcos, con la piel quemada y el orgullo roto, está obsesionado con rastrear a la célula». Marcos puede estar destruido (canon: «Se lo puede destruir en el Acto 3», es la recompensa del Plan) y Salas pudo ser entregada, capturada o muerta (línea 31 lo admite, pero «El tablero» no).",
+        "«El tablero» presenta un único resultado del Acto 3 como si fuera el hecho. «Marcos, con la piel quemada y el orgullo roto, está obsesionado con rastrear a la célula»: el Acto 3 y el canon dicen que Marcos se puede destruir y que es «la recompensa» del Plan. «Sor Anunciación... ya no tiene su relicario ni a sus durmientes»: si aceptan el trato ella vuelve a dormir, los tubos de los que siguen conectados laten y el relicario sigue en pie. El brief exige cerrar estas consecuencias «sin desmentirlas»."
+      ],
+      "arreglo": [
+        "Cerrar con tablas de dos o tres filas: Marcos (destruido: Somnia queda sin jefe de seguridad nocturna y su sucesor es otra persona; vivo: la quemadura de la bengala y qué hace); Salas (huyó, capturada, muerta, entregada: dónde está y qué quiere); Elías (vivo, caído en silencio, muerto en el Gesto, o el cazador que lo reemplazó). Una línea por caso, sin más.",
+        "Reescribir el tablero con una tabla de salidas por cada hecho abierto: Marcos (destruido / vivo y quemado / retirado junto a ella por el trato), Sor Anunciación (trato aceptado: duerme y Somnia sigue alimentándola con los que quedaron conectados; trato rechazado: de pie y sin correa), Salas (libre / entregada / muerta / capturada) y Elías (vivo / murió en el Gesto). Cada fila, dos o tres líneas con qué hace esa amenaza dentro de dos semanas."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        11,
+        47
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La unidad existe para dar a cada jugador una escena individual, íntima, en la Málaga de día. La página no tiene ninguna escena armada: ni línea de situación (dónde, cuándo, cuánto dura), ni una caja de lectura para abrir, ni dos o tres frases de PNJ (la única frase de Salas está entre comillas inglesas, la de Elías también), ni un «¿y si…?». Tampoco dice cómo correr cuatro escenas con cuatro jugadores en media sesión (orden, minutos por escena, qué hacen los demás). Se lee como la descripción de un resultado, no como una escena.",
+        "La unidad promete «el destino de cada personaje se sella en una escena individual» (11), pero ninguna escena está escrita como escena. No hay dónde ni cuándo, ni quién está, ni una caja de lectura, ni lo que el Narrador hace si el jugador se desvía, ni un «Después». La de Fe no tiene PNJ ni una línea de los Heraldos; la del Método se resume en dos frases del cuaderno y de Elías; la del cazador mortal no tiene escena. El jugador pasa de «elijo la Fe» a recibir una pasiva sin haber jugado nada en la mesa."
+      ],
+      "arreglo": [
+        "Para cada camino, abrir con una línea de situación (lugar de Málaga, hora, quién está) y una caja :::leer de 40 a 120 palabras, en plural y presente, que termine en algo que invite a actuar. Añadir al comienzo un párrafo de producción: orden sugerido, unos 10 minutos por escena, los demás jugadores hacen de PNJ o de Piedra de Toque.",
+        "Dar a cada camino la misma plantilla corta: Dónde y cuándo (una línea) / :::leer de 50-80 palabras en plural y presente que termine abierta / Qué pasa (el momento de la oferta y lo que puede hacer el jugador) / Si el jugador se desvía / Qué se lleva en la ficha / Después. Para la escena mortal, escribir la escena (por ejemplo, el cazador mortal recibe el Arsenal de manos de alguien de la célula, o decide guardárselo)."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        49,
+        52
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "El brief pide cerrar «con los durmientes que salieron y los que no», y el Acto 3 dice «Contá los durmientes que llegaron a la calle: ese es el número que se juega la crónica». «El tablero» no usa ese número: dice que los que «lograron desconectar se despiertan a media noche balbuceando rezos» y no distingue a los que salieron de los que murieron abajo. Tampoco cierra las Piedras de Toque (la clínica los cazaba a ellos y a ellas), el reloj de la Vigilia (si se cumplió, hay una Quimera nueva y cinco durmientes) ni los efectos del Compuesto A que el canon limita «hasta el Epílogo».",
+        "El Acto 3 termina con «Contá los durmientes que llegaron a la calle: ese es el número que se juega la crónica», pero el Epílogo no usa ese número. Solo dice que «los que lograron desconectar se despiertan a media noche balbuceando rezos». No dice qué pasa con cero, con pocos o con todos, ni qué pasa con los que se quedaron abajo, ni con las tres Quimeras con nombre, ni si el reloj de la Vigilia se cumplió (cinco durmientes y una Quimera nueva)."
+      ],
+      "arreglo": [
+        "Añadir un bloque «Lo que costó» con el número de durmientes como entrada: con 0 a 2 salidos, con 3 a 4 y con 5 o 6, qué ven los cazadores en la ciudad (nombres de dos o tres, dónde están, quién los visita). Una línea para las Piedras de Toque (qué presión queda y cuál cede) y otra para el reloj de la Vigilia.",
+        "Agregar un bloque «Los durmientes» con tres tramos según cuántos salieron (ninguno o uno / la mitad / casi todos). Para cada tramo, un efecto concreto a dos semanas (adónde los llevó la célula, qué recuerdan, quién los viene a buscar, qué pasa con los que no salieron). Un nombre propio por tramo (Carmen Fajardo, Antonio Ruiz, Iván Sotelo si siguen vivos) y una línea sobre la Quimera nueva si el reloj se cumplió."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        45,
+        47
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "El camino del cazador mortal no tiene escena ni ganancia en la ficha. Dice que «su final es el más tenso y humano de todos» y remite a una macro, sin decir qué recibe (cuántos puntos de Arsenal, qué ítems, qué cuesta), ni qué pasa en su escena. Es la elección del jugador que quiere quedarse humano y es la que menos material tiene. «Esquivar las inyecciones, no escuchar las voces» tampoco es un acto: es lo que no hace.",
+        "El camino mortal no dice qué se lleva el jugador: «el uso calculado de munición incendiaria, inhibidores de señal, balas de plata y pura paranoia táctica (macro *Equipar set del Credo*)». No hay lista de ítems, cuántos, ni si es gratis, y el brief pedía «el equipo del Arsenal». Además atribuye motivos al jugador («esquivar las inyecciones, no escuchar las voces, no trastear con la ciencia») y llama a su final «el más tenso y humano», sin una escena que lo sostenga."
+      ],
+      "arreglo": [
+        "Dar el equipo concreto con @item (por ejemplo, un set inicial más una cantidad fija de puntos de Arsenal), el contacto o proveedor, la escena (quién le entrega el equipo, dónde, qué le pide a cambio) y qué se pierde. Añadir la regla de cambio de camino: «Las tres puertas siguen abiertas» necesita una línea de cómo se vuelve.",
+        "Listar con @item{id|texto} el equipo inicial (tres ítems del Arsenal) y qué hace la macro. Quitar los motivos y dejar que el jugador diga el suyo. Escribir una escena corta: qué le ofrecen y qué decide dejar en la mesa."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "A",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        52,
+        52
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Sor Anunciación sigue viva bajo el convento; ya no tiene su relicario ni a sus \"durmientes\" para alimentarse, por lo que despertará hambrienta y sin correa.» En el Acto 3 el relicario no se destruye. Si aceptan el trato, ella vuelve a dormir y los tubos de los que siguen conectados laten de nuevo. Si la atacan, no hay tirada que la lastime, y la salida es huir. Además, 'durmientes' se perdieron solo los que se sacaron, no todos."
+      ],
+      "arreglo": [
+        "Reescribir en dos ramas según el trato. Si lo aceptaron: duerme, conserva a los durmientes que quedaron conectados (cuántos: seis menos los que salieron) y no 'dona' nadie más este año. Si no: sigue de pie en la cámara sin poder salir, y lo que cambia es que la cripta quedó abierta y Somnia ya no la oculta. Eliminar 'sin su relicario'."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        29,
+        31
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La escena de la Carne cubre «entregó o mató a Salas», pero no cubre los casos más probables: que escapó (que es lo que dice el resto del párrafo), que la capturaron y la tienen, o que el jugador quiere que ella opere aunque la haya entregado. «Entregó» no dice a quién (¿a Gálvez? ¿a la policía?). Tampoco dice qué pasa si la célula solo se llevó los viales o solo el disco duro (el Acto 3 pide elegir uno de los dos), y el Método da por hecho el disco duro y el Carne los viales y los cuadernos.",
+        "El canon dice que quien se inyectó el Compuesto A en el Interludio oye de más y cura el doble «hasta el Epílogo». La página no dice si esos efectos se terminan, se quedan o se convierten en la Carne Templada, ni qué pasa si ese cazador elige otro camino."
+      ],
+      "arreglo": [
+        "Lista de tres casos con una línea cada uno: Salas suelta (tal cual), Salas en poder de la célula (es ella quien opera, con el cazador vigilándola), Salas muerta o entregada (Quimera o el propio cazador). Aclarar que el material de las dos escenas es el que se llevaron: sin viales, la Operación no se hace con ellos.",
+        "Una línea: «Quien se inyectó en el Interludio pierde los efectos temporales al elegir; si elige la Carne, la Operación los absorbe (no se suman)»."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        21,
+        25
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La tirada de la Marca es con dificultad 0, que la guía define como «sin dificultad fija (tirada enfrentada o para contar éxitos)». Pero después da un Crítico, un Éxito y un Fallo: con dificultad 0, nunca hay fallo. El Narrador no sabe qué cuenta cada uno. La del Carne usa «(Dificultad 2)» en vez de «(dif. 2)».",
+        "La tirada de Fe tiene dificultad 0 («sin dificultad fija... para contar éxitos»), pero después da tres resultados: Crítico, Éxito y Fallo. Con dif. 0 no hay umbral para fallar y el texto no dice cuántos éxitos hacen cada resultado. El mismo problema en 33-36 con el crítico de la Operación."
+      ],
+      "arreglo": [
+        "Poner dificultad 1 (con fallo, ningún éxito) y definir el crítico en palabras (un par de 10). Cambiar «(Dificultad 2)» por «(dif. 2)» como la guía.",
+        "Declarar el criterio. Por ejemplo: «Crítico: un crítico en los dados. Éxito: al menos un éxito. Fallo: ningún éxito.» O pasar la tirada a dif. 1."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        11,
+        52
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Los adjetivos hacen el trabajo que deberían hacer los detalles: «el humo se disipó pero las verdaderas cicatrices recién empiezan a arder», «brutalmente cotidiano», «sinergia aterradora», «crisis de rechazo inaugural es brutal», «misteriosos financistas», «ecosistema letal», «bomba de tiempo moral». El brief pide Málaga de día; la única imagen de ciudad es «esperando un colectivo» (un término argentino).",
+        "El brief pide Málaga de día, vida cotidiana con cicatrices, íntima y con costo humano. La página no pone ni una calle ni una hora, y las Piedras de Toque (que sostuvieron toda la crónica: «la clínica los caza a ellos y a sus Piedras de Toque») no aparecen. «Esperando un colectivo» (19) es rioplatense en Málaga: ahí es el autobús."
+      ],
+      "arreglo": [
+        "Cambiar los adjetivos por detalles: el lugar (la parada del autobús de Carretería, el bar de Paco), la cicatriz concreta, el nombre de una Piedra de Toque, el nombre de un durmiente (Carmen Fajardo Gil). Quitar «aterradora» y «brutalmente».",
+        "Anclar cada escena en un lugar de Málaga a una hora de día (el autobús de la EMT, Carretería al mediodía, la heladera del piso de Huelin) y nombrar una Piedra de Toque o un durmiente por escena."
+      ]
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        17,
+        47
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Las secciones van en el orden Fe, Carne, Método, Arsenal, y la introducción y las balizas van en Fe, Método, Carne. El Método tiene una escena que se lee como resumen, la Carne tiene casi el doble de texto y el Arsenal queda corto: la extensión no sigue la importancia ni la escalada. No hay una escena de cierre común.",
+        "Sin guía de manejo de mesa. Cuatro escenas individuales en media sesión o una: no hay orden sugerido, duración, qué hacen los otros mientras uno juega la suya, ni cómo se juega la escena de dos jugadores que eligieron el mismo camino (solo se menciona el cuaderno compartido en 40). La escena más corta es la del cazador mortal."
+      ],
+      "arreglo": [
+        "Reordenar a Fe, Método, Carne, Arsenal y equilibrar las cuatro. Cerrar con una escena que junte a los cuatro (el bar de Paco a las seis, el piso de Elías) en la que cada uno diga en una línea qué eligió.",
+        "Agregar un párrafo «Cómo correrlo»: orden por camino o por la baliza más baja, unos diez minutos por escena, los demás como testigos o voces (Elías, Salas, un compañero), y cierre colectivo con el tablero."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        29,
+        52
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La escena de Carne dice que Salas está en «la clandestinidad... culpable, fugitiva» y prevé que la entreguen o la maten (31). El tablero la da siempre viva: «opera en las sombras como una aliada culposa». Y no está previsto el caso de que la célula la haya capturado y sacado (el Acto 3 dice que «lo que pase con ella después es cosa del Epílogo»)."
+      ],
+      "arreglo": [
+        "Unificar con la tabla del tablero (ver el defecto CANON) y agregar la rama «Salas capturada y sacada»: dónde está, qué le debe la célula, qué ofrece a cambio de la libertad."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        52,
+        52
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "No cierra la presión de Somnia sobre las Piedras de Toque, ni la búsqueda de Gálvez, ni qué pasó con la matrícula del Seat. Los «financistas» buscan «quién les quemó su principal fuente del Compuesto A», pero no hay una línea sobre qué hacen con los cuatro cazadores (nombre real, trabajo, familia)."
+      ],
+      "arreglo": [
+        "Dos o tres líneas: si la célula quedó expuesta o no según el Peligro con que cerró el Acto 3, y la primera acción de Somnia (una carta del banco, un coche aparcado, una oferta de trabajo)."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        19,
+        25
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La escena de Fe supone que los Heraldos hablan, pero el Gesto de Elías puede haberse quedado en silencio (nueve años de cielo mudo, Acto 3), y la página no lo menciona. No hay una frase de los Heraldos que el Narrador pueda decir, y la Fe es el único camino que no tiene ningún PNJ ni voz."
+      ],
+      "arreglo": [
+        "Agregar una variante según el resultado del Gesto: «Si respondieron, ahora hablan a quien lo vio; si no, esta es la primera vez que alguien los oye». Dar dos frases de los Heraldos."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        42,
+        43
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La Ciencia del Umbral: «La Mecánica: El Avance se produce al lograr La Ciencia del Umbral. El personaje logra ensamblar las piezas…». Es circular. No hay tirada, ni dificultad, ni tiempo, ni qué pasa si fracasa, y el resto del texto (los dados de Desesperación «para forzar el prototipo») es regla suelta. Es el único camino sin una escena que se pueda tirar."
+      ],
+      "arreglo": [
+        "Dar una tirada (por ejemplo, Inteligencia + Ciencia o Tecnología, dif. 3, usando los viales o el aparato de Mara) con éxito, fallo y crítico, o declarar que no hay tirada y decir por qué. Explicar qué gana quien no tiene el cuaderno (si Elías murió y la carta no llegó)."
+      ]
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        19,
+        47
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El texto decide por el cazador dentro de la escena que la mesa debería llevar: «el personaje debe elegir aceptarla» (cuando el jugador ya eligió), «Se encierra a destilar la locura», «El epílogo lo encuentra con un cuerpo que ya no responde igual», «Su final es el más tenso». Algunas son sugerencias para el Narrador, pero no se marcan como tales."
+      ],
+      "arreglo": [
+        "Escribirlas como opciones para el Narrador («si el jugador no propone el momento, usá uno de estos tres») y dejar la acción del personaje para la mesa."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        11,
+        11
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Dos semanas después del incendio en la clínica» da por hecho un incendio que el Acto 3 solo deja como posibilidad («Lo que quede, arde» en la mesa de Salas). El final del texto repite la idea («quién les quemó su principal fuente del Compuesto A»)."
+      ],
+      "arreglo": [
+        "Reemplazar por «Dos semanas después de la cripta» y mencionar el fuego solo si la mesa lo usó."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        40,
+        43
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La «Mecánica» del Método es circular: «El Avance se produce al lograr La Ciencia del Umbral. El personaje logra ensamblar las piezas...». No dice si hay tirada, cuándo, ni qué pasa si no se logra. Es el único camino sin resolución ni consecuencia de fracaso, y la crónica pedía que el Método también costara algo (la Desesperación de la célula, que sí aparece al final)."
+      ],
+      "arreglo": [
+        "Reemplazar por una tirada sin riesgo de que no cruce, igual que en Fe y Carne: por ejemplo @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)} con crítico / éxito / fallo y un precio de fallo (el primer prototipo exige un dado de Desesperación). Decir además qué pasa si Elías y el cuaderno no están."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        36,
+        36
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El fallo de la Operación deja «una cicatriz permanente que se traduce en daño agravado en la hoja», sin cantidad ni regla. Tampoco dice si con fallo se obtiene el Sentido Vestigial (el Éxito lo da explícitamente, el Fallo no)."
+      ],
+      "arreglo": [
+        "Fijar el número («1 de daño agravado que no cura») o nombrar el Defecto equivalente de la lista del módulo, y escribir si el Sentido Vestigial se obtiene con el fallo, con el precio aparte."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        11,
+        52
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Prosa de novela en el texto para el Narrador: «el humo se disipó pero las verdaderas cicatrices recién empiezan a arder» (11), «El mundo se detiene. El polvo queda suspendido en el aire, el sonido se apaga» (19), «una sinergia aterradora» (34), «la crisis de rechazo inaugural es brutal» (36), «un ecosistema letal», «bomba de tiempo moral» (52). Eso es clima para la caja de lectura, no información; y «aterradora» es el adjetivo que la guía prohíbe."
+      ],
+      "arreglo": [
+        "Mover las imágenes (el polvo suspendido, el sonido que se apaga) a una caja de lectura y dejar en el texto del Narrador solo lo que pasa y lo que se tira. Quitar «aterradora», «brutal», «letal»: decir qué hace el injerto, qué duele, quién viene."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        30,
+        41
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Los diálogos de Salas y de Elías van entre comillas inglesas o rectas y no con comillas latinas o raya, y cada PNJ tiene una sola frase. «Trastear» es un verbo peninsular en el texto para el Narrador, que va con voseo rioplatense.",
+        "«según su Virtud (Celo, Misericordia o Visión)»: la página no dice de dónde sale la Virtud del cazador (¿el Credo? ¿la ficha?) ni cuál va con qué."
+      ],
+      "arreglo": [
+        "Pasar a «…» o raya, dar dos o tres frases a cada PNJ con su tic de voz y cambiar «trastear» por «meterse con».",
+        "Remitir a la ficha («la Virtud del Credo del cazador») o dar la correspondencia en una línea."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        40,
+        43
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«el aparato de Mara» aparece entre lo que el Informático o el Doctorando «rescató» (40), pero el canon distingue dos: el de la mochila del osario («una lente en un tubo») y el detector del cuaderno que se termina en el garaje. Tampoco queda claro si la Lente Espectral es ese aparato."
+      ],
+      "arreglo": [
+        "Nombrar cuál es («el de la mochila del osario») y decir que de él sale la Lente Espectral."
+      ]
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [
+        52,
+        52
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El cierre es un único párrafo informativo y termina en «la Caza acaba de empezar», una frase de contraportada. No hay una imagen final para la mesa ni una pregunta que deje la partida abierta."
+      ],
+      "arreglo": [
+        "Cerrar con una caja de lectura corta y concreta (la mesa reunida en el piso de Huelin, el corcho con las fotos de los cuatro nuevos) y una pregunta abierta: «¿Quién sube primero a Martiricos?»."
+      ]
+    }
+  ],
+  "sha": "8ff177ebdea83309",
+  "lo_mejor": [
+    "El principio de agencia está dicho con limpieza y sin ambigüedad (elige el jugador, ninguna tirada decide si cruza, varios pueden elegir lo mismo). Las balizas quedan como color de la escena y no como puerta. Hay hallazgos que vale la pena conservar: «Ponele su nombre a lo primero que funcione» como condición del cuaderno de Mara, y que la tirada de la Marca y de la Carne decidan «el tono» y «el precio» y no si cruza. Que el cuaderno se comparta entre varios del Método y la alternativa de la Operación sin Salas (una Quimera suelta o el propio cazador) son buenas soluciones de diseño.",
+    "El diseño de la elección: la tirada nunca decide si el cazador cruza, solo el tono o el precio. Se dice tres veces, desde el principio. Funcionan los detalles que preparan la caída de Elías con sus dos ramas (vivo o carta póstuma, 40), la condición del cuaderno «Ponele su nombre a lo primero que funcione», la previsión de Salas ausente (31) y el aviso de usar las balizas como color de la escena en vez de como veredicto (15)."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 6,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y es claramente la versión que llevaría a la mesa: convierte los huecos de mesa (fallos sin consecuencia, presión difusa, dónde está cada tirada, qué cuenta como salida, cómo se baja a la cripta) en reglas y salidas previstas, sin romper la voz ni el tono; aporta una escalera de presión propia y una sección de contingencias. El costo es algo más de lectura y de seguimiento, pero cambia cómo se juega para mejor.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "igual",
+          0
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          2
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y recorta la escalera de la presión, el bloque «¿Y si…?», condiciones de tiradas y consecuencias de fallo, y deja términos sin definir; X es la versión que el DM puede correr sin improvisar. Lo que Y simplifica (la caja de lectura del garaje, la regla de Peligro más flexible, el menú de arranque más corto) no compensa.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "igual",
+          0
+        ],
+        "tono": [
+          "B",
+          1
+        ],
+        "ritmo": [
+          "B",
+          1
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/A2",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo2-2026-12-20/A2"
+}

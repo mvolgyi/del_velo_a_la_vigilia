@@ -1,0 +1,102 @@
+{
+  "_id": "eBmvQ8uA5fSN65xZ",
+  "_key": "!actors!eBmvQ8uA5fSN65xZ",
+  "name": "Sister Anunciación",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/sor-anunciacion.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Sister Anunciación",
+    "actorLink": false,
+    "disposition": -1,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/sor-anunciacion.webp"
+    }
+  },
+  "system": {
+    "spcType": "vampire",
+    "headers": {
+      "concept": "Prioress of the deconsecrated convent, ancient vampire, force of nature"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 10
+      },
+      "social": {
+        "value": 8
+      },
+      "mental": {
+        "value": 8
+      }
+    },
+    "exceptionaldicepools": {
+      "brawl": {
+        "value": 12,
+        "active": true
+      },
+      "intimidation": {
+        "value": 12,
+        "active": true
+      },
+      "occult": {
+        "value": 11,
+        "active": true
+      },
+      "awareness": {
+        "value": 10,
+        "active": true
+      },
+      "insight": {
+        "value": 10,
+        "active": true
+      },
+      "persuasion": {
+        "value": 10,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 12,
+      "value": 12,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 10,
+      "value": 10,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 5
+    },
+    "generaldifficulty": {
+      "normal": 5,
+      "strongest": 7
+    },
+    "description": "<p>The prioress who has been praying in the Crypt beneath the deconsecrated convent for four hundred years, waiting for God to answer her. She is Somnia Biotech's reason for being: the clinic feeds her the plasma of the “sleepers,” pumped through IV lines to the central reliquary where she lies in torpor.</p><p>She speaks little, in a dry, ancient, crushing voice. She doesn't shout; she doesn't need to. She treats mortals like lambs in the slaughterhouse and other people's faith as noise (“Your faith is noise. Silence”). She is patient as only an eternity can be: she would rather bargain than rise from her bed, and she makes that clear.</p><p>Her prayers are what the Cleaner heard behind the stone door.</p><p><strong>After the chronicle:</strong> she is still alive beneath the convent, but without her reliquary or her “blood farm.” She will wake hungry and off the leash. The disconnected sleepers dream of her and mumble her prayers in languages they don't know.</p>",
+    "biography": "<h3>Powers</h3><p>Vampire traits (Bite, Resilience). She is a force of nature, not an enemy to defeat: the cell has nothing that can hurt her.</p><ul><li><strong>Daunt (pool 10)</strong>: when she sits up in the reliquary, it affects everyone present.</li><li><strong>Compel (pool 10)</strong> and <strong>Awe (pool 10)</strong>: “You will climb those stairs right now.”</li><li><strong>Prescience (pool 10)</strong>: she knows what they're planning and whom they want to save.</li><li><strong>Onslaught</strong>: she can strike everyone within reach at once.</li><li><strong>Regeneration (Health 2)</strong> while connected to the reliquary.</li><li>Elder-level Potence/Fortitude/Celerity: she brushes a man aside “as if he were a broken chair.”</li></ul><h3>Weaknesses</h3><ul><li><strong>Vulnerability (fire)</strong>.</li><li><strong>Vulnerability (sunlight 3)</strong>: dawn is the Crypt's only real weakness; Elías's rule (“you don't go down without a plan for dawn”) exists because of her.</li><li><strong>Weak Spot (heart, wooden stake)</strong>.</li><li><strong>Torpor and attachment to the reliquary</strong>: while connected, she doesn't want to move. She only leaves the bed if forced to, and then it's a massacre.</li><li><strong>Hunger</strong> (after the epilogue): without the sleepers, every night she's hungrier and less patient.</li></ul>",
+    "privatenotes": "<p><strong>Act 2:</strong> indirect presence. During the daytime visit to the chapel, the place feels heavy; the Cleaner recognizes her.</p><p><strong>Act 3:</strong> this is not a fight. She wakes in the reliquary, offers the monstrous bargain (take your friend and go), and swats Elías aside if the Heralds stay silent. If the cell insists on fighting, use her Onslaught and Daunt to make it clear that the only way out is fleeing at dawn.</p><p><strong>Afterward:</strong> the chronicle's main antagonist, hungry and off the leash.</p><p><em>Numbers:</em> the source gives no numbers. All numbers are suggested, scaled above the elder vampires in Chapter Six so she's out of reach for a novice cell.</p>",
+    "settings": {
+      "enableDisciplines": true
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "sor-anunciacion"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

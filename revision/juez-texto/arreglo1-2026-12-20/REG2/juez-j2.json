@@ -1,0 +1,130 @@
+{
+  "unidad": "REG2",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {
+      "nota": 4,
+      "motivo": "Casi todo se puede correr sin improvisar: cada Artefacto trae reserva, dificultad, fallo y duración; hay tabla de consulta que coincide con el cuerpo (dif. 2, enfrentadas, 'o 3' del Reconstructor) y la falla catastrófica y la reparación están completas. Quedan huecos chicos que el Narrador tiene que llenar: cuándo se paga la Sobrecarga, qué pasa con Desesperación 0, el reintento tras un fallo, cuántas escenas de taller de mantenimiento hacen falta con varios Artefactos, y los límites de Munición Tratada (cuántos lotes, si se fuerza una vez por escena o por ataque)."
+    },
+    "agencia": {
+      "nota": 4,
+      "motivo": "Decisiones reales y con costo: elegir Rama (con sobreprecio fuera de ella), forzar o no, Sobrecargar contra el pozo compartido, prestar un Artefacto (−2 y falla con cualquier 1), mantener o no, cuándo usar el lote. Los fallos mueven la partida (Artefacto quemado, escena de taller, Peligro). Se resiente un poco que tres Artefactos (Designador, Inhibidor, Reconstructor/Rastreador) no tengan Sobrecarga y que Producción en Serie y Cadena de Custodia sean los únicos puentes con la célula; y no hay un «¿Y si…?» para perder la Lente o el taller."
+    },
+    "voz": {
+      "nota": 4,
+      "motivo": "Texto impersonal y claro, consistente con la Marca; el voseo directo aparece en la implementación en Foundry (aceptable). Frases cortas y casi sin novela. Restan: las etiquetas de bloque («Sistema.», «Mejora —», «Activación.», «Disparador narrativo.») van sin negrita, a diferencia de la Marca, lo que quita la voz de ficha de consulta; algún cierre de flavor en prosa de novela («La criatura siente el haz encima como una mira láser en el pecho»); «Coste» peninsular frente a «costo» en otro párrafo."
+    },
+    "tono": {
+      "nota": 3,
+      "motivo": "La tecnología de nicho está bien dosificada (app de espectrografía, router, capilar con una aguja) y la obsesión tiene rasgos humanos, pero el capítulo se apoya poco en Málaga, Somnia o la célula: casi todo el atractivo es un catálogo de gadgets que podría estar en cualquier crónica. Falta el costo humano (quién queda sin dormir, qué pierde el taller) y algunos Artefactos (Motor Predictivo con voz sintética, Red de Célula, Modo Nocturno) rozan el videojuego. El contrato «nada se podría filmar y subir» se pisa con el Reconstructor y el Registro Forense."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "Orden lógico (concepto, Avance, mecánica común, Lente, Ramas, tabla, equilibrio, Foundry) y tabla de consulta útil. Pero: sin negritas ni subtítulos, los bloques Sistema/Mejora se mimetizan en tramos largos; «Para el Narrador» es una línea suelta sin encabezado dentro de la sección 6; el Avance mezcla disparador, tirada del Epílogo, coste y el Defecto en una sola sección de párrafos densos; la tabla de resumen llega al final en vez de al inicio de la sección, donde el jugador la necesita para elegir."
+    },
+    "coherencia": {
+      "nota": 4,
+      "motivo": "Cierra con el canon (tirada del Avance, crítico a 2 puntos/4 PX, fallo 1 de daño, Lente con Resolución + Tecnología, La obsesión, dif. 2 por defecto, Desesperación total) y con el Epílogo. Inconsistencias menores: 'la misma excepción de crónicas que arranquen ahí' remite a una excepción que la Marca no tiene; Motor Predictivo permite repetir tiradas de enemigos pese a que la Marca justifica limitar Presagio a propias y de aliados por ser el más fuerte, y aun así se dice 'efectos espejados'; archivos del Reconstructor/Lente graban lo sobrenatural cuando el contrato de tono de la sección 1 dice que no debe poder filmarse."
+    }
+  },
+  "nota_global": 7,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [41, 45],
+      "descripcion": "La mecánica común no dice cuándo se paga la Sobrecarga («exigen además reducir la Desesperación de la célula en 1») ni qué pasa con Desesperación 0 al forzar. La Marca lo resuelve («Se paga después de tirar, y solo si el Borde funciona»; «Con la Desesperación en 0 no hay dados que sumar: el Borde sale limpio»). Acá sólo dice «Con Desesperación en 0 no hay Sobrecarga»: no aclara si forzar es gratis y si la falla catastrófica es imposible sin dados de Desesperación, ni si se paga aunque falle.",
+      "arreglo": "Agregar a Sobrecarga «Se paga después de tirar y sólo si el Artefacto funciona» y a Activación «Con la Desesperación en 0 no hay dados que sumar: el Artefacto sale limpio y no puede haber falla catastrófica; el precio que queda es el Peligro»."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [25, 25],
+      "descripcion": "«ocurre en juego, no en creación de personaje (con la misma excepción de crónicas que arranquen ahí)». La Marca de los Heraldos dice «solo en juego, nunca en creación de personaje» y no tiene ninguna excepción. La referencia no existe y deja dudoso si el Método puede elegirse en creación.",
+      "arreglo": "Reemplazar por «ocurre en juego, nunca en creación de personaje; en esta crónica llega por el Epílogo» o, si de verdad se admite excepción, escribirla acá y en la Marca."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [124, 124],
+      "descripcion": "Motor Predictivo: «puede obligar a repetir una tirada recién resuelta, propia, de un aliado o de un enemigo». La Marca limita Presagio a «propia o de un aliado» porque «es el más fuerte»; extenderlo a tiradas enemigas lo vuelve más fuerte que su espejo y contradice «mismo precio… efectos espejados» (línea 160). Tampoco aclara si el enemigo es PNJ del Narrador o también si se puede sobre una tirada de Desesperación ya resuelta.",
+      "arreglo": "Quitar «o de un enemigo» (igualar a Presagio), o dejarlo como diferencia deliberada y anotarlo en las Notas de equilibrio con su contrapeso (p. ej. cuesta Sobrecarga)."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [19, 19],
+      "descripcion": "La sección 1 fija el contrato «ningún Artefacto parece magia… quien lo ve funcionar puede creer que es un aparato muy caro». Pero el Registro Forense (línea 58) graba a la criatura y el Reconstructor entrega un archivo con «rostros identificables» que se puede «mostrar, compartir y volver a mirar» y convence a «un policía, un periodista» (líneas 140-142). Es exactamente el material que el contrato de la Marca descarta («si se podría filmar y subir a internet como prueba de lo sobrenatural, es demasiado poder»).",
+      "arreglo": "Decir que lo que graban estos aparatos es el rastro físico (ecos, residuos, posiciones, un patrón térmico) y que un archivo nunca muestra a la criatura de forma que pruebe lo sobrenatural; Cadena de Custodia convence de que algo pasó, no de qué era."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [27, 57],
+      "descripcion": "Las etiquetas de bloque van sin negrita («Disparador narrativo.», «Coste.», «La obsesión.», «Activación.», «Sistema.», «Mejora —»), a diferencia de la Marca, que las marca. En una sesión, el Narrador no encuentra de un vistazo el «Sistema.» ni la «Mejora —» de cada Artefacto, ni el fallo de cada tirada, dentro de párrafos densos (la línea 44 mezcla falla catastrófica, reparación, consumibles y daño).",
+      "arreglo": "Poner en negrita las etiquetas de bloque y de viñeta (**Sistema.**, **Mejora — Nombre.**, **Activación.**, etc.) como en la Marca, y partir la falla catastrófica en viñetas: qué pasa, cómo se repara, consumibles, daño al Iluminado."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [163, 167],
+      "descripcion": "«Para el Narrador» es una línea suelta sin encabezado ni negrita dentro de la sección 6, en una página con `jugadores: si`. Los jugadores leen consejos como «El comprador… Somnia Biotech querría comprar o confiscar: ofrece antes de amenazar», que adelanta el comportamiento de la empresa a quien va a elegir el Método.",
+      "arreglo": "Pasar «Para el Narrador» a subsección propia (o a una página sólo del Narrador) y quitar de la parte para jugadores lo que revela cómo actúa Somnia."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [47, 47],
+      "descripcion": "Mantenimiento: «cada Artefacto exige una escena breve de taller» entre historias. No dice si una escena cubre un Artefacto o todos (un Iluminado con cuatro Artefactos necesita cuatro escenas), ni cuántas escenas de taller se pueden hacer entre sesiones, ni qué las limita; lo mismo vale para el lote de Munición Tratada («un segundo lote por escena de taller»).",
+      "arreglo": "Fijar: «una escena breve de taller cubre todos tus Artefactos» o «hasta N por escena», y cuántas escenas de taller se pueden hacer por historia (p. ej. una entre sesiones salvo que el Narrador conceda más)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [70, 70],
+      "descripcion": "Munición Tratada: «se fuerza el prototipo al declarar el ataque, que se tira como siempre» sin decir si el forzado ocurre una sola vez por escena (como Hendir en la Marca, que lo aclara) o en cada ataque; no se dice qué reserva y dificultad tiene el ataque ni qué pasa si el primer ataque falla pero con 1 en los dados de Desesperación (falla catastrófica: ¿se pierde el lote?). «Con fallo… el lote no se gasta» y «la falla catastrófica pierde el lote» se pisan.",
+      "arreglo": "Aclarar: se fuerza sólo el primer ataque de la escena; si falla, el lote sigue disponible y el ataque siguiente vuelve a forzar; si hay falla catastrófica, el lote se pierde. Indicar que el ataque usa la reserva normal del arma."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [132, 132],
+      "descripcion": "Rastreador de Firma: no dice si se puede reintentar tras un fallo (la Señalar de la Marca fija «no se puede reintentar hasta el próximo amanecer») ni si la muestra se consume. «La aguja gira sin rumbo» invita a repetir la tirada hasta que salga, aunque cada intento arriesgue los dados de Desesperación.",
+      "arreglo": "Agregar «Con fallo, no se puede reintentar con esa muestra hasta el amanecer» o «cada reintento gasta la muestra»."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [45, 45],
+      "descripcion": "«es tan alarmante como uno que hace milagros, y este se puede robar»: el «este» no tiene antecedente claro (¿el mortal? ¿el arma? ¿el Artefacto?), y la oración se corta ahí en vez de remitir a «Manos ajenas». También es la única frase del bloque que mezcla explicación de ambientación con regla.",
+      "arreglo": "«…y el Artefacto se puede robar (ver Manos ajenas)»."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [88, 88],
+      "descripcion": "Designador cierra con «La criatura siente el haz encima como una mira láser en el pecho» y Motor Predictivo con la voz sintética «movimiento, izquierda, ahora»: lenguaje de videojuego táctico que choca con el tono de horror urbano y corporativo de la crónica.",
+      "arreglo": "Sustituir por un detalle de Málaga o del taller (la luz verde de un puntero de obra, el pitido del móvil reforzado) o quitar la frase."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [33, 36],
+      "descripcion": "Mezcla de «coste» (peninsular, líneas 33 y 34) con «costo» (línea 160) dentro de una guía que fija el castellano rioplatense; además la obsesión da dos ejemplos mecánicos para cuatro rasgos (no puede dejar un problema, habla solo, desconfía, duerme en el taller), así que dos rasgos se quedan sin manera de pesar.",
+      "arreglo": "Unificar en «costo» y agregar una línea de ejemplo para «habla solo» y «duerme en el taller» (p. ej. −1 dado en Sigilo; no recuperar Fuerza de Voluntad en la primera noche sin taller)."
+    }
+  ],
+  "lo_mejor": "El capítulo es un gemelo reconocible de la Marca con una economía clara y costos propios que importan: el Artefacto quemado que hay que reparar, el mantenimiento, el −2 y la falla con cualquier 1 en manos ajenas, y la tirada del Avance del Epílogo que fija el precio y no si cruza. Las fichas son jugables (reserva, dificultad, éxito, fallo, duración) y la tabla de consulta coincide con el cuerpo; el cuaderno de Mara ancla el camino en la crónica."
+}

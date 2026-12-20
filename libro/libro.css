@@ -1,0 +1,445 @@
+/* Del Velo a la Vigilia — el libro PDF (tools/construir-libro.mjs).
+   Hermano del libro de El Expediente Ward (seattle-by-night/libro/libro.css):
+   la misma maqueta y la misma paleta (azul de puerto, rojo sangre, el hilo
+   carmesí, Amiri en los títulos, Plex Mono en las etiquetas, Source Serif 4
+   en el texto), para que los dos libros se vean de la misma serie. Tamaño
+   carta, aperturas oscuras a sangre, texto a dos columnas sobre papel claro.
+   Nada de la maqueta de los libros oficiales. */
+
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-600-italic.woff2) format("woff2"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-700-italic.woff2) format("woff2"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Amiri"; src: url(fonts/amiri-regular.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "Amiri"; src: url(fonts/amiri-bold.woff2) format("woff2"); font-weight: 700; }
+@font-face { font-family: "IBM Plex Mono"; src: url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "IBM Plex Mono"; src: url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2"); font-weight: 500; }
+@font-face { font-family: "IBM Plex Mono"; src: url(fonts/ibm-plex-mono-latin-600-normal.woff2) format("woff2"); font-weight: 600; }
+@font-face { font-family: "IBM Plex Sans"; src: url(fonts/ibm-plex-sans-latin-300-normal.woff2) format("woff2"); font-weight: 300; }
+@font-face { font-family: "IBM Plex Sans"; src: url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "IBM Plex Sans"; src: url(fonts/ibm-plex-sans-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans"; src: url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2"); font-weight: 600; }
+:root {
+  --papel: #fbfaf7;
+  --tinta: #1a1c1f;
+  --tinta-2: #4b5157;
+  --suave: #7b8389;
+  --sangre: #a3232c;
+  --sangre-viva: #c2323c;
+  --puerto: #1f3a4d;
+  --lluvia: #2e5f78;
+  --lluvia-clara: #9cc3d8;
+  --noche: #090d11;
+  --noche-2: #121a21;
+  --panel: #e9edef;
+  --panel-2: #dfe5e8;
+  --linea: #c4ccd1;
+  --texto: "Source Serif 4", "Liberation Serif", serif;
+  --titulo: "Amiri", "Source Serif 4", serif;
+  --etiqueta: "IBM Plex Mono", "Liberation Mono", monospace;
+  --sans: "IBM Plex Sans", "Liberation Sans", sans-serif;
+  --fe: #a35a12;
+}
+
+/* ---------- páginas ---------- */
+@page {
+  size: letter;
+  background: #fbfaf7;
+  margin: 0.72in 0.66in 0.78in 0.66in;
+  @bottom-left { content: none; }
+}
+@page :left {
+  margin-left: 0.6in; margin-right: 0.76in;
+  @bottom-left { content: counter(page); font: 400 10pt "Amiri", serif; color: #4b5157; vertical-align: top; padding-top: 0.18in; }
+  @top-left { font: 500 6.6pt "IBM Plex Mono", monospace; letter-spacing: 0.16em; color: #7b8389; vertical-align: bottom; padding-bottom: 0.16in; }
+}
+@page :right {
+  margin-left: 0.76in; margin-right: 0.6in;
+  @bottom-right { content: counter(page); font: 400 10pt "Amiri", serif; color: #4b5157; vertical-align: top; padding-top: 0.18in; }
+  @top-right { font: 500 6.6pt "IBM Plex Mono", monospace; letter-spacing: 0.16em; text-transform: uppercase; color: #a3232c; vertical-align: bottom; padding-bottom: 0.16in; }
+}
+/* Aperturas, láminas, portada y contraportada: a sangre, sin cabecera ni folio. */
+@page sangre { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } @top-left { content: none; } @top-right { content: none; } }
+@page :first { margin: 0; }
+@page frente { @bottom-left { content: none; } @bottom-right { content: none; } }
+
+html { background: var(--papel); }
+body {
+  margin: 0;
+  color: var(--tinta);
+  font: 400 9.4pt/1.42 var(--texto);
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  hyphens: auto;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  orphans: 3; widows: 3;
+}
+img { max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+p { margin: 0 0 0.55em; text-align: justify; }
+ul, ol { margin: 0 0 0.6em; padding-left: 1.2em; }
+li { margin-bottom: 0.2em; text-align: left; }
+strong, b { font-weight: 700; }
+hr { border: 0; border-top: 1px solid var(--linea); margin: 1em 0; }
+
+/* Marca de la primera pasada: invisible y fuera del flujo. */
+h1, h2, h3 { position: relative; }
+.marca { position: absolute; left: 0; top: 0; font: 1px/1 var(--sans); color: transparent; color: rgba(255, 255, 255, 0.01); white-space: nowrap; pointer-events: none; }
+
+.kicker, .etiqueta {
+  margin: 0 0 0.35em;
+  font: 500 6.8pt/1.3 var(--etiqueta);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sangre);
+  text-align: left;
+  hyphens: none;
+}
+
+/* ---------- portada ---------- */
+.portada, .apertura, .lamina, .contraportada {
+  page: sangre;
+  break-before: page;
+  position: relative;
+  width: 8.5in; height: 11in;
+  overflow: hidden;
+  background: var(--noche);
+  color: #e9edf0;
+}
+.portada { break-before: auto; }
+.apertura-arte, .lamina > img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.portada::after, .apertura::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(9, 13, 17, 0.0) 35%, rgba(9, 13, 17, 0.72) 62%, rgba(9, 13, 17, 0.96) 100%);
+}
+.portada::after { background: linear-gradient(180deg, rgba(9, 13, 17, 0.92) 0%, rgba(9, 13, 17, 0.55) 30%, rgba(9, 13, 17, 0) 55%, rgba(9, 13, 17, 0) 80%, rgba(9, 13, 17, 0.8) 100%); }
+/* El hilo carmesí: una línea vertical que baja del borde de arriba hasta el título. */
+.portada::before, .apertura::before {
+  content: "";
+  position: absolute; z-index: 2;
+  left: 0.9in; top: 0; width: 1.4px;
+  background: var(--sangre-viva);
+}
+.portada::before { height: 1.05in; }
+.apertura::before { height: 6.35in; opacity: 0.9; }
+.portada-texto { position: absolute; z-index: 3; left: 0.9in; right: 0.9in; top: 1.15in; }
+.portada-sobre { margin: 0 0 0.26in; font: 500 8.5pt var(--etiqueta); letter-spacing: 0.32em; text-transform: uppercase; color: var(--lluvia-clara); text-align: left; }
+.portada-titulo { margin: 0; font: 700 66pt/0.98 var(--titulo); letter-spacing: -0.01em; color: #f3f1ec; }
+.portada-sub { margin: 0.26in 0 0; max-width: 4.4in; font: italic 400 12.5pt/1.4 var(--texto); color: #d6dde2; text-align: left; }
+.portada-pie { position: absolute; z-index: 3; left: 0.9in; right: 0.9in; bottom: 0.62in; display: flex; align-items: center; gap: 0.18in; }
+.portada-pie .logo { width: 0.78in; flex: none; }
+.portada-pie p { margin: 0; font: 500 7.4pt/1.6 var(--etiqueta); letter-spacing: 0.2em; text-transform: uppercase; color: #d5dde2; text-align: left; }
+
+/* ---------- créditos e índice ---------- */
+.creditos {
+  page: frente;
+  break-before: page;
+  height: 9.4in;
+  display: flex; flex-direction: column; justify-content: space-between;
+  font: 400 8.6pt/1.5 var(--sans);
+  color: var(--tinta-2);
+}
+.creditos p { text-align: left; }
+.creditos-cuerpo { max-width: 4.6in; }
+.legal { display: flex; gap: 0.22in; align-items: flex-start; border-top: 1px solid var(--linea); padding-top: 0.16in; font-size: 7.4pt; line-height: 1.45; }
+.legal .logo { width: 0.85in; flex: none; }
+.indice { page: frente; break-before: page; }
+.indice-titulo { margin: 0 0 0.3in; padding-top: 0.12in; font: 700 34pt/1.2 var(--titulo); }
+.indice-lista { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 0.36in; }
+.indice-lista li { margin: 0; break-inside: avoid; }
+.indice-lista a { display: flex; align-items: baseline; gap: 0.06in; }
+.indice-lista .t { flex: 0 1 auto; }
+.indice-lista .r { flex: 1 1 auto; border-bottom: 1px dotted var(--linea); transform: translateY(-0.25em); min-width: 0.2in; }
+.indice-lista .pag { flex: none; width: 0.32in; text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+.indice-lista .n1 { margin-top: 0.14in; break-after: avoid; }
+.indice-lista .n1:first-child { margin-top: 0; }
+.indice-lista .n1 a { font: 700 11.5pt/1.25 var(--titulo); color: var(--tinta); }
+.indice-lista .n1 .pag { color: var(--sangre); font-family: var(--titulo); }
+.indice-lista .n2 a { font: 400 8.6pt/1.5 var(--texto); padding-left: 0.12in; }
+.indice-lista .n3 a { font: 400 8pt/1.45 var(--texto); padding-left: 0.26in; color: var(--tinta-2); }
+
+/* ---------- aperturas ---------- */
+.apertura-texto { position: absolute; z-index: 3; left: 0.9in; right: 0.9in; bottom: 0.85in; }
+.apertura-num { margin: 0 0 0.12in; font: 500 8.5pt var(--etiqueta); letter-spacing: 0.3em; text-transform: uppercase; color: var(--lluvia-clara); text-align: left; }
+.apertura h1 { margin: 0; font: 700 50pt/1 var(--titulo); color: #f3f1ec; }
+.apertura-entrada { margin: 0.24in 0 0; max-width: 5.2in; padding-left: 0.18in; border-left: 1.4px solid var(--sangre-viva); font: italic 400 12pt/1.45 var(--texto); color: #d6dde2; text-align: left; }
+.apertura:not(:has(.apertura-arte)) { background: radial-gradient(ellipse 90% 60% at 30% 20%, #1c2d3a 0%, var(--noche) 70%); }
+
+/* ---------- láminas ---------- */
+.lamina-pie { position: absolute; z-index: 2; right: 0.6in; bottom: 0.5in; margin: 0; padding: 0.05in 0.12in; background: rgba(9, 13, 17, 0.72); font: 500 7pt var(--etiqueta); letter-spacing: 0.18em; text-transform: uppercase; color: #dfe6ea; }
+
+/* ---------- el cuerpo ---------- */
+.cuerpo { break-before: page; }
+.cuerpo.dos { columns: 2; column-gap: 0.26in; column-fill: auto; }
+.cuerpo.una .dos-col { columns: 2; column-gap: 0.26in; }
+.nueva { break-before: page; }
+.cuerpo > .nueva:first-child, .cuerpo > section:first-child { break-before: auto; }
+
+/* Títulos */
+.seccion-cab { break-inside: avoid; break-after: avoid; margin: 0 0 0.12in; }
+.seccion-cab.ancha, .lugar > .seccion-cab, .documento > .seccion-cab, .grupo { column-span: all; }
+h2 {
+  margin: 0 0 0.1in;
+  font: 700 20pt/1.08 var(--titulo);
+  color: var(--tinta);
+  break-after: avoid;
+  hyphens: none;
+}
+.seccion-cab h2 { padding-bottom: 0.06in; border-bottom: 1.4px solid var(--sangre); }
+.seccion + .seccion:not(.nueva) { margin-top: 0.28in; }
+h3 {
+  margin: 0.95em 0 0.35em;
+  font: 700 12.5pt/1.15 var(--titulo);
+  color: var(--puerto);
+  break-after: avoid;
+  hyphens: none;
+}
+h4 { margin: 0.9em 0 0.3em; font: 600 9.6pt/1.25 var(--texto); font-variant: small-caps; letter-spacing: 0.04em; color: var(--sangre); break-after: avoid; }
+h5, h6 { margin: 0.8em 0 0.25em; font: 600 italic 9.4pt/1.3 var(--texto); color: var(--tinta); break-after: avoid; }
+.seccion-cab + h3, .seccion-cab + .intro + h3 { margin-top: 0.2em; }
+.intro > p:first-child, .escena-intro { font-size: 10.4pt; line-height: 1.45; font-style: italic; color: var(--tinta-2); }
+
+/* Capitular al empezar cada capítulo. */
+.apertura + .cuerpo > .seccion:first-child > .intro > p:first-of-type::first-letter,
+.apertura + .cuerpo > .seccion.acto:first-child > p:first-of-type::first-letter {
+  float: left;
+  margin: 0.04em 0.07em 0 0;
+  font: 700 3.3em/0.82 var(--titulo);
+  color: var(--sangre);
+}
+
+/* ---------- el monólogo de Elías: un relato para leer ---------- */
+.relato blockquote.leer { background: none; border: 0; padding: 0; margin: 0.4em 0 0; font-style: normal; font-size: 9.6pt; }
+.relato blockquote.leer::before { position: static; display: block; margin-bottom: 0.6em; }
+.relato blockquote.leer p { text-indent: 1.2em; margin: 0; text-align: justify; }
+.relato blockquote.leer p:first-child { text-indent: 0; }
+
+/* Tablas */
+table { width: 100%; border-collapse: collapse; margin: 0.7em 0; font: 400 7.8pt/1.35 var(--sans); break-inside: auto; }
+table.ancha { column-span: all; }
+th, td { white-space: normal !important; overflow-wrap: anywhere; hyphens: auto; padding: 0.28em 0.4em; border: 0; border-bottom: 0.5px solid var(--linea); text-align: left; vertical-align: top; }
+thead th { background: var(--puerto); color: #eef2f4; font: 600 6.8pt var(--etiqueta); letter-spacing: 0.08em; text-transform: uppercase; border: 0; }
+tbody tr:nth-child(even) { background: #f1f4f5; }
+tr { break-inside: avoid; }
+
+/* ---------- personajes ---------- */
+.grupo { break-inside: avoid; margin-bottom: 0.15in; }
+.grupo h2 { font-size: 30pt; border-bottom: 1.4px solid var(--sangre); padding-bottom: 0.08in; }
+.cuerpo > .grupo + .pnj { break-before: auto; }
+.pnj-retrato { margin: 0 0 0.14in; break-inside: avoid; position: relative; }
+.pnj-retrato img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; }
+.pnj-retrato::after { content: ""; position: absolute; left: 0.16in; top: -0.08in; width: 1.2px; height: 0.9in; background: var(--sangre-viva); }
+.pnj > .etiqueta { display: inline-block; padding: 0.14em 0.5em; border: 0.7px solid var(--sangre); }
+.pnj > h2 { margin-top: 0.08in; font-size: 24pt; }
+.pnj-kicker { margin: 0 0 0.6em; font: 500 6.8pt/1.5 var(--etiqueta); letter-spacing: 0.08em; text-transform: uppercase; color: var(--tinta-2); text-align: left; hyphens: none; }
+.pnj-intro { font-style: italic; }
+.pnj-intro p:first-child em, .pnj-intro p:first-child { font-size: 10pt; }
+.pnj-intro strong { font-style: normal; }
+dl.reservas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 0.6em 0 0.8em; padding: 0.4em 0.5em; background: var(--noche-2); color: #e6ebee; break-inside: avoid; }
+dl.reservas div { padding: 0.18em 0.25em; border-bottom: 0.5px solid #2c3842; }
+dl.reservas dt { font: 500 5.9pt var(--etiqueta); letter-spacing: 0.1em; text-transform: uppercase; color: var(--lluvia-clara); }
+dl.reservas dd { margin: 0; font: 700 10pt/1.15 var(--titulo); }
+.recuadro-largo { margin-top: 0.3in; padding: 0.15in 0.14in 0.05in; background: var(--panel); border-top: 2px solid var(--sangre); font-family: var(--sans); font-size: 8.4pt; }
+.recuadro-largo h2 { font-size: 15pt; }
+.recuadro-largo h3 { font-size: 11pt; }
+
+.fichas { columns: 2; column-gap: 0.26in; }
+.cuerpo.dos .fichas { columns: auto; }
+.ficha { break-inside: avoid; margin: 0 0 0.24in; padding-top: 0.08in; border-top: 1.4px solid var(--sangre); }
+.ficha-img { float: right; width: 1.05in; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; margin: 0 0 0.08in 0.12in; }
+.ficha-img.token { aspect-ratio: 1; object-fit: contain; background: var(--noche-2); }
+.ficha.grande .ficha-img { width: 1.5in; }
+.ficha h3 { margin: 0.1em 0 0.15em; font-size: 14pt; color: var(--tinta); }
+.ficha dl.reservas { clear: both; }
+
+/* ---------- la ciudad ---------- */
+.plano { margin: 0 0 0.18in; break-inside: avoid; }
+.plano img { display: block; width: 100%; }
+.plano.cabeza { column-span: all; }
+.plano img { max-height: 6.4in; object-fit: contain; background: var(--noche-2); }
+.plano.cabeza img { max-height: 4.8in; object-fit: cover; }
+.lugar .plano:not(.cabeza) { column-span: all; }
+.plano figcaption { display: flex; flex-wrap: wrap; gap: 0.04in 0.16in; margin-top: 0.05in; padding-top: 0.04in; border-top: 0.5px solid var(--linea); font: 500 6.6pt var(--etiqueta); letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta-2); }
+.plano figcaption b { color: var(--puerto); font-weight: 600; }
+dl.datos { margin: 0 0 0.8em; padding: 0.4em 0.6em; background: var(--panel); font: 400 7.8pt/1.4 var(--sans); break-inside: avoid; }
+dl.datos div { display: grid; grid-template-columns: 0.62in 1fr; gap: 0.08in; }
+dl.datos dt { font: 600 6.4pt var(--etiqueta); letter-spacing: 0.1em; text-transform: uppercase; color: var(--sangre); padding-top: 0.15em; }
+dl.datos dd { margin: 0; }
+
+/* ---------- contraportada ---------- */
+.contraportada { break-before: page; }
+.contra-arte { position: absolute; left: 0; top: 0; width: 100%; height: 58%; object-fit: cover; opacity: 0.85; }
+.contraportada::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(9, 13, 17, 0.25) 0%, rgba(9, 13, 17, 0.7) 35%, var(--noche) 58%); }
+.contraportada::before { content: ""; position: absolute; z-index: 2; left: 0.9in; top: 0; width: 1.4px; height: 3.9in; background: var(--sangre-viva); }
+.contra-cuerpo { position: absolute; z-index: 3; left: 0.9in; right: 0.9in; top: 4.1in; max-width: 5.6in; }
+.contra-texto { margin: 0 0 0.22in; font: italic 400 14pt/1.5 var(--texto); color: #e2e8ec; text-align: left; }
+.contra-datos { margin: 0; padding: 0; list-style: none; font: 400 9pt/1.5 var(--sans); color: #c9d4db; }
+.contra-datos li { position: relative; padding-left: 0.18in; margin-bottom: 0.06in; text-align: left; }
+.contra-datos li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 0.08in; height: 1.2px; background: var(--sangre-viva); }
+.contra-legal { position: absolute; z-index: 3; left: 0.9in; right: 0.9in; bottom: 0.6in; display: flex; gap: 0.2in; align-items: flex-start; padding-top: 0.16in; border-top: 0.6px solid #2c3842; }
+.contra-legal .logo { width: 0.8in; flex: none; }
+.contra-legal p { margin: 0 0 0.05in; font: 400 7pt/1.45 var(--sans); color: #9fb0bb; text-align: left; }
+
+/* ---------- piezas de la crónica ---------- */
+.enlace { color: var(--lluvia); }
+a.enlace, a.item { border-bottom: 0.5px dotted color-mix(in srgb, var(--lluvia) 60%, transparent); }
+.item { color: var(--puerto); font-style: italic; }
+
+/* Leer en voz alta */
+blockquote.leer {
+  position: relative;
+  margin: 0.8em 0;
+  padding: 0.95em 0.85em 0.55em 0.95em;
+  border-left: 2.5px solid var(--lluvia);
+  background: #eef3f6;
+  font: italic 400 9.4pt/1.45 var(--texto);
+  break-inside: avoid;
+}
+blockquote.leer::before {
+  content: "Leer en voz alta";
+  position: absolute; top: 0.38em; left: 0.95em;
+  font: 500 6.2pt var(--etiqueta); font-style: normal; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--lluvia);
+}
+html[lang="en"] blockquote.leer::before { content: "Read aloud"; }
+blockquote.leer p { text-align: left; }
+blockquote.leer p:last-child { margin-bottom: 0; }
+
+/* Párrafos con rótulo («Qué hay.», «Para el Narrador.») */
+.rotulo { font-weight: 700; font-variant: small-caps; letter-spacing: 0.03em; color: var(--sangre); }
+
+/* Tiradas y balizas: texto marcado, no botones. */
+.tirada { font-weight: 600; font-variant: small-caps; letter-spacing: 0.02em; color: var(--puerto); }
+.baliza {
+  display: inline; padding: 0 0.28em;
+  border: 0.6px solid currentColor; border-radius: 2px;
+  font: 600 7pt var(--etiqueta); letter-spacing: 0.03em; white-space: nowrap;
+}
+.baliza.fe { color: var(--fe); }
+.baliza.metodo { color: var(--lluvia); }
+.baliza.carne { color: var(--sangre); }
+
+/* Quién está en la sala */
+.quienes { margin: 0.2em 0 0.6em; padding: 0.3em 0.5em; background: var(--panel); font: 400 7.8pt/1.45 var(--sans); text-align: left; break-inside: avoid; }
+.quienes > span:first-child { margin-right: 0.5em; font: 600 6.2pt var(--etiqueta); letter-spacing: 0.12em; text-transform: uppercase; color: var(--sangre); }
+.quienes + .quienes { margin-top: -0.4em; }
+
+.recuadro {
+  margin: 0.9em 0;
+  padding: 0.65em 0.8em 0.5em;
+  border-top: 2px solid var(--sangre);
+  background: var(--panel);
+  font: 400 8.4pt/1.45 var(--sans);
+  break-inside: avoid;
+}
+.recuadro p { text-align: left; }
+.recuadro > h4 { margin: 0 0 0.45em; font: 600 7pt var(--etiqueta); font-variant: normal; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sangre); }
+.chica { font: 400 7.8pt/1.45 var(--sans); color: var(--tinta-2); text-align: left; }
+
+/* ---------- los cazadores ---------- */
+.credo { break-inside: avoid; margin: 0 0 0.26in; }
+.credo-foto { position: relative; margin: 0 0 0.1in; }
+.credo-foto img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.credo-foto figcaption { position: absolute; left: 0.12in; bottom: 0.1in; padding: 0.04in 0.1in; border: 1px solid var(--sangre-viva); background: rgba(9, 13, 17, 0.6); font: 500 7pt var(--etiqueta); letter-spacing: 0.16em; text-transform: uppercase; color: #eef2f4; }
+.credo h3 { margin-top: 0.1em; }
+.credo-frase { font-style: italic; color: var(--tinta-2); }
+dl.datos div { grid-template-columns: 0.95in 1fr; }
+.grupo-entrada { max-width: 5.4in; font-style: italic; color: var(--tinta-2); text-align: left; }
+
+/* Hoja de arquetipo: la rejilla a todo el ancho, el texto a dos columnas. */
+.cuerpo.una > .hoja:first-child { break-before: auto; }
+.hoja-banda { margin: 0 0 0.16in; }
+.hoja-banda img { display: block; width: 100%; height: 1.1in; object-fit: cover; object-position: 50% 35%; }
+.hoja > .etiqueta { display: inline-block; padding: 0.14em 0.5em; border: 0.7px solid var(--sangre); }
+.hoja > h2 { margin: 0.08in 0 0.04in; font-size: 26pt; }
+.hoja-rejilla { display: grid; gap: 0.14in; margin-top: 0.1in; }
+.hoja-bloque { border-top: 1.4px solid var(--sangre); padding-top: 0.05in; }
+.hoja-bloque h4 { grid-column: 1 / -1; margin: 0 0 0.05in; font: 600 6.8pt var(--etiqueta); font-variant: normal; letter-spacing: 0.14em; text-transform: uppercase; }
+.atributos, .habilidades { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 0.26in; }
+.hoja-bloque p { display: flex; justify-content: space-between; align-items: baseline; gap: 0.1in; margin: 0; padding: 0.06em 0; border-bottom: 0.5px dotted var(--linea); font: 400 8.2pt/1.5 var(--sans); text-align: left; }
+.hoja-bloque p.cero span:first-child { color: var(--suave); }
+.puntos { flex: none; font-size: 7.6pt; letter-spacing: 0.06em; color: var(--puerto); }
+.cero .puntos { color: var(--linea); }
+.contadores { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.26in; }
+.contadores p:last-child { grid-column: 1 / -1; display: block; }
+.contadores p:last-child span:first-child { margin-right: 0.6em; font: 600 6.4pt var(--etiqueta); letter-spacing: 0.1em; text-transform: uppercase; color: var(--sangre); }
+.casillas { display: inline-flex; gap: 0.035in; vertical-align: -0.02in; }
+.casillas i { display: inline-block; width: 0.12in; height: 0.12in; border: 0.8px solid var(--tinta-2); }
+.hoja-texto { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.26in; margin-top: 0.16in; }
+.hoja-texto > div > :first-child { margin-top: 0; }
+
+/* ---------- personajes ---------- */
+.pnj > h2 { margin-top: 0.06in; }
+.pnj dl.reservas { margin-top: 0.2em; }
+.fichas .ficha h4 { margin-top: 0.6em; }
+.veh { break-inside: avoid; margin: 0 0 0.24in; padding-top: 0.08in; border-top: 1.4px solid var(--sangre); }
+.veh-img { float: right; width: 0.62in; margin: 0 0 0.08in 0.12in; }
+.veh h3 { margin: 0.1em 0 0.3em; font-size: 13pt; color: var(--tinta); }
+.veh dl.reservas { clear: both; }
+
+/* ---------- escenas y mapas ---------- */
+.plano { column-span: all; margin: 0 0 0.16in; }
+.plano-img { position: relative; line-height: 0; }
+.plano-img img { display: block; width: 100%; height: auto; max-height: none; object-fit: fill; background: none; }
+.pin {
+  position: absolute; transform: translate(-50%, -50%);
+  padding: 0.12em 0.42em; border: 1px solid #fbfaf7; border-radius: 1em;
+  background: var(--sangre-viva); color: #fff;
+  font: 600 6.6pt/1.25 var(--etiqueta); letter-spacing: 0.02em; white-space: nowrap;
+  box-shadow: 0 0 0.04in rgba(0, 0, 0, 0.6);
+}
+.escena > .escena-intro, .sector > .escena-intro { column-span: all; }
+.escena > .recuadro { column-span: all; }
+.sala { margin: 0 0 0.12in; }
+.sala h3 { margin-top: 0.7em; }
+.sala h3 b { margin-right: 0.25em; padding: 0.02em 0.4em; border-radius: 1em; background: var(--sangre-viva); color: #fff; font: 600 7.4pt var(--etiqueta); vertical-align: 0.12em; }
+.sala > h4:first-of-type, .sala h5 { margin-top: 0.6em; }
+.sector > h3 { margin-top: 0.8em; }
+.lugar { break-inside: auto; margin: 0 0 0.16in; }
+.lugar h3 { margin-bottom: 0.1em; }
+.direccion { margin: 0 0 0.4em; font: 500 6.6pt var(--etiqueta); letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta-2); text-align: left; }
+
+/* ---------- apéndice: la hoja de seguimiento ---------- */
+.cuerpo.una > .seguimiento { break-before: page; }
+.seg-contadores { display: grid; grid-template-columns: 1fr 1.2fr; gap: 0.4in; margin: 0.16in 0 0.2in; }
+.seg-contadores h4, .seg-escenas > h4, .seg-notas > h4 { margin: 0 0 0.08in; font: 600 7pt var(--etiqueta); font-variant: normal; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sangre); }
+.escala { display: flex; gap: 0.07in; margin: 0; }
+.escala span { display: flex; align-items: center; justify-content: center; width: 0.42in; height: 0.42in; border: 1px solid var(--tinta); font: 700 12pt var(--titulo); color: var(--tinta-2); }
+table.seg-balizas { font-size: 8.4pt; }
+table.seg-balizas td { height: 0.46in; vertical-align: middle; }
+table.seg-balizas td:first-child { width: 34%; }
+table.seg-balizas .casillas i { width: 0.15in; height: 0.15in; }
+.linea { display: block; height: 0.26in; border-bottom: 0.6px solid var(--linea); }
+td .linea { height: 0.16in; }
+.seg-escenas { margin-top: 0.18in; columns: 3; column-gap: 0.26in; }
+.seg-escenas > h4 { column-span: all; }
+.lista-acto { break-inside: avoid; margin-bottom: 0.1in; }
+.lista-acto h4 { margin: 0 0 0.04in; font: 700 10pt var(--titulo); font-variant: normal; color: var(--puerto); }
+.lista-acto ul { list-style: none; margin: 0; padding: 0; font: 400 7.8pt/1.45 var(--sans); }
+.lista-acto li { display: flex; gap: 0.06in; align-items: baseline; }
+.seg-notas { margin-top: 0.16in; }
+
+/* La hoja de arquetipo es un pliego: la hoja jugable y, a la vuelta, el expediente. */
+.hoja-texto { font-size: 8.6pt; line-height: 1.4; }
+.hoja-texto ul { font: 400 7.9pt/1.42 var(--sans); }
+.hoja-texto dl.datos { font-size: 7.6pt; }
+.hoja-dorso { break-before: page; }
+.hoja-dorso .hoja-banda { position: relative; margin: 0 0 0.2in; }
+.hoja-dorso .hoja-banda img { height: 3.4in; object-position: 50% 30%; }
+.hoja-dorso .hoja-banda figcaption { position: absolute; left: 0.16in; bottom: 0.14in; padding: 0.04in 0.12in; border: 1px solid var(--sangre-viva); background: rgba(9, 13, 17, 0.6); font: 500 7.4pt var(--etiqueta); letter-spacing: 0.16em; text-transform: uppercase; color: #eef2f4; }
+.hoja-dorso h3 { margin-top: 0; font-size: 16pt; }
+.hoja-historia { columns: 2; column-gap: 0.26in; }
+.hoja-historia p:first-child::first-letter { float: left; margin: 0.04em 0.07em 0 0; font: 700 3.1em/0.82 var(--titulo); color: var(--sangre); }
+
+/* ---------- reglas caseras: un poder, una imagen ---------- */
+.regla h5 { margin-top: 1.1em; font: 700 12pt/1.15 var(--titulo); font-style: normal; color: var(--puerto); }
+figure.poder { margin: 0.1em 0 0.55em; break-inside: avoid; break-before: avoid; }
+figure.poder img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+/* Los injertos van un nivel más arriba en su documento: el mismo título que los demás poderes. */
+.regla h4:has(+ figure.poder) { margin-top: 1.1em; font: 700 12pt/1.15 var(--titulo); font-variant: normal; letter-spacing: 0; color: var(--puerto); }

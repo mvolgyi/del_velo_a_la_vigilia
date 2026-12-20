@@ -1,6 +1,6 @@
 {
   "DVV": {
-    "modulo": "Del Velo a la Vigilia",
+    "modulo": "From Veil to Vigil",
     "soloNarrador": "Only the Storyteller can do this.",
     "sinActor": "Pick a hunter: select their token or open their sheet first.",
     "sinCelula": "{actor} is not part of any Cell. Add them to a Cell sheet to use shared Desperation.",
@@ -19,6 +19,10 @@
       "registro-peligro": {
         "Name": "Danger log",
         "Hint": "Session notes of +1 Danger."
+      },
+      "idioma-cronica": {
+        "Name": "Chronicle language",
+        "Hint": "Language of the module's compendiums and data in this world (journals, NPCs, scenes, powers, Arsenal). Changing it offers to re-import the chronicle in that language. Buttons and menus follow each user's Foundry language."
       }
     },
     "caminos": {
@@ -106,7 +110,7 @@
       "aplicarTodo": "Apply all to the Cell",
       "limpiar": "Clear log",
       "limpiarConfirmar": "This clears the session Danger log. Continue?",
-      "epilogo": "Likely epilogue",
+      "epilogo": "What marked them most",
       "epilogos": {
         "fe": "The Awakening (Imbued)",
         "metodo": "The Heir of the Workshop (Enlightened)",
@@ -125,14 +129,17 @@
     },
     "importar": {
       "titulo": "Import the Somnia Biotech chronicle",
-      "pregunta": "This world does not have the chronicle yet. Import it now? It creates scenes, actors, journals and macros with their folders. You can do it later from the “Somnia Biotech — Importar la crónica” compendium or with the macro.",
+      "pregunta": "This world does not have the chronicle yet. Import it now? It creates scenes, actors, journals and macros with their folders. You can do it later from the “Somnia Biotech — Import the chronicle” compendium or with the macro.",
       "si": "Import now",
       "no": "Later",
       "hecho": "Chronicle imported: {n} documents created.",
       "sinAventura": "The Adventure was not found in the module compendium.",
       "actualizarTitulo": "Update the Somnia Biotech chronicle",
       "actualizarPregunta": "This world's chronicle was imported with module version {importada}; the module is now {version}. Update it? It replaces scenes, actors, journals, macros and music with the new ones without duplicating anything. Manual edits to those documents are lost; your own documents are untouched.",
-      "actualizarSi": "Update now"
+      "actualizarSi": "Update now",
+      "idioma": "Chronicle language",
+      "idiomaTitulo": "Change the chronicle's language",
+      "idiomaPregunta": "The chronicle imported in this world is in another language. Update it to {idioma}? Scenes, actors, journals, macros and music are updated; the players' characters and your own documents are left alone."
     },
     "vehiculos": {
       "subir": "Board",

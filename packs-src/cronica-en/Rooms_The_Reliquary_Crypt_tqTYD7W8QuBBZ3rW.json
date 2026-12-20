@@ -1,0 +1,199 @@
+{
+  "_id": "tqTYD7W8QuBBZ3rW",
+  "_key": "!journal!tqTYD7W8QuBBZ3rW",
+  "name": "Rooms · The Reliquary Crypt",
+  "folder": "jcMvTH4WzA9DN1fp",
+  "sort": 502,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/salas/cripta.md",
+      "escena": "cripta"
+    }
+  },
+  "pages": [
+    {
+      "_id": "HWIJHH9lAYR30ngl",
+      "_key": "!journal.pages!tqTYD7W8QuBBZ3rW.HWIJHH9lAYR30ngl",
+      "name": "Rooms",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The medieval crypt beneath the deconsecrated convent, where Somnia Biotech feeds Sister Anunciación on the plasma of the sleepers (Act 3). You go down at night, from the sacristy or from the clinic's old wing, and you come out at dawn or not at all.</p><p>Each numbered pin on the map opens its room's page. The NPC tokens are already placed; hidden ones are revealed from the token layer.</p><ul><li>@UUID[JournalEntry.tqTYD7W8QuBBZ3rW.JournalEntryPage.ziTo5r7dopVEiRdN]{E1. Convent Stairs}</li><li>@UUID[JournalEntry.tqTYD7W8QuBBZ3rW.JournalEntryPage.94DkCP4rd9ZixKEE]{E2. Antechamber}</li><li>@UUID[JournalEntry.tqTYD7W8QuBBZ3rW.JournalEntryPage.iK4aYt20n95xGdSf]{E3. Ossuary}</li><li>@UUID[JournalEntry.tqTYD7W8QuBBZ3rW.JournalEntryPage.pfFAh5EdSIUpZcHn]{E4. Reliquary Chamber}</li><li>@UUID[JournalEntry.tqTYD7W8QuBBZ3rW.JournalEntryPage.E2SouVmnGHTT3JHx]{E5. Makeshift Lab}</li><li>@UUID[JournalEntry.tqTYD7W8QuBBZ3rW.JournalEntryPage.CdPIItV4UEGw2gCu]{E6. Side Passage}</li></ul>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "ziTo5r7dopVEiRdN",
+      "_key": "!journal.pages!tqTYD7W8QuBBZ3rW.ziTo5r7dopVEiRdN",
+      "name": "E1. Convent Stairs",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>The stone steps curve downward, worn in the middle by centuries of feet. A candle in a niche in the wall trembles in the draft rising from below. The air is cold and thick, and it carries something that has no business in a crypt: the smell of hospital alcohol.</p>\n</section><p><strong>What&#39;s here.</strong> The staircase that climbs to the convent sacristy (transition to the convent scene, room D3) and a lit candle, replaced this very night. The iron bar that holds the door at the top can only be lifted from this side: if the cell broke it to come down, the pieces lie at the foot of the stairs; if someone went down first through the old wing and lifted it, it hangs from its hooks.</p>\n<p><strong>What happens.</strong> If the cell enters through the convent, this is the starting point of the Descent. The Cleaner knows which steps creak: guiding the group in silence is <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a> per person, or a single roll of his with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 2)</a> if the others step where he steps. A failure alerts the @UUID[Actor.nSObabU1QRNcyMnw]{ghouls} in the antechamber (E2).</p>\n<p><strong>For the Storyteller.</strong> Without the bar, the stairs serve as a second escape route in Act 3, but they don&#39;t lead to dawn: they lead to a convent locked up for the night, with the thugs&#39; car at the corner. The canonical escape is through the side passage (E6).</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "cripta",
+          "sala": "Escalera del convento",
+          "codigo": "E1"
+        }
+      }
+    },
+    {
+      "_id": "94DkCP4rd9ZixKEE",
+      "_key": "!journal.pages!tqTYD7W8QuBBZ3rW.94DkCP4rd9ZixKEE",
+      "name": "E2. Antechamber",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A low room of damp stone, with burial niches open in the walls. A candle burns on the floor, beside a folding chair and a thermos. Two men in nurse&#39;s scrubs: one sitting, his face lit by his phone; the other standing, smoking, the ash long. Beyond, between columns, a cold bluish glow and the slow beep of a medical monitor.</p>\n</section><p><strong>What&#39;s here.</strong> Five burial niches, most of them empty or holding jumbled bones. Two @UUID[Actor.nSObabU1QRNcyMnw]{ghouls} in nurse&#39;s scrubs stand guard: one sitting, playing on his cell phone, the other standing, smoking. They carry a handheld radio linked to Somnia&#39;s security. Taking the radio from one of them lets the IT Guy listen in on the clinic&#39;s frequency with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"2\" data-label=\"Intelligence + Technology (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 2)</a>, and know when @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} is coming down (at three, by the old wing&#39;s stairs, if he hasn&#39;t come down yet).</p>\n<p><strong>What happens.</strong> If the ghouls haven&#39;t been alerted, they can be caught by surprise: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"3\" data-label=\"Dexterity + Stealth (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 3)</a> to get close without being seen. They fight without fear but without conviction; if one goes down, the other tries to use the radio. If the radio goes off and Marcos hasn&#39;t come down yet, he arrives in three rounds; if he&#39;s already down, he comes out of the ossuary. A knife, a bar, or a @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.u0aSGOOp7pCJDisy]{Taser} is enough against them; no fire needed.</p>\n<p><strong>For the Storyteller.</strong> One of the ghouls has the key to the lock on the sacristy&#39;s stone door in his pocket. If the cell ever plans to return to the convent, that key is worth its weight in gold.</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.nSObabU1QRNcyMnw]{Somnia Ghoul} ×2</p>"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "cripta",
+          "sala": "Antecámara",
+          "codigo": "E2"
+        }
+      }
+    },
+    {
+      "_id": "iK4aYt20n95xGdSf",
+      "_key": "!journal.pages!tqTYD7W8QuBBZ3rW.iK4aYt20n95xGdSf",
+      "name": "E3. Ossuary",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>The niches in this room are packed to the ceiling with bones: stacked skulls, femurs crossed like firewood. The smell is dry, of ancient dust. And in a corner, beneath all of it, something that isn&#39;t centuries old: a green canvas backpack with a soccer club patch.</p>\n</section><p><strong>What&#39;s here.</strong> Four niches of the medieval ossuary and, mixed in with the old bones, the remains of the Huelin garage cell: four skeletons with shreds of modern clothing, a sneaker, a watch. The backpack is Mara&#39;s. Inside is a half-finished device, a lens mounted on a tube with wires. It isn&#39;t the detector from her notebook: it&#39;s something else, and no one knows what it was for. Examining the remains carefully (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine (Diff. 2)</a>) shows they weren&#39;t killed in a fight: they were left to bleed out. A femur works as an @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Q5jDNrb197TgmngW]{improvised weapon}.</p>\n<p><strong>What happens.</strong> If the cell goes down after three, @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} waits here, among the bones: he smelled them on the stairs and would rather hunt them than warn anyone. If they go down earlier, the ossuary is empty and Marcos arrives at three (<em>Act 3</em>, “What time”). He bursts in at the third sleeper disconnected in the chamber (E4), or earlier if anyone enters the ossuary (with Mara&#39;s device finished, whoever carries it hears him a round early). Taking Mara&#39;s backpack grants <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Recover Mara's device\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Recover Mara&#39;s device</span></button>.</p>\n<p><strong>For the Storyteller.</strong> If Elías came down with them, seeing his friends&#39; remains is what triggers his gesture later on. Give him a moment of silence before Marcos appears.</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} (hidden)</p>"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "cripta",
+          "sala": "Osario",
+          "codigo": "E3"
+        }
+      }
+    },
+    {
+      "_id": "pfFAh5EdSIUpZcHn",
+      "_key": "!journal.pages!tqTYD7W8QuBBZ3rW.pfFAh5EdSIUpZcHn",
+      "name": "E4. Reliquary Chamber",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>The chamber is a Romanesque stone nave held up by four squat columns. At the center, an enormous reliquary of stone and bronze, a cross carved into its lid, glows with a cold light that comes from no lamp. Around it, six hospital gurneys. Six sleeping people, with IV lines in their arms: a woman with chipped red nail polish, a young man with a name tattooed on his wrist, an older man still wearing his wedding ring. The tubes run across the floor and disappear, every one of them, into the reliquary.</p>\n</section><p><strong>What&#39;s here.</strong> The six @UUID[Actor.62xFjZPXiec7OFTE]{sleepers}, on lines pumping their plasma into the reliquary where @UUID[Actor.eBmvQ8uA5fSN65xZ]{Sister Anunciación} lies. Each wears a Somnia wristband with a code. The columns and niches provide cover. In the vault, above the reliquary, a round grated hole: the bottom of the convent&#39;s cloister well (D5).</p>\n<p><strong>What happens.</strong> Disconnecting a sleeper is one action: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine (Diff. 2)</a>, no roll if they studied Salas&#39;s notebooks closely (Act 2). On a failure, the sleeper goes into shock: disconnected, but they only leave carried, and their monitor sounds. If Marcos is in the ossuary, he bursts in at the third disconnected sleeper or at the first alarm (<em>Dramatis Personae</em>). If anyone touches the reliquary, or at the end of the third round of fighting with Marcos still standing, Sister Anunciación awakens and offers her bargain; if they attack her, @UUID[Actor.O2GuehcZV88rKsKt]{Elías} makes his Gesture. The beacons of Crossroads III: The Flash <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"The Flash\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">The Flash</span></button>; The Calculation <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"The Calculation\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">The Calculation</span></button>; The Mark <button type=\"button\" class=\"dvv-baliza carne\" data-dvv-baliza=\"carne\" data-delta=\"1\" data-motivo=\"The Mark\"><span class=\"dvv-baliza-delta\">+1 Carne</span><span class=\"dvv-baliza-motivo\">The Mark</span></button>.</p>\n<p><strong>For the Storyteller.</strong> The order of the night, the clock, and the rules for Marcos, Sister Anunciación, and the Gesture are in <em>Act 3</em>. Her bargain (they take the ones they freed, they go up now, they don&#39;t come back) is a real way out, not a trap. The PhD Student is the one who understands what he&#39;s looking at.</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.eBmvQ8uA5fSN65xZ]{Sister Anunciación} (hidden) · @UUID[Actor.62xFjZPXiec7OFTE]{Sleeper} ×6</p>"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "cripta",
+          "sala": "Cámara del relicario",
+          "codigo": "E4"
+        }
+      }
+    },
+    {
+      "_id": "E2SouVmnGHTT3JHx",
+      "_key": "!journal.pages!tqTYD7W8QuBBZ3rW.E2SouVmnGHTT3JHx",
+      "name": "E5. Makeshift Lab",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Behind a low archway, the Middle Ages end abruptly. A steel workbench with centrifuges and an open laptop, a humming plasma fridge, shelves of labeled blood bags, and a cart of surgical instruments. A desk lamp lights it all in white, and under the lamp sits a half-drunk cup of coffee.</p>\n</section><p><strong>What&#39;s here.</strong> The desk of @UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas}: the laptop connected to an external hard drive with all the research on Compound A and, in the fridge, a rack holding the remaining vials of Compound A. On the shelf, alcohol, ether, and oxygen: everything needed to turn the lab into a bonfire with a @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.b0pm2CJKnZing6RL]{Molotov} or a lighter. On the cart, scalpels (@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ECrwLZYDlZRuqKHd]{knife}) and adrenaline syringes that, with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine (Diff. 2)</a>, get a PC who has just gone down back on their feet.</p>\n<p><strong>What happens.</strong> Salas has been hiding behind the fridge since she heard the fight. Anyone who enters the lab spots her with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 2)</a>; if the lab burns, she comes out on her own, coughing. She doesn&#39;t fight: she raises her hands and negotiates. She offers the password to the encrypted laptop (Martiricos&#39;s and this desk&#39;s) in exchange for getting out alive, and she tells the truth: without it, the drive can&#39;t be read in full. If they let her go, she leaves down the side passage and isn&#39;t seen again until the Epilogue. If they take her, it counts as carrying someone. During the escape, someone chooses: they get one action in front of this desk. Saving the hard drive grants <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Save Salas's hard drive\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Save Salas&#39;s hard drive</span></button>; saving the vials grants <button type=\"button\" class=\"dvv-baliza carne\" data-dvv-baliza=\"carne\" data-delta=\"1\" data-motivo=\"Save the Compound A vials\"><span class=\"dvv-baliza-delta\">+1 Carne</span><span class=\"dvv-baliza-motivo\">Save the Compound A vials</span></button>. Whatever&#39;s left burns.</p>\n<p><strong>For the Storyteller.</strong> If the cell lets Salas escape, she returns in the Epilogue with her briefcase and her cruel offer. If they turn her in or kill her, whoever chooses Flesh in the Epilogue goes through the Operation at another hand (see <em>Epilogue</em>).</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Irene Salas} (hidden)</p>"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "cripta",
+          "sala": "Laboratorio improvisado",
+          "codigo": "E5"
+        }
+      }
+    },
+    {
+      "_id": "CdPIItV4UEGw2gCu",
+      "_key": "!journal.pages!tqTYD7W8QuBBZ3rW.CdPIItV4UEGw2gCu",
+      "name": "E6. Side Passage",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A stone door, thick as a wall, swings on an iron pivot to reveal a narrow passage climbing upward. At the far end, very far away, the reddish glow of an emergency light, and the hum of Somnia&#39;s old wing. The air drifting down smells of diesel and rain.</p>\n</section><p><strong>What&#39;s here.</strong> The medieval passage that once linked the crypt to the order&#39;s old hospital and that today climbs to Somnia Biotech&#39;s old wing, and from there to the loading dock (transition to the old wing scene). The stone door opens toward the chamber and can be held shut with your body from this side.</p>\n<p><strong>What happens.</strong> It&#39;s the escape route at dawn, with its three costs (the order and the clock are in <em>Act 3</em>, “Dawn”). <strong>Someone holds:</strong> one PC stays an extra turn blocking the stone door with their body so Marcos or the ghouls can&#39;t get through: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.strength skills.athletics\" data-dificultad=\"3\" data-label=\"Strength + Athletics (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Strength + Athletics (Diff. 3)</a> (no roll with the Fire approach); on a success, Marcos and the ghouls stay on the other side that round and whoever holds goes up behind the others, one round later; on a failure, the door gives and Marcos gets through a round early. <strong>Someone carries:</strong> the roll is in <em>Act 3</em>. <strong>Someone chooses:</strong> see E5. When the clock reaches 0, anyone who has already climbed the old wing&#39;s stairs (B12) is safe; from below, its door opens with a push.</p>\n<p><strong>For the Storyteller.</strong> If the cell came in through Somnia, this passage was also their way in: the IT Guy will have isolated the old wing&#39;s rack to cut the alarms and cameras. If he didn&#39;t, an on-duty @UUID[Actor.9iZfEE32ZgK1g9mi]{thug} is waiting for them at the dock when they come up.</p>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "cripta",
+          "sala": "Pasillo lateral",
+          "codigo": "E6"
+        }
+      }
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

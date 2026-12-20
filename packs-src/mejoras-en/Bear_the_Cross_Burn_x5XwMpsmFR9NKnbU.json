@@ -1,0 +1,39 @@
+{
+  "_id": "x5XwMpsmFR9NKnbU",
+  "_key": "!items!x5XwMpsmFR9NKnbU",
+  "name": "Bear the Cross (Burn)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "V5MBsMZ65ACU9A1P",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Donate.</em></p><p>By Burning the Spark, they can transfer up to 2 levels of the target's Aggravated damage, which the Imbued receives as Aggravated. It hurts exactly as much as it looks.</p><p><em>Burn: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-balsamo",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-imb-balsamo",
+      "camino": "imbuido",
+      "mejora": "cargar-la-cruz",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

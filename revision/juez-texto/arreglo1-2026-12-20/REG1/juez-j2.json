@@ -1,0 +1,136 @@
+{
+  "unidad": "REG1",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {"nota": 4, "motivo": "Muy usable: la tabla de la sección 5 resume tirada, Chispa, Quemar y duración; cada Borde tiene éxito, fallo y a menudo crítico; las reglas comunes (dif. 2 por defecto, Silencio, Quemar, Peligro +1 por sesión) están en un solo lugar. Pero el Narrador o el jugador tienen que improvisar unas pocas cosas que la página debería decir: si los dados de Desesperación reemplazan o se suman a la reserva, cuánto cuesta una Mejora (solo «como un Beneficio normal»), si el Defecto de 1 punto devuelve un punto, cuándo se paga el Quemar de Filo Paciente, cómo se enciende Presagio «al inicio de la escena» cuando la emboscada es sorpresa, y qué significa «hacer pesar» la cicatriz."},
+    "agencia": {"nota": 4, "motivo": "Hay decisiones reales: tres Virtudes con costo de cruce, Quemar contra el pozo compartido, el Peligro por sesión, la Chispa que se enciende aunque no se quiera y la cicatriz que propone el jugador; el Defecto y el Silencio dan consecuencias visibles. Lo que resta: Voluntad de Piedra (quitar 1 de Fuerza de Voluntad de Sondear) es una compra casi inútil al precio de un Beneficio; con Desesperación 0 los Bordes salen gratis (el texto lo admite, pero invita a la mesa a mantenerla en 0); y Hendir (agravado a todo sobrenatural toda la escena, por una sola Chispa) eclipsa a Presagio, que las notas llaman «el más fuerte»."},
+    "voz": {"nota": 4, "motivo": "Castellano rioplatense claro, oraciones cortas, términos de Cazador en castellano, etiquetas con los nombres de la hoja. Las secciones 1–6 van en impersonal con «el Narrador decide», lo cual es coherente, pero la sección 7 pasa al voseo directo («Cargá», «usá», «bajá», «llevalo») sin decir a quién le habla (jugador o Narrador). Hay frases de colorido que son prosa de novela dentro de reglas («Los Heraldos guían la mano hacia el corazón, el cuello, la costura del monstruo», «El peso de lo que hizo se le sube a los hombros», «Duele exactamente lo que parece») y títulos de arquetipos (el Juez, el Mártir, el Redentor) que no se explican."},
+    "tono": {"nota": 3, "motivo": "El contrato de tono de la sección 1 (sutil, negable, nada filmable) es excelente y la idea de que los Heraldos hablan a través de la Desesperación es propia. Pero el capítulo casi no sabe dónde está: apenas aparece Elías Roca en una viñeta de la regla de Silencio; no hay Málaga, ni Somnia, ni la célula, ni un ejemplo cotidiano con detalles de la crónica. Los ejemplos de Borde son genéricos de Cazador («balas que él mismo puso en el cargador», «una ghoul enloquecida») y varios Bordes contradicen el contrato (Bálsamo sana a la vista de todos, Atravesar hace que los presentes vean lo que ve el Imbuido, Custodia frena a un vampiro en un umbral): se podrían filmar."},
+    "ritmo": {"nota": 4, "motivo": "Buen orden: concepto, cómo se llega, mecánica común, Segunda Vista, tabla de un vistazo y fichas por Virtud, notas, Foundry. Cada Borde repite el mismo esquema (frase de sabor, Sistema, Mejora), lo que ayuda a encontrar cosas a media sesión. Resta que una regla de juego (el pedido de los Heraldos y su +1 Desesperación) está escondida en «Notas de equilibrio y tono», la columna «Chispa» de la tabla es «Sí» en las nueve filas (no informa), y la columna «Quemar» mezcla Sí/No con nombres de Mejoras."},
+    "coherencia": {"nota": 4, "motivo": "Cierra bien con el canon (Silencio y Desesperación total, la Segunda Vista con Resolución + Consciencia dif. 2, +1 Peligro por sesión, el pedido de los Heraldos y +1 Desesperación, Elías con Bordes callados hace nueve años, precio 3 puntos/6 PX) y con el Epílogo y la Ciencia del Umbral. Pequeños roces: la Ciencia dice que el Avance ocurre «en juego, no en creación (con la misma excepción de crónicas que arranquen ahí)» y esta página dice «nunca en creación» sin excepción; se habla de «Ventaja» al comprar, de «Borde» en la prosa y de «Facultad» en la sección Foundry; y la regla del Silencio dice que se sale de Desesperanza «según las reglas normales», pero Elías lleva nueve años sin salir."}
+  },
+  "nota_global": 7.4,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [39, 39],
+      "descripcion": "«el jugador debe incluir los dados de Desesperación de la célula en la tirada del Borde» y «no hay dados que sumar»: no dice si los dados de Desesperación reemplazan a dados normales de la reserva (como los de Desesperación en el sistema) o se agregan a ella. Cambia cuántos dados tira la mesa y cuánto se arriesga.",
+      "arreglo": "Agregar una frase: «La Desesperación de la célula es el número de dados de Desesperación: reemplazan a ese número de dados de la reserva» (o «se suman», según lo que decida el proyecto), igual en los tres caminos."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [31, 33],
+      "descripcion": "«Las Mejoras cuestan lo mismo que un Beneficio normal» no da número, y «Defecto de 1 punto» no dice si devuelve un punto al comprar. El jugador no puede presupuestar un Imbuido en el momento. Tampoco dice qué significa «hacerlo pesar»: la Ciencia da ejemplos (no abandona la escena, −1 dado Social), esta página sólo lista rasgos.",
+      "arreglo": "Poner el costo de una Mejora en puntos y PX, aclarar que el Defecto es parte del precio (no devuelve puntos) o cuánto devuelve, y agregar un ejemplo mecánico de «hacer pesar» la cicatriz (p. ej. −1 dado en una tirada, o no puede dormir tras una escena sin tirar Resolución)."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [25, 25],
+      "descripcion": "«Un personaje se convierte en Imbuido solo en juego, nunca en creación de personaje.» La Ciencia del Umbral dice que el Avance ocurre en juego «con la misma excepción de crónicas que arranquen ahí», es decir, remite a una excepción que esta página no contiene.",
+      "arreglo": "Decidir una: o esta página admite la excepción («salvo que la crónica arranque con Imbuidos, con el Defecto y la Segunda Vista pagados en la creación») o la Ciencia quita su paréntesis."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [52, 52],
+      "descripcion": "«la dificultad sube a 3 o 4 y la tirada es enfrentada contra la reserva de ocultamiento que fije el Narrador»: una tirada enfrentada no tiene dificultad fija, así que no queda claro si se supera 3–4 éxitos, la reserva del Narrador, o ambas cosas. Es la regla más usada del capítulo.",
+      "arreglo": "Elegir: «Contra un poder que oculta, la tirada es enfrentada contra la reserva de ocultamiento (Narrador) y cuenta como éxito si supera sus éxitos, con mínimo 3» o «dif. 3 o 4 según el poder, sin enfrentada»."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [80, 82],
+      "descripcion": "Hendir da daño agravado a todo sobrenatural durante toda la escena y quita la curación sobrenatural de esas heridas, por una sola Chispa; Quemar suma +2 al próximo ataque. Frente a eso, las notas dicen «Presagio es el más fuerte». Además, Filo Paciente dice «Se paga después de tirar, y solo si el Borde funciona» (línea 42) pero el Borde ya está activo: no se sabe cuándo se paga ni si el +2 se pierde si el ataque no impacta.",
+      "arreglo": "Cambiar la nota de equilibrio para que nombre a Hendir (o limitarlo a «una herida agravada por turno»/«el arma conserva el efecto hasta el final del primer enfrentamiento»), y en Filo Paciente escribir: «Se paga al declarar el ataque; si no impacta, la Desesperación ya se gastó»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [134, 134],
+      "descripcion": "«Se enciende la Chispa al inicio de la escena… el Imbuido no puede ser emboscado ni sorprendido». Una emboscada es justo la escena que el jugador no sabe que empieza, y «una vez por escena puede obligar a repetir una tirada… quedándose con el segundo resultado» no aclara si el segundo resultado puede ser peor (¿es obligatorio?) ni si se puede aplicar a la tirada de un enemigo.",
+      "arreglo": "Decir cuándo se tira (al declarar que el Imbuido está alerta, o por pedido del Narrador cuando sospecha), y reformular: «una vez por escena, repite una tirada propia o de un aliado que acaba de resolverse; vale la segunda»."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [19, 21],
+      "descripcion": "El contrato dice «si un poder se podría filmar y subir a internet como prueba de lo sobrenatural, es demasiado poder para esta regla», pero Bálsamo (las heridas pasan de un cuerpo a otro al tocarlas), Atravesar («los presentes ven lo que la Segunda Vista del Imbuido ve»), Iluminar (una multitud queda inmune al pánico) y Custodia (un vampiro que no puede cruzar) son efectos visibles que un testigo o una cámara registrarían.",
+      "arreglo": "Agregar una línea común: «Si hay testigos mortales, el efecto se ve como suerte, un gesto de calma o una pared de miedo, no como un milagro»; y en Bálsamo y Atravesar decir qué ve alguien que no es de la célula."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [13, 21],
+      "descripcion": "El capítulo no suena a esta crónica: no hay Málaga, ni Somnia, ni la célula, ni ejemplos locales; el único anclaje es Elías en una línea de la regla de Silencio. El texto reintroduce «la edición del '99» y arquetipos (el Juez, el Mártir, el Redentor) que no existen en la crónica ni en el vocabulario de los Credos de esta mesa.",
+      "arreglo": "En sección 1 y 2 agregar un par de ejemplos propios (el Imbuido que cuida a un durmiente de Somnia, un cazador que ve la puerta de la cripta de Carretería con la Segunda Vista) y reemplazar o explicar las frases «La mirada del Juez», «El Mártir carga…», «El Redentor cree…» por su significado en esta crónica (castigar, cuidar, comprender)."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [150, 152],
+      "descripcion": "Sondear cuesta 1 Fuerza de Voluntad por visión violenta y la Mejora «Voluntad de Piedra» sólo quita ese costo. Pagar el precio de un Beneficio (6 PX) por no perder 1 de Voluntad no es una decisión, es una trampa de compra; los demás Bordes tienen Mejoras que agregan algo.",
+      "arreglo": "Reemplazar o ampliar la Mejora con un efecto nuevo (un segundo contacto con el mismo lugar o un detalle extra con crítico) además de quitar el costo, o bajar el costo de Fuerza de Voluntad del Borde base y dejar la Mejora para otra cosa."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [159, 159],
+      "descripcion": "«De vez en cuando, los Heraldos piden… un pedido concreto que no se cumple al final de la próxima sesión cuesta +1 Desesperación» es una regla de juego con consecuencia mecánica, enterrada en «Notas de equilibrio y tono». No dice cuántas veces puede pedir el Narrador, si se acumula, ni cuándo cuenta como cumplido.",
+      "arreglo": "Subirla a la sección 3 (mecánica común) con título propio («El pedido de los Heraldos»), con tope (un pedido abierto a la vez) y la definición de «cumplido» (lo declara el jugador y el Narrador asiente)."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [40, 41],
+      "descripcion": "«Si la tirada falla (o se pierde la enfrentada)» y «Silencio: si la tirada falla y al menos un dado de Desesperación sale 1» no dicen si perder una enfrentada (Atravesar, Sosegar) puede disparar el Silencio. Además «Elías Roca… sus Bordes callaron hace nueve años y no volvieron» contradice «hasta salir de Desesperanza según las reglas normales»: no explica por qué Elías no salió.",
+      "arreglo": "Escribir «también si se pierde la enfrentada» en la regla del Silencio, y cambiar la frase de Elías por «sus Bordes callaron hace nueve años y la Desesperanza no lo soltó» o llevarla a la ficha del PNJ."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [41, 41],
+      "descripcion": "Una regla común dentro de una página de jugadores (`jugadores: si`) cuenta el estado actual de un PNJ de la crónica (Elías conserva su Segunda Vista, sus Bordes callaron). Es un dato de canon que el Narrador podría querer revelar en escena.",
+      "arreglo": "Sacar el ejemplo de Elías de la regla y ponerlo en su ficha o en la sección de Narrador del Epílogo; dejar en la regla un ejemplo genérico («un Imbuido cuyos Bordes callaron»)."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [161, 166],
+      "descripcion": "La sección 7 pasa del impersonal («el Narrador decide») al voseo directo («Cargá», «usá», «bajá», «llevalo») sin aclarar a quién le habla; «como acá» (línea 164) no tiene referente; y se mezclan «Ventaja» (línea 31), «Borde» y «Facultad» sin una línea que diga que son lo mismo en la hoja.",
+      "arreglo": "Abrir la sección con «Para el Narrador» y una línea de equivalencias («Borde Imbuido = Facultad en la hoja, Mejora = Beneficio, la compra = Ventaja»), y reemplazar «como acá» por «a mano, según esta sección»."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [62, 72],
+      "descripcion": "La columna «Chispa» de la tabla dice «Sí» en las nueve filas y no ayuda a decidir; la columna «Quemar» mezcla «No» con nombres de Mejoras. La tabla no lista la Mejora no Quemar de cada Borde ni su efecto, por lo que no se puede usar como hoja de consulta única.",
+      "arreglo": "Quitar la columna Chispa (ya está dicho que todos la encienden, salvo la Segunda Vista) y reemplazar «Quemar» por «Mejoras» con «Filo Paciente (Q), Sin Distinción», etc."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [116, 116],
+      "descripcion": "Bálsamo: «cura 1 nivel de daño superficial… transfiriéndolo al propio Imbuido». No dice qué pasa si el Imbuido no tiene casillas libres o se incapacita, ni si puede transferir menos éxitos de los obtenidos.",
+      "arreglo": "Agregar: «El Imbuido elige cuántos niveles transfiere, hasta los éxitos; si el daño lo incapacita, el Narrador aplica las reglas normales de Salud»."
+    }
+  ],
+  "lo_mejor": "La sección 3 (Chispa, Silencio, Quemar, la Marca atrae) es una economía clara y bien espejada con los otros dos caminos, y la tabla de la sección 5 permite elegir y jugar un Borde sin leer la ficha. Cada Borde tiene un «Sistema» con éxito, fallo y la Mejora al lado, y la cicatriz y el pedido de los Heraldos dan consecuencias de ficción a la mecánica. El contrato de tono («si se podría filmar, es demasiado poder») es una frase de diseño que sirve de vara para todo lo que viene."
+}

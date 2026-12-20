@@ -1,0 +1,905 @@
+{
+  "_comentario": "Procedencia de cada imagen generada (CLAUDE.md, Licencias): modelo, licencia, workflow, semilla y prompt. La clave es la ruta del archivo; regenerar pisa la entrada.",
+  "imagenes": {
+    "assets/libro-crudo/LIB-APENDICE.webp": {
+      "fecha": "2026-11-03T21:53:48.155Z",
+      "id": "LIB-APENDICE",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30911,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 15.9,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: The port of Málaga at the first light of dawn, seen from the end of a long concrete breakwater: calm grey sea, the dark line of the city and the mountains behind, container cranes standing still, a lighthouse with its light still on. A thin band of pale red light on the horizon where the sun is about to rise, the sky above still deep blue-black. A lone figure sits at the end of the breakwater with their back to us, a small silhouette, looking at the light.\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-CAP01.webp": {
+      "fecha": "2026-11-03T21:53:18.565Z",
+      "id": "LIB-CAP01",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30213,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 15.8,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: Málaga seen at night from a dark hillside above the old town: a dense sea of flat rooftops, terraces, water tanks and antennas, narrow streets glowing orange between them, a few church bell towers without detail, and beyond, the port with its container cranes and the black Mediterranean sea under a starless sky. In the foreground, the top of a crumbling stone wall and a dry agave plant in silhouette. One single red aircraft warning light blinks on a distant crane.\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-CAP02.webp": {
+      "fecha": "2026-11-03T21:53:22.809Z",
+      "id": "LIB-CAP02",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30311,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 16,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: Four people seen from behind, standing side by side in a long hospital corridor with a glass wall, during a power cut: a security guard in a dark uniform with a torch, a young man in a hoodie with a laptop bag, a thin young researcher in a lab coat, and a cleaner in a work tunic leaning on a mop. They stare through the thick glass into a dark ward beyond. The only light is a red emergency lamp above them and the faint green glow of an exit pictogram without letters. Their shadows stretch long across the polished floor.\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-CAP03.webp": {
+      "fecha": "2026-11-03T21:53:27.027Z",
+      "id": "LIB-CAP03",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30411,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 14.3,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: Through a thick soundproof observation window, a dark clinical sleep-trial ward: a row of hospital beds with patients asleep under thin white sheets, electrode wires on their heads and small monitors glowing beside each bed. Red emergency lights flicker along the ceiling. Far down the room, a tall man in a dark suit leans over one of the beds, his back to us, a dark silhouette. Reflections of the corridor on the glass. Clinical, cold, silent.\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-CAP04.webp": {
+      "fecha": "2026-11-03T21:53:31.241Z",
+      "id": "LIB-CAP04",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30512,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 16,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: A wall of cork boards in a cramped old apartment at night, lit only by a single desk lamp pointed at it. The wall is covered with dozens of pinned photographs of people and buildings, blurry and out of focus, blank index cards, hand-drawn maps without words, and newspaper clippings with unreadable grey columns, all connected by taut red thread between pins. On the desk below, a full ashtray, an old flare gun and a coffee cup. The edges of the room fall into black.\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-CAP05.webp": {
+      "fecha": "2026-11-03T21:53:35.496Z",
+      "id": "LIB-CAP05",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30612,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 16,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: The cloister of an old deconsecrated convent in Málaga at night: a square courtyard surrounded by worn stone arches, a dry fountain in the middle, weeds between the floor tiles, peeling whitewashed walls. Under the arches, a heavy wooden door to a chapel stands ajar with warm candlelight behind it, and a single red votive candle burns on the ground in front of it. Moonless sky, a single bare bulb on a cable hanging from one arch. Empty, watched.\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-CAP06.webp": {
+      "fecha": "2026-11-03T21:53:39.768Z",
+      "id": "LIB-CAP06",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30713,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 16,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: A narrow old street in Málaga at three in the morning, seen from the middle of the road: four- and five-storey buildings with small iron balconies, closed metal shutters on every shop, laundry hanging on a line, air-conditioning units, wet worn paving stones reflecting orange sodium streetlights. Far down the street, a single figure in a hooded jacket stands under a lamp, a dark silhouette, watching. A red tail light of a parked scooter glows near the kerb.\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-CAP07.webp": {
+      "fecha": "2026-11-03T21:53:43.999Z",
+      "id": "LIB-CAP07",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30813,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 15.9,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: A cluttered workbench in a dim garage workshop at night, seen from slightly above: an orange flare gun, a coil of copper wire, a soldering iron with a thin curl of smoke, a box of heavy coarse salt, glass bottles with rags stuffed in their necks, a UV torch, a row of small glass medical vials with a dark red liquid in a rack, an old car battery and a pair of welding goggles. A single hanging work lamp throws a hard cone of light; the rest of the garage falls into black.\n\nCOMPOSITION: the main subject sits in the upper two thirds of the picture. The lower third is calm, dark and simple: deep shadow with only faint, soft reflections and texture, no objects, no figures and no bright lights in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-L01.webp": {
+      "fecha": "2026-11-03T21:53:52.414Z",
+      "id": "LIB-L01",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 31011,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 16,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: The steel service door of a clinic loading dock kicked open from the outside at night: in the doorway stands an older heavy-set man in a worn jacket, a dark backlit silhouette, holding up a burning red emergency flare in one hand and an open jerrycan in the other. The flare floods the doorway with violent red light and smoke; the corridor in the foreground is dark, with a wet concrete floor and a yellow-and-black hazard stripe. No face visible.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-L02.webp": {
+      "fecha": "2026-11-03T21:53:56.312Z",
+      "id": "LIB-L02",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 31113,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 15.6,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: A low vaulted crypt beneath an old convent: rough stone walls, niches with old bones, a narrow stone stair coming down from above. In the centre, a long glass reliquary case on a stone plinth, and inside it lies a very old nun in a dark habit, perfectly still, her hands crossed, her face hidden in shadow under her veil. Dozens of melted red candles on the floor around it, and medical tubes with dark liquid running from steel stands into the case. Cold, holy, wrong.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-L03.webp": {
+      "fecha": "2026-11-03T21:54:00.599Z",
+      "id": "LIB-L03",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 31212,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 16,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: An abandoned small mechanic's garage in a working-class Málaga neighbourhood at night, seen from the half-raised metal roller door: an old car under a dusty tarpaulin, tool walls with missing tools, a dented filing cabinet, a stained mattress against the wall, a soldering station gathering dust. Moonlight and orange streetlight slice in under the door. On the floor, a dark stain and a single red work glove.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/LIB-PORTADA.webp": {
+      "fecha": "2026-11-03T21:53:14.544Z",
+      "id": "LIB-PORTADA",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors",
+        "seedvr2_3b_fp16.safetensors",
+        "seedvr2_ema_vae_fp16.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json + tools/workflows/escalar-seedvr2.json",
+      "semilla": 30111,
+      "parametros": {
+        "ancho": 1088,
+        "alto": 1408,
+        "escalado": [
+          1632,
+          2112
+        ]
+      },
+      "segundos": 20,
+      "prompt": "Vertical portrait-format cinematic documentary photograph, taller than wide, for a modern urban-horror book set in present-day Málaga, Spain, at night. Gritty, grainy night photography with one hard light source, deep black shadows and high contrast, humid Mediterranean air. Cold blue-grey shadows and dim, sick fluorescent light, with a single vivid red accent. Contemporary, unglamorous, believable. Mood: quiet dread, a city that has stopped looking.\n\nSCENE: A modern private sleep clinic on a quiet street in Málaga at night, seen from across the empty road at street level. A clean three-storey building of glass and white panels, its lobby dark, attached on one side to an older stone building with tall shuttered windows. All the windows are dark except one long row on the ground floor glowing with a dim red emergency light behind frosted glass. Two thin palm trees, an orange sodium streetlight, a closed metal gate and a security camera on a pole. The wet asphalt in the foreground reflects the red glow. No one on the street.\n\nCOMPOSITION: the subject sits in the middle and lower part of the picture. The upper third is calm, dark and simple: an empty black night sky with faint haze, with no buildings, no lights and no details in it.\n\nPeople appear only as dark silhouettes, in shadow or seen from behind, with no visible faces. No blood, no gore. The photograph fills the whole image edge to edge: no border, no frame, no paper margin. No text, no letters, no words, no numbers, no signs, no shop names, no posters, no graffiti, no title, no logo, no signature, no watermark, no caption, no famous landmark."
+    },
+    "assets/libro-crudo/POD-atravesar.webp": {
+      "fecha": "2026-11-04T10:01:28.273Z",
+      "id": "POD-atravesar",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41021,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 7.9,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A single human eye wide open in the dark; in its iris, the mask of a beautiful face cracks and peels away, revealing something hollow and inhuman behind it.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-balsamo.webp": {
+      "fecha": "2026-11-04T10:01:44.278Z",
+      "id": "POD-balsamo",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41042,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 7.9,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: Two hands touching palm to palm; a thread of crimson light flows from the wounded hand into the healer's hand, which cracks like porcelain where the pain arrives.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-custodia.webp": {
+      "fecha": "2026-11-04T10:01:20.279Z",
+      "id": "POD-custodia",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41012,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 7.9,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A threshold drawn in white salt across black floorboards, seen from above: on one side a single small candle flame; on the other an immense shadow pressing against an invisible wall, its long fingers flattened as if against glass.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-designador.webp": {
+      "fecha": "2026-11-04T10:02:39.174Z",
+      "id": "POD-designador",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41101,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A thin crimson line of light crosses a dark room and lands on a well-dressed man's chest; where the dot touches, his elegant shadow on the wall splits open and a monstrous shape spills out of it.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-difusor-de-calma.webp": {
+      "fecha": "2026-11-04T10:02:47.263Z",
+      "id": "POD-difusor-de-calma",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41121,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: From a small speaker, sound and a fine mist bloom outwards like flowers across a panicked crowd drawn as frantic black scribbles; where the mist reaches, the scribbles straighten into calm, orderly lines of people.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-emisor-de-perimetro.webp": {
+      "fecha": "2026-11-04T10:02:31.058Z",
+      "id": "POD-emisor-de-perimetro",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41102,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A small black box on a floor emitting concentric rings drawn as ripples in the air, like a stone dropped into still water; a dark clawed hand reaches the outermost ring and withers.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-feromonas-de-calma.webp": {
+      "fecha": "2026-11-04T10:04:00.189Z",
+      "id": "POD-feromonas-de-calma",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41211,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A figure in a dark crowd exhales a soft crimson mist that curls among the people like incense smoke; the faces turned towards it are calm, eyes half closed, as if asleep on their feet.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-glandula-apotropaica.webp": {
+      "fecha": "2026-11-04T10:03:43.983Z",
+      "id": "POD-glandula-apotropaica",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41191,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: An anatomical study of a hand and wrist with a dark gland like a seed pod beneath the skin; its secretion is painted as a glowing line along a door frame, and black shapes beyond the door refuse to touch it.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-glandula-de-sobremarcha.webp": {
+      "fecha": "2026-11-04T10:05:05.014Z",
+      "id": "POD-glandula-de-sobremarcha",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41291,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A runner in a rainy street painted as a long smear of overlapping silhouettes, fast as a streak of light, while every raindrop around them hangs perfectly still in the air.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-hendir.webp": {
+      "fecha": "2026-11-04T10:01:12.258Z",
+      "id": "POD-hendir",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41003,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A plain kitchen knife hanging in the dark; along its edge runs a thin seam of crimson light, like a wound that refuses to close, and around the blade black smoke takes the shape of clawed hands recoiling from it.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-iluminar.webp": {
+      "fecha": "2026-11-04T10:01:36.283Z",
+      "id": "POD-iluminar",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41033,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 7.9,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A storm of black ink chaos swirling around a crowd of small grey silhouettes; at its centre one figure lifts a lantern, and around the lantern there is a perfect circle of stillness the storm cannot enter.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-inhibidor.webp": {
+      "fecha": "2026-11-04T10:03:03.474Z",
+      "id": "POD-inhibidor",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41143,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A dart with a crimson vial frozen mid-flight towards a raging creature drawn in jagged black ink strokes; past the point of impact, the strokes turn into calm, still lines.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-kit-de-trauma.webp": {
+      "fecha": "2026-11-04T10:02:55.363Z",
+      "id": "POD-kit-de-trauma",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41132,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: An open steel case like a reliquary, lined with glowing crimson vials and needles arranged like sacred icons; from it, fine threads of red light stitch shut a dark wound in a lying human silhouette.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-malla-subdermica.webp": {
+      "fecha": "2026-11-04T10:04:56.913Z",
+      "id": "POD-malla-subdermica",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41282,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: An anatomical cutaway of a human torso in the style of an old engraving: a fine hexagonal biological net woven between skin and muscle, with bullets lying flattened against it like coins.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-memoria-tactil.webp": {
+      "fecha": "2026-11-04T10:04:40.705Z",
+      "id": "POD-memoria-tactil",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41263,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: Fingertips touching a shattered window; from the cracks, the past rises as crimson silhouettes and gestures etched into the glass, a violent memory imprinted in the material.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-mimetismo-dermico.webp": {
+      "fecha": "2026-11-04T10:05:29.325Z",
+      "id": "POD-mimetismo-dermico",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41321,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A human figure half dissolved into an old peeling wall of a narrow alley, its skin painted with the same cracked plaster and stains as the wall, so that only its outline and its eyes remain.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-miofibras-sinteticas.webp": {
+      "fecha": "2026-11-04T10:05:13.119Z",
+      "id": "POD-miofibras-sinteticas",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41302,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: An ordinary man whose arm muscles are thick braided cables of crimson and black like ship's rope, wrenching a steel door off its hinges in a shower of sparks.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-mirada-de-depredador.webp": {
+      "fecha": "2026-11-04T10:03:52.086Z",
+      "id": "POD-mirada-de-depredador",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41202,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: An extreme close-up of one eye with the iris of a wolf, amber and crimson with a slit pupil; reflected in it, small and cornered, a terrified monster.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-motor-predictivo.webp": {
+      "fecha": "2026-11-04T10:03:11.576Z",
+      "id": "POD-motor-predictivo",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41151,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A lone figure in a dark street overlaid with translucent branching paths of light, like a glowing decision tree of possible futures spreading through the city; a single path is lit in crimson.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-municion-tratada.webp": {
+      "fecha": "2026-11-04T10:02:22.949Z",
+      "id": "POD-municion-tratada",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41092,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A single bullet suspended in darkness, its brass casing etched with fine diagrams like alchemical circuitry, and a small glass window in it showing a glowing drop of crimson liquid inside.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-ojo-compuesto.webp": {
+      "fecha": "2026-11-04T10:04:48.805Z",
+      "id": "POD-ojo-compuesto",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41271,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A human eye whose iris is made of countless tiny facets like an insect's, each facet reflecting a different scene of the night city.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-ojos-de-la-bestia.webp": {
+      "fecha": "2026-11-04T10:05:21.216Z",
+      "id": "POD-ojos-de-la-bestia",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41313,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: Total darkness, and in it two eyes shining like a cat's in the beam of a distant torch; around them, only the faintest outline of a human face.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-olfato-quimerico.webp": {
+      "fecha": "2026-11-04T10:04:32.602Z",
+      "id": "POD-olfato-quimerico",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41252,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A hunter crouched in a narrow street at night; the air is full of visible trails of scent painted as threads of coloured smoke, and one crimson trail winds away down the street into the darkness.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-osteoinjerto.webp": {
+      "fecha": "2026-11-04T10:03:35.882Z",
+      "id": "POD-osteoinjerto",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41181,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: An old anatomical engraving of a human forearm come to life: the skin peeled back like a page to show the bone growing into curved blades along the arm, crimson only at their tips.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-plasma-universal.webp": {
+      "fecha": "2026-11-04T10:04:08.294Z",
+      "id": "POD-plasma-universal",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41221,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A transfusion painted like a sacred image: a crimson tube loops like a ribbon from the arm of a pale standing figure to a figure lying at its feet; their blood is the only colour in the picture.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-presagio.webp": {
+      "fecha": "2026-11-04T10:01:58.638Z",
+      "id": "POD-presagio",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41061,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 7.8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A figure standing perfectly still while a knife hangs frozen in the air a hand's breadth from their throat; behind the knife, faint ghost images show where it will be in the next instant, like a multiple exposure.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-rastreador-de-firma.webp": {
+      "fecha": "2026-11-04T10:03:19.686Z",
+      "id": "POD-rastreador-de-firma",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41161,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A compass whose needle is a drop of blood sealed in a glass capillary, lying on a painted night map of an old Mediterranean city; the needle points along a crimson line winding through the streets.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-reconstructor.webp": {
+      "fecha": "2026-11-04T10:03:27.789Z",
+      "id": "POD-reconstructor",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41171,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A room rebuilt from millions of tiny points of light hanging in the dark like a ghostly scan, frozen at the instant of a struggle between two figures made of light points; a crimson line traces the path of the blow.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-reflejo-anticipatorio.webp": {
+      "fecha": "2026-11-04T10:04:24.497Z",
+      "id": "POD-reflejo-anticipatorio",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41243,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A human spine painted as a glowing column of nerves running down a dark silhouette; the body is already twisting aside while a ghostly afterimage still stands where a thrown bottle passes through.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-rostro-maleable.webp": {
+      "fecha": "2026-11-04T10:05:37.428Z",
+      "id": "POD-rostro-maleable",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41332,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A face being reshaped like soft clay by its own hands in front of a broken mirror; each shard of the mirror reflects a different face.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-senalar.webp": {
+      "fecha": "2026-11-04T10:02:06.751Z",
+      "id": "POD-senalar",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41071,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A long crimson thread running from a clenched fist across a painted night map of rooftops, through narrow alleys and down into the earth, ending at a pale sleeping shape buried beneath the city.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-sondear.webp": {
+      "fecha": "2026-11-04T10:02:14.853Z",
+      "id": "POD-sondear",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41083,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A hand pressed on an old armchair in an empty room; from the touch, the room unfolds into faded, overlapping memories drifting like smoke and torn photographs, two struggling figures half visible in them.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-sosegar.webp": {
+      "fecha": "2026-11-04T10:01:50.763Z",
+      "id": "POD-sosegar",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41052,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 6.4,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A snarling wolf-like shadow with burning eyes, and one human hand resting gently on its brow; where the hand touches, the fire in the eyes dies out and the shadow softens.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    },
+    "assets/libro-crudo/POD-toque-supresor.webp": {
+      "fecha": "2026-11-04T10:04:16.395Z",
+      "id": "POD-toque-supresor",
+      "modelos": [
+        "z_image_turbo_bf16.safetensors",
+        "qwen_3_4b.safetensors",
+        "z_image_ae.safetensors"
+      ],
+      "licencia": "Apache 2.0",
+      "workflow": "tools/workflows/t2i-zimage.json",
+      "semilla": 41233,
+      "parametros": {
+        "ancho": 1344,
+        "alto": 768
+      },
+      "segundos": 8,
+      "prompt": "Dark symbolic painting for a modern urban-horror book, in the manner of an expressive gothic book plate: painterly oil and ink, heavy chiaroscuro, visible brushwork and a subtle engraving texture, a deep black ground with cold blue-grey light and a single vivid crimson accent. Not a photograph. Conceptual and dreamlike rather than literal: it renders the idea of a monster hunter's power as a visual metaphor.\n\nSCENE: A palm pressed on the chest of a howling figure; from the hand, dark veins spread over the figure like roots, and the howl breaks apart into drifting dust.\n\nFaces stay in shadow or are only partly seen. No gore. The painting fills the whole image edge to edge: no border, no frame, no paper margin, no canvas edge. No text, no letters, no words, no numbers, no symbols that look like writing, no signature, no watermark."
+    }
+  }
+}

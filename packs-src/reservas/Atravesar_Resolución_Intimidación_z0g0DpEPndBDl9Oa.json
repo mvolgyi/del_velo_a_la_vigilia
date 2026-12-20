@@ -7,7 +7,7 @@
   "folder": "DWIGCWPWQ5ZCDDV3",
   "sort": 300,
   "system": {
-    "description": "<p><em>Pierce</em></p>\n<p>La mirada del Juez. El Imbuido clava los ojos en una criatura y le arranca la máscara.</p>\n<p><strong>Sistema.</strong></p><p>Enfrentada: Resolución + Intimidación del Imbuido (Chispa encendida) contra Compostura + Subterfugio del objetivo. Si gana, durante la escena el objetivo no puede sostener disfraces sobrenaturales frente al Imbuido y su célula (los presentes ven lo que la Segunda Vista del Imbuido ve), y sufre +1 de dificultad en tiradas Sociales contra ellos. El monstruo sabe que fue visto.</p>\n<p><em>Activación — Encender la Chispa: incluí los dados de Desesperación de la Célula en la tirada.</em></p><p><em>Enfrentada contra Compostura + Subterfugio del objetivo.</em></p>",
+    "description": "<p><em>Pierce</em></p>\n<p>La mirada del Juez. El Imbuido clava los ojos en una criatura y le arranca la máscara.</p>\n<p><strong>Sistema.</strong></p><p>Enfrentada: Resolución + Intimidación del Imbuido (Chispa encendida) contra Compostura + Subterfugio del objetivo. Si gana, durante la escena el objetivo no puede sostener disfraces sobrenaturales frente al Imbuido y su célula (los presentes ven lo que la Segunda Vista del Imbuido ve), y sufre +1 de dificultad en tiradas Sociales contra ellos. El monstruo sabe que fue visto. Si pierde, el objetivo no nota nada fuera de lo común.</p>\n<p><em>Activación — Encender la Chispa: incluí los dados de Desesperación de la Célula en la tirada.</em></p><p><em>Enfrentada contra Compostura + Subterfugio del objetivo.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

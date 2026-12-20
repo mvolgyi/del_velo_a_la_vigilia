@@ -1,0 +1,175 @@
+{
+  "_id": "GtcjZnyjDRvb4Axp",
+  "_key": "!journal!GtcjZnyjDRvb4Axp",
+  "name": "The Vigil's Arsenal — Weapon Sets",
+  "folder": "xga5vFHstdau9DJL",
+  "sort": 50,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "LrqZetOLkPN2RNWk",
+      "_key": "!journal.pages!GtcjZnyjDRvb4Axp.LrqZetOLkPN2RNWk",
+      "name": "Weapon Sets, Difficulties, and Damage for Hunter: The Reckoning 5th Edition",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Companion to the three paths. Here&#39;s the hardware: weapon tables with pool, Difficulty, and damage, quick rules against the supernatural, and ready-made sets to hand out according to each hunter&#39;s Creed.</p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "GJNpnSaiukafiB6V",
+      "_key": "!journal.pages!GtcjZnyjDRvb4Axp.GJNpnSaiukafiB6V",
+      "name": "1. How to Read the Tables",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>Pool: the dice rolled to attack, along with the usual Desperation dice. In combat against someone who defends, the roll is a contest (usually against Dexterity + Athletics). Final damage is the margin of successes + the weapon&#39;s Damage value. Example: Composure + Firearms against the runner&#39;s Dexterity + Athletics; with a margin of 2 and a heavy pistol (+3), that is 5 damage.</li>\n<li>Damage: the weapon&#39;s modifier. Hunter 5th Edition&#39;s golden rule: ordinary weapons inflict Superficial damage on vampires and other resilient creatures, and they halve it (rounded down, minimum 1). To inflict Aggravated damage you need fire, sunlight, or the special equipment in §4.</li>\n<li>Diff.: only when the roll is not a contest and goes against a number. “—” means the normal contest. With “Diff. N” there is no margin to add: area fire does its fixed damage and the roll only decides whether it lands where you aimed.</li>\n<li>Notes: the weapon&#39;s or piece&#39;s own rule.</li>\n<li>Total failure: a roll with no successes at all. It is not the total Desperation of the paths.</li>\n<li>Conc.: where the weapon is hidden. Pocket / Jacket / Coat / Bag / No. Matters for pat-downs, getting into places, and not drawing the police.</li>\n<li>Res.: the Resources level needed to buy or replace the piece during the chronicle. It is not spent or rolled. In parentheses, if a contact or something illegal is also needed.</li>\n<li>Ammunition: counted in magazines, only when it matters. Pistols and the revolver carry 2; shotgun, rifles, and submachine gun, 3; the crossbow, 10 bolts; a set may say otherwise. A total failure with a firearm empties the magazine (reloading is an action) or jams the weapon (clearing it is another): the Storyteller picks according to the scene.</li>\n<li>Ranges: short (same room), no modifier; medium (across the street), −2 dice except rifles; long, rifles only, −4 dice. Point-blank is one step away.</li>\n</ul>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "W23WEoYW16lkmG2v",
+      "_key": "!journal.pages!GtcjZnyjDRvb4Axp.W23WEoYW16lkmG2v",
+      "name": "2. Table — Melee and Improvised",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<table>\n<thead>\n<tr>\n<th>Weapon</th>\n<th>Pool</th>\n<th>Damage</th>\n<th>Diff.</th>\n<th>Notes</th>\n<th>Conc.</th>\n<th>Res.</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Fists / kicks</td>\n<td>Strength + Brawl</td>\n<td>+0</td>\n<td>—</td>\n<td>—</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Brass knuckles</td>\n<td>Strength + Brawl</td>\n<td>+1</td>\n<td>—</td>\n<td>—</td>\n<td>Pocket</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Light improvised (bottle, short pipe)</td>\n<td>Strength + Melee</td>\n<td>+1</td>\n<td>—</td>\n<td>Breaks on a total failure</td>\n<td>Depends</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Bat, club, tire iron</td>\n<td>Strength + Melee</td>\n<td>+2</td>\n<td>—</td>\n<td>—</td>\n<td>Jacket/Bag</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Knife, pocketknife</td>\n<td>Strength + Melee</td>\n<td>+2</td>\n<td>—</td>\n<td>—</td>\n<td>Pocket</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Machete, hand axe</td>\n<td>Strength + Melee</td>\n<td>+3</td>\n<td>—</td>\n<td>—</td>\n<td>Coat/Bag</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Fire axe, sword</td>\n<td>Strength + Melee</td>\n<td>+3</td>\n<td>—</td>\n<td>—</td>\n<td>No</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Two-handed maul/sledgehammer</td>\n<td>Strength + Melee</td>\n<td>+4</td>\n<td>—</td>\n<td>−1 to initiative; impossible in tight spaces</td>\n<td>No</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Wooden stake</td>\n<td>Strength + Melee</td>\n<td>+0</td>\n<td>—</td>\n<td>See Staking (§5)</td>\n<td>Jacket</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Chainsaw</td>\n<td>Strength + Melee</td>\n<td>+4</td>\n<td>—</td>\n<td>Starting it takes the first action; total failure = 1 damage to self</td>\n<td>No</td>\n<td>2</td>\n</tr>\n</tbody></table>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "eNtVRdr8vg1sysw4",
+      "_key": "!journal.pages!GtcjZnyjDRvb4Axp.eNtVRdr8vg1sysw4",
+      "name": "3. Table — Firearms",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<table>\n<thead>\n<tr>\n<th>Weapon</th>\n<th>Pool</th>\n<th>Damage</th>\n<th>Diff.</th>\n<th>Notes</th>\n<th>Conc.</th>\n<th>Res.</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Light pistol (.22, .380)</td>\n<td>Composure + Firearms</td>\n<td>+2</td>\n<td>—</td>\n<td>—</td>\n<td>Pocket</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Heavy pistol (9mm, .45)</td>\n<td>Composure + Firearms</td>\n<td>+3</td>\n<td>—</td>\n<td>—</td>\n<td>Jacket</td>\n<td>2 (permit or contact)</td>\n</tr>\n<tr>\n<td>Hunting revolver (.357)</td>\n<td>Composure + Firearms</td>\n<td>+3</td>\n<td>—</td>\n<td>—</td>\n<td>Jacket</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Shotgun (12g)</td>\n<td>Composure + Firearms</td>\n<td>+4</td>\n<td>—</td>\n<td>Point-blank or short range; −1 Damage at medium range</td>\n<td>Coat (sawed-off: Jacket, illegal)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Hunting rifle</td>\n<td>Composure + Firearms</td>\n<td>+4</td>\n<td>—</td>\n<td>+1 die aiming 1 round with a rest</td>\n<td>No</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Tactical / semi-auto rifle</td>\n<td>Composure + Firearms</td>\n<td>+4</td>\n<td>—</td>\n<td>Short burst: +1 die, −1 Damage, uses 1 magazine</td>\n<td>No</td>\n<td>3 (illegal almost everywhere)</td>\n</tr>\n<tr>\n<td>Submachine gun</td>\n<td>Composure + Firearms</td>\n<td>+3</td>\n<td>—</td>\n<td>Burst: +2 dice at short range, uses 2 magazines</td>\n<td>Bag</td>\n<td>3 (illegal)</td>\n</tr>\n<tr>\n<td>Crossbow</td>\n<td>Composure + Firearms</td>\n<td>+2</td>\n<td>—</td>\n<td>1 round to reload; silent; accepts special bolts (§4)</td>\n<td>Bag</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Taser / stun baton</td>\n<td>Dexterity + Brawl (contact) or Composure + Firearms (fired)</td>\n<td>+1</td>\n<td>—</td>\n<td>On a margin of 2+: the mortal is incapacitated for 1 round. Against vampires: Superficial only, doesn&#39;t incapacitate</td>\n<td>Pocket</td>\n<td>1</td>\n</tr>\n</tbody></table>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "omOK7wUXHLsRhdRp",
+      "_key": "!journal.pages!GtcjZnyjDRvb4Axp.omOK7wUXHLsRhdRp",
+      "name": "4. Table — Hunter's Arsenal and Special Ammunition",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<table>\n<thead>\n<tr>\n<th>Item</th>\n<th>Pool / use</th>\n<th>Damage</th>\n<th>Diff.</th>\n<th>Notes</th>\n<th>Res.</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Torch / spray can + lighter</td>\n<td>Strength + Melee</td>\n<td>+1 Aggravated against those vulnerable to fire</td>\n<td>—</td>\n<td>Total failure: 1 Superficial to self. It burns the whole scene. What it does to a vampire: Flame in hand (§5)</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Molotov</td>\n<td>Dexterity + Athletics</td>\n<td>2 Aggravated, fixed</td>\n<td>2 at short range, 3 at medium</td>\n<td>See Molotov and flamethrower, below</td>\n<td>1 (gasoline and a rag)</td>\n</tr>\n<tr>\n<td>Flare / flare gun</td>\n<td>Composure + Firearms</td>\n<td>+1 Aggravated</td>\n<td>—</td>\n<td>Fired, short range only. Lit in the hand it burns 3 rounds and lights up the whole scene: −2 dice to Stealth for everyone while it burns</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Homemade flamethrower (blowtorch + aerosol)</td>\n<td>Dexterity + Craft</td>\n<td>3 Aggravated, fixed</td>\n<td>2</td>\n<td>See Molotov and flamethrower, below</td>\n<td>1 (workshop)</td>\n</tr>\n<tr>\n<td>Holy water</td>\n<td>Resolve + Occult</td>\n<td>—</td>\n<td>2</td>\n<td>Short range. It doesn&#39;t burn: thrown in the face, the vampire hesitates and loses their next action, but only if the thrower believes (they say so out loud and the Storyteller accepts it). On a failure, the vial is wasted. One vial, once</td>\n<td>— (a parish and a friendly face)</td>\n</tr>\n<tr>\n<td>Salt / cold iron</td>\n<td>—</td>\n<td>—</td>\n<td>—</td>\n<td>It doesn&#39;t hurt. A line of salt across a threshold stops a vampire as long as someone behind it believes. It breaks if it is swept away or stepped on, or if that person doubts</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Silver bolt/bullet</td>\n<td>The weapon firing it</td>\n<td>Weapon damage, Aggravated against werewolves</td>\n<td>—</td>\n<td>−1 die to the pool: silver warps and the shot flies crooked. Against anything that isn&#39;t a werewolf, it is an ordinary bullet</td>\n<td>2 (home casting or contact)</td>\n</tr>\n<tr>\n<td>Incendiary ammunition</td>\n<td>The weapon firing it</td>\n<td>Weapon damage, +1 and Aggravated against those vulnerable to fire</td>\n<td>—</td>\n<td>Illegal; total failure: jams the weapon. One magazine, for the weapon that fires it</td>\n<td>3 (contact)</td>\n</tr>\n<tr>\n<td>Treated Ammunition / Osteograft / Cleave</td>\n<td>Per the corresponding document</td>\n<td>Aggravated against anything supernatural</td>\n<td>—</td>\n<td>Requires the corresponding path (Enlightened, Modified, or Imbued)</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Stake + hammer</td>\n<td>Strength + Melee</td>\n<td>+0</td>\n<td>—</td>\n<td>See Staking (§5). The hammer adds +1 die to the attack on the heart</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Mirror, camera, recorder</td>\n<td>—</td>\n<td>—</td>\n<td>—</td>\n<td>Identification tools: an odd reflection, no consistent thermal image, voices that weren&#39;t there. +1 die to related Investigation</td>\n<td>1</td>\n</tr>\n</tbody></table>\n<p><strong>Molotov and flamethrower.</strong> Both are area fire: the damage is fixed, and no margin is added.</p>\n<ul>\n<li><strong>Molotov.</strong> Dexterity + Athletics, Diff. 2 at short range and Diff. 3 at medium (distance raises the Difficulty; it does not subtract dice). On a success, 2 Aggravated to whoever is at the point of impact, and the fire burns 3 rounds or until put out (one action): 1 Aggravated per round to whoever stays in it. On a failure it lands wide of the target and burns anyway; on a total failure, at the thrower&#39;s feet.</li>\n<li><strong>Homemade flamethrower.</strong> Dexterity + Craft, Diff. 2, short range only. On a success, 3 Aggravated to the target and 1 to whoever stands next to them. On a failure, it doesn&#39;t catch; on a total failure, it explodes: 2 Aggravated to whoever holds it.</li>\n</ul>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "GFNdGEkehn04WhDl",
+      "_key": "!journal.pages!GtcjZnyjDRvb4Axp.GFNdGEkehn04WhDl",
+      "name": "5. Quick Rules Against the Supernatural",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>Sun: in direct light, 3 Aggravated per round to a vampire; in indirect daylight (overcast, behind glass), 1 Aggravated per round; in shade or indoors, nothing.</li>\n<li>Fire: Aggravated damage for vampires and most undead. A bonfire or a blaze does 1 Aggravated per round to whoever stays in it.</li>\n<li>Flame in hand: within one step of a flame (flare, torch), a vampire does not attack whoever holds it or whoever stands next to them, as long as the bearer does not attack the vampire; if the bearer attacks or advances on it, that round doesn&#39;t count. The flare burns 3 rounds; the torch, the scene. Pushing it toward the face counts as advancing: that round the protection doesn&#39;t hold, but the vampire falls back and loses their next action. No roll: it is what stops them best, and it holds for any vampire in the chronicle.</li>\n<li>Firearms against vampires: Superficial and halved (rounded down, minimum 1). A full magazine annoys; it doesn&#39;t kill. Guns are good for slowing, blinding, knocking down, and covering the retreat. Against werewolves in war form: similar, except silver (Aggravated).</li>\n<li>Ghouls, Chimeras, and mortals: weapons do the damage in the table, undivided; fire is Aggravated to everyone. For the rest, whatever their sheet says.</li>\n<li>Staking: an attack aimed at the heart, at −2 dice (no penalty if the target is immobilized, surprised, or incapacitated). On a margin of 1 or 2, it does the stake&#39;s damage and nothing more. On a margin of 3 or 4, the stake paralyzes the vampire until someone pulls it out. On a margin of 5+, it destroys a young vampire (a few decades old); an ancient one is only paralyzed, whatever the margin. With the vampire pinned, deciding what to do with them is a role-play scene, not a roll.</li>\n<li>Decapitate / destroy: against an incapacitated supernatural, you don&#39;t roll: you describe. The question at the table is never whether the axe cuts; it&#39;s who in the cell does it and how they sleep afterward.</li>\n<li>Mortals in the way: everything in these tables kills an ordinary person in two rounds. A Molotov in a packed downtown bar, a burst on the street at ten at night: someone films it and the Local Police arrive in five minutes. Danger goes up +1 for shooting in the street and +2 for a Molotov, a flamethrower, or a burst (at most +2 per scene for the noise); a body in plain sight adds +1 separately.</li>\n</ul>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "mmvNsciafLTO8qSR",
+      "_key": "!journal.pages!GtcjZnyjDRvb4Axp.mmvNsciafLTO8qSR",
+      "name": "6. Sets by Creed",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Each set is a ready-made package to give a new character or to equip a mission. It costs no Resources: the mortal hunter of the Epilogue receives it free, with the Equip Creed set macro, and in play it is obtained by playing (the Perchel gunsmith, the hardware store, the cell&#39;s garage). What has a link is carried over to the sheet; the rest is noted under Gear and counts all the same. Whatever has no rule (first-aid kit, lockpicks, radios) gives +1 die to the roll that justifies it, once per scene.</p>\n<ul>\n<li><strong>Arsenal gear:</strong> any weapon or piece from the tables and the sets. The mortal hunter, once per session, repeats one roll made with Arsenal gear (Epilogue).</li>\n</ul>\n<h3>Neighborhood Martyr Set (Underground)</h3>\n<p>For the one who protects their own with whatever&#39;s at hand.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ZNBhG8seVR7fKwja]{Bat or tire iron (+2)}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ECrwLZYDlZRuqKHd]{pocketknife (+2)}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ArHdMAIvvq4qHQ2e]{brass knuckles (+1)}</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.b0pm2CJKnZing6RL]{2 Molotovs ready}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.9uIcOChKOVSuh3Nk]{salt}, heavy flashlight (improvised +1)</li>\n<li>Basic first-aid kit, cheap radios or burner phones</li>\n<li>How they fight: ambushes, home turf, fire, and retreat. Everything comes out of the cell&#39;s garage or a neighborhood hardware store: nothing the police couldn&#39;t find in any house.</li>\n</ul>\n<h3>Pilgrim Set (Faithful)</h3>\n<p>For the one who fights with faith and with whatever faith lets them carry.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.OTQUuLhfGodusCKF]{Stake + hammer}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ECrwLZYDlZRuqKHd]{knife (+2)}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.lWuwMs7bkGhBbTvz]{torch or spray + lighter}</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.6OkuLJdxFcV1qCkA]{Holy water ×3}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.9uIcOChKOVSuh3Nk]{salt}, holy symbol, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Us4TeIQ579i0taLv]{pocket mirror}</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Py5ozbh2UAqChiok]{Crossbow (+2)} with hardened-wood bolts</li>\n<li>How they fight: ritual preparation, barriers, the right weapon for the right creature. Weak if caught without time to prepare.</li>\n</ul>\n<h3>Professional Set (Martial)</h3>\n<p>For the one who came from the forces or from the other side of the forces.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.C9FmdnppITizz2QD]{Heavy pistol (+3)} with 3 magazines, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.GwXtVmxTMvt2GXhM]{shotgun (+4)} in the car</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ECrwLZYDlZRuqKHd]{Tactical knife (+2)}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.u0aSGOOp7pCJDisy]{Taser (+1)}, vest (absorbs up to 2 Superficial damage per scene)</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.BtuHnLgSb58HsLc6]{Incendiary ammunition} (1 magazine, for the heavy pistol; for emergencies), zip ties, hood</li>\n<li>How they fight: fast, planned violence, capturing more than killing. The set that generates the most Danger if something goes wrong in public.</li>\n</ul>\n<h3>Investigator Set (Inquisitive)</h3>\n<p>For the one who understands first and pulls the trigger later.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.f6oJYRyN6HkoWRc2]{Light pistol (+2)}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.u0aSGOOp7pCJDisy]{Taser (+1)}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ECrwLZYDlZRuqKHd]{folding knife (+2)}</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Us4TeIQ579i0taLv]{Thermal camera}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Us4TeIQ579i0taLv]{recorder}, amateur forensics kit, lockpicks</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.b0pm2CJKnZing6RL]{1 Molotov} “just in case” in the trunk</li>\n<li>How they fight: identify the creature before contact and pick the matching weapon from §4. Their real weapon is knowing what they&#39;re hunting.</li>\n</ul>\n<h3>Financier Set (Entrepreneurial)</h3>\n<p>For the one who solves problems with a wallet and contacts.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.C9FmdnppITizz2QD]{Heavy pistol (+3)}, legal and registered to a lawyer, reliable car, paid-up insurance</li>\n<li>Access: a contact who gets @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.BtuHnLgSb58HsLc6]{incendiary ammunition} with 24–48 hours&#39; notice, no roll</li>\n<li>Once per scene, one ally adds +1 die to a roll made with Arsenal gear, if declared before rolling: the Financier made sure it was at hand. It doesn&#39;t stack with the Epilogue&#39;s reroll</li>\n<li>How they fight: logistics, escape, lawyers. Not the one holding the weapon; the one who makes everyone else hold theirs better.</li>\n</ul>\n<h3>Those Who Are No Longer Only Mortal</h3>\n<p>The Epilogue gives the Creed set only to the mortal hunter. These two entries are not Creed sets: they are what someone who took another path keeps, and they don&#39;t stack with the above.</p>\n<p><strong>Workshop (for an Enlightened).</strong></p>\n<ul>\n<li>1 batch of @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.adQoTBsj0Oe2UHxc]{Treated Ammunition} per mission, portable tools, amateur forensics kit, lockpicks and, if they already have it, the Perimeter Emitter from their document. Beyond that, the common table.</li>\n<li>Table rule: their consumables are prepared in workshop scenes, not bought. Without a workshop between missions, they make do with the common table like everyone else.</li>\n</ul>\n<p><strong>The Body (for a Modified).</strong></p>\n<ul>\n<li>The weapon&#39;s already built in. If they want to carry anything else, they take it from the tables like anyone.</li>\n<li>Table rule: a Modified with an Osteograft passes any weapons pat-down. That&#39;s worth more than any row in these tables: make them pay for it in other people&#39;s paranoia.</li>\n</ul>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "AE0MdxvfBVvnzaY9",
+      "_key": "!journal.pages!GtcjZnyjDRvb4Axp.AE0MdxvfBVvnzaY9",
+      "name": "7. Storyteller Notes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>Weapons don&#39;t scale; knowledge does. A rifle is +4 today and +4 in chronicle 20. What grows is knowing when to use silver, when to use fire, and when to run. Reward with information and access, not bigger weapons.</li>\n<li>Resources and legality are playable friction. Getting the hardware is a scene: the Perchel gunsmith asks for a license and keeps a record; the hardware store on Avenida de Velázquez sells stakes, salt, and torches without asking, but remembers the face. Getting it through a police checkpoint is another scene, and in Spain a civilian with a submachine gun is a plot in itself.</li>\n<li>Compatibility with the three paths. These tables are the mortal baseline. The Edges, Artifacts, and Modifications documents sit on top without changing anything here: special Aggravated damage always comes from those systems or from §4, never for free.</li>\n</ul>\n"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

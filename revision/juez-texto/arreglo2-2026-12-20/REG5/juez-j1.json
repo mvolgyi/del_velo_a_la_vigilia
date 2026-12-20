@@ -1,0 +1,177 @@
+{
+ "unidad": "REG5",
+ "juez": "j1",
+ "criterios": {
+  "mesa": {
+   "nota": 4,
+   "motivo": "Tablas con reserva, daño, notas, ocultación y Recursos; molotov y lanzallamas con éxito, fallo y fallo total; estaca por márgenes; Peligro por ruido con tope. Pero falta qué pasa si el blanco no se defiende (§1 sólo dice «normalmente» enfrentada), la tabla §4 pierde la columna Ocult., y el chaleco, la linterna y el set 'Cámara con térmica' no tienen fila ni regla fuera del set."
+  },
+  "agencia": {
+   "nota": 3,
+   "motivo": "Hay trade-offs reales (plata con −1 dado, ráfaga que gasta cargadores, legalidad como fricción, Peligro por ruido). Pero la Llama en la mano protege sin tirada y por rondas a todo el que está a un paso, la munición incendiaria (+1 y agravado con dados de tirada normal) supera a todo lo demás vs. vampiros, y el set del Financista es el más flaco frente al enemigo central mientras el del Peregrino trae estaca, antorcha, agua, sal y ballesta."
+  },
+  "voz": {
+   "nota": 4,
+   "motivo": "Voseo directo al Narrador y reglas impersonales sin mezclar; frases cortas y concretas. Algún giro literario en reglas («cobráselo en paranoia ajena», «lo que la fe permite cargar») y un 'Lo que tiene enlace se arrastra a la ficha' que habla de la herramienta sin explicarla."
+  },
+  "tono": {
+   "nota": 4,
+   "motivo": "Suena a esta crónica: Perchel, ferretería de la avenida de Velázquez que recuerda la cara, Policía Local en cinco minutos, civil con subfusil en España, «quién de la célula lo hace y cómo duerme después». El Peligro como costo social de usar fuego evita el aire de videojuego. Se podría nombrar más el costo humano de las armas."
+  },
+  "ritmo": {
+   "nota": 4,
+   "motivo": "Orden útil (cómo leer, tres tablas, reglas sobrenaturales, sets, notas). Repeticiones: la mitad del daño de armas comunes se dice en §1 y en §5; la bengala/antorcha y el molotov aparecen en tabla, en prosa de §4 y en §5. La regla de Equipo del Arsenal queda como viñeta suelta al principio de §6."
+  },
+  "coherencia": {
+   "nota": 4,
+   "motivo": "Cierra con el canon y el Epílogo en sol, llama en la mano, estaca (margen 3-4/5+), sal, agua bendita, molotov, chaleco y el repetir tirada. Fallas menores: Compostura para armas de fuego pero Destreza para táser y lanzallamas; «armas comunes dividen a la mitad» contra el «no les entran las balas» de Elías sin una línea que lo concilie; 'Dif. —' se define como enfrentada y luego se usa también para tiradas sin oponente."
+  }
+ },
+ "nota_global": 7.4,
+ "defectos": [
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    15,
+    17
+   ],
+   "descripcion": "«la tirada es enfrentada (normalmente contra Destreza + Atletismo)» y «“—” significa la enfrentada normal»: no dice qué se tira cuando el blanco no puede defenderse (dormido, sorprendido, atado, un ghoul de garita que no mira) ni cuál es la dificultad. En la mesa el Narrador improvisa el caso más frecuente de un ataque a traición.",
+   "arreglo": "Una línea en §1: «Si el blanco no puede defenderse, dif. 2 (o 1 si está inmovilizado) y el margen se cuenta igual.» (o el número que el proyecto decida)."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    52,
+    61
+   ],
+   "descripcion": "Todas las armas de fuego usan Compostura + Armas de Fuego, pero el táser es «Destreza + Pelea o Armas de Fuego» y el lanzallamas «Destreza + Artesanía o Armas de Fuego». La mesa no entiende por qué cambia el atributo.",
+   "arreglo": "Unificar en Compostura + Armas de Fuego para disparar, o decir en una nota por qué el arma de contacto/área usa Destreza (el molotov usa Destreza + Atletismo por ser lanzado)."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    77,
+    77
+   ],
+   "descripcion": "Llama en la mano: «Sin tirada: es lo que mejor los frena». Una bengala de Rec. 1 da tres rondas de inmunidad a todo el que esté a un paso, sin gasto ni riesgo, contra cualquier vampiro. Vuelve inútil casi toda amenaza vampírica a corta mientras haya fuego y vacía el Peligro como presión.",
+   "arreglo": "Agregar un límite concreto: el vampiro puede esperar a que se apague; o una tirada de Fuerza de Voluntad/Compostura del portador cada ronda (dif. 2) para no soltarla; o que la protección no cubra a más de dos personas."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    65,
+    65
+   ],
+   "descripcion": "Munición incendiaria: «Daño del arma, +1 y agravado a vulnerables al fuego». Una pistola pesada pasa a +4 agravado con margen, más que el molotov (2 fijo) y que el lanzallamas (3 fijo), por Rec. 3 y un contacto. El set del Profesional la trae gratis. Contra Marcos y los matones es la opción dominante.",
+   "arreglo": "Dejar agravado pero sin el +1, o hacer que sólo agrave los primeros éxitos del margen, o que gaste el cargador entero por disparo."
+  },
+  {
+   "categoria": "MECANICA",
+   "severidad": "B",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    116,
+    121
+   ],
+   "descripcion": "El set del Financista: una pistola pesada, «auto confiable, seguro pago», un contacto para munición incendiaria y un +1 dado. Frente al vampiro es el único set sin ninguna herramienta de §4 (ni fuego, ni estaca, ni agua, ni sal) y además deja al personaje sin arma cuerpo a cuerpo. El Peregrino, en cambio, trae estaca, antorcha, agua bendita ×3, sal, espejo y ballesta.",
+   "arreglo": "Darle al Financista dos o tres piezas de §4 con tono propio (molotovs comprados hechos, un soplete, una cámara) o rebajar el Peregrino; que los cinco sets tengan una respuesta a un vampiro desde la primera noche."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "B",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    105,
+    105
+   ],
+   "descripcion": "«chaleco (absorbe hasta 2 de daño superficial por escena)», «linterna pesada (improvisada +1)», «bridas», «capucha»: no hay fila en las tablas. El chaleco tiene regla sólo aquí; si el Profesional pierde el set, no se sabe cómo recomprarlo (Rec.) ni si se acumula con otras defensas.",
+   "arreglo": "Añadir una fila de «Chaleco» a §4 (Rec. 2, Ocult. Campera) y una de «Linterna pesada»; o llevar las dos reglas a la nota de §6 con su Rec."
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "C",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    56,
+    68
+   ],
+   "descripcion": "La tabla §4 no tiene columna Ocult., a diferencia de §2 y §3, aunque define molotov, bengala, lanzallamas y frasco, que son lo que importa en un cacheo.",
+   "arreglo": "Agregar la columna con Bolsillo/Campera/Abrigo/Bolso/No para cada fila."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "C",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    19,
+    22
+   ],
+   "descripcion": "«Fallo total: una tirada sin ningún éxito. No es la Desesperación total de los caminos». No dice qué pasa con los dados de Desesperación en un ataque con arma (si el 1 en esos dados sube Peligro, causa un sobresalto, o nada). Es la pregunta obvia de un jugador de Cazador.",
+   "arreglo": "Una frase en §1: «Los dados de Desesperación en un ataque con arma funcionan como en cualquier tirada: [qué pasa]»."
+  },
+  {
+   "categoria": "CLARIDAD",
+   "severidad": "C",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    16,
+    78
+   ],
+   "descripcion": "La regla de que las armas comunes dan superficial a la mitad contra vampiros está en §1 («los dividen a la mitad…») y se repite casi literal en §5. En paralelo, la crónica pone en boca de Elías «no les entran las balas» y la página nunca lo concilia (es una exageración de personaje).",
+   "arreglo": "Dejar la regla en §5 y en §1 sólo remitir. Agregar una línea de Narrador: «Elías dice que no les entran; es un consejo, no una regla: las balas sirven para frenar, no para matar»."
+  },
+  {
+   "categoria": "REDUNDANCIA",
+   "severidad": "C",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    58,
+    77
+   ],
+   "descripcion": "La bengala (3 rondas) y la antorcha (la escena) se describen en la fila de la tabla (l. 58, 60), otra vez en «Llama en la mano» y otra más como «Arde la escena entera». Molotov y lanzallamas: tabla (59, 61) y párrafo de §4 (71-72). El DM tiene que cruzar cuatro lugares para un solo objeto.",
+   "arreglo": "Dejar cada cosa en un lugar: fila de tabla con lo mínimo y remitir al párrafo."
+  },
+  {
+   "categoria": "RITMO",
+   "severidad": "C",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    85,
+    86
+   ],
+   "descripcion": "La viñeta «Equipo del Arsenal» (repetir una tirada una vez por sesión) es la ventaja mecánica central del cazador mortal y está como viñeta suelta entre la intro de §6 y el primer set; «Lo que tiene enlace se arrastra a la ficha» habla de la herramienta de Foundry sin decir al jugador qué hacer.",
+   "arreglo": "Subirla a un recuadro propio al empezar §6 («Qué gana el cazador mortal»), y reescribir la frase de enlaces: «En Foundry, los objetos subrayados se arrastran a la ficha»."
+  },
+  {
+   "categoria": "HUECO",
+   "severidad": "C",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    82,
+    82
+   ],
+   "descripcion": "«El Peligro sube +1 por disparar en la calle y +2 por un molotov… (máximo +2 por escena por el ruido); un cuerpo a la vista suma +1 aparte.» No aclara si el «+1 aparte» entra en el tope de +2, ni si el Peligro es de la célula (sí por el resto del módulo).",
+   "arreglo": "Decir «el Peligro de la célula» y aclarar si el cuerpo a la vista queda fuera del tope."
+  },
+  {
+   "categoria": "VOZ",
+   "severidad": "C",
+   "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+   "lineas": [
+    132,
+    132
+   ],
+   "descripcion": "«Eso vale más que cualquier fila de estas tablas: cobráselo en paranoia ajena» es prosa de efecto, y no dice cómo se cobra mecánicamente (¿Peligro? ¿un PNJ lo nota?).",
+   "arreglo": "«Pasa cualquier cacheo de armas. Si lo descubren, es un +1 Peligro en el acto.» (o el costo que decida el proyecto)."
+  }
+ ],
+ "lo_mejor": "La sección §5 y las tablas están pensadas para jugarse: el molotov y el lanzallamas con éxito, fallo y fallo total, la estaca con márgenes, y sobre todo el Peligro por ruido y la fricción de comprar el fierro (el Perchel registra, la ferretería recuerda la cara). El arsenal es un costo social en Málaga y no un inventario de videojuego, y los números cierran con el canon y el Epílogo."
+}

@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 6,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y es claramente la versión que llevaría a la mesa: da al DM el costo de cada camino, grados de resultado con consecuencias, previsión de salidas (muerte, ausencia, cambio de camino), cajas de lectura que X no tiene y un tablero final más completo y coherente con el Acto 3. Cuesta algo de longitud, pero se gana en jugabilidad.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          1
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          1
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "X es la versión que un DM llevaría a la mesa: tiene el cuadro de costes, resultados de tirada con consecuencias, el FAQ para las salidas probables, cajas más precisas y un tablero que cierra los cabos del Acto 3. Y es más corta pero pierde información operativa, escenas de contingencia y detalle de tono, y introduce una pequeña incoherencia con Salas.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          2
+        ],
+        "voz": [
+          "B",
+          2
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          1
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/EPI",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo2-2026-12-20/EPI"
+}

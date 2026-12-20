@@ -1,0 +1,156 @@
+{
+  "_id": "NtSmd4Z8JDGrsUZP",
+  "_key": "!journal!NtSmd4Z8JDGrsUZP",
+  "name": "Epilogue — Two Weeks Later",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 50,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/06-epilogo.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "33zUMk8drPStdDuv",
+      "_key": "!journal.pages!NtSmd4Z8JDGrsUZP.33zUMk8drPStdDuv",
+      "name": "Introduction",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where and when.</strong> Málaga, by day, two weeks after the crypt. The wounds have half closed, Somnia has a “closed for renovations” sign on the door on Carretería, and nobody talks about the fire in the lab down below.</p>\n<p><strong>What&#39;s played.</strong> Half a session: one short scene per hunter, in which they become the hunter they&#39;re going to be, and one shared scene to close the chronicle.</p>\n<p><strong>How it&#39;s played.</strong></p>\n<ol>\n<li><strong>Before starting, each player chooses their hunter&#39;s path,</strong> with the table below in view. No character has an assigned ending and no roll decides it: whatever the player chooses, that&#39;s the path. Several can choose the same one.</li>\n<li><strong>One scene per hunter,</strong> five to ten minutes, with the rest of the table watching. The first one belongs to the hunter whose Touchstone climbed the highest on Act 2&#39;s pressure ladder; if nobody went past rung 1, the table chooses the order.</li>\n<li><strong>Each scene opens with its Touchstone:</strong> a line or two about what changed in that person over two weeks, depending on the rung they reached. At rung 1 or 2, something small: the sedan is gone, but they still glance out the window before leaving. At rung 3, the thug&#39;s message keeps turning over in their mind, and they ask the hunter a question the hunter can&#39;t answer. Rung 4: the Band-Aid is gone, and the crease mark is still there; sometimes they wake up saying a name they don&#39;t know.</li>\n<li><strong>The shared scene,</strong> with everyone, at the end.</li>\n</ol>\n<p><strong>The four paths at a glance.</strong> Tell the table before they choose.</p>\n<table>\n<thead>\n<tr>\n<th>Path</th>\n<th>What it gains</th>\n<th>What it costs</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>The Mark of the Heralds (Faith)</td>\n<td>Second Sight, free. After that, they buy Edges; those of their Virtue (Zeal, Mercy, or Vision, which comes out of their scene) at the normal price, and those of another Virtue for 1 point more.</td>\n<td>A 1-point Flaw, <em>The Scar</em>: insomnia, a tic, burned palms. Using an Edge puts the cell&#39;s Desperation dice into the roll.</td>\n</tr>\n<tr>\n<td>The Science of the Threshold (Method)</td>\n<td>The Spectral Lens, free. After that, they build Artifacts.</td>\n<td>A 1-point Flaw, <em>The Obsession</em>: talks to themselves, sleeps in the workshop. Pushing an Artifact puts in the Desperation dice.</td>\n</tr>\n<tr>\n<td>The Tempered Flesh (Flesh)</td>\n<td>Vestigial Sense, free. After that, they get Modifications grafted.</td>\n<td>A 1-point Flaw, <em>The Mark of the Flesh</em>: a dark vein, a hospital smell. An Operation that can go wrong. Demanding more of the graft puts in the Desperation dice.</td>\n</tr>\n<tr>\n<td>Mortal hunter (the Arsenal)</td>\n<td>The set for their Creed on the sheet and, once per session, a reroll of a roll made with Arsenal gear.</td>\n<td>Nothing on the sheet. Whatever comes, they have what they prepared.</td>\n</tr>\n</tbody></table>\n<p>Every new Edge, Artifact, or Modification costs the same on all three paths: 3 Advantage points, or 6 XP in play.</p>\n<p><strong>The beacons</strong> on the Storyteller Panel tell you which doors each hunter touched. Use them to color their scene, not to decide it: someone who chooses Faith with the Faith beacon charged arrives as if at something that had been looking for them; someone who chooses it without one arrives by surprise. After their scene, the Panel&#39;s <strong>Grant path</strong> button gives the Faith, Method, or Flesh hunter the free passive, the Flaw, and the description on their sheet. The mortal hunter uses the <em>Equip Creed set</em> macro.</p>\n<p><strong>What if the table does something else?</strong></p>\n<ul>\n<li><strong>What if a hunter died in Act 3?</strong> Their player still plays a scene: their Touchstone, the day the news reaches them, or the day they understand it never will. The player says what that person does with what the hunter left behind. If the chronicle goes on, that person, or one of the sleepers who got out, can become their next hunter.</li>\n<li><strong>What if a player is missing?</strong> Nobody chooses for them. Close their hunter in two lines (they&#39;re there, they were seen, they didn&#39;t say much) and save their scene for when they return: it&#39;s the first thing played that night.</li>\n<li><strong>What if someone wants to change paths after seeing the others?</strong> Before you press the button, it&#39;s free. After that, the other paths remain open as in the rules: an Imbuing, a Breakthrough, or an Operation that comes up in play, when you decide.</li>\n<li><strong>What if two choose the Flesh?</strong> The one who performs the surgery does both the same night. Each rolls on their own.</li>\n<li><strong>What if someone injected Compound A in the Interlude?</strong> The sharp hearing and the fast-closing wounds fade over these two weeks. If they choose the Flesh, Vestigial Sense takes their place; the effects don&#39;t stack.</li>\n</ul>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "65PMYpAqb63Xkyyz",
+      "_key": "!journal.pages!NtSmd4Z8JDGrsUZP.65PMYpAqb63Xkyyz",
+      "name": "1. The Mark of the Heralds — The Awakening (Faith)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where.</strong> An everyday place the player chooses: the hallway they used to mop, the bus stop, their kitchen window. The box is written for the bus stop; if they chose somewhere else, change the surroundings and keep the rest. Read:</p>\n<section class=\"dvv-leer\"><p>It&#39;s a Tuesday, mid-morning, at the bus stop across from the Huelin market. The bus doesn&#39;t come. A woman argues with the timetable sign and a boy rides by on a bicycle with bread under his arm. Then the street noise cuts out, as if someone had turned down a knob. The woman is left with her mouth open. The bicycle hangs in the air. On the glass of the shelter, over your reflection, letters write themselves, in no language you know and yet understood all the same. Someone is waiting for an answer.</p>\n</section><p>It isn&#39;t an order: it&#39;s an offer. Ask the player, out loud, what their hunter answers. Whatever they answer is their Virtue: punishing or defending by force is Zeal; caring or forgiving, Mercy; understanding, Vision.</p>\n<ul>\n<li><strong>The roll:</strong> <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.occult\" data-dificultad=\"2\" data-label=\"Resolve + Occult (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Resolve + Occult (Diff. 2)</a>. It doesn&#39;t decide whether they cross over: it decides the price.</li>\n<li><strong>Critical:</strong> a luminous Awakening. Their first Edge bought costs 2 points instead of 3 (4 XP instead of 6).</li>\n<li><strong>Success:</strong> the standard Imbuing. The voice falls silent without asking for anything, and the letters fade from the glass like breath.</li>\n<li><strong>Failure:</strong> a rough Awakening; the voice sounds like a demand. The Heralds ask them for one specific thing: look after someone, go to a place, never go back to another. Write it down. If they haven&#39;t done it by the end of the next session, <strong>+1 Desperation</strong> for the cell.</li>\n<li><strong>What they gain:</strong> Second Sight and the Flaw <em>The Scar</em> (see <em>The Mark of the Heralds</em>).</li>\n</ul>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "njm6eAEBdKaeLmvW",
+      "_key": "!journal.pages!NtSmd4Z8JDGrsUZP.njm6eAEBdKaeLmvW",
+      "name": "2. The Science of the Threshold — The Workshop's Heir (Method)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where.</strong> A room with a table and bad light: Mara&#39;s bench in the garage in Huelin, their own kitchen, a rented storeroom. On the table, what was saved: Salas&#39;s hard drive if they got it out, the Compound A notebooks, Mara&#39;s device if they finished it.</p>\n<p><strong>The handover.</strong> They already know Mara&#39;s notebook: it sat on the apartment table all through Act 2. Now it&#39;s theirs. If @UUID[Actor.O2GuehcZV88rKsKt]{Elías} lives, the hunter goes to find him at the apartment, because Elías doesn&#39;t go out by day, and he hands it over in the kitchen, with the shutter down. If he died, Paco gives it to them at the bar, with a note inside in Elías&#39;s handwriting. Either way, spoken or written, one condition:</p>\n<p>“Put her name on the first thing that works. Mara. With a capital M, she&#39;d get mad otherwise.”</p>\n<p>If several choose Method, the notebook is shared: Mara drew more devices than anyone could finish.</p>\n<p><strong>The bench.</strong> Afterward, at their own table, the hunter opens the notebook. Read:</p>\n<section class=\"dvv-leer\"><p>The leather covers have gone soft from handling. Inside are two handwritings. Mara&#39;s is small and cramped, with measurements taken in the crypt and arrows that cross. Elías&#39;s fills the margins, larger, with questions no one has answered. On the last written page there&#39;s a half-drawn device and, underneath, underlined: “missing: what I don&#39;t know.”</p>\n</section><ul>\n<li><strong>What it does:</strong> ask what they build first, what it does, and how they test it. Then, the test: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"2\" data-label=\"Intelligence + Technology (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 2)</a>. The Breakthrough, their first working prototype, happens regardless: the roll decides the price.</li>\n<li><strong>Critical:</strong> it works the first time. Their first Artifact bought costs 2 points instead of 3 (4 XP instead of 6).</li>\n<li><strong>Success:</strong> it works. On the casing, in marker, it says “Mara.”</li>\n<li><strong>Failure:</strong> it works the second time. The discharge from the first leaves them with 1 Superficial damage and burned fingertips.</li>\n<li><strong>What they gain:</strong> the Spectral Lens and the Flaw <em>The Obsession</em> (see <em>The Science of the Threshold</em>).</li>\n</ul>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "xWmnW0Ppnk0H108n",
+      "_key": "!journal.pages!NtSmd4Z8JDGrsUZP.xWmnW0Ppnk0H108n",
+      "name": "3. The Tempered Flesh — The Chimera (Flesh)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where.</strong> A filthy place: the storeroom of a hostel in the Perchel, the garage bathroom, a kitchen with the shutter down. The hunter has a body that no longer responds the same way, or is determined that it will never fail them again.</p>\n<p><strong>Who operates.</strong> It depends on how Act 3 ended:</p>\n<ul>\n<li><strong>If Salas escaped,</strong> she finds them. She arrives with the bag, her coat stained and her eyes red from not sleeping. Use her lines from <em>Dramatis Personae and Dialogue</em> (“The Underground Meeting,” “The Rationalization,” “The Cruel Offer”).</li>\n<li><strong>If the cell has her</strong> (tied up in the garage, locked in the apartment), Salas asks to see them. She operates wherever they&#39;re holding her, with whatever hands they leave her free, and bargains for something in return: a phone, an hour without a guard.</li>\n<li><strong>If they handed her to the police,</strong> she was out within a week (Gálvez let the file go missing) and finds them just as if she had escaped.</li>\n<li><strong>If she&#39;s dead,</strong> one of the @UUID[Actor.UpZ0DCdeSgMIlyXC]{loose Chimeras} operates (Carmen Fajardo Gil, Antonio Ruiz Medina, or Iván Sotelo Ramos), repeating what they watched Salas do to their own body, and asking in return not to be left alone. Otherwise, the hunter operates on themselves with the vials and notebooks that were saved, at Diff. 3.</li>\n</ul>\n<p>Read, when the hunter arrives:</p>\n<section class=\"dvv-leer\"><p>A work lamp hangs from a nail and lights a table covered with a sheet. It smells of alcohol and cooking. On a chair sits an open bag, the instruments lined up on a cloth, too clean for the place. Whoever is going to operate washes their hands twice at the sink, unhurried, dries them carefully, and points to the table.</p>\n</section><ul>\n<li><strong>The roll:</strong> the Operation, on a makeshift table: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.stamina skills.athletics\" data-dificultad=\"2\" data-label=\"Stamina + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Stamina + Athletics (Diff. 2)</a>. It doesn&#39;t decide whether they cross over: it decides the price.</li>\n<li><strong>Critical:</strong> the graft takes on the first try. Their first Modification bought costs 2 points instead of 3 (4 XP instead of 6).</li>\n<li><strong>Success:</strong> the standard Operation. Vestigial Sense and the mark of the graft, visible.</li>\n<li><strong>Failure:</strong> they survive, but the rejection on the first night leaves a scar: 1 Health box with Aggravated damage that doesn&#39;t heal (it&#39;s permanent: maximum Health drops by 1) and that aches when it&#39;s cold.</li>\n<li><strong>What they gain:</strong> Vestigial Sense and the Flaw <em>The Mark of the Flesh</em> (see <em>The Tempered Flesh</em>).</li>\n</ul>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "yLyxmZwPAaIO5RA9",
+      "_key": "!journal.pages!NtSmd4Z8JDGrsUZP.yLyxmZwPAaIO5RA9",
+      "name": "4. The Vigil's Arsenal — The Mortal Hunter",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where.</strong> An armory, a hardware store, a storeroom with a tarp over the table. For whoever chooses to stay human: no injections, no listening to the voices, no tinkering with the monsters&#39; science. Their answer to the supernatural is to prepare. Read, when the hunter pulls back the tarp:</p>\n<section class=\"dvv-leer\"><p>The tarp is stained with oil and smells of garage. Underneath is everything from these two weeks, laid out the way you lay out something you don&#39;t want to forget. Next to it is a handwritten list, with some things crossed out and others underlined twice.</p>\n</section><p>Ask the player what&#39;s under the tarp and what&#39;s underlined twice. Whatever they name that is in the set for their Creed is there; whatever isn&#39;t stays on the list. When they cover it all up again, ask whom they call to say they&#39;ll be late.</p>\n<ul>\n<li><strong>What they gain:</strong> the set for their Creed, free, on their sheet (the <em>Equip Creed set</em> macro; see <em>The Vigil&#39;s Arsenal</em>). And something that is theirs alone: <strong>once per session, they can reroll a roll made with Arsenal gear.</strong> It&#39;s the advantage of someone who prepared instead of changing. No Flaw.</li>\n<li><strong>The other three paths are still open.</strong> If they ever change their mind, it&#39;s played like any Imbuing, Breakthrough, or Operation, when you decide.</li>\n</ul>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "xFMNbI1F4mWLG34C",
+      "_key": "!journal.pages!NtSmd4Z8JDGrsUZP.xFMNbI1F4mWLG34C",
+      "name": "5. The Shared Scene",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>When everyone has had theirs, bring them together.</p>\n<p><strong>If Elías lives,</strong> it&#39;s in his apartment, mid-afternoon, over mate. Read:</p>\n<section class=\"dvv-leer\"><p>Elías opens at the third knock without looking through the peephole. He has the kettle on the stove and one more chair than there used to be. On the table is a chipped cup no one uses: it was Mara&#39;s. He passes the mate around, without asking who drinks and who doesn&#39;t. Outside, in the square, there is no sedan. Elías looks at them one by one, like the morning of the Question, and this time he asks nothing.</p>\n</section><p><strong>If Elías died,</strong> it&#39;s his funeral: a niche in the municipal cemetery, a Tuesday at eleven. If his body stayed in the crypt, the niche is empty, and Paco paid for the headstone anyway. Read:</p>\n<section class=\"dvv-leer\"><p>The niche is in the fourth row, so high the attendant climbs a ladder. It&#39;s hot, and the cemetery smells of plastic flowers and fresh cement. Paco, from the bar, has brought a wreath he paid for himself, with a ribbon that says “Elías” and nothing more. No one else came. The attendant smooths the plaster with his trowel, turns around, and asks if anyone wants to say something.</p>\n</section><p><strong>What they chose shows.</strong> Before the sleepers, ask each player for a gesture of their path, in view of the others: the one who sees something in the air and doesn&#39;t say what, the lens on the table, the fresh bandage under a sleeve, the car trunk that won&#39;t close because it&#39;s so full. Nobody explains it.</p>\n<p><strong>The sleepers.</strong> Count how many reached the street in Act 3 and show what applies:</p>\n<ul>\n<li><strong>None:</strong> the morning paper announces that Somnia Biotech reopens next month, “after renovations,” with a photo of Dr. Salas or whoever replaces her.</li>\n<li><strong>One or two:</strong> one of them turns up in the scene (at the funeral, in the square in Huelin). They don&#39;t know who the hunters are. They look at them for a long moment and thank them without knowing why.</li>\n<li><strong>Three or more, but not all:</strong> the Policía Local has opened a file on “missing patients who reappear.” Gálvez shelves it, but a family has started asking questions at Somnia&#39;s door.</li>\n<li><strong>All of them</strong> (six, or five if the Vigil clock ran out): besides the file, the local TV news runs a one-minute report on patients from a clinical trial who came home with no memory of anything. Somnia makes no statement.</li>\n</ul>\n<p><strong>Those left below.</strong> If any sleeper was left disconnected in the crypt, they didn&#39;t survive the day. The paper carries their obituary, with a name none of them had ever heard and an ID photo; the hunter who disconnected them recognizes the face. Those still connected, deal or no deal, appear nowhere: they&#39;re still down there, with her.</p>\n<p>Close by asking each player one question: what does their hunter do tonight? That&#39;s where the chronicle ends.</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "IJSuTr7oNSRBkVLg",
+      "_key": "!journal.pages!NtSmd4Z8JDGrsUZP.IJSuTr7oNSRBkVLg",
+      "name": "6. For the Storyteller: The Board",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>What&#39;s left to keep playing depends on how Act 3 ended. Take nothing for granted.</p>\n<ul>\n<li><strong>Sister Anunciación</strong> is still beneath the convent. <strong>If they took the deal,</strong> she keeps the reliquary and the sleepers who remained connected, and she keeps her word: this year no one else “donates.” <strong>If not,</strong> she&#39;s lost the ones the cell pulled out, keeps the ones still connected, and wakes hungry, off the leash.</li>\n<li><strong>Marcos,</strong> if they destroyed him, leaves Somnia with no one at night: the ghouls fight over his place. If he lives, his face is burned, and he has a single idea: finding the cell.</li>\n<li><strong>Dr. Salas,</strong> free, resumes her trials wherever Somnia hides her and keeps the hunters on her list of candidates. Handed to the police, she&#39;s out in a week: Gálvez lets the file go missing. In the cell&#39;s hands, she keeps asking for things in exchange for what she knows. The three @UUID[Actor.UpZ0DCdeSgMIlyXC]{Chimeras} (Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos) are loose in every case; if Salas is dead, they have no one to look after them.</li>\n<li><strong>The Vigil clock.</strong> If it ran out in Act 2, there&#39;s a fourth loose Chimera. If there was a deal, the clock stops until next year; if not, it keeps running as long as she has anyone still connected.</li>\n<li><strong>Gálvez</strong> has the list of license plates (with the Seat, if they took it) and a file of his own that he won&#39;t shelve: the cell&#39;s. If the cell killed a thug or a ghoul, he&#39;s looking for the hunters, with names and photos.</li>\n<li><strong>The cell&#39;s Danger and Desperation</strong> stay where Act 3 left them. The pressure ladder goes back to rung 1: Somnia has other things to deal with. If the chronicle goes on, that&#39;s the starting point.</li>\n<li><strong>Somnia&#39;s backers</strong> are looking for whoever burned their lab. They have no face yet. If the cell took Salas&#39;s hard drive, the first trail is a Gibraltar company that pays the bills.</li>\n<li><strong>Elías,</strong> if he lives, is still the base: the apartment, the corkboard, and three knocks on the door, at night. If he died, Paco has the key to the apartment and gives it to whoever asks with the knock. The hunt has only just begun.</li>\n</ul>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

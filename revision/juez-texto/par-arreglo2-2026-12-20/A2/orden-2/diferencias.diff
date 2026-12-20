@@ -1,0 +1,148 @@
+--- X.md
++++ Y.md
+@@ -12,31 +12,16 @@
+ **Dónde y cuándo.** Málaga, desde la noche después de la Pregunta (Interludio) hasta que la célula baja a la cripta. La base es el piso de @npc{elias-roca|Elías}, en Huelin; el mapa de la ciudad es la escena *Málaga*. **Qué se juega.** De dos a cuatro sesiones de escenas sueltas que la mesa elige en el orden que quiera, con dos relojes corriendo: el Peligro de la Célula y el reloj de la Vigilia. Termina en el Plan.
+ 
+-**Cómo arrancar.** La primera escena de cada PJ es la presión de Somnia sobre su Piedra de Toque, en el escalón 1 (abajo). Después, preguntale a la mesa qué quiere hacer esa noche y dejala elegir entre lo que sabe: la foto de Salas en el corcho, el cuaderno de Mara, el convento de la calle Gaona, el garaje de la vieja célula, lo que cuente cada lugar de Málaga.
+-
+-**Una noche, una salida.** Cada noche la célula hace una cosa grande (una infiltración, una visita, una vigilancia, una noche en el garaje), o se queda en el piso. Las salidas avanzan el reloj de la Vigilia; las noches en casa, no, pero suben la presión (abajo). De día se puede ir a lugares abiertos (el convento a las diez, el mercado, el archivo, el garaje cuando está Antonio) sin mover el reloj: de día manda el sol. Hasta que saquen el Seat del garaje, el coche es el utilitario viejo de Elías, que maneja él y no se acerca a Carretería.
+-
+-**La escalera de la presión.** Cada PJ tiene un escalón de presión sobre su Piedra de Toque, de 1 a 4. Todos arrancan en 1. Sube un escalón cuando la célula pasa una noche en casa (elegí sobre quién), cuando Marcos nombra a esa persona (abajo) o cuando el PJ se deja ver con su nombre real donde Somnia mira.
+-1. **Mirar.** Un sedán negro estacionado frente a su casa, una cara que se repite en la parada del bus. Nadie habla.
+-2. **Tocar lo que tiene.** Una tarjeta que no pasa, un despido sin motivo, un papel del banco o de la escuela que se pierde.
+-3. **Hablarle.** Un matón le habla a la Piedra de Toque en la calle, educado, y le deja un recado para el PJ. **+1 Desesperación** de la célula.
+-4. **Llevársela.** La Piedra de Toque no vuelve a casa una noche. A la mañana aparece en la puerta, sin recordar dónde estuvo, con una curita en el pliegue del brazo y un folleto de Somnia en el bolsillo. **+1 Desesperación** de la célula. Nunca llegues a este escalón sin haber mostrado el 3.
+-
+-**Bajar la presión** es una decisión con costo: un PJ que pasa una noche protegiendo a su Piedra de Toque (sacarla de la ciudad, quedarse en su casa, enfrentar al sedán) la baja a 1, y esa noche cuenta como salida para el reloj de la Vigilia.
+-
+-**¿Y si la mesa hace otra cosa?**
+-- **¿Y si nadie sigue a Salas?** El reloj de la Vigilia corre igual (abajo): la transferencia pasa y la mesa la descubre tarde, en la cripta.
+-- **¿Y si matan a un matón o a un ghoul?** Somnia deja de fingir: **+2 Peligro**, la presión de todos sube un escalón y Gálvez (comisaría) empieza a buscar a la célula con nombre y foto.
+-- **¿Y si se quedan en el piso tres noches seguidas?** La presión sube cada noche y, a la tercera, Elías los mira y les dice: «Así no se gana. Así se espera».
+-- **¿Y si van a la policía?** La comisaría (G1–G16) tiene a Gálvez, que cobra de Somnia: denunciar con nombre real es +1 Peligro y una llamada a la clínica.
+-- **¿Y si Elías no quiere ir?** No va a la torre ni a Somnia: los espera en el coche o en el piso. Al convento, de día, sí.
++**Cómo arrancar.** La primera escena de cada PJ es la presión de Somnia sobre su Piedra de Toque (Interludio, «Después»): un sedán frente a la casa de su madre, una tarjeta que no pasa, un matón que «entrevista» a un amigo. Después, preguntale a la mesa qué quiere hacer esa noche y dejala elegir entre lo que sabe: la foto de Salas en el corcho, el cuaderno de Mara, el convento de la calle Gaona, el garaje de la vieja célula, lo que cuente cada lugar de Málaga.
++
++**Una noche, una salida.** Cada noche la célula hace una cosa grande (una infiltración, una visita, una vigilancia), o se queda en el piso. Las salidas avanzan el reloj de la Vigilia; las noches en casa, no, pero cuestan presión (ver «El reloj de la Vigilia»). De día se puede ir a lugares abiertos (el convento a las diez, el mercado, el archivo) sin mover el reloj: de día manda el sol.
+ 
+ ## 1. Seguir a Salas (la infiltración)
+ 
+-La @npc{dra-salas|Dra. Salas} va al laboratorio satélite de la torre de Martiricos los martes y los viernes a las once, con un @npc{maton-somnia|matón} al volante, y baja hacia la una. La célula lo sabe por la foto del corcho (tiene escrito atrás, con la letra de Elías, «martes y viernes, 23 h») o siguiendo al auto negro desde Carretería. Si van una noche que no es martes ni viernes, la planta 6 está vacía: se puede entrar sin Salas, con menos riesgo y sin la agenda. La calle está en el sector *Martiricos · el laboratorio satélite*; la torre por dentro, en la escena *Martiricos — la torre y el laboratorio satélite* (F1–F12), con sus tiradas sala por sala. Cualquiera puede ir; un PJ que sepa de sistemas o de medicina va a encontrar más.
+-
+-- **Qué se gana.** Los cuadernos del Compuesto A (F11), con +1 Método: el botón de la baliza está en F11, donde se tira. Estudiarlos a fondo en el piso de Elías, con @tirada{attributes.intelligence+skills.science|2|Inteligencia + Ciencia (dif. 2)} y una noche en casa, da ⚑{metodo|+1|Estudiar a fondo los cuadernos} y dice cómo se separa a un durmiente del relicario sin matarlo: cerrando la vía antes de sacar la aguja (en el Acto 3, desconectar a un durmiente no pide tirada). Con fallo, son series de números; se puede volver a intentar otra noche en casa. Con un crítico en F11 se llevan también la agenda: aparece la palabra «@npc{quimera-suelta|Quimera}» y la mesa descubre el reloj de la Vigilia.
++La @npc{dra-salas|Dra. Salas} va al laboratorio satélite de la torre de Martiricos los martes y los viernes a las once, con un @npc{maton-somnia|matón} al volante, y baja hacia la una. La célula lo sabe por la foto del corcho o siguiendo al auto negro desde Carretería. La calle está en el sector *Martiricos · el laboratorio satélite*; la torre por dentro, en la escena *Martiricos — la torre y el laboratorio satélite* (F1–F12), con sus tiradas sala por sala. Cualquiera puede ir; un PJ que sepa de sistemas o de medicina va a encontrar más.
++
++- **Qué se gana.** Los cuadernos del Compuesto A (F11): ⚑{metodo|+1|Robar los cuadernos del Compuesto A}. Estudiarlos a fondo en el piso de Elías, con @tirada{attributes.intelligence+skills.science|2|Inteligencia + Ciencia (dif. 2)} y una noche en casa, da ⚑{metodo|+1|Estudiar a fondo los cuadernos} y dice cómo se separa a un durmiente del relicario sin matarlo. Con un crítico en F11 se llevan también la agenda: aparece la palabra «@npc{quimera-suelta|Quimera}» y arranca el reloj de la Vigilia.
+ - **Qué cuesta.** Si los detectan (el matón sube, Salas escapa, falla la tirada de F11, se llevan la notebook): **+1 Peligro** y esa noche @npc{marcos} va al piso de Elías.
+ 
+-**Marcos en el piso.** No viene a matar: viene a mostrar que puede. Golpea la puerta tres veces, despacio, la seña de ellos. Abran o no, Elías traza la Custodia en el pasillo (C2): una línea de sal en el umbral. La sal no lastima a Marcos: lo frena, si alguien detrás cree. Cada PJ que rece en voz alta tira @tirada{attributes.resolve+skills.occult|2|Resolución + Ocultismo (dif. 2)}; los que no rezan no tiran. Con que uno saque un éxito, la sal aguanta.
++**Marcos en el piso.** No viene a matar: viene a mostrar que puede. Golpea la puerta tres veces, despacio, la seña de ellos. Si abren o no, se traza la Custodia en el pasillo (C2): sal y rezos, y cada PJ que rece tira @tirada{attributes.resolve+skills.occult|2|Resolución + Ocultismo (dif. 2)}.
+ - **Si la sal aguanta,** Marcos se queda en el rellano y habla a través de la puerta. Nombra a la Piedra de Toque de uno de ellos, con nombre y dirección, y se va. La noche siguiente, la presión golpea a esa persona un escalón más fuerte.
+ - **Si la sal no aguanta,** Marcos entra al pasillo. El fuego lo saca (el kit de molotovs está ahí mismo), pero antes llega al living y arranca el corcho de Elías de la pared: nueve años en el piso. Elías no dice nada en toda la noche.
+@@ -44,10 +29,10 @@
+ ## 2. El durmiente dado de alta
+ 
+-Somnia «da de alta» a algunos durmientes: vuelven a la calle apagados, con la pulsera puesta, y sueñan con una mujer que reza. Hay tres en la ciudad, tres personas distintas: el que duerme en un banco frente a la estación María Zambrano (sector *El Perchel · la estación y el hostal*), el que descarga cajas en la puerta trasera de Atarazanas y el del calabozo 1 de la comisaría (G14). Usá el que la mesa encuentre primero. Quien pregunte en la calle por «gente que salió rara de esa clínica» tira @tirada{attributes.wits+skills.streetwise|2|Astucia + Callejeo (dif. 2)}: con éxito, le dicen dónde están los de la estación y Atarazanas; con fallo, los encuentra igual, pero la pregunta llega a Somnia antes: +1 Peligro. El del calabozo no se encuentra preguntando en la calle: se lo cruza quien termine en la comisaría.
++Somnia «da de alta» a algunos durmientes: vuelven a la calle apagados, con la pulsera puesta, y sueñan con una mujer que reza. Hay tres en la ciudad, tres personas distintas: el que duerme en un banco frente a la estación María Zambrano (sector *El Perchel · la estación y el hostal*), el que descarga cajas en la puerta trasera de Atarazanas y el del calabozo 1 de la comisaría (G14). Usá el que la mesa encuentre primero. Quien pregunte en la calle por «gente que salió rara de esa clínica» lo encuentra con @tirada{attributes.wits+skills.streetwise|2|Astucia + Callejeo (dif. 2)}; con fallo, la pregunta llega a Somnia antes que la respuesta: +1 Peligro.
+ 
+ Habla poco y en presente: «Ella reza. Me pide que vuelva». No sabe su nombre; lo dice la pulsera, en código.
+ 
+-- **Si lo cuidan** o le consiguen ayuda sin pedirle nada a cambio: ⚑{fe|+1|Cuidar al durmiente sin pedir nada}. Cuesta: a las dos noches, la ambulancia sin luces de Somnia lo viene a buscar adonde esté. Esconderlo en otro lado (el hostal del Perchel, el garaje, el piso de alguien) es una salida más y le gana dos noches; si lo esconden en el piso de Elías, la ambulancia viene a la plaza de Huelin.
+-- **Si lo estudian** y le sacan sangre: ⚑{metodo|+1|Tratar al durmiente como sujeto de estudio}. Con @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)}, la sangre tiene la marca *CA-* y le falta algo que no tiene nombre: la prueba de que el Compuesto A sale de los durmientes. Con fallo, es sangre anémica y nada más. El durmiente no se queja; mira a quien lo pinchó hasta que se va.
++- **Si lo cuidan** o le consiguen ayuda sin pedirle nada a cambio: ⚑{fe|+1|Cuidar al durmiente sin pedir nada}. Cuesta: a las dos noches, la ambulancia sin luces de Somnia lo viene a buscar adonde esté. Esconderlo otra vez es una salida más.
++- **Si lo estudian** y le sacan sangre: ⚑{metodo|+1|Tratar al durmiente como sujeto de estudio}. Con @tirada{attributes.intelligence+skills.medicine|2|Inteligencia + Medicina (dif. 2)}, la sangre tiene la marca *CA-* y le falta algo que no tiene nombre. El durmiente no se queja; mira a quien lo pinchó hasta que se va.
+ - **Si lo dejan,** no pasa nada esa noche. Lo que le pase después, la mesa no lo sabe.
+ 
+@@ -62,17 +47,17 @@
+ El convento de la calle Gaona se visita legal: Julián, el conserje, abre a las diez (sector *Gaona · el convento desconsagrado*; el convento por dentro, D1–D13). Si un PJ le pide un rato para rezar, Julián lo deja solo cinco minutos y sale a barrer la puerta.
+ 
+-- **Rezar a solas en el altar:** la tirada y la baliza (+1 Fe con éxito) están en la capilla (D1). Con un crítico, una vela apagada se enciende un segundo. Con fallo, nada: silencio, y la sensación de que alguien escucha desde abajo.
+-- **Para el Plan:** la sacristía (D2) tiene la puerta de piedra que baja a la cripta: cerradura que se ganzúa y una barra que solo se levanta desde abajo. Mirarla de día es lo que necesita la mesa para decidir por dónde entra. Julián no pide documentos; la cámara del portón graba a todos, pero nadie mira esa grabación salvo que esa noche alguien toque el portón.
++- **Rezar a solas en el altar:** @tirada{attributes.resolve+skills.occult|2|Resolución + Ocultismo (dif. 2)}. Con éxito, ⚑{fe|+1|Rezar a solas en el altar}. Con un crítico, una vela apagada se enciende un segundo. Con fallo, nada: silencio, y la sensación de que alguien escucha desde abajo.
++- **Para el Plan:** la sacristía (D2) tiene la puerta de piedra que baja a la cripta, trabada desde abajo. Mirarla de día es lo que necesita la mesa para decidir por dónde entra.
+ - El PJ que oía rezos en Somnia reconoce el olor a cera desde la calle, sin tirada.
+ 
+ ## 5. El reloj de la Vigilia
+ 
+-Somnia no espera a que la célula esté lista. **El reloj corre desde la primera noche del acto**, lo sepa la mesa o no. En la agenda de la @npc{dra-salas|Dra. Salas} (crítico en F11), en las impresiones de las oficinas de la planta nueva (A5) o en la libreta del consultorio 3 de la planta vieja (B6) aparece la próxima **transferencia a continuidad**: un @npc{durmiente} sale de la cripta hacia la mesa de operaciones de Salas y no vuelve.
++Somnia no espera a que la célula esté lista. En la agenda de la @npc{dra-salas|Dra. Salas} (crítico en F11), en las impresiones de las oficinas de la planta nueva (A5) o en la libreta del consultorio 3 de la planta vieja (B6) aparece la próxima **transferencia a continuidad**: un @npc{durmiente} sale de la cripta hacia la mesa de operaciones de Salas y no vuelve.
+ 
+ - El reloj tiene **4 noches**. Marcá una por cada noche de la Vigilia en la que la célula sale a hacer algo: una infiltración, una visita, una vigilancia.
+-- Las noches de descanso no avanzan el reloj, pero cada una sube un escalón la presión sobre la Piedra de Toque de alguien (ver «La escalera de la presión»).
++- Las noches de descanso no avanzan el reloj, pero cada una sube un escalón la presión de Somnia sobre la Piedra de Toque de alguien.
+ - Si el reloj llega a 4 antes de que bajen, la transferencia ocurre: en la cripta quedan **cinco** camillas ocupadas en vez de seis (ocultá un token de durmiente) y en Málaga aparece una nueva @npc{quimera-suelta|Quimera}. El reloj vuelve a empezar.
+ 
+-Contale a la mesa que el reloj existe en cuanto descubran la transferencia, con las noches que ya pasaron marcadas: es la mejor razón para dejar de prepararse y bajar. Si nunca lo descubren, la transferencia ocurre igual.
++Contale a la mesa que el reloj existe en cuanto descubran la transferencia: es la mejor razón para dejar de prepararse y bajar.
+ 
+ ## 6. Momento de Encrucijada II — El Plan
+@@ -81,11 +66,11 @@
+ 
+ **Las tres preguntas de Elías.** Elías no aprueba un plan que no las conteste. Hacelas en su voz, sobre la mesa del living:
+-1. **¿Por dónde entran?** Por la planta vieja de Somnia (el pasillo lateral), o por la sacristía del convento: la barra de la puerta de piedra solo se levanta desde abajo, así que hay que romperla (Fuerza + Atletismo, dif. 4, y los ghouls de abajo lo oyen) o mandar a alguien primero por la planta vieja a levantarla. Las dos llevan a la cripta; la huida al amanecer sale siempre por el pasillo lateral.
++1. **¿Por dónde entran?** Por la sacristía del convento (la puerta de piedra, trabada desde abajo) o por la planta vieja de Somnia (el pasillo lateral). Las dos llevan a la cripta; la huida al amanecer sale siempre por el pasillo lateral.
+ 2. **¿Qué llevan?** Lo que consiguieron: molotovs y bengalas (el baúl del Seat, la cocina de Elías), sal, los cuadernos de Salas, el aparato de Mara si lo terminaron, el acceso al rack, el que se inyectó.
+ 3. **¿Cómo aguantan hasta el amanecer?** A qué hora bajan, cuánto falta para que salga el sol, quién sostiene la puerta y quién carga. **Si no hay respuesta, el reloj del amanecer del Acto 3 empieza en 8 rondas en vez de 6.**
+ 
+-**Los tres enfoques.** Cada enfoque cuenta si la célula tiene lo que pide al lado de su nombre. Da una ventaja en el Acto 3, y pueden combinarse.
+-- **Fuego, Fe y Sacrificio** (al menos tres molotovs o bengalas, sal, y alguien que diga en voz alta que se queda atrás): en la huida, la puerta de piedra aguanta un turno más sin tirada.
+-- **Datos, Aparatos y Química** (los cuadernos estudiados o el aparato de Mara terminado, y alguien que vaya a aislar el rack de la planta vieja): las alarmas de Somnia no suenan, y los @npc{ghoul-somnia|ghouls} llegan a la cripta dos rondas tarde, entren por donde entren.
++**Los tres enfoques.** Cada enfoque que la célula prepare con piezas que consiguió de verdad le da una ventaja en el Acto 3. Pueden combinarse.
++- **Fuego, Fe y Sacrificio** (molotovs, bengalas, sal, alguien dispuesto a quedarse atrás): en la huida, la puerta de piedra aguanta un turno más sin tirada.
++- **Datos, Aparatos y Química** (los cuadernos, el aparato de Mara, el Informático en el rack): entran por la planta vieja sin que salte ninguna alarma, y los @npc{ghoul-somnia|ghouls} llegan a la cripta dos rondas tarde.
+ - **Nuestra Propia Arma** (alguien con el Compuesto A en las venas): esa persona carga a un durmiente por la escalera sin tirada y aguanta a Marcos cuerpo a cuerpo sin retroceder.
+ 
+@@ -94,8 +79,8 @@
+ ## 7. El garaje de la célula
+ 
+-El garaje de la vieja célula está en un pasaje de cocheras de Huelin, junto a la Carretera de Cádiz (sector *Huelin · el garaje de la célula*). Elías tiene la dirección y no la llave: no lo abre desde la noche que volvió solo. Se puede ir de día, cuando Antonio está en el pasaje y vende la llave, o de noche, a fuerza de ganzúa (cuenta como salida). Adentro esperan el banco de trabajo de Mara, una @item{ballesta} vieja y, bajo una lona, el @vehiculo{seat-celula|Seat de la célula}, con el baúl lleno de molotovs y bengalas de carretera.
++El garaje de la vieja célula está en un pasaje de cocheras de Huelin, junto a la Carretera de Cádiz (sector *Huelin · el garaje de la célula*). Elías tiene la dirección y no la llave: hace nueve años que no lo abre. Adentro esperan el banco de trabajo de Mara, una @item{ballesta} vieja y, bajo una lona, el @vehiculo{seat-celula|Seat de la célula}, con el baúl lleno de molotovs y bengalas de carretera.
+ 
+ - **Sacar el Seat** le da a la célula un coche para el resto del acto y para el Acto 3. Su matrícula termina en la lista de Gálvez (comisaría, G5) a la noche siguiente.
+-- **El banco de Mara** sirve para terminar el aparato de su cuaderno: una noche de trabajo y una tirada de @tirada{attributes.intelligence+skills.craft|3|Inteligencia + Artesanía (dif. 3)}. La noche en el garaje cuenta como salida. Con éxito, el detector funciona: en el Acto 3, quien lo lleve oye venir a Marcos una ronda antes. Con fallo, le falta una pieza: se puede intentar otra noche.
++- **El banco de Mara** sirve para terminar el aparato de su cuaderno: una noche de trabajo y una tirada de @tirada{attributes.intelligence+skills.craft|3|Inteligencia + Artesanía (dif. 3)}. Con éxito, el detector funciona: en el Acto 3, quien lo lleve oye venir a Marcos una ronda antes.
+ 
+ === ARCHIVO: content/malaga/00-malaga.md ===
+@@ -117,5 +102,5 @@
+ - **Metro:** la Línea 1 une Atarazanas con Teatinos (el Clínico) en unos 20 minutos; la Línea 2 baja por Huelin y la Carretera de Cádiz. Funciona de 6:30 a 23:00 (más tarde los fines de semana) y está lleno de cámaras.
+ - **Autobús:** la EMT llega a todo; de madrugada solo quedan las líneas nocturnas, cada 30-60 minutos.
+-- **Coche:** al principio, el utilitario viejo de Elías, que maneja él; después, el Seat de la vieja célula, si lo sacan del garaje de Huelin (Acto 2). El coche de un PJ sirve, pero Somnia ya tiene la matrícula. De Huelin a Teatinos, 15 minutos; de Huelin al centro, 10; de Teatinos al centro, 15. Aparcar en el centro es imposible: el casco histórico es peatonal.
++- **Coche:** el Seat de la vieja célula, si lo sacan del garaje de Huelin (Acto 2), o el de algún PJ, que Somnia ya tiene fichado. De Huelin a Teatinos, 15 minutos; de Huelin al centro, 10; de Teatinos al centro, 15. Aparcar en el centro es imposible: el casco histórico es peatonal.
+ - **Taxi / VTC:** rápido pero deja registro (la app, la tarjeta, la cara del conductor).
+ 
+@@ -140,5 +125,5 @@
+ - **De noche manda @npc{marcos}.** De día, la clínica es solo una empresa: el sol es el mejor aliado de la célula.
+ 
+-**Regla rápida de Peligro:** sumá +1 Peligro cada vez que la célula visita de noche un lugar marcado como *peligro* en la tabla, compra algo en negro o usa un DNI real donde Somnia puede mirar. La sección «Riesgo» de cada lugar dice qué más cuesta ahí.
++**Regla rápida de Peligro:** cada visita a un punto marcado como *peligro*, cada compra en negro y cada vez que alguien usa su DNI real donde Somnia puede mirar, el Narrador puede sumar +1 Peligro (ver la sección "Riesgo" de cada lugar).
+ 
+ ## Puntos de interés
+@@ -183,9 +168,9 @@
+ :::
+ 
+-**Qué hay.** La entrada de la torre (recepción, tornos con tarjeta), la rampa del garaje con barrera y la puerta de emergencia de atrás, que da al paseo del río. Cámaras sobre la puerta y la rampa, ninguna hacia el río: @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)} para leer el sistema: con éxito, saben que la puerta del río solo tiene alarma de contacto; con fallo, no saben qué ruta está mirada. El aparcamiento en batería de la avenida y la barandilla del cauce sirven para esperar a cubierto.
+-
+-**Quién anda.** De noche, @npc{rafa-vigilante|Rafa}, el vigilante de los crucigramas, y los martes y viernes la @npc{dra-salas|Dra. Salas}, que llega a las once con un @npc{maton-somnia|matón} al volante; él la espera en el garaje con la radio puesta. De madrugada, corredores por el río. De día, oficinistas y tráfico.
+-
+-**Qué pasa.** La infiltración del Acto 2 empieza acá. Seguir el auto negro desde Carretería sin que los note: @tirada{attributes.wits+skills.drive|2|Astucia + Conducir (dif. 2)}; con éxito, llegan a la torre detrás de Salas; con fallo, el matón los ve en el espejo y esa noche Salas no sube (vuelven el viernes). Colarse por la puerta del río: @tirada{attributes.dexterity+skills.stealth|3|Destreza + Sigilo (dif. 3)}; es la entrada que no deja nada en cámara. Con fallo, salta la alarma de contacto: con Salas arriba, cuentan como detectados; sin ella, Rafa tarda diez minutos en llegar. Distraer al matón del garaje: @tirada{attributes.manipulation+skills.subterfuge|2|Manipulación + Subterfugio (dif. 2)}; con éxito, no sube aunque salte una alerta; con fallo, sube a la primera alerta sin esperar la llamada. Si los detectan, +1 Peligro y @npc{marcos} visita el piso de Elías esa noche (Acto 2, «Seguir a Salas»).
++**Qué hay.** La entrada de la torre (recepción, tornos con tarjeta), la rampa del garaje con barrera y la puerta de emergencia de atrás, que da al paseo del río. Cámaras sobre la puerta y la rampa, ninguna hacia el río: @tirada{attributes.intelligence+skills.technology|2|Inteligencia + Tecnología (dif. 2)} para leer el sistema: con éxito, saben que las cámaras de la puerta y la rampa son de la administración y que la puerta del río solo tiene alarma de contacto; con fallo, no saben cuál de las dos rutas está mirada. El aparcamiento en batería de la avenida y la barandilla del cauce sirven para esperar a cubierto.
++
++**Quién anda.** De noche, @npc{rafa-vigilante|Rafa}, el vigilante de los crucigramas, y los martes y viernes la @npc{dra-salas|Dra. Salas}, que llega a las once con un @npc{maton-somnia|matón} al volante; él la espera en el garaje con la radio puesta. De madrugada, corredores por el río y algún repartidor. De día, oficinistas, alumnos de la academia de inglés y mucho tráfico.
++
++**Qué pasa.** La infiltración del Acto 2 empieza acá. Seguir el auto negro desde Carretería sin que los note: @tirada{attributes.wits+skills.drive|2|Astucia + Conducir (dif. 2)}; con éxito, llegan a la torre detrás de Salas; con fallo, el matón los ve en el espejo y esa noche Salas no sube (vuelven el viernes). Colarse por la puerta del río: @tirada{attributes.dexterity+skills.stealth|3|Destreza + Sigilo (dif. 3)}; es la entrada que no deja nada en cámara. Distraer al matón del garaje: @tirada{attributes.manipulation+skills.subterfuge|2|Manipulación + Subterfugio (dif. 2)}; con éxito, no sube aunque salte una alerta. Si los detectan, +1 Peligro y @npc{marcos} visita el piso de Elías esa noche (Acto 2, «Seguir a Salas»).
+ 
+ **Adentro.** La puerta del vestíbulo y la de emergencia del paseo del río llevan a la escena «La torre y el laboratorio satélite»: la planta baja con Rafa y la planta 6 de Somnia.
+@@ -225,5 +210,5 @@
+ 
+ :::leer
+-El pasaje de cocheras es una hilera de persianas metálicas pintadas de colores distintos, todas con candado. Del otro lado de la tapia ronca la Carretera de Cádiz, con camiones aunque sea de noche. Huele a aceite de motor y a lluvia sobre chapa. Una persiana, al fondo, tiene el óxido pegado en las guías, como si nadie la hubiera levantado en años.
++El pasaje de cocheras es una hilera de persianas metálicas pintadas de colores distintos, todas con candado. Del otro lado de la tapia ronca la Carretera de Cádiz, con camiones aunque sea de noche. Huele a aceite de motor y a lluvia sobre chapa. Una de las persianas tiene el óxido de nueve años sin moverse.
+ :::
+ 
+@@ -232,5 +217,5 @@
+ **Quién anda.** De noche, algún camionero dormido en la cabina. De día, el ruido del taller de Fali, que canta coplas debajo de los coches, y Antonio, el dueño de las cocheras, que cobra en mano (cincuenta euros por la llave y por no preguntar): "La del fondo, ¿no? Esa no la abre nadie, hijo".
+ 
+-**Qué pasa.** La persiana chirría como una uña en una pizarra y se oye en todo el pasaje: hacerlo en silencio pide @tirada{attributes.strength+skills.craft|2|Fuerza + Artesanía (dif. 2)} con aceite y paciencia; con éxito, nadie se entera; con fallo, el ruido despierta al camionero de la cabina y, si nadie vigila el pasaje, +1 Peligro. Somnia sabe que el garaje existió: desde ese fallo, un sedán negro pasa despacio por la Carretera de Cádiz cada noche a la una. Mirar el suelo con @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación (dif. 2)} muestra que alguien más forzó el candado hace años y lo volvió a cerrar: fue Elías, la noche que volvió solo, y no lo va a contar si no se lo preguntan.
++**Qué pasa.** La persiana chirría como una uña en una pizarra y se oye en todo el pasaje: hacerlo en silencio pide @tirada{attributes.strength+skills.craft|2|Fuerza + Artesanía (dif. 2)} con aceite y paciencia; si falla, +1 Peligro si nadie vigila el pasaje. Somnia sabe que el garaje existió: tras el primer fallo, un sedán negro pasa despacio por la Carretera de Cádiz cada noche. Mirar el suelo con @tirada{attributes.wits+skills.investigation|2|Astucia + Investigación (dif. 2)} muestra que alguien más forzó el candado hace años y lo volvió a cerrar: fue Elías, la noche que volvió solo, y no lo va a contar si no se lo preguntan.
+ 
+ **Para el Narrador.** Si @npc{elias-roca|Elías} viene, se queda en la boca del pasaje fumando. Que la persiana suba despacio y la luz de la farola entre antes que ellos.

@@ -1,0 +1,82 @@
+{
+  "_id": "62xFjZPXiec7OFTE",
+  "_key": "!actors!62xFjZPXiec7OFTE",
+  "name": "Sleeper",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/durmiente.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Sleeper",
+    "actorLink": false,
+    "disposition": 0,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/durmiente.webp"
+    }
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Missing Somnia patient, “switched off” by sedation and bloodletting"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 2
+      },
+      "social": {
+        "value": 1
+      },
+      "mental": {
+        "value": 2
+      }
+    },
+    "exceptionaldicepools": {
+      "awareness": {
+        "value": 4,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 4,
+      "value": 4,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 2,
+      "value": 2,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 1,
+      "strongest": 2
+    },
+    "description": "<p>One of the volunteers in Somnia Biotech's sleep trials. Sedated for weeks in the clinical trials wing or hooked up to the reliquary in the Crypt, they have their plasma drained to feed Sister Anunciación. They're pale, anemic, with IV marks on their arms and a vacant stare.</p><p>Those who are discharged return to the street “switched off”: confused, with memory gaps and a fear of sleeping. They share recurring nightmares of a woman who prays and, after the epilogue, wake in the middle of the night mumbling prayers in languages they don't know.</p>",
+    "biography": "<h3>Weaknesses</h3><ul><li><strong>Anemia and sedation</strong>: −2 dice to every physical action; can't run more than one turn without help.</li><li><strong>Bond with Sister Anunciación</strong>: their dreams connect them to the prioress; she could use them to find whoever cares for them.</li></ul>",
+    "privatenotes": "<p><strong>Act 1:</strong> the victim Marcos feeds on in the Veil Scene.</p><p><strong>Act 2:</strong> “The Discharged Sleeper”: caring for them without asking for anything gives +1 Faith; treating them as a test subject gives +1 Method.</p><p><strong>Act 3:</strong> several are hooked up to the reliquary; during the escape, someone has to carry one up the stairs.</p><p><strong>Afterward:</strong> the open thread “The Waking Sleepers.”</p><p><em>Numbers:</em> all suggested; this is a character to protect, not a rival.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "durmiente"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

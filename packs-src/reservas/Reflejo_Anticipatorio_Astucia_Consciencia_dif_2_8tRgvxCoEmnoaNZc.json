@@ -7,7 +7,7 @@
   "folder": "gM7zNnMGuvCgflb9",
   "sort": 700,
   "system": {
-    "description": "<p><em>≈ Presagio</em></p>\n<p>Tejido nervioso injertado a lo largo de la columna que reacciona a cosas que todavía no terminaron de pasar. El Modificado no ve el futuro: su cuerpo ya se movió cuando la mente pregunta por qué.</p>\n<p><strong>Sistema.</strong></p><p>Se exige la carne al inicio de la escena con Astucia + Consciencia (dif. 2). Con éxito, durante la escena el Modificado no puede ser emboscado ni sorprendido, y una vez por escena puede obligar a repetir una tirada recién resuelta, propia, de un aliado o de un enemigo, quedándose con el segundo resultado.</p>\n<p><em>Activación — Exigir la carne: incluí los dados de Desesperación de la Célula en la tirada.</em></p>",
+    "description": "<p><em>≈ Presagio</em></p>\n<p>Tejido nervioso injertado a lo largo de la columna que reacciona a cosas que todavía no terminaron de pasar. El Modificado no ve el futuro: su cuerpo ya se movió cuando la mente pregunta por qué.</p>\n<p><strong>Sistema.</strong></p><p>Se exige la carne al inicio de la escena con Astucia + Consciencia (dif. 2). Con éxito, durante la escena el Modificado no puede ser emboscado ni sorprendido, y una vez por escena puede repetir una tirada recién resuelta, propia o de un aliado, quedándose con el segundo resultado (como Presagio, no alcanza a las tiradas enemigas). Con fallo, el reflejo no se enciende esa escena.</p>\n<p><em>Activación — Exigir la carne: incluí los dados de Desesperación de la Célula en la tirada.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

@@ -1,0 +1,46 @@
+{
+  "_id": "8tRgvxCoEmnoaNZc",
+  "_key": "!items!8tRgvxCoEmnoaNZc",
+  "name": "Anticipatory Reflex — Wits + Awareness (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 700,
+  "system": {
+    "description": "<p><em>≈ Foresee</em></p>\n<p>Nerve tissue grafted along the spine that reacts to things that haven't finished happening yet. The Modified doesn't see the future: their body has already moved by the time the mind asks why.</p>\n<p><strong>System.</strong></p><p>The flesh is demanded at the start of the scene with Wits + Awareness (Diff. 2). On a success, for the scene the Modified can't be ambushed or surprised, and once per scene can reroll a roll that was just resolved, their own or an ally's, keeping the second result (like Foresee, it doesn't reach enemy rolls). On a failure, the reflex doesn't kick in that scene.</p>\n<p><em>Activation — Demand the Flesh: add the Cell's Desperation dice to the roll.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-reflejo-anticipatorio",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.wits"
+      },
+      "d2": {
+        "path": "skills.awareness"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-reflejo-anticipatorio",
+      "camino": "modificado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

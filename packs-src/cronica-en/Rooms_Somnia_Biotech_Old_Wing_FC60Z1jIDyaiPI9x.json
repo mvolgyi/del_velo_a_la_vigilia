@@ -1,0 +1,355 @@
+{
+  "_id": "FC60Z1jIDyaiPI9x",
+  "_key": "!journal!FC60Z1jIDyaiPI9x",
+  "name": "Rooms · Somnia Biotech — Old Wing",
+  "folder": "jcMvTH4WzA9DN1fp",
+  "sort": 506,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "escena": "somnia-planta-vieja"
+    }
+  },
+  "pages": [
+    {
+      "_id": "cKi7rWNUgus5dQ4S",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.cKi7rWNUgus5dQ4S",
+      "name": "Rooms",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The clinic's old wing, built on top of the deconsecrated convent. In Act 1 it's an optional temptation behind the door that was left open; in Act 3 it's the route down to the crypt (isolate the forbidden rack, cross without cameras, open the stone door) and the escape route at dawn.</p><p>Each numbered pin on the map opens its room's page. The NPC tokens are already placed; hidden ones are revealed from the token layer.</p><ul><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.cUKHKDzDV47STBNO]{B1. Threshold}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.EgrumSgJPoHNj0Pj]{B2. Old Lobby}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.QQaudC2WsKArzpcp]{B3. North Maintenance Hallway}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.0L3D7XnYB0qM9e2V]{B4. Exam Room 1}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.sQwAeW1YoNH4QXpm]{B5. Exam Room 2}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.vQaaYnyZDerWlFIu]{B6. Exam Room 3}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.KkbSPKWAjs0F47ml]{B7. Rack Room}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.afjNtUk82YjoPmOD]{B8. Machine Room}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.lqTCK69M4Amlgwqe]{B9. South Maintenance Hallway}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.LBJ4gW4GIfGnmHY9]{B10. Archive}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.BQqe3NCA4ICOWxd3]{B11. Old Storeroom}</li><li>@UUID[JournalEntry.FC60Z1jIDyaiPI9x.JournalEntryPage.nDw2plJgvJopcQ3q]{B12. Stone Stairway}</li></ul>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "cUKHKDzDV47STBNO",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.cUKHKDzDV47STBNO",
+      "name": "B1. Threshold",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>The terrazzo is worn along a central strip, as if generations of feet had always stepped in the same place. Behind you lies the clean concrete of the new wing; ahead, the air is cold and smells of mold. A bare pipe runs along the ceiling and drips.</p>\n</section><p><strong>What&#39;s here.</strong> The passage between the heavy door of the new wing and the old lobby. On the frame, the modern paint ends abruptly and a much older plaster shows through underneath, with traces of an iron cross that was ripped out (the four nail holes remain). On the floor, next to the wall, a loose tile.</p>\n<p><strong>What happens.</strong> The Cleaner knows the loose tile creaks: stepping on it unawares in Act 3 makes a noise that carries all the way to the lobby; anyone who doesn&#39;t know about it avoids it with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"1\" data-label=\"Wits + Awareness (Diff. 1)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 1)</a>, or the Cleaner warns everyone and no one rolls. On a failure, the creak carries to the lobby: the thug from B2 comes to look. In Act 1, crossing the threshold means entering @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos}&#39;s territory: the murmur of prayers that could be heard from the border fades the moment someone sets foot here.</p>\n<p><strong>For the Storyteller.</strong> This is the last easy point of return. At dawn in Act 3, the PCs cross the threshold in the opposite direction, wounded and carrying a sleeper: from here, the exit through the loading dock and the service door (A13) is only a few meters away.</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Umbral",
+          "codigo": "B1"
+        }
+      }
+    },
+    {
+      "_id": "EgrumSgJPoHNj0Pj",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.EgrumSgJPoHNj0Pj",
+      "name": "B2. Old Lobby",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A tall lobby, with broken ceiling moldings and an emergency light that stains a damp-swollen wooden counter red. The waiting-room chairs are stacked against a wall. In one corner of the ceiling, a new camera, white, that doesn&#39;t belong here.</p>\n</section><p><strong>What&#39;s here.</strong> The wing&#39;s old waiting room, with openings to the north and south maintenance hallways, and the door to the archive. The ceiling camera points at the threshold: it&#39;s connected to the forbidden rack, not the general network, so it <strong>keeps working</strong> during the blackout. Behind the counter is a logbook of security rounds in Marcos&#39;s neat handwriting.</p>\n<p><strong>What happens.</strong> In Act 1, the camera records anyone who enters: Dr. Salas will review the footage the next day. In Act 3, a @UUID[Actor.9iZfEE32ZgK1g9mi]{Somnia thug} makes rounds here (hidden token); reveal him if the PCs come in without a plan or if someone steps on the tile in B1. If he sees them, he doesn&#39;t fight: he talks into his radio and falls back toward the dock; that radio warns the ghouls below (<em>Act 3</em>, reinforcements). Killing him carries the usual cost (Act 2: +2 Danger). The Cleaner knows the camera&#39;s blind spot, hugging the north wall: with him as a guide, crossing unseen requires <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>. If the IT Guy has already isolated the rack (B7), the camera is dead and the roll isn&#39;t needed. In Act 1 the thug isn&#39;t here: leave his token hidden.</p>\n<p><strong>For the Storyteller.</strong> The rounds logbook shows that Marcos goes down to the “stone door” every night at 3:00. If the PCs read it in Act 1, they already have the schedule for Act 3.</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.9iZfEE32ZgK1g9mi]{Somnia Thug} (hidden)</p>"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Vestíbulo viejo",
+          "codigo": "B2"
+        }
+      }
+    },
+    {
+      "_id": "QQaudC2WsKArzpcp",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.QQaudC2WsKArzpcp",
+      "name": "B3. North Maintenance Hallway",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A long, low hallway, with pipes running at head height and dripping onto the terrazzo. An emergency light halfway down leaves both ends in half-darkness. On the north side, three exam room doors; on the south side, the door to the rack room and, at the far end, the one to the machine room.</p>\n</section><p><strong>What&#39;s here.</strong> The spine of the old wing. It has no cameras: Somnia never installed any because no one authorized comes through here except Marcos. A blue glow seeps under the rack room door, the only “live” light on the whole floor during the blackout, along with a constant hum.</p>\n<p><strong>What happens.</strong> It&#39;s the safe route in Act 3: the Cleaner chooses it because it has no surveillance. Anyone who runs a hand along the pipes with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.investigation\" data-dificultad=\"2\" data-label=\"Wits + Investigation (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Investigation (Diff. 2)</a> notices that one of the new pipes, made of medical plastic, runs alongside the old ones and goes down through the floor toward the south: it&#39;s the line through which something that isn&#39;t water comes up. In Act 1, if the PCs get here while being chased, the hum of the rack covers their footsteps (+1 die to Stealth).</p>\n<p><strong>For the Storyteller.</strong> Use this hallway to let the cell catch its breath before going down. It&#39;s the moment to go over the plan from Crossroads Moment II, check weapons, and decide who takes point (the Guard, according to the chronicle).</p>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Pasillo de mantenimiento norte",
+          "codigo": "B3"
+        }
+      }
+    },
+    {
+      "_id": "0L3D7XnYB0qM9e2V",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.0L3D7XnYB0qM9e2V",
+      "name": "B4. Exam Room 1",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>An old examination table with no pad, its leather cracked. A small shelf with empty jars and a crooked floor lamp. On the wall, the paler rectangle where someone took down a picture.</p>\n</section><p><strong>What&#39;s here.</strong> An exam room abandoned since the wing was closed. On the shelf, among empty glass jars, a tin box holds antique glass syringes and thick needles, the kind that were sterilized by boiling. Behind the table, on the floor, someone scratched a series of tally marks with a fingernail: forty-some, grouped in fives.</p>\n<p><strong>What happens.</strong> Anyone who examines the marks with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.investigation\" data-dificultad=\"2\" data-label=\"Intelligence + Investigation (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Investigation (Diff. 2)</a> realizes they were made from the height of someone lying on the table: a patient counted days here, strapped down. The rectangle on the wall held a religious image; the nail still holds a scrap of rosary cord. If a PC with faith takes it and keeps it, nothing visible happens, but the place seems to weigh a little less.</p>\n<p><strong>For the Storyteller.</strong> The exam rooms have no exit other than the north hallway: they&#39;re good hiding spots for a turn, poor hideouts. If Marcos chases someone here in Act 1, have him stop in the doorway, staring at the marks on the floor with nostalgia.</p>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Consultorio 1",
+          "codigo": "B4"
+        }
+      }
+    },
+    {
+      "_id": "sQwAeW1YoNH4QXpm",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.sQwAeW1YoNH4QXpm",
+      "name": "B5. Exam Room 2",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Rusted, empty medicine shelves cover the entire back wall. The floor is strewn with broken glass capsules that crunch underfoot. It smells of dust and, very faintly, of ether.</p>\n</section><p><strong>What&#39;s here.</strong> The wing&#39;s old pharmacy. The shelves are empty except for a forgotten box on the top shelf: ampoules of a discontinued sedative, with an expiration date thirty years past, and a prescription pad bearing the seal of a religious congregation (“Sisters of the Annunciation — Dispensary”).</p>\n<p><strong>What happens.</strong> The seal is the first proof that the clinic was built over the convent&#39;s dispensary: the name echoes that of @UUID[Actor.eBmvQ8uA5fSN65xZ]{Sister Anunciación}, though the PCs don&#39;t know it yet. Anyone who walks carelessly over the broken glass makes noise: call for <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a> to cross silently. The ampoules are good for nothing useful, but the PhD Student can identify them with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.science\" data-dificultad=\"2\" data-label=\"Intelligence + Science (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Science (Diff. 2)</a>: it&#39;s the same active ingredient used on the sleepers today.</p>\n<p><strong>For the Storyteller.</strong> The prescription pad is a good piece for Elías&#39;s corkboard during the Interlude: it ties Somnia to the convent before anyone says it out loud.</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Consultorio 2",
+          "codigo": "B5"
+        }
+      }
+    },
+    {
+      "_id": "vQaaYnyZDerWlFIu",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.vQaaYnyZDerWlFIu",
+      "name": "B6. Exam Room 3",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>The largest exam room, with a sheet-metal doctor&#39;s desk and a second old exam table by the boarded-up window. On the desk, dust; on the dust, fresh fingerprints and the clean outline of a briefcase that rested there recently.</p>\n</section><p><strong>What&#39;s here.</strong> The only exam room someone still uses. The desk drawers are empty except the bottom one, which is locked: inside are unopened surgical gloves, a roll of bandages, a disposable scalpel, and a notebook with pages torn out. On the table, the straps are new.</p>\n<p><strong>What happens.</strong> Opening the drawer requires <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.larceny\" data-dificultad=\"2\" data-label=\"Dexterity + Larceny (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Larceny (Diff. 2)</a>, or forcing it noisily. The torn-out pages left their impression on the next one: shading it with the side of a pencil reveals a list of three sets of initials with the word “continuity” beside them: C. F. G., A. R. M., I. S. R. (Carmen Fajardo Gil, Antonio Ruiz Medina, and Iván Sotelo Ramos, from the A2 visitors&#39; book). The last line reads “transfer to continuity,” with a bed and a date: it&#39;s the Vigil clock (<em>Act 2</em>). It&#39;s @UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas}&#39;s handwriting: this is where she examines her @UUID[Actor.UpZ0DCdeSgMIlyXC]{continuity volunteers}, away from the new wing. Taking the notebook is concrete evidence <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Decipher Salas's notebook in exam room 3\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Decipher Salas&#39;s notebook in exam room 3</span></button>.</p>\n<p><strong>For the Storyteller.</strong> In Act 1 this room is a curiosity; in Act 3 it&#39;s a temptation that costs time. If the cell stops to search it before going down, add 1 to Danger: the thug in the lobby starts to get suspicious.</p>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Consultorio 3",
+          "codigo": "B6"
+        }
+      }
+    },
+    {
+      "_id": "KkbSPKWAjs0F47ml",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.KkbSPKWAjs0F47ml",
+      "name": "B7. Rack Room",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A deep hum fills the room. Two old racks, half-dismantled, are dead; the third glows with dozens of blue and green lights, complete, immaculate. Thick cables run from its base into a hole in the floor, like roots seeking water.</p>\n</section><p><strong>What&#39;s here.</strong> The <strong>forbidden rack</strong>: the <em>PV-07</em> circuit the IT Guy saw on the new-wing console (A6). It has its own power supply and powers the old wing&#39;s cameras, the stone door&#39;s alarms, and something farther down: the cables descend to the crypt. On the wall, a laminated sign: “Do not switch off. In case of any incident, call Management.”</p>\n<p><strong>What happens.</strong> In Act 1 it&#39;s a clue and a light: the only lit place on the floor. In Act 3 it&#39;s the plan&#39;s first stop: the IT Guy isolates the rack with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"3\" data-label=\"Intelligence + Technology (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 3)</a>. On a success, the cameras and alarms die without warning and Dr. Salas doesn&#39;t see anyone go down <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Isolate the old wing's rack\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Isolate the old wing&#39;s rack</span></button>. On a failure, a silent alarm goes off: the @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} at the stairway goes on alert and Danger rises by 1. Ripping the cables out by brute force also kills the cameras and alarms, with no roll and no beacon, but it cuts the reliquary&#39;s cold light: down below, Sister Anunciación wakes the moment anyone enters the chamber (E4), without waiting for anything.</p>\n<p><strong>For the Storyteller.</strong> Anyone who looks through the hole in the floor with a flashlight sees, far below, the wet sheen of stone and a transparent tube with something dark circulating through it. Don&#39;t describe it as blood: save that for the crypt.</p>\n"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Sala del rack",
+          "codigo": "B7"
+        }
+      }
+    },
+    {
+      "_id": "afjNtUk82YjoPmOD",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.afjNtUk82YjoPmOD",
+      "name": "B8. Machine Room",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A cast-iron boiler takes up half the room, cold and enormous as a sleeping animal. On the wall, an electrical panel with Bakelite levers; in the corner, a rusted water tank that drips. The air is hot and thick, even though the boiler isn&#39;t running.</p>\n</section><p><strong>What&#39;s here.</strong> It has two doors: one to the north hallway and another to the south hallway, right across from the stone door. The electrical panel controls the old lighting for the whole wing. Next to the boiler are iron tools (a loose pipe, a boiler wrench: @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Q5jDNrb197TgmngW]{pipe} and @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ZNBhG8seVR7fKwja]{boiler wrench}) and bags of coarse salt for the water softener (@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.9uIcOChKOVSuh3Nk]{coarse salt}).</p>\n<p><strong>What happens.</strong> It&#39;s the Cleaner&#39;s shortcut: cutting through the machine room avoids walking the south hallway under the camera and leaves the cell two steps from the stone door. In Act 3 there&#39;s a @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} sleeping off a blood binge behind the boiler (hidden token): waking it means a fight in a cramped space. If they pass quietly, <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>, it doesn&#39;t notice. Pulling down the panel&#39;s levers kills the wing&#39;s emergency lights: total darkness, an advantage for whoever knows the terrain.</p>\n<p><strong>For the Storyteller.</strong> The heat without a working boiler comes from below. If someone puts a hand on the floor near the south wall, it&#39;s warm. In Act 1 the room is empty.</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.nSObabU1QRNcyMnw]{Somnia Ghoul} (hidden)</p>"
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Sala de máquinas",
+          "codigo": "B8"
+        }
+      }
+    },
+    {
+      "_id": "lqTCK69M4Amlgwqe",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.lqTCK69M4Amlgwqe",
+      "name": "B9. South Maintenance Hallway",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>The south hallway is damper than the north: there are puddles on the terrazzo and black stains on the walls. At the far end, a door unlike all the others: carved stone, its frame worn by centuries, set into the modern wall like an old tooth.</p>\n</section><p><strong>What&#39;s here.</strong> Doors to the machine room (north), the old storeroom, and the stone door (south). A camera sweeps the hallway back and forth from the lobby entrance, connected to the forbidden rack. Next to the stone door, on the floor, are remnants of candle wax and dried petals.</p>\n<p><strong>What happens.</strong> This is where the Cleaner used to hear the prayers. In Act 1, with the stone door closed, anyone who presses an ear to it with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 2)</a> hears a woman&#39;s voice, ancient, praying in Latin, and something that might be an enormous breathing. In Act 3, crossing the hallway under the camera (if the rack is still on) requires <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"3\" data-label=\"Dexterity + Stealth (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 3)</a>; the Cleaner knows the rhythm of the sweep and can give the group an extra die. On a failure, the camera records them and the rack&#39;s silent alarm warns below: the stairway ghoul (B12) waits awake.</p>\n<p><strong>For the Storyteller.</strong> During the Act 3 escape, this hallway is the final stretch before the threshold: have the PCs hear footsteps on the stone behind them. Whoever is carrying the sleeper can&#39;t run.</p>\n"
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Pasillo de mantenimiento sur",
+          "codigo": "B9"
+        }
+      }
+    },
+    {
+      "_id": "LBJ4gW4GIfGnmHY9",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.LBJ4gW4GIfGnmHY9",
+      "name": "B10. Archive",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Metal shelves loaded with yellowed folders tied with ribbons. The smell of old paper is so strong you can taste it. Some folders lie open on the floor, as if someone had searched for something in a hurry.</p>\n</section><p><strong>What&#39;s here.</strong> The historical patient archive, from the nuns&#39; dispensary to Somnia&#39;s first years. The oldest folders are handwritten; the newest, printed. Among those on the floor is a box labeled “Huelin” with photocopies and an empty envelope.</p>\n<p><strong>What happens.</strong> An hour&#39;s search with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.academics\" data-dificultad=\"3\" data-label=\"Intelligence + Academics (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Academics (Diff. 3)</a> reveals that patients diagnosed with “deep sleep” disappear from the records every few years, always in threes, since long before Somnia existed. The “Huelin” box holds the files the clinic put together nine years ago on @UUID[Actor.O2GuehcZV88rKsKt]{Elías}&#39;s cell: someone took Elías&#39;s own. If the PCs show him the box during the Interlude, Elías&#39;s reaction is gold for the table.</p>\n<p><strong>For the Storyteller.</strong> The archive has a single door, to the lobby. If someone wastes time here in Act 3, add 1 to Danger; if they explore it in Act 1, the find sets them up for the Interlude.</p>\n"
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Archivo",
+          "codigo": "B10"
+        }
+      }
+    },
+    {
+      "_id": "BQqe3NCA4ICOWxd3",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.BQqe3NCA4ICOWxd3",
+      "name": "B11. Old Storeroom",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A concrete room with a low shelf and a pallet in the middle. On the pallet, new cardboard boxes that clash with everything else in the wing. The air is cold and smells of hospital plastic.</p>\n</section><p><strong>What&#39;s here.</strong> The “old wing deliveries” that only Marcos signs for (see A9): boxes of collection bags, medical-grade tubing, connectors, bottles of anticoagulant, and an empty portable cooler with traces of ice. On the low shelf, headlamps, gloves, and a roll of duct tape.</p>\n<p><strong>What happens.</strong> This is the crypt&#39;s supply line: everything that keeps it running passes through here. The headlamps are a gift for Act 3 (they remove darkness penalties in the crypt). If the PCs sabotage the supplies (cutting the tubing, dumping the anticoagulant), the crypt will be in trouble within a few days; with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine (Diff. 2)</a>, the PhD Student knows that without anticoagulant, the reliquary&#39;s lines clog. If they did it in Act 1, in Act 3 the lines are half clogged: disconnecting a sleeper takes no roll. If they do it the same night as Act 3, it changes nothing that night.</p>\n<p><strong>For the Storyteller.</strong> The storeroom has a single door, to the south hallway. It&#39;s a good place for the cell to leave something ready for the escape (a jerrican, a drag stretcher, a first-aid kit) if the plan calls for it.</p>\n"
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Depósito viejo",
+          "codigo": "B11"
+        }
+      }
+    },
+    {
+      "_id": "nDw2plJgvJopcQ3q",
+      "_key": "!journal.pages!FC60Z1jIDyaiPI9x.nDw2plJgvJopcQ3q",
+      "name": "B12. Stone Stairway",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Beyond the stone door, the world changes: damp ashlar walls, a thick column, and a medieval staircase sinking into darkness. The steps are worn in the middle like spoons. Cold air rises from below, smelling of wax, earth, and iron.</p>\n</section><p><strong>What&#39;s here.</strong> The way into the crypt beneath the convent. The stone door is heavy, and, while the rack is on, a magnetic lock holds it, but only one way, toward the crypt: from the old wing, in Act 1, it won&#39;t give, and no one yet knows about the ring; from below, it opens with a push. Down the staircase, hugging the wall, run the medical-grade tubes and the rack&#39;s cables. Behind the column, a folding chair and a thermos: the post of the stairway ghoul.</p>\n<p><strong>What happens.</strong> In Act 3, the door opens by itself if the rack is isolated (its magnetic lock is on the <em>PV-07</em> line), or with the iron ring on the floor beside the frame, on this side: the Cleaner saw Marcos kick it in passing. Going down the stairs leads to the crypt (another map). On the <strong>escape at dawn</strong>, you climb up here carrying or guiding the @UUID[Actor.62xFjZPXiec7OFTE]{sleepers} (<em>Act 3</em>, “Dawn”); with the clock at 0, Marcos and the @UUID[Actor.nSObabU1QRNcyMnw]{ghouls} get no farther than this staircase: the light from the dock reaches the threshold.</p>\n<p><strong>For the Storyteller.</strong> If the alarm went off in B7, the ghoul is waiting, awake; if not, it dozes in the chair and can be subdued silently. In Act 1, no one gets past the door (the ghoul&#39;s token stays hidden), and the praying heard behind it stops abruptly when someone touches it.</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.nSObabU1QRNcyMnw]{Somnia Ghoul} (hidden)</p>"
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-vieja",
+          "sala": "Bajada de piedra",
+          "codigo": "B12"
+        }
+      }
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

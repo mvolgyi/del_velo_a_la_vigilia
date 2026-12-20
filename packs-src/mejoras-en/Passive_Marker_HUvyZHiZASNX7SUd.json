@@ -1,0 +1,39 @@
+{
+  "_id": "HUvyZHiZASNX7SUd",
+  "_key": "!items!HUvyZHiZASNX7SUd",
+  "name": "Passive Marker",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "OfRFmL1eZGRDgg7u",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Signature Tracker.</em></p><p>If the Enlightened physically reaches the creature's hideout with the signature active, they can leave a hidden sensor: they'll know when the creature enters or leaves for as long as the sensor survives.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-rastreador-de-firma",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-ilu-rastreador-de-firma",
+      "camino": "iluminado",
+      "mejora": "marcador-pasivo",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

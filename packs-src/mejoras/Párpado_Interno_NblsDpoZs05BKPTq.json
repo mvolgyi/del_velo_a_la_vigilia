@@ -7,7 +7,7 @@
   "folder": "Gnr35UcteA2NXjXj",
   "sort": 0,
   "system": {
-    "description": "<p><em>Mejora de Ojos de la Bestia.</em></p><p>Una membrana nictitante que se cierra a voluntad: oculta el brillo (y protege de flashes y gas lacrimógeno con +2 dados a resistir), a cambio de un velo leve en la visión mientras está bajada (−1 a Percepción visual).</p>",
+    "description": "<p><em>Mejora de Ojos de la Bestia.</em></p><p>Una membrana nictitante que se cierra a voluntad: oculta el brillo y protege de flashes y gas lacrimógeno (+2 dados a resistir), a cambio de un velo en la visión mientras está bajada (−1 dado a las reservas que incluyan Consciencia y dependan de la vista).</p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

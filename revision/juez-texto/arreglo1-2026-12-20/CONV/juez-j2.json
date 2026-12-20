@@ -1,0 +1,160 @@
+{
+  "unidad": "CONV",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {"nota": 4, "motivo": "Cada sala abre con caja de lectura, trae Qué hay / Qué pasa / Para el Narrador, las tiradas casi siempre dan éxito y fallo y las salidas están nombradas (D4-D6, D13 cierran el circuito sin errores). Lo que le queda al Narrador por improvisar: qué pasa cuando la ganzúa suena (D2), dónde está Julián y cuánto dura la visita, cuándo «ya subió» el Peligro para que aparezca el auto (D13), cómo se engancha uno al cable (D12). Los Qué pasa de D2, D7 y D12 son bloques de 150-200 palabras con tres tiradas encadenadas y cuesta encontrar la rama en mitad de la sesión."},
+    "agencia": {"nota": 4, "motivo": "Hay varias maneras de encarar el convento (rezar, cuidar, espiar desde la sombra, ganzuar o forzar, usar el pozo, robar o fotografiar el archivo, cortar o dejar la cámara) y casi todas tienen costo visible. Se pierde por la cámara de D12, que castiga a quien no revisa un marco que nada señala (cada PJ sube un escalón de presión), por tiradas de información cuyo fallo no mueve nada y por D11, donde la escena depende de que alguien se encierre solo sin motivo."},
+    "voz": {"nota": 4, "motivo": "Voseo directo en el texto del Narrador (recordale, usala, describí), cajas en plural y presente de 50-70 palabras, y Julián con su castellano de España constante (hijos, os cuento, BIC). Descuentos: algunas líneas del Narrador son clima y no información (D8: «la piedra del muro está tibia al tacto, como si del otro lado hubiera una sala de máquinas»), varias cajas (D4, D6, D9, D12) terminan en descripción y no en algo que invite a actuar, y los Qué hay mezclan lo que se ve con lo que se tira."},
+    "tono": {"nota": 4, "motivo": "Se construye con objetos concretos y el costo humano con nombre: las huellas de zapatillas de goma de quien sube todas las noches, el cirio todavía tibio, el «¿plan para el sol?» con signo de pregunta que Elías nunca contestó, Inés 1612 y «La madre no duerme. La madre bebe», la manta de la célula de hace nueve años. Silencio, cera y piedra fría funcionan. No llega a 5 porque lo sagrado vaciado se explica a veces en el texto del Narrador («la prueba física de que el convento y la clínica fueron el mismo edificio»), y porque las pistas repiten la misma idea."},
+    "ritmo": {"nota": 3, "motivo": "El orden va de la capilla a la bajada y después a un circuito de galerías y celdas, con variedad real de formatos (rezo, heist, pozo, archivo, horror, trampa tecnológica, salida con perseguidores). Pero no sube la apuesta: lo más tenso (D2, D3) abre la unidad, el medio son tres galerías y un archivo de dato histórico, y la revelación de que Anunciación nunca murió se repite en D1, D4, D6, D7 y D11, cada una con su tirada dif. 2 y sin que ninguna dé una pieza distinta. Las celdas, que son lo más fuerte (D10, D11), quedan al fondo del circuito sin nada que las empuje."},
+    "coherencia": {"nota": 4, "motivo": "Cierra con el canon: 1631, 1512 y 119 años, Inés 1612, seis durmientes menos uno, puerta tapiada de piedra frente a la de ladrillo de la tapia, +1 Peligro por forzar, el ghoul de los cirios a las once, «bajar de día». Las grietas: las marcas de camilla de D12 entran en una pared que D8 declara tapiada de verdad, la célula de Huelin «vigiló la puerta de piedra desde esta celda» sin que la celda dé a la sacristía, y el archivo de 1512 choca con el «convento del siglo XVII» de la página de Málaga que va de contexto."}
+  },
+  "nota_global": 7.4,
+  "defectos": [
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [35, 35],
+      "descripcion": "Ganzúa de D2: «Con fallo, la ganzúa rasca y suena.» No dice qué pasa: ni si cuenta como +1 Peligro (forzar sí lo cuenta, «con o sin éxito»), ni quién oye de día, ni si se puede reintentar. Tampoco dice si, tras ganzuar con éxito, forzar la barra sigue siendo necesario o si basta con el Fuerza + Atletismo dif. 4.",
+      "arreglo": "Escribir el grado: «Con fallo, la ganzúa rasca: los ghouls de abajo lo oyen como un golpe flojo, +1 Peligro si insisten una segunda vez; Julián, si está cerca, se asoma (ver ¿Y si Julián los sorprende?).» Y una línea: «Ganzuar abre la cerradura, no la barra: para pasar hay que forzar o levantarla desde abajo.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [35, 35],
+      "descripcion": "La pieza que más necesita el Plan (la barra que solo se levanta desde abajo) solo se aprende con un éxito de Destreza + Latrocinio dif. 3. La crónica dice «Mirarla de día es lo que necesita la mesa», pero mirarla (Investigación dif. 2) solo da cera fresca y desinfectante; con fallo en la ganzúa la mesa sale sin saber que hay barra. D3 la describe pero solo se ve desde abajo.",
+      "arreglo": "Hacer que mirar bien o apoyar el hombro dé la barra sin tirada (el que empuja siente que algo pesado la traba), y dejar la ganzúa para abrir la cerradura. O decir que la información se obtiene con cualquier éxito en la puerta y que el fallo se puede reintentar a costa de Peligro."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [35, 35],
+      "descripcion": "El «Qué pasa» de D2 es un único párrafo de unas 190 palabras con cuatro tiradas (voz en la piedra, mirar, ganzuar, forzar) y consecuencias encadenadas (ghouls, Julián, dos ghouls en el portón, no hay visita). En mitad de la sesión el Narrador no encuentra la rama que necesita. D7 (línea 99) y D12 (línea 159) sufren lo mismo.",
+      "arreglo": "Romper en viñetas por acción: «Oír la puerta», «Mirarla», «Ganzuarla», «Forzarla», cada una con su dificultad y resultado en una o dos líneas; y mover «las consecuencias de forzar» a una viñeta propia."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [154, 158],
+      "descripcion": "D12 dice que las marcas de la camilla «se pierden contra la pared» y que la camilla «llegó hasta acá y se fue por donde vino», y que los durmientes dados de alta pasan por la celda antes de la calle. Pero D8 (línea 111) fija que la puerta del viejo hospital está «cerrada con piedra hace un siglo y tapiada de verdad». Una camilla no entra por un muro sellado, y por la calle tendría que cruzar el convento delante de Julián (la puerta de servicio de D13 está «siempre trancada por dentro»).",
+      "arreglo": "Decidir el camino y escribirlo: o la camilla entra por la puerta de ladrillo de la tapia de la calle y cruza el callejón hasta D13 por una llave de los ghouls, o hay una segunda puerta sellada que se abre desde el otro lado. Una frase en «Para el Narrador» de D12 y que las marcas vayan hasta ahí, no hasta la pared."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [159, 161],
+      "descripcion": "La cámara de D12 solo se encuentra si alguien revisa el marco, y nada en la caja de lectura ni en el Qué hay lo sugiere. Si nadie lo hace, «la cámara los graba igual: es el fallo»: la Dra. Salas ve sus caras y cada PJ sube un escalón de presión. Es un castigo por no sospechar de una celda sin pista. Además no dice si, con éxito, ya quedaron grabados al entrar (el texto no aclara si la tirada evita algo o solo permite elegir cómo reaccionar).",
+      "arreglo": "Dar un indicio en la caja de lectura (un puntito de luz roja contra el marco, o el olor a plástico nuevo) o permitir una tirada pasiva de Astucia + Consciencia al entrar. Y decir qué cambia con el éxito: «Si la ven antes de cruzar el umbral, no quedan filmados; si la ven después, la grabación existe y Salas la revisa a la mañana.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [159, 159],
+      "descripcion": "«Dejarla y engancharse al cable da, desde acá, el plano de la red de la planta vieja»: no hay tirada ni nombre del oficio que lo hace. Es la pieza de «Datos, Aparatos y Química» y debería haber una tirada de Tecnología con dificultad y qué pasa si falla (aviso a Somnia).",
+      "arreglo": "Agregar «Engancharse al cable: Inteligencia + Tecnología (dif. 2); con éxito, el plano del rack; con fallo, Somnia nota un dispositivo nuevo en la red: +1 Peligro.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [169, 169],
+      "descripcion": "«El auto está si el Peligro de la Célula ya subió; si no, la esquina está vacía.» No hay umbral: «ya subió» respecto de qué. El Narrador tiene que inventar el criterio en vivo y de él dependen los matones, el seguimiento y toda la rama «¿Y si los matones los siguen?».",
+      "arreglo": "Fijar un número o un hecho: «El auto está si el Peligro de la Célula es 2 o más, o si ya forzaron la puerta de D2 o la mesa mató a alguien.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [21, 21],
+      "descripcion": "El día depende de Julián (cinco minutos solos en la capilla, diez más en D13, aparece en D2, D4, D6, D7), pero la página nunca dice dónde está en cada momento ni cuánto dura la visita. Cada fallo lo hace aparecer, así que el Narrador decide a ojo si está cerca. Tampoco hay una regla de cuánto tiempo puede estar la célula adentro antes de que a Julián le llame la atención cuatro personas que no se van. D1 manda «barrer la puerta (D13)», pero D13 es la galería sur y el portón está en D1.",
+      "arreglo": "Una línea en D1 con la ronda de Julián (portón y capilla hasta las once, mesa de D13 hasta la una, barre la puerta cada media hora) y una regla de visita («la célula tiene una hora; a la hora Julián los invita a salir»). Corregir el «(D13)» a «el portón»."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "B",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [61, 62],
+      "descripcion": "La misma revelación (la priora no murió en 1631 y sigue) llega por la lápida de D4 (líneas 61-62), los capiteles de D6 (85), el archivo de D7 (97) y la celda de D11 (145-149), cada una con su Inteligencia + algo dif. 2. En el recorrido se agotan las sorpresas antes de llegar a D11, que es la mejor escena.",
+      "arreglo": "Repartir una pieza distinta en cada una: D4, que hay un cenotafio (nombre ausente); D6, que la figura no envejece (sin explicar por qué); D7, el hospital y el segundo acceso (ya lo hace); D11, que bebe de las novicias. Sacar de D4 la frase «el dato pesa junto al registro del refectorio» y del Narrador de D6 la insistencia."
+    },
+    {
+      "categoria": "AGENCIA",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [147, 147],
+      "descripcion": "D11: la escena de horror depende de que alguien se quede solo adentro con la puerta cerrada, y nada la motiva (la puerta tiene refuerzos del lado de adentro, no hay ventana, sin pista de por qué cerrar). Si nadie lo hace, la mejor escena del convento no ocurre.",
+      "arreglo": "Dar un disparador: la puerta se cierra sola al soltarla, o el que se detiene a traducir la frase con la luz apagada oye la voz sin necesidad de cerrar. Y agregar una salida: si lo sacan de golpe, ¿qué pasa? (pierde el Willpower igual)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [97, 99],
+      "descripcion": "D7: con fallo la mesa puede «fotografiarlos y estudiarlos en el piso de Elías, sin riesgo», pero no hay tirada ni dificultad para ese estudio, así que el fallo se compra gratis. Además «Llevarse los libros da ⚑» antes de saber si Julián los para en la puerta: no dice si el baliza se gana al sacar o al llegar.",
+      "arreglo": "Ponerle una tirada al estudio de las fotos (Inteligencia + Academicismo dif. 3, una noche en casa) y decir que la baliza se gana al cruzar el portón con los libros."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [133, 133],
+      "descripcion": "«La célula del garaje de Huelin vigiló la puerta de piedra desde esta celda durante semanas»: la celda 2 da a la galería este y la puerta de piedra está en la sacristía, junto a la galería oeste. Desde adentro no se ve. La manta se conserva intacta nueve años en una celda que Julián muestra a visitas.",
+      "arreglo": "Cambiar a «vigiló el claustro y la capilla desde esta celda» o «dormía acá mientras vigilaba el convento por turnos», y agregar por qué Julián nunca la tiró (la celda no se muestra)."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [47, 49],
+      "descripcion": "D3 muestra primero las huellas de zapatillas en los peldaños (Qué hay) y después pide Astucia + Investigación dif. 2 para «contar las marcas de cera y las huellas». El Narrador ya las dio sin tirada; el éxito añade solo la hora, que sí vale.",
+      "arreglo": "Quitar las huellas del Qué hay o decir que la tirada es para deducir la rutina (hora y cantidad de cirios), no para ver las huellas."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [111, 111],
+      "descripcion": "D8: «La piedra del muro está tibia al tacto, como si del otro lado hubiera una sala de máquinas» es clima, y va en el texto del Narrador. «cerrada con piedra hace un siglo y tapiada de verdad» repite la idea dos veces. Además la caja de lectura no dice nada del muro del fondo, que es lo único que hay para hacer en la sala.",
+      "arreglo": "Pasar la piedra tibia a la caja de lectura (una frase) y dejar en Qué pasa solo «Es la puerta del viejo hospital, sellada hace un siglo con piedra; la de la calle Gaona es otra»."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [73, 77],
+      "descripcion": "D5: el pitido y las respiraciones se oyen con Consciencia dif. 2 en Qué hay (sin levantar la tapa) y el Narrador repite «los pitidos se oyen desde el brocal sin levantar la tapa». La caja ya dice que el pozo exhala un aliento tibio, y el éxito vuelve a decir «aire tibio».",
+      "arreglo": "Dejar en la caja el aliento tibio, en la tirada solo lo nuevo (desinfectante, pitido, cuántos durmientes) y borrar la repetición del Narrador."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [97, 97],
+      "descripcion": "Los libros de la orden llegan a 1512, pero la página de Málaga del convento (contexto-8) lo llama «convento de clausura del siglo XVII». La lápida (1631) y la firma de la priora desde 1512 no cierran con un convento fundado en el XVII.",
+      "arreglo": "Corregir la página del lugar de Málaga («convento del siglo XVI») o, si la fecha es del edificio actual, decirlo en D7 («reconstruido en el XVII»)."
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [58, 59],
+      "descripcion": "Varias cajas (D4, D6, D9, D12) terminan en una descripción estática («Desde la capilla y la sacristía salen dos puertas bajas que dan acá», «tallado con pájaros… una lámpara apagada») y no en algo que invite a actuar, como la regla de la skill. D4 además menciona las puertas de la capilla y la sacristía, información de plano.",
+      "arreglo": "Cerrar cada una con un movimiento o un sonido: en D4, el eco de una escoba al fondo; en D6, una gota que cae sobre una lápida; en D12, un zumbido de neón que se apaga."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/salas/convento-planta.md",
+      "lineas": [121, 123],
+      "descripcion": "D9: la medalla está «debajo del catre, entre el polvo… a la vista», que se contradice. Y «fundirla pide un banco de trabajo y una noche, sin tirada»: no dice si esa noche es salida (mueve el reloj) ni dónde está el banco (el de Mara está en el garaje, el otro no existe).",
+      "arreglo": "«Debajo del catre, a la vista de quien se agache». Y «fundirla en el banco de Mara es una noche de garaje (cuenta como salida) o en cualquier taller con una tirada de Artesanía dif. 2»."
+    }
+  ],
+  "lo_mejor": "El tono por detalle y por objeto: la lista del «¿plan para el sol?» que Elías nunca contestó, las huellas de zapatillas de goma de quien sube todos los días, el «las novicias se secaban» de la abuela de Julián y el «La madre no duerme. La madre bebe» grabado en la celda de castigo. Julián es un PNJ con voz propia y constante, y los «¿Y si…?» de D1, D3 y D13 prevén las salidas más probables. El pozo de D5 y la sacristía de D2 le dan a la mesa las piezas del Plan en vez de decorado."
+}

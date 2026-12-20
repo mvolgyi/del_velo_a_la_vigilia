@@ -138,7 +138,7 @@ const r = await page.evaluate(async MOD => {
   // Tirada con dados de Desesperación hasta que salga un 1 (máx. 15 intentos).
   const antes = game.messages.size;
   for (let i = 0; i < 15; i++) {
-    await WOD5E.api.Roll({ actor: cazador, data: cazador.system, basicDice: 4, advancedDice: 3, title: "Hendir — Fuerza + Cuerpo a cuerpo", quickRoll: true, difficulty: 2 });
+    await WOD5E.api.Roll({ actor: cazador, data: cazador.system, basicDice: 4, advancedDice: 3, title: "Hendir — Fuerza + Pelea con Armas", quickRoll: true, difficulty: 2 });
     await new Promise(r => setTimeout(r, 300));
     if (game.messages.contents.slice(antes).some(m => m.content.includes("data-dvv-accion"))) break;
   }

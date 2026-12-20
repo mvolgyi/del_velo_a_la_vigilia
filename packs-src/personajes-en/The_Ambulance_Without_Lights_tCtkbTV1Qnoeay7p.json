@@ -1,0 +1,90 @@
+{
+  "_id": "tCtkbTV1Qnoeay7p",
+  "_key": "!actors!tCtkbTV1Qnoeay7p",
+  "name": "The Ambulance Without Lights",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/ambulancia-somnia.webp",
+  "folder": "SBb8tzJiywySVLxM",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "The Ambulance Without Lights",
+    "actorLink": false,
+    "disposition": 0,
+    "width": 2,
+    "height": 4,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/ambulancia-somnia.webp",
+      "fit": "contain"
+    },
+    "displayName": 30,
+    "lockRotation": false
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Vehicle · 4 seats"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 0
+      },
+      "social": {
+        "value": 0
+      },
+      "mental": {
+        "value": 0
+      }
+    },
+    "exceptionaldicepools": {},
+    "health": {
+      "max": 10,
+      "value": 10,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 0,
+      "value": 0,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 0,
+      "strongest": 0
+    },
+    "description": "<p>A white Mercedes Sprinter marked “Somnia Medical Transport,” its emergency lights disconnected and its rear windows frosted. It leaves the loading dock at 3 a.m. with a sleeper strapped to the gurney. Up front, the driver and a companion; in back, the gurney and two folding seats.</p><p><strong>Patient compartment:</strong> a gurney with restraint straps, an oxygen tank, unlabeled sedative vials in a locked drawer, and a full emergency kit (heals 1 Superficial damage to whoever uses it with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine</a>, once per scene).</p><p><strong>Glove compartment:</strong> a route sheet with addresses downtown, among them a back door next to the Atarazanas Market.</p><table class=\"dvv-ficha\"><tbody><tr><th>Seats</th><td>4</td></tr><tr><th>Structure</th><td>10</td></tr><tr><th>Handling</th><td>-1</td></tr><tr><th>Armor</th><td>0</td></tr><tr><th>Speed</th><td>slow</td></tr></tbody></table>",
+    "privatenotes": "<p><strong>Hidden</strong> until the cell watches the loading dock at night or asks about the early-morning departures. Reveal it when it leaves at three.</p><p>It's driven by a @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} in an EMT uniform. The keys stay in the ignition while they load; the rear door only opens from outside.</p><p>Tailing it unnoticed: a contest of <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.drive\" data-dificultad=\"0\" data-label=\"Wits + Drive\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Drive</a> against the driver's Wits + Awareness. It takes the “discharged” sleepers to a back door downtown, near the Atarazanas Market (see that location). Intercepting it and getting the sleeper out alive is a good opportunity to gain +1 Faith.</p><p>It's heavy: it deals +3 when ramming another car, but in the downtown alleys it takes an additional −2.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "vehiculo",
+      "vehiculo": {
+        "id": "ambulancia-somnia",
+        "tipo": "ambulancia",
+        "plazas": 4,
+        "estructura": 10,
+        "maniobra": -1,
+        "blindaje": 0,
+        "velocidad": "lenta",
+        "ancho": 2,
+        "largo": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

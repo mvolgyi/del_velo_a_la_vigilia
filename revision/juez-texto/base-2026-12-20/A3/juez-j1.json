@@ -1,0 +1,282 @@
+{
+  "unidad": "A3",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {
+      "nota": 3,
+      "motivo": "Las salas B1-B12 y E1-E6 se corren bien (Qué hay / Qué pasa / Para el Narrador, la mayoría de las tiradas con dificultad y un efecto). Pero el clímax, que es lo que pesa, deja al Narrador improvisando seis cosas grandes: la escala del reloj de 6 rondas contra todo lo que tiene que pasar, cómo se destruye a Marcos («margen 5+»), el trato de Sor Anunciación (sólo vive en Dramatis personae), la tirada y el fracaso de la Encrucijada III, cuántos durmientes salen según qué, y cómo se nota el Plan. Muchas tiradas no dicen qué da el fallo (carga, sostén, desconexión, Osario, escalera). Un 3 raso."
+    },
+    "agencia": {
+      "nota": 3,
+      "motivo": "Hay decisiones reales en la bajada (dos entradas, aislar el rack o arrancar los cables, atajo por la sala de máquinas, apagar las luces, quemar el laboratorio, dejar la barra puesta o sacarla). En el clímax la agencia se estrecha: Elías cae en las dos ramas, la elección de la huida es un binario con reloj de «cinco segundos», el final de la huida se narra como hecho («Salen a tropiezos... justo cuando los primeros rayos...») y no hay ningún «¿Y si...?» en toda la unidad (no se prevé que alguien quede abajo, que Marcos sobreviva, que se rechace el trato, que Elías no baje). El Limpiador resuelve por conocimiento propio casi todo el camino y el Guardia no tiene nada que hacer."
+    },
+    "voz": {
+      "nota": 3,
+      "motivo": "Las salas están bien: voseo directo («revelalo», «dejalo», «pedí», «sumá»), cajas en plural y presente, sensoriales, que no deciden por la mesa (algunos juicios del texto: «obscena», «por fin a calle»). La página del Acto 3 es la floja: arranca con prosa de novela («el clímax absoluto... se forjan como Cazadores a través del trauma y la acción»), mezcla «decidís» con «Si decides», «te conviertes», «mueres», y comenta el significado de la escena en vez de dar información (el 'argumento definitivo de que la Fe y el Despertar son reales')."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "Por acumulación de detalle propio: la baldosa floja, los palitos de a cinco que cuenta quien estaba atado en la camilla, el cordón de rosario en el clavo, la silla plegable y el termo, el ghoul que juega con el celular, la mochila con parche de club, el cartel «Prohibido apagar», el tibio del suelo sin caldera. Horror médico y gótico a la vez, bien construido. Resta: la página del Acto 3 se apoya en adjetivos genéricos («pesadilla de piedra medieval», «atrocidad biológica», «monstruosa»), los seis durmientes de la escena central no tienen nombre ni pulsera (la guía y el canon dicen que los tienen) y el sacrificio de Elías viene con una moraleja ya escrita."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "Hay escalada reconocible (bajada sigilosa, osario, cámara, Marcos, Elías, Encrucijada III, huida) y variedad (sigilo, exploración, combate, dilema). Pero la escena clave, E4, concentra combate, despertar de Anunciación, Gesto, Encrucijada III y balizas en un solo párrafo, mientras B4, B5 y B10 (contenido del Acto 1 o del Interludio) tienen más texto que la huida, y el reloj de 6 rondas no deja que nada de esto respire. No hay una pausa prevista entre el Gesto y la Encrucijada ni entre ésta y la huida."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "Casi todo cierra con el canon (reloj de 6/8 rondas, dos entradas y huida por el pasillo lateral, Mara y su mochila, cuatro esqueletos más Elías = cinco). Hay varias inconsistencias que el Narrador puede salvar pero que se notan: Marcos entra en tres momentos distintos (antes de desconectar / al tercer durmiente / ya esperando en el osario), la palanca de B12 está del lado equivocado de la puerta, hay dos puertas de piedra y no queda claro cuál se sostiene, la libreta de B6 no da lo que el Acto 2 le atribuye, E1 cuelga la barra de la sacristía contra lo que dice el Acto 2, E4 sólo prevé seis durmientes, el Acto 3 llama «baliza definitiva» a lo que el canon dice que no decide el final."
+    }
+  },
+  "nota_global": 5.9,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [56, 66],
+      "descripcion": "El reloj del amanecer no tiene escala. «Quedan 6 rondas para que salga el sol» desde el primer durmiente desconectado, y en esas 6 rondas tienen que caber: desconectar hasta seis camillas, la pelea con Marcos, el despertar de Anunciación, el Gesto, la Encrucijada III, el dilema de Salas y subir por E6, B12, B9/B8, B3, B2, B1 hasta el muelle, con uno cargando a un durmiente. La página no dice cuánto cuesta cada tramo en rondas, cuántas rondas lleva desconectar a uno, ni qué pasa al llegar a 0 con gente abajo («sigue a oscuras con ellos»: ¿y entonces?). Tal como está, o el reloj no importa o nadie sale. Tampoco se aclara si «turno extra» (sostener) y «cinco segundos» (elegir) son rondas del reloj.",
+      "arreglo": "Fijar una escala: p. ej. desconectar un durmiente = 1 ronda de una persona (varias pueden trabajar a la vez), la subida por E6-B12 = 2 rondas, B9/B8-B3-B2-B1 = 1 ronda por tramo (+1 con carga), y que el reloj sólo baje en el momento en que Marcos es un problema; o separar dos relojes (desconexión / huida) con 6 rondas útiles cada uno. Escribir qué pasa en 0 con alguien abajo (p. ej. Marcos y los ghouls siguen y el sol llega a B1: quien quede en la planta vieja gana una ronda por cada tarea que se queda sin cumplir; o muere) y unificar «turno», «ronda» y «segundos»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [17, 17],
+      "descripcion": "«Cuántos durmientes sacan con vida: seis camillas, o cinco...» es la primera de las tres cosas que se ganan o se pierden, y no hay ninguna regla que convierta lo que hace la célula en ese número. Hay un solo cargador previsto («Alguien carga») y la huida deja a los demás sin destino. E4 pide Medicina dif. 2 para desconectar «sin provocarle un shock» pero no dice qué es el shock (¿daño? ¿muerte? ¿lo vuelve inmovible?) ni qué da el fallo. B11 menciona una camilla de arrastre sólo como idea del Plan. Nadie dice cuántos puede sacar cada medio (carga a pulso, camilla de arrastre, durmientes que despiertan solos) ni qué pasa con los que quedan.",
+      "arreglo": "Dar una tabla corta: cada durmiente desconectado que llega a B1 con vida cuenta; carga a pulso = 1 por cargador (más con Compuesto A o camilla de arrastre, que sale de B11), cada desconexión fallada = el durmiente queda en shock (se cuenta como carga doble o se pierde). Decir qué pasa con los que se quedan (Somnia los traslada, Anunciación los sigue usando) y qué le sigue al Epílogo con cada cifra."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [15, 15],
+      "descripcion": "«Sor Anunciación no se vence» (y el brief/canon: «ofrece un trato») es la promesa de la unidad, pero ninguna de las tres páginas dice qué trato ofrece, cuándo lo ofrece ni qué puede contestar la mesa. E4 sólo manda: «Ofrecé su trato monstruoso antes de que la mesa se suicide». Los términos viven fuera de la unidad (Dramatis personae: «Se van a llevar a su amigo... Nadie más viene a 'donar' este año...»), y ahí tampoco queda claro si los durmientes salen con ellos, si el «amigo» es Elías, si hay precio o si es una amenaza. Tampoco se dice qué hace ella al despertar si nadie ofrece nada ni dónde cae su trato en la secuencia Marcos → Gesto → Encrucijada III → huida.",
+      "arreglo": "Un recuadro «El trato de Sor Anunciación» en E4: cuándo lo ofrece (después del Gesto, con Elías caído), qué da (la salida de la célula y de los durmientes que ya estén desconectados, sin perseguirlos), qué pide (que no se destruya el relicario, que dejen los otros en las vías, un nombre, un durmiente), qué pasa si aceptan, regatean o se niegan, y qué hace si la mesa la ataca."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [23, 31],
+      "descripcion": "El brief pide que las ventajas de cada enfoque del Plan «se noten», y no aparecen en ninguna de las tres páginas (la 56 dice sólo «las ventajas del Plan están en el Acto 2»). Fuego, Fe y Sacrificio («la puerta de piedra aguanta un turno más sin tirada»), Datos, Aparatos y Química («alarmas no suenan y los ghouls llegan dos rondas tarde, entren por donde entren»), Nuestra Propia Arma («carga a un durmiente sin tirada» y «aguanta a Marcos cuerpo a cuerpo sin retroceder») y el detector terminado de Mara («oye venir a Marcos una ronda antes») no están en E2, E3, E4, E6 ni B7. Peor: E6 y B12 piden Fuerza + Atletismo dif. 3 y Resistencia + Atletismo para sostener y cargar, justo lo que el Acto 2 dice que esas ventajas ahorran, y la sacristía no menciona que romper la barra (Acto 2: Fuerza + Atletismo dif. 4) alerta a los ghouls. Hoy, jugar sin plan o con plan se juega igual salvo la cifra 6/8.",
+      "arreglo": "En cada sala donde se aplica, una línea: «Con Fuego, Fe y Sacrificio, sostener cuesta un turno sin tirada» (E6/B12); «con Datos, Aparatos y Química los ghouls de E2 llegan a la cámara dos rondas después de que suene la radio» (E2/E4); «quien lleva el detector oye venir a Marcos una ronda antes» (E3/E4); «el que se inyectó carga sin tirada» (E6). Y una caja «Lo que cambió el Plan» en la página del Acto 3 que las junte."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [21, 21],
+      "descripcion": "Marcos es el antagonista que sí se puede destruir y la página no da cómo se corre la pelea ni cómo se gana. «Con fuego, con el sol o con una estaca en el corazón (margen 5+)»: ¿margen de qué tirada, de cuántos éxitos, contra quién? ¿Cómo entra el sol a una cripta, si el reloj sólo lo trae a la calle? «Si el plan fue bueno (el rack aislado, molotovs preparados, alguien en el pozo del claustro)» nombra un pozo del claustro que aparece sólo acá y que el Plan del Acto 2 no incluye. Tampoco se dice qué quiere Marcos en la pelea (E3: «prefiere cazarlos»), cómo pelea (el canon: «no corre: camina»; la página: «pelea frenética»), cuándo huye ni qué hace al quemarse; el diálogo de Dramatis personae es lo único que le da voz.",
+      "arreglo": "Un bloque «Marcos en la cripta»: objetivo (jugar, no matar, hasta que lo humillan), cómo pelea (camina, agarra, susurra; sólo golpea a quien tiene a mano), qué lo daña de verdad (bengala/molotov: retrocede 1 ronda; llama sostenida o estaca con 5 éxitos o más en la tirada de ataque: destruido), cuándo huye (a 0 de Salud o con fuego en la cara dos veces) y cómo se logra «con el sol» (si lo arrastran hasta la escalera de B12 durante las últimas rondas). Quitar o definir el pozo del claustro."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "A",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [46, 51],
+      "descripcion": "La Encrucijada III, el clímax emocional que el brief pide, no tiene mecánica. «Tirando con dados de Desesperación» no dice qué reserva, qué dificultad ni qué da el fallo. El Destello y la Marca se dan por un «Crítico con dados de Desesperación» (¿un crítico desastroso? ¿Extralimitación, que la guía lista como término?) o por «daño agravado grave» o por «pelear mano a mano con el Compuesto A en las venas»: tres disparadores sin tirada, sin resultado y sin qué le pasa al jugador que se arroja y no saca nada. «Sobrevive a heridas que deberían haberlo matado» es una decisión de supervivencia que la página toma por la mesa.",
+      "arreglo": "Una tirada por gesto: «Resolución + Ocultismo (dif. 3), con N dados de Desesperación. Éxito: el gesto sale y cuesta Salud. Crítico: el Destello/la Marca. Fallo: el gesto sale pero sube el Peligro y cuesta una Piedra de Toque (o un durmiente). Desastre: Extralimitación». Aclarar que cada jugador elige su gesto y que sólo la ficción dice si cuenta."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "A",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [64, 66],
+      "descripcion": "El final está escrito como hecho: «Salen a tropiezos por la puerta trasera de Somnia Biotech justo cuando los primeros rayos del amanecer golpean el asfalto. Están heridos, manchados de sangre y Elías probablemente esté muerto, pero están vivos». E6 repite «Salen a tropiezos... justo cuando los primeros rayos del sol golpean el asfalto». Nada prevé que el reloj llegue a 0 con alguien abajo, que muera un PJ, que Marcos siga en pie, que Salas los intercepte o que los matones esperen en el muelle (E6 sólo lo prevé si el rack no se aisló). Es la salida de la crónica y sólo tiene el camino feliz, justo donde el texto pretende que el final no se sienta escrito (línea 15).",
+      "arreglo": "Reemplazar el párrafo por una tabla «Cómo termina la noche»: salen a tiempo (lo que ya está), salen con alguien atrás (qué pasa con él: Somnia lo recoge / lo marca Anunciación / el sol), no salen (Marcos los alcanza en B1: dónde, y cuánto vale un sacrificio), Elías vivo. Agregar un «¿Y si...?» por cada una."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [36, 36],
+      "descripcion": "Tres versiones de cuándo irrumpe Marcos: Acto 3 (línea 36): «Antes de que puedan desconectar a las víctimas»; E3 (salas/cripta.md 42): «cuando la célula empieza a desconectar a los durmientes... o antes si alguien se demora en el osario»; E4 (55): «Al tercer durmiente desconectado». Además el reloj arranca al primer durmiente (E4 57), así que la diferencia vale entre 0 y 2 durmientes y varias rondas. E2 (27, 29) trata a Marcos como alguien que «baja» y que «llega en tres turnos» si suena la radio, pero E3 lo pone ya abajo, esperando entre los huesos.",
+      "arreglo": "Elegir una regla y repetirla: «Marcos irrumpe cuando se desconecta el tercer durmiente o cuando suena la radio de E2, lo que pase primero; si alguien se demora más de N rondas en E3, antes». Quitar «baja» de E2 y decir que la radio sirve para saber que ya sospecha."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "lineas": [142, 153],
+      "descripcion": "La geografía de la bajada no cierra. B12 es «detrás de la puerta de piedra» una escalera que baja «a la cripta (otro mapa)», pero no dice a qué sala (¿E6? ¿E2?). E6 es «el pasillo lateral» que sube a la planta vieja y tiene su propia puerta de piedra que «se abre hacia la cámara». E1 es la escalera de la sacristía. Entonces hay tres puertas de piedra y dos escaleras, y el Acto 3 («bloqueando la puerta de piedra a pura fuerza de voluntad»), B12 y E6 asignan «alguien sostiene» a puertas distintas sin decirlo. Tampoco se aclara si quien baja por la planta vieja pasa por E2 (ghouls, radio) y E3 (osario, aparato de Mara, Marcos) o cae directo en E4, con lo que la mochila de Mara, +1 Método, y la antecámara serían sólo para quien entra por el convento. El Acto 3 sólo describe el Descenso por la planta vieja.",
+      "arreglo": "Agregar una línea de conexiones a cada sala (p. ej. «B12 baja a E6; E6 da a E4; E4 se abre a E2 y E5; E2 sube a E1»). Poner a cada puerta su nombre (puerta de la planta vieja / puerta de la cámara / puerta de la sacristía) y decir cuál se sostiene. Dar qué ve y qué se salta cada ruta (E2, E3 por la planta vieja: opcional)."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "lineas": [149, 151],
+      "descripcion": "La puerta de piedra de B12 «está cerrada desde abajo», y en el Acto 3 «se abre si el rack está aislado o si el Limpiador conoce la palanca escondida detrás de la columna». Pero la columna (y el puesto del ghoul) están en la sala B12, es decir, detrás de la puerta: no se puede accionar desde B9. Y como el Limpiador es un PJ, la palanca hace innecesario aislar el rack para abrir la puerta, que es justo el esfuerzo que el Plan premia. Resultado: la primera parada del plan (B7) no abre nada que no se abra ya.",
+      "arreglo": "Poner la palanca del lado de B9 (junto al charco, tras la cera y los pétalos) o decir que la puerta la abre el ghoul de abajo y que aislar el rack deja la puerta sin alimentación eléctrica; y que sin rack aislado y sin el Limpiador haya que romperla con ruido (Fuerza + Atletismo, dif. 4)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [40, 44],
+      "descripcion": "Elías se da por presente sin decir por qué entra. El Acto 2 (canon) dice que Elías no entra a la torre ni a Somnia, y que de día no sale; el Acto 3 no justifica que baje, ni cuándo se les une, y E3 (44) sólo dice «Si Elías bajó con ellos». Todo el tramo Gesto → Encrucijada III cuelga de él («Con Elías caído, los jugadores quedan solos»). Si no baja, o si baja y no cae, no hay página: no se dice cómo se dispara la Encrucijada ni qué hace el Narrador con el Gesto. Su regla de sangre (canon: «nunca se baja a la cripta sin un plan para el amanecer») sería la razón obvia y no aparece.",
+      "arreglo": "Una línea al inicio: «Elías baja si hay plan (su regla): los espera en el coche hasta que la célula cierra el plan, y entra detrás con la bengala; si no hay plan, no baja». Y «¿Y si Elías no baja?»: el Gesto lo hace un PNJ o un PJ con la Piedra de Toque más expuesta, o se salta con Anunciación frente a ellos. «¿Y si sobrevive?»: con la rama «Heraldos responden», cuánto le queda."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [42, 51],
+      "descripcion": "El sentido de la escena se decide en el texto, y se contradice. Si los Heraldos no responden, «Elías cae, demostrando el argumento brutal de la Quimera: nadie del cielo vendrá a salvarte»; pero el Destello (49) y la Marca dan igual baliza «los Heraldos lo tocan ahí mismo: un instante de Segunda Vista» en esa rama. Si responden, Elías muere «siendo el argumento definitivo de que la Fe y el Despertar son reales». En las dos ramas el texto pone la moraleja en vez de dejar que la mesa la saque, que es lo que pide el brief («el sacrificio de Elías es de ellos, no un espectáculo»).",
+      "arreglo": "Sacar «argumento definitivo» y «argumento brutal» y describir el hecho. Condicionar el Destello: «si los Heraldos respondieron, el Destello es una respuesta; si no, es lo que hace un cazador sin ayuda, y ese vacío es lo que lo hace caro»."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "B",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [55, 55],
+      "descripcion": "Los motivos de las balizas dicen «El Destello: baliza definitiva de Imbuido» y «La Marca: baliza definitiva de Quimera». El canon fija que las balizas no deciden el final y que el Epílogo es elección del jugador; «definitiva» y los nombres de camino (Imbuido, Quimera) las convierten en una sentencia, y «Quimera» además es otra cosa en la crónica (los voluntarios injertados de Salas).",
+      "arreglo": "Motivos neutros: «El Destello: se arrojó a proteger a otro» y «La Marca: sobrevivió con el Compuesto A en las venas»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [47, 55],
+      "descripcion": "Los seis durmientes son seis camillas sin nombre, sin pulsera, sin edad. La guía de estilo dice «los durmientes tienen pulsera y cama», y el canon deja abierto para el Acto 3 dónde están Carmen Fajardo Gil, Antonio Ruiz Medina e Iván Sotelo Ramos; la unidad no lo resuelve (B6 sólo habla de «tres nombres» sin darlos). La mesa tiene que decidir a quién carga o a quién deja con seis cuerpos anónimos: es justo el costo humano que el tono pide. Además E4 fija seis tokens y «seis camillas» en la caja de lectura y no prevé el caso de cinco (reloj de la Vigilia cumplido), que sí dice el Acto 3 (línea 17).",
+      "arreglo": "Seis pulseras con código y una línea por camilla (quién parece ser: una enfermera de la Alameda, el hombre de la estación, un chico con auriculares, etc.), y dos de ellas con los nombres del libro de visitas. Agregar: «Si el reloj se cumplió, ocultá un token: la caja dice 'cinco camillas' y una está vacía con la vía colgando»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [23, 31],
+      "descripcion": "El Guardia no tiene nada que hacer: «Va en punta, asegurando el perímetro... revisando las esquinas con la linterna» no es una acción con tirada ni resultado, mientras el Informático (B7, E2), el Doctorando (B5, B11, E3, E4, E5) y el Limpiador (B1, B2, B3, B8, B9, B12, E1) tienen tiradas y efectos. «Sostener» es la tarea que le tocaría y no se le asigna. Además el Limpiador sabe casi todo el camino sin tirada (baldosas, puntos ciegos, palanca, peldaños), incluso los del convento (E1), donde no trabaja.",
+      "arreglo": "Darle al Guardia un papel con resultado: abrir B2/B12 con la armas o la Fuerza, ser quien sostiene (Fuerza + Atletismo) o quien sale en punta en E2 con Armas de Fuego (sorprender a los ghouls). Para el Limpiador, limitar el conocimiento al ala vieja de Somnia y pedir una tirada de Consciencia en E1."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [11, 12],
+      "descripcion": "La página del clímax abre con prosa de novela en vez de la línea de situación (dónde, cuándo, tipo de escena) que la guía pide: «El Acto 3 es el clímax absoluto. Aquí es donde los cuatro personajes dejan de ser civiles asustados y se forjan como Cazadores a través del trauma y la acción». El mismo registro se repite: «pesadilla de piedra medieval», «Es el traductor del horror», «una pelea frenética», «gritándole a un cielo que lleva nueve años mudo». Y el voseo se rompe: «Si decides», «te conviertes en un arma, o mueres esperando» (43, 44), frente al «decidís» de la línea 15.",
+      "arreglo": "Línea de situación: «Dónde y cuándo. Cripta bajo el convento y la planta vieja de Somnia, de noche, la hora que fijó el Plan. Qué se juega. Una sesión larga: bajada, relicario, Marcos, Gesto, Encrucijada III y huida». Pasar a voseo («Si decidís», «El Doctorando traduce») y sacar los adjetivos."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "B",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [62, 63],
+      "descripcion": "«Alguien elige» es un binario forzado: «¿Salvan el disco duro... o salvan los viales...?», con «cinco segundos», «dejando que el resto arda». No se prevé llevarse los dos con un costo, quemarlo todo, dejar la elección a Salas, capturarla ni que el reloj haya agotado el tiempo. E5 (68) repite el binario. «Cinco segundos» (¿reales, en la mesa?) choca con las rondas del reloj. El Acto 3 dice antes (18) que los objetivos son tres cosas que se llevan («el disco duro..., los viales, el aparato de Mara, la llave»), así que también hay incoherencia con la lista.",
+      "arreglo": "«Llevarse uno cuesta una acción; los dos, dos rondas más de reloj y alguien con Medicina o Tecnología». Quitar «cinco segundos» y poner «una ronda». Prever el tercer camino (quemar todo con Salas dentro / negociar con ella) y alinear la lista de la línea 18."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [53, 57],
+      "descripcion": "E4, la escena que sostiene la unidad, es la más comprimida: un único párrafo («Qué pasa», línea 55) junta desconexión, llegada de Marcos, combate, despertar de Anunciación, Gesto de Elías, Encrucijada III y las dos balizas, sin separar fases ni decir cuántas rondas dura cada una. Al mismo tiempo B4, B5 y B10 (que sirven al Acto 1 y al Interludio) y B6 ocupan más texto que la huida, y no hay pausa prevista entre el Gesto, la Encrucijada y la huida.",
+      "arreglo": "Dividir E4 en cuatro fases con subtítulos en negrita (Desconectar / Marcos / Gesto / Después), cada una con su disparador, su mecánica y su salida. Acortar B4, B5 y B10 a lo necesario del Acto 3."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "lineas": [77, 77],
+      "descripcion": "El Acto 2 (sección 5) dice que la próxima transferencia a continuidad aparece «en la libreta del consultorio 3 de la planta vieja (B6)», pero B6 sólo da «una lista de tres nombres con la palabra 'continuidad' al lado»: ni fecha, ni «transferencia», ni los nombres (que el canon fija: Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos). La libreta tampoco aclara que el reloj de la Vigilia ya corre. El baliza dice «Descifrar» y el texto «Llevarse la libreta», acciones distintas.",
+      "arreglo": "Agregar en B6: los tres nombres, una fecha o «próxima transferencia» y la nota de que uno ya fue «transferido». Alinear el motivo de la baliza con la acción («Llevarse y leer la libreta»)."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [14, 18],
+      "descripcion": "E1 dice que la barra de la puerta de arriba «cuelga de sus ganchos» y que quien baje «debe decidir si la deja puesta o la saca». El Acto 2 (y la sacristía D2) dicen que la barra «sólo se levanta desde abajo», que hay que romperla (Fuerza + Atletismo dif. 4, con los ghouls oyendo) o mandar a alguien primero por la planta vieja. La escena de la cripta supone la puerta ya franqueada sin decir cómo, y pierde el costo (el ruido) que el Acto 2 le da a esa ruta.",
+      "arreglo": "En E1: «Si rompieron la barra, la tirada de ruido del Acto 2 ya alertó a los ghouls de E2; si alguien la levantó desde la planta vieja, está colgada». Y la elección «dejarla o sacarla» se aplica sólo a este segundo caso."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/05-acto-3.md",
+      "lineas": [9, 12],
+      "descripcion": "No dice a qué hora baja la célula ni a qué hora sale el sol. El Plan de Elías (Acto 2) pide «una hora y un nombre para cada tarea»; el Acto 3 no recoge esa hora. B2 (31) deja un cuaderno con «Marcos baja a la puerta de piedra todas las noches a las 3:00» y el pie de «si los PJs lo leen en el Acto 1, ya tienen el horario para el Acto 3», pero el Acto 3 no usa ese horario (ni E3, que pone a Marcos esperando en el osario), así que la pista queda huérfana.",
+      "arreglo": "Línea de situación con hora de bajada (la del Plan), hora del amanecer en Málaga en esa fecha y qué cambia si bajan antes o después de las 3:00 (Marcos en el osario o en la puerta)."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [80, 80],
+      "descripcion": "Las tres tareas de la huida están mal planteadas. «Alguien sostiene»: Fuerza + Atletismo dif. 3 «y el resto de su Voluntad» no dice qué da el éxito, qué da el fallo ni qué es «el resto» (¿gasta toda la Fuerza de Voluntad? ¿cuánto dura?). «Alguien carga»: Resistencia + Atletismo con dificultad 0 no dice cuántos éxitos hacen falta, qué da cada uno ni qué pasa si fracasa. Lo mismo en el Acto 3 (60-61) y B12 (151).",
+      "arreglo": "Sostener: «éxito = un turno por éxito más uno; fallo = la puerta cede en la ronda siguiente y quien sostiene queda herido; Voluntad: gastar 1 punto cuenta un éxito». Cargar: «3 éxitos para llegar a B1; con menos, se avanza un tramo por éxito y se pierde una ronda; con fallo, se cae y el durmiente sufre daño»."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "lineas": [149, 151],
+      "descripcion": "Varias tiradas de la bajada no dicen qué da el fallo, y el Narrador queda improvisando justo en las salas de más tensión: B1 (esquivar la baldosa, dif. 1), B2 (Sigilo dif. 2 en el punto ciego), B3 (Investigación dif. 2), B6 (Latrocinio: «o forzarlo con ruido»), B8 (Sigilo para pasar al ghoul), E1 (Sigilo por cabeza), E3 (Medicina) y E4 (desconexión). Sólo B7 y B9/B10 dicen qué pasa con el fallo (Peligro +1, alarma).",
+      "arreglo": "Una frase de fallo en cada una: «Con fallo, la baldosa cruje y el matón de B2 sale a mirar», «con fallo, el ghoul despierta con un token en la caldera», etc. Usar la escala ya presente: +1 Peligro, ruido que adelanta a Marcos una ronda."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [82, 82],
+      "descripcion": "E6 pone un matón «de turno en el muelle» sólo si no se aisló el rack; B2 (29) deja al matón haciendo la ronda en el vestíbulo, y revelable «si los PJs entran sin plan», y B1 dice que la salida está «a pocos metros». No queda claro cuántos matones hay (¿el mismo?), dónde espera durante la huida ni si cuenta como encuentro de la huida o del descenso.",
+      "arreglo": "Un matón (el de B2) que durante la huida está en B2 si el rack sigue en pie o fue llamado al muelle; decir cuánto cuesta pasarlo (Sigilo, dif. 3, o pelea) y si Marcos lo alcanza."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "lineas": [151, 151],
+      "descripcion": "Los tres costos de la huida aparecen en cuatro lugares (Acto 3 58-62, B12 151, E6 80, B9 116 y E5 68) con pequeñas diferencias (sostener la puerta «un turno extra» / «un turno» / con dif. 3; cargar «escaleras arriba» / «por la escalera hasta la calle»), y el botón de baliza del dilema de Salas está duplicado en el Acto 3 (63) y E5 (68), igual que «Aislar el rack» en el Acto 3 (28) y B7 (89): riesgo de dar +1 dos veces.",
+      "arreglo": "Un solo lugar para las reglas (E6) y las demás páginas lo remiten; un solo botón de baliza por acción."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [63, 63],
+      "descripcion": "«luz blanca, clínica, obscena»: «obscena» es un juicio del texto sobre la escena, que la guía prohíbe como apoyo (los adjetivos de valor). Lo mismo, más leve, en E6 (75): «huele, por fin, a calle», que dice lo que sienten los PJ.",
+      "arreglo": "«luz blanca de escritorio, con una mosca muerta en el vidrio» (algo concreto) y «huele a calle: gasoil, humedad de acera»."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "lineas": [126, 126],
+      "descripcion": "B10 dice que los pacientes con diagnóstico de «sueño profundo» desaparecen «siempre de a tres», pero el canon y el Acto 2 sacan de la cripta un durmiente por transferencia a continuidad (seis camillas, cinco tras la transferencia). El «de a tres» confunde con los tres voluntarios (Quimeras).",
+      "arreglo": "«desaparecen del registro cada pocos años, de a uno» o aclarar que la serie son tres transferencias."
+    },
+    {
+      "categoria": "COHERENCIA",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "lineas": [136, 138],
+      "descripcion": "B11: «Las linternas de cabeza... eliminan penalizaciones por oscuridad en la cripta», pero ninguna sala de la cripta fija penalizaciones por oscuridad (E1 tiene un cirio, E2 un resplandor, E4 una luz fría). Y arruinar el anticoagulante hace que «la cripta va a tener problemas en pocos días», sin efecto en la noche del Acto 3 y con riesgo para los propios durmientes.",
+      "arreglo": "Dar la oscuridad en E2/E3/E6 (p. ej. -1 dado a Consciencia sin linterna) y hacer que cortar las tubuladuras tape las vías en 3 rondas, con el costo (los durmientes sufren)."
+    },
+    {
+      "categoria": "COHERENCIA",
+      "severidad": "C",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [66, 70],
+      "descripcion": "La Dra. Salas está sola en un laboratorio detrás de una heladera, con la cámara ocupada por una pelea con Marcos y un ritual, y «huye por el pasillo lateral»: la misma vía de la huida de la célula, sin decir qué pasa si se cruzan. Tampoco se explica por qué está en la cripta esa noche (canon: va a Martiricos los martes y viernes).",
+      "arreglo": "Fijar por qué está (esperando la transferencia) y qué pasa con ella en la huida: se cruza en E6, o se va por la sacristía."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/salas/cripta.md",
+      "lineas": [40, 42],
+      "descripcion": "La mochila de Mara da +1 Método y «un aparato a medio terminar», que el Acto 3 (18) lista entre lo que «se llevan». No se dice para qué sirve ni si se puede terminar. El canon aclara que es otro aparato que el del garaje, pero la página no ayuda a diferenciarlos.",
+      "arreglo": "Una línea: «No funciona sin la pieza que falta; si lo llevan a casa, Elías lo reconoce y no dice nada»."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-vieja.md",
+      "lineas": [57, 67],
+      "descripcion": "B5 cierra con «El recetario es una buena pieza para el corcho de Elías en el Interludio» y B4 y B10 hablan más de Acto 1 e Interludio que del Acto 3. El Narrador que corre el clímax tiene que apartar cada vez qué parte de la sala es del acto actual (B2: «En el Acto 1 el matón no está»).",
+      "arreglo": "Separar en cada sala un bloque «Acto 3» breve en negrita al final de «Qué pasa»."
+    }
+  ],
+  "lo_mejor": "Las salas de la planta vieja y de la cripta: cada una tiene su caja de lectura sensorial y un detalle propio que hace pesar la escena (la baldosa floja que sólo conoce el Limpiador, los palitos de a cinco rayados desde la camilla, la mochila de Mara con parche de club de fútbol, la silla plegable y el termo del ghoul, el suelo tibio donde no hay caldera, el cartel «Prohibido apagar»). Las notas «Para el Narrador» de B7 y E3 son consejos de colega («No lo describas como sangre: dejalo para la cripta», «Dale un momento en silencio antes de que Marcos aparezca») y las tiradas, cuando están, traen dificultad y consecuencia."
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "kzgzyqqlqknxp4FK",
+  "_key": "!items!kzgzyqqlqknxp4FK",
+  "name": "Active Overdrive",
+  "type": "condition",
+  "img": "icons/svg/lightning.svg",
+  "folder": "6usSnsq06I0UhvAh",
+  "sort": 0,
+  "system": {
+    "description": "<p>For the scene: <strong>acts first every turn</strong> (ties with real Celerity: compare Dexterity) and <strong>+2 dice to Dexterity-based pools</strong>. When the scene ends, apply <em>Overdrive Crash</em> (unless they have <em>Soft Landing</em>).</p>",
+    "macroid": "",
+    "bonuses": [
+      {
+        "source": "Overdrive",
+        "value": "2",
+        "paths": [
+          "attributes.dexterity"
+        ],
+        "displayWhenInactive": false,
+        "activeWhen": {
+          "check": "always",
+          "path": "",
+          "value": ""
+        }
+      }
+    ],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "sobremarcha-activa",
+      "camino": "gen2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

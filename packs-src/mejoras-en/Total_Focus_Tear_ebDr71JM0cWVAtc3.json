@@ -1,0 +1,39 @@
+{
+  "_id": "ebDr71JM0cWVAtc3",
+  "_key": "!items!ebDr71JM0cWVAtc3",
+  "name": "Total Focus (Tear)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Compound Eye.</em></p><p>By Tearing, the Storyteller hands them a detail of the scene no human sense could pick up: the missing heartbeat of the guy in the back, the smell of grave dirt under the perfume, the whispered conversation on the floor above.</p><p><em>Tear: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-ojo-compuesto",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-ojo-compuesto",
+      "camino": "gen2",
+      "mejora": "enfoque-total",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

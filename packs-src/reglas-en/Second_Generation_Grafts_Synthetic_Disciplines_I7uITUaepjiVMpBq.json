@@ -1,0 +1,137 @@
+{
+  "_id": "I7uITUaepjiVMpBq",
+  "_key": "!journal!I7uITUaepjiVMpBq",
+  "name": "Second-Generation Grafts — Synthetic Disciplines",
+  "folder": "xga5vFHstdau9DJL",
+  "sort": 40,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/reglas/04-injertos-de-segunda-generacion.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "hqJ2NOs6OvOp6XXk",
+      "_key": "!journal.pages!I7uITUaepjiVMpBq.hqJ2NOs6OvOp6XXk",
+      "name": "Modifications That Emulate Disciplines — Hunter: The Reckoning 5th Edition",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>An appendix to The Tempered Flesh. The Modifications in the core document are hunting tools. These are something else: grafts that replicate, in a mortal and precarious form, what monsters do by nature. Auspex, Fortitude, Celerity, Potence and a superficial brush with Protean and Obfuscate. Reverse engineering applied to one&#39;s own body.</p>\n<p>In this chronicle, the people who know how to make them are Dr. Salas, or whatever the Chimeras learned. Everyone else is someone with too many samples and too little caution.</p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "oes83GUvbhlC2dfi",
+      "_key": "!journal.pages!I7uITUaepjiVMpBq.oes83GUvbhlC2dfi",
+      "name": "1. Common Rules",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>All the rules of The Tempered Flesh apply, with these additions:</p>\n<ul>\n<li><strong>Requirement.</strong> Only a Modified (has gone through the Operation and has the Vestigial Sense) can receive Second-Generation Grafts: the body must already be used to accepting chimera. Stamina 3 or more is needed, because the prior Modification plus the graft, which takes two slots, add up to three, and so is having bought at least one Modification of its Line beforehand: the first graft never sets the Modified&#39;s Line.</li>\n<li><strong>The surgery.</strong> Grafts are always bought in play, never at character creation, with the Storyteller&#39;s approval. They need a night, an operating room (or whatever passes for one) and, at most, one graft per session. Roll <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.stamina skills.athletics\" data-dificultad=\"2\" data-label=\"Stamina + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Stamina + Athletics (Diff. 2)</a> with someone who knows how to operate, or Diff. 3 without a surgeon (the hunter themselves), as in the Operation: it doesn&#39;t decide whether the graft takes but what it costs, and on a failure the body pays 1 Aggravated Health box that does not heal. Whoever operates knows who got the graft.</li>\n<li><strong>Cost and Line.</strong> Each graft costs 4 Advantage points (or 8 XP in play). Perks cost the same as a normal Perk. Each graft belongs to a Line of The Tempered Flesh (see the table), and outside one&#39;s own the same surcharge applies: 1 point (2 XP) more. Support here includes the cell&#39;s cover and infiltration.</li>\n<li><strong>Double slot.</strong> Each one counts as 2 Modifications against the (Stamina) limit. These are massive grafts: entire muscle bundles, subdermal meshes, new organs.</li>\n<li><strong>Ceiling.</strong> They emulate level 1–2 Disciplines, never more: the graft gives what its entry says and nothing from the levels above (the Malleable Face comes closest to the ceiling). A Modified with Myofibers is stronger than any human their size and doesn&#39;t win arm-wrestling matches against a Brujah. The mortal version works, costs, and shows.</li>\n<li><strong>Activation.</strong> Activating a graft takes the turn&#39;s action (or the one its entry names): roll the pool in its entry, demanding the flesh, at Difficulty 2, like any Modification. On a success, the graft stays active for the whole scene. On a failure it stays off, the turn is lost, and the Desperation dice are risked anyway; it can be retried next turn. If it is total Desperation (a failure with a 1 on a Desperation die), the Rejection Crisis follows as well. Grafts that are already active don&#39;t count against the &quot;one Modification demanded per turn&quot; rule; only activating a new one does.</li>\n<li><strong>Sustaining.</strong> Keeping a graft up for another scene doesn&#39;t demand the flesh and carries no Desperation dice: at the start of each scene, roll <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.stamina skills.athletics\" data-dificultad=\"2\" data-label=\"Stamina + Athletics (Diff. 2 the second scene, +1 per scene)\"><i class=\"fa-solid fa-dice-d10\"></i> Stamina + Athletics (Diff. 2 the second scene, +1 per scene)</a>, at Diff. 2 the second scene, 3 the third, and +1 for each scene added. On a success, the graft stays active and the &quot;once per scene&quot; uses are renewed. On a failure, the body takes its toll: 1 Superficial damage and the graft shuts down.</li>\n<li><strong>Tear.</strong> It needs no roll of its own: it is declared when using the effect in its entry, with the graft active (the Mesh, as a reaction). It costs 1 of the cell&#39;s Desperation, which drops after rolling and only if the effect works; with Desperation at 0 there is no Tear. If the effect is played out in an opposed roll, losing it is the failure.</li>\n<li><strong>Danger and scent.</strong> The +1 Danger is the one from The Tempered Flesh (a Modification used in front of a supernatural being who survives the scene adds 1 at the end of the session, one per session and not per scene), plus 1 if Dr. Salas performed the surgery: Somnia finds out. With one or more Second-Generation Grafts, the +1 die that supernaturals with heightened senses get to notice the Modified isn&#39;t normal rises to +2 dice instead. To a vampire with Auspex, a Second-Generation Modified practically glows.</li>\n</ul>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "BMR1H0mK3kEyzLvE",
+      "_key": "!journal.pages!I7uITUaepjiVMpBq.BMR1H0mK3kEyzLvE",
+      "name": "2. Summary Table",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Each graft&#39;s entry rules: the table is for looking things up.</p>\n<table>\n<thead>\n<tr>\n<th>Graft</th>\n<th>Emulates</th>\n<th>Line</th>\n<th>Pool (Diff. 2)</th>\n<th>In one line</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Compound Eye</td>\n<td>Auspex 1</td>\n<td>Sensorium</td>\n<td>Resolve + Awareness</td>\n<td>Heightened senses for the scene</td>\n</tr>\n<tr>\n<td>Subdermal Mesh</td>\n<td>Fortitude</td>\n<td>Reinforcement</td>\n<td>Stamina + Athletics</td>\n<td>Converts 2 points of damage per turn</td>\n</tr>\n<tr>\n<td>Overdrive Gland</td>\n<td>Celerity</td>\n<td>Reinforcement</td>\n<td>Dexterity + Athletics</td>\n<td>Acts first and boosts Dexterity</td>\n</tr>\n<tr>\n<td>Synthetic Myofibers</td>\n<td>Potence</td>\n<td>Reinforcement</td>\n<td>Strength + Athletics</td>\n<td>Boosts Strength and allows feats</td>\n</tr>\n<tr>\n<td>Eyes of the Beast</td>\n<td>Protean 1</td>\n<td>Sensorium</td>\n<td>Resolve + Athletics</td>\n<td>Sees in total darkness; the eyes shine</td>\n</tr>\n<tr>\n<td>Dermal Mimicry</td>\n<td>Obfuscate (superficial)</td>\n<td>Support</td>\n<td>Dexterity + Stealth</td>\n<td>Camouflage on exposed skin</td>\n</tr>\n<tr>\n<td>Malleable Face</td>\n<td>Obfuscate (superficial)</td>\n<td>Support</td>\n<td>Stamina + Subterfuge</td>\n<td>Changes the features of the face</td>\n</tr>\n</tbody></table>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "NWIygdHlqdRYwy7G",
+      "_key": "!journal.pages!I7uITUaepjiVMpBq.NWIygdHlqdRYwy7G",
+      "name": "3. Detailed Systems",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Every entry follows the same order: System, Its own price, Tear, and Perk.</p>\n<h3>Compound Eye (Auspex 1)</h3>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.qIu1isjfUbbGOFeI]{Resolve + Awareness} · @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.0cfBEUsvlYOc70QB]{Stamina + Athletics}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.ebDr71JM0cWVAtc3]{Total Focus} · @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.Ay2SW0VzrCRRe84R]{Filter}</p>\n<p>A retina rebuilt in layers, a fine-tuned cochlea, an expanded olfactory bulb; the iris is left with concentric rings that reflect the light. The sample comes from cephalopod and nocturnal raptor eyes, from the fish markets of the port of Málaga.</p>\n<p><strong>System.</strong> Activated with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.awareness\" data-dificultad=\"2\" data-label=\"Resolve + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Resolve + Awareness (Diff. 2)</a>, demanding the flesh. For the scene: +2 dice to every pool that includes Awareness and to Investigation on physical traces; they can read lips at a distance, hear a conversation through a thin wall, recognize a perfume in an empty elevator.</p>\n<p><strong>Its own price.</strong> While it&#39;s active, the Modified suffers −2 dice to resist sensory attacks. Against a flash, a siren, or a scream at close range, the Storyteller calls for <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.stamina skills.athletics\" data-dificultad=\"2\" data-label=\"Stamina + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Stamina + Athletics (Diff. 2)</a> at −2 dice: on a failure, they lose their action for the turn; on a success, they shrug it off with no effect.</p>\n<p><strong>Tear — Total Focus.</strong> By Tearing, the Storyteller hands them a detail of the scene no human sense could pick up: the missing heartbeat of the guy in the back, the smell of grave dirt under the perfume, the whispered conversation on the floor above.</p>\n<p><strong>Perk — Filter.</strong> Removes the penalty against sensory attacks.</p>\n<h3>Subdermal Mesh (Fortitude)</h3>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.nHAXDepOFvUA6w3H]{Stamina + Athletics}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.q4NLtDXulGT7hxMa]{Endure the Impossible} · @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.8s9D9DgkgsjfW7Uh]{Deaf Tissue}</p>\n<p>A web of biological fiber woven between dermis and muscle, cultured from the tissue of something bullets didn&#39;t stop. The skin is left with a fine-leather texture and doesn&#39;t react to the cold. The tissue arrives kept on ice, from a nameless clinic in the Perchel.</p>\n<p><strong>System.</strong> Activated with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.stamina skills.athletics\" data-dificultad=\"2\" data-label=\"Stamina + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Stamina + Athletics (Diff. 2)</a>, demanding the flesh. For the scene, each turn the mesh converts up to 2 points of incoming damage in total (both types added together), from Aggravated to Superficial or from Superficial to nothing. It adds to a vest: the mesh converts its 2 points first and the vest applies its value to the rest.</p>\n<p><strong>Its own price.</strong> The mesh doesn&#39;t discriminate: while it&#39;s active, pain arrives dulled and the Modified suffers −1 die to fine-touch rolls and to Medicine on themselves. The wounds it swallows build up as deep bruising: if by the end of the scene it converted 4 or more points, 1 Superficial damage from internal trauma (it helps to keep the count on the sheet).</p>\n<p><strong>Tear — Endure the Impossible.</strong> By Tearing as a reaction, the first physical or weapon attack that hits them this scene does them no damage. It doesn&#39;t work against fire, stakes, or sunlight.</p>\n<p><strong>Perk — Deaf Tissue.</strong> Removes the accumulated-trauma damage at the end of the scene.</p>\n<h3>Overdrive Gland (Celerity)</h3>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.leuqXjCUGB15U6Y6]{Dexterity + Athletics}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.bajxe1NAYfVkfiNf]{Stolen Instant} · @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.BuPmIpi99dZkAgMD]{Soft Landing}</p>\n<p>A second adrenal system, synthetic, with a voluntary trigger. It leaves a permanent fine tremor in the hands. The first batch, badly purified, came out of Dr. Salas&#39;s laboratory; hence the tremor.</p>\n<p><strong>System.</strong> Activated with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.athletics\" data-dificultad=\"2\" data-label=\"Dexterity + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Athletics (Diff. 2)</a>, demanding the flesh. From the next turn and for the scene: they act first each turn (ties with true Celerity are resolved by comparing Dexterity) and +2 dice to Dexterity-based pools (dodging, shooting on the move, driving, active stealth).</p>\n<p><strong>Its own price.</strong> When the scene ends, the crash: −1 die to all physical pools until they rest at least an hour and eat something. The body burns what it doesn&#39;t have.</p>\n<p><strong>Tear — Stolen Instant.</strong> By Tearing, once per scene the Modified takes an additional physical action on their turn (move and attack, attack twice, pull someone out of the line of fire and shoot). It is the mortal copy of true Celerity.</p>\n<p><strong>Perk — Soft Landing.</strong> Removes the post-scene crash.</p>\n<h3>Synthetic Myofibers (Potence)</h3>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.JfOvUmxafOnqDRSt]{Strength + Athletics}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.0tlImuuCAyMuT1pX]{Press Strike} · @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.PqK2ANXUeujkAgoB]{Anchors}</p>\n<p>Entire muscle bundles replaced with cultured fiber. It doesn&#39;t look like a bodybuilder but like an ordinary guy with strange cords under the skin. The fiber is cultured in the Perchel, from a sample of a draft animal never seen in any stable.</p>\n<p><strong>System.</strong> Activated with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.strength skills.athletics\" data-dificultad=\"2\" data-label=\"Strength + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Strength + Athletics (Diff. 2)</a>, demanding the flesh. For the scene: +2 dice to all Strength-based pools, and feats without a roll that a trained human cannot do: leaping and grabbing a first-floor balcony, kicking open an ordinary door, carrying a wounded adult at a sustained jog.</p>\n<p><strong>Its own price.</strong> The skeleton and tendons are still human. Each Strength roll with no successes while the Myofibers are active costs 1 Superficial damage to themselves: a tear, a sprain, the fiber pulling where it shouldn&#39;t.</p>\n<p><strong>Tear — Press Strike.</strong> By Tearing, one blow (or grapple) adds +2 damage, once per scene. Against a mortal, it breaks ribs.</p>\n<p><strong>Perk — Anchors.</strong> Reinforced tendons in the same surgery: removes the self-inflicted damage from rolls with no successes.</p>\n<h3>Eyes of the Beast (Protean 1)</h3>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.SnOxcxu5a86wnzJ1]{Resolve + Athletics}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.r2QtjrZ6poLBLP3i]{Hunter's Eye} · @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.NblsDpoZs05BKPTq]{Inner Eyelid}</p>\n<p>The oldest and best-tested graft in the catalog: tapetum lucidum cultured behind the retina, like that of cats, wolves, and things that hunt at night. The sample is from a mountain wolf, and any clandestine clinic can get it.</p>\n<p><strong>System.</strong> Activated with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.athletics\" data-dificultad=\"2\" data-label=\"Resolve + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Resolve + Athletics (Diff. 2)</a>, demanding the flesh. For the scene: perfect vision in total darkness, with no penalties, and +1 die to Awareness and Survival to track at night.</p>\n<p><strong>Its own price.</strong> Under any light aimed straight at them (a flash, a car&#39;s headlights, a cop&#39;s flashlight) the Modified&#39;s eyes shine like an animal&#39;s, and in very bright light they suffer −1 die to sight rolls.</p>\n<p><strong>Tear — Hunter&#39;s Eye.</strong> By Tearing, for the scene they see the heat of bodies through smoke, fog, and foliage.</p>\n<p><strong>Perk — Inner Eyelid.</strong> A nictitating membrane that closes at will: it hides the shine and protects against flashes and tear gas (+2 dice to resist), at the cost of a veil over their vision while it&#39;s lowered (−1 die to pools that include Awareness and depend on sight).</p>\n<h3>Dermal Mimicry (Obfuscate superficial)</h3>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.5WW94RyXJskJ7q0X]{Dexterity + Stealth}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.USG0xGfkrob4At3w]{Stone in the Wall} · @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.2LSvIr9eUPNxktQH]{Voluntary Pattern}</p>\n<p>Chromatophores grafted into the exposed skin, cultured from something that was not quite octopus and not quite anything else. The skin reads the background and comes to resemble it, which is why it is left with patches that change tone with the mood. The sample comes from a tank on the Costa del Sol, and nobody can say what animal.</p>\n<p><strong>System.</strong> Activated with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>, demanding the flesh. For the scene: +2 dice to Stealth while still or moving slowly. Only exposed skin counts (face and hands): clothing doesn&#39;t camouflage. Running breaks the effect for that turn.</p>\n<p><strong>Its own price.</strong> While it&#39;s active, the patches give away what they feel: −1 die to Subterfuge to hide an emotion from anyone who sees them up close.</p>\n<p><strong>Tear — Stone in the Wall.</strong> By Tearing, for 1 turn the motionless Modified, wearing dark clothing that covers almost the whole body, is invisible to casual sight and to cameras: the face and hands turn into background and the gaze slides right off. An observer who knows exactly where to look rolls an opposed <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.awareness\" data-dificultad=\"0\" data-label=\"Resolve + Awareness\"><i class=\"fa-solid fa-dice-d10\"></i> Resolve + Awareness</a> against the Modified&#39;s Dexterity + Stealth; if they win, they see them and the effect is cut off.</p>\n<p><strong>Perk — Voluntary Pattern.</strong> Fine control: they can form patches, fake tattoos, or identifying marks at will, useful for infiltration.</p>\n<h3>Malleable Face (Obfuscate superficial)</h3>\n<p class=\"dvv-enlaces\"><strong>Pool:</strong> @UUID[Compendium.del-velo-a-la-vigilia.reservas-en.Item.ZVV4leuX3OSZ5AQD]{Stamina + Subterfuge}<br><strong>Perks:</strong> @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.mu4bkgEPgPUeWWpl]{The Borrowed Face} · @UUID[Compendium.del-velo-a-la-vigilia.mejoras-en.Item.jHKNYqDPF65pz75H]{Shape Memory}</p>\n<p>Facial cartilage replaced with a programmable matrix. In deep rest, the face sits half a millimeter &quot;smeared.&quot; The matrix is one of the first the Chimeras learned, and even Dr. Salas changes it by hand.</p>\n<p><strong>System.</strong> Requires 10 minutes in front of a mirror and concentration (not in combat, not while fleeing). Roll <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.stamina skills.subterfuge\" data-dificultad=\"2\" data-label=\"Stamina + Subterfuge (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Stamina + Subterfuge (Diff. 2)</a>, demanding the flesh. On a success, their features change enough to fool witnesses, security cameras, comparison with photos, and casual recognition. It doesn&#39;t change height, build, voice, or hands: a serious biometric analysis or someone who knows them closely won&#39;t be fooled. The change lasts until the Modified reverts it (another 10 minutes) or until their next deep sleep, when the matrix relaxes on its own. On a failure, the features end up shifted in a way anyone notices and have to be reverted; it can be retried as long as changes remain that night.</p>\n<p><strong>Its own price.</strong> Each change of face costs 1 Superficial damage and counts toward the cap: the failed one, and the reversion too. After three changes in a single night, the matrix doesn&#39;t respond until the next day.</p>\n<p><strong>Tear — The Borrowed Face.</strong> By Tearing, they can copy a specific face they&#39;ve observed up close for at least one scene. It fools the original&#39;s casual acquaintances (the doorman, a coworker); never family, partners, or close associates, and the voice is still their own.</p>\n<p><strong>Perk — Shape Memory.</strong> The graft stores up to 3 fixed configurations they can adopt in 2 minutes instead of 10; each change still costs its Superficial damage.</p>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "Rvo9vSBhiPIaESQk",
+      "_key": "!journal.pages!I7uITUaepjiVMpBq.Rvo9vSBhiPIaESQk",
+      "name": "4. Balance and Tone Notes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li><strong>They&#39;re still mortal.</strong> Converting 2 points per turn doesn&#39;t stop a burst of 4 or more, +2 dice don&#39;t win against Potence 3, and the invisibility lasts one turn and only standing still. The Second Generation levels the playing field for a while; it doesn&#39;t flip it.</li>\n<li><strong>Why 4 points (8 XP) and not 3 (6 XP).</strong> A standard Modification costs 3 points and takes up one slot. The graft gives more (+2 dice, damage conversion, camouflage), so it costs 1 point more and takes up two. The slot is what&#39;s scarce, not the points.</li>\n<li><strong>The double slot is the hard brake.</strong> With Stamina 3, a Modified can carry the Vestigial Sense plus one Second-Generation Graft and one standard Modification, or three standard ones. Let them choose: the Perks that erase a graft&#39;s own price give them a reason to invest in their body.</li>\n<li><strong>The surgery is the hook.</strong> Whoever operates knows who got the graft, and in this chronicle that someone is Dr. Salas or whatever the Chimeras learned. Tell the player, before they lie down on the table, who is operating and what Somnia finds out.</li>\n<li><strong>The question of The Tempered Flesh, underlined.</strong> With the standard Modifications, the cell wonders whether the Modified is still human. With eyes that shine in the dark and a face that changes, they ask it out loud. Don&#39;t resolve it: it&#39;s the best fuel for in-group arguments this appendix has.</li>\n</ul>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "DGwHBu6yyOJlX4OZ",
+      "_key": "!journal.pages!I7uITUaepjiVMpBq.DGwHBu6yyOJlX4OZ",
+      "name": "5. Foundry Implementation (wod5e System)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>Each graft goes in as an Edge item, with its Perks as Perks, just like the rest of the line. Activating means including the Desperation dice in the roll.</li>\n<li>The sustained effects (the Mesh&#39;s 2-point conversion, +2 Dexterity dice, etc.) are loaded as Active Effects that are toggled on and off on the actor; the sustaining check, from the second scene on, is handled by hand.</li>\n<li>The individual prices (the Overdrive crash, the Compound Eye&#39;s sensory penalty) also go in as Active Effects with a clear name, so the player remembers to apply them.</li>\n<li>The double slot against the Stamina limit and the points converted by the Mesh are kept in the character&#39;s bio; the system doesn&#39;t count them on its own.</li>\n</ul>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

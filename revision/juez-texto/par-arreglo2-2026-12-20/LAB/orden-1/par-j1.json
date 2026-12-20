@@ -1,0 +1,24 @@
+{"criterios": {
+"mesa": {"gana": "Y", "fuerza": 3, "motivo": "Y junta las reglas de Ruido, detectados y cámaras en un solo bloque al abrir (X las repite dispersas y con matices distintos por sala); agrega tabla de horario de Salas, ronda minuto a minuto, salidas al pie de cada sala, grados de éxito/fallo en la huida con Salas, en el oído de la ronda (F7) y en Salas descubierta. Cierra huecos de X (cómo se consigue la llave del río, qué pasa con la cámara fría y su puerta). Pequeño tropiezo: F1 remite a 'primera página («Salas»)' en vez de al intro."},
+"agencia": {"gana": "Y", "fuerza": 3, "motivo": "Y suma salidas previstas: el billete a Rafa, reducir a Rafa (con consecuencia: la central llama a la hora en punto), imán al contacto vs forzar, código del cajetín, Guardia que intimida al matón, llevarse a Salas con tirada y consecuencias (se escapa la segunda noche), rescate de Encarna en la noche de la transferencia. X tiene menos salidas y varios fallos sin consecuencia."},
+"voz": {"gana": "Y", "fuerza": 1, "motivo": "Cajas de Y terminan con un detalle abierto y sensorial en vez de cerrarse con el inventario; voseo y plural consistentes ('esperen', 'decíselo'). Leve: las cajas de Y alguna vez son algo más largas y el Narrador de F1 es denso."},
+"tono": {"gana": "Y", "fuerza": 2, "motivo": "Detalles propios que construyen el miedo por acumulación: la cabina que baja sola, la luz que se enciende arriba, el zumbido, la puerta que se cierra lejos, el pósit 'recoger a Lucía', 'nombrar a los muertos' en la cámara fría, Encarna sedada en silla de ruedas. Y elimina la frase moralizante de X ('que la mesa vea el costo...') mostrándolo con cosas."},
+"ritmo": {"gana": "Y", "fuerza": 2, "motivo": "Y da un clímax opcional (la noche de la transferencia a las 04:10) y puntúa la planta con avisos en las cajas que anticipan lo que viene; las reglas globales al principio liberan a las salas. Leve costo: el intro es un bloque muy largo y F5 y F11 crecen."},
+"coherencia": {"gana": "Y", "fuerza": 2, "motivo": "Y resuelve incongruencias de X (F7 decía F8/F10/F12 con credencial pero F10 se abre desde F8; cámaras 'una hora' vs bucle hasta el amanecer según sala; 'Convicción'; sin Salas y los viales). Reglas únicas para cámaras. Riesgo: Encarna Morales Vega, la fecha 'TC' y el 'domingo/04:10' son datos nuevos que hay que cotejar con el canon, y F1 apunta a una página 'Salas' en vez del intro."}
+},
+"global": {"gana": "Y", "fuerza": 3, "motivo": "Un DM llevaría Y: reglas centralizadas, horario en tabla, más salidas y consecuencias por sala, mejor detalle de horror, y un clímax opcional. Sus riesgos (datos nuevos de Encarna, intro largo) son menores frente al ganancia de jugabilidad."},
+"diferencias": [
+{"archivo": "content/salas/laboratorio-satelite.md (intro)", "que": "Y agrega bloque de reglas de toda la torre: Ruido, detectados, cámaras y grabación del vestíbulo", "a_favor": "Y"},
+{"archivo": "F1 vestíbulo", "que": "Y agrega billete, libro de firmas, tarjeta del tablero y subsección '¿Y si reducen a Rafa?' con reloj de la central; Narrador remite al intro", "a_favor": "Y"},
+{"archivo": "F2 ascensores", "que": "Y cierra la caja con la cabina que baja sola, aclara qué sube y salidas", "a_favor": "Y"},
+{"archivo": "F3 escalera", "que": "Y da la llave en cajetín con código y separa dos pasos (cerradura, imán al contacto) con tiradas claras", "a_favor": "Y"},
+{"archivo": "F4 rellano", "que": "Y agrega Intimidación del Guardia al matón y bucle hasta el amanecer, referencia a F7", "a_favor": "Y"},
+{"archivo": "F5 esclusa", "que": "Y reemplaza el reloj en prosa por tabla de horario y describe la ronda minuto a minuto", "a_favor": "Y"},
+{"archivo": "F6 técnicos", "que": "Y suma el pósit 'recoger a Lucía' y quita el comentario moral al Narrador", "a_favor": "Y"},
+{"archivo": "F7 pasillo", "que": "Y establece la regla de cámaras sin congelar y da grados a la tirada de oír la llave", "a_favor": "Y"},
+{"archivo": "F8 laboratorio", "que": "Y regla clara para viales (antes/después de la ronda) y que se cuenten por ronda", "a_favor": "Y"},
+{"archivo": "F9 servidores", "que": "Y nombra a Encarna Morales Vega como la cama TC (dato nuevo, a verificar contra canon) y da la fecha", "a_favor": "Y"},
+{"archivo": "F10 cámara fría", "que": "Y añade ⚑fe por nombrar los lotes y quita el escondite", "a_favor": "Y"},
+{"archivo": "F11 despacho", "que": "Y estructura en lista, siete minutos de ventana, grados en cuadernos, Salas descubierta con tiradas y consecuencias", "a_favor": "Y"},
+{"archivo": "F12 procedimientos", "que": "Y añade ⚑carne por la camilla y la noche de la transferencia con rescate de Encarna", "a_favor": "Y"}
+]}

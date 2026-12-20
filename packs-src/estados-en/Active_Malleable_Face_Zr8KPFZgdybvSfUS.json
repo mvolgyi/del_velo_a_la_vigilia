@@ -1,0 +1,37 @@
+{
+  "_id": "Zr8KPFZgdybvSfUS",
+  "_key": "!items!Zr8KPFZgdybvSfUS",
+  "name": "Active Malleable Face",
+  "type": "condition",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "6usSnsq06I0UhvAh",
+  "sort": 0,
+  "system": {
+    "description": "<p>The features have changed enough to fool witnesses, security cameras, photo comparison, and casual recognition. It doesn't change height, build, voice, or hands. It lasts until reverted (another 10 minutes) or until the next deep sleep. Note in the condition's name which face they're wearing.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "rostro-maleable-activo",
+      "camino": "gen2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

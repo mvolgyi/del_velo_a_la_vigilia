@@ -1,0 +1,94 @@
+{
+  "_id": "9iZfEE32ZgK1g9mi",
+  "_key": "!actors!9iZfEE32ZgK1g9mi",
+  "name": "Somnia Thug",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/maton-somnia.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Somnia Thug",
+    "actorLink": false,
+    "disposition": -1,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/maton-somnia.webp"
+    }
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Corporate private-security thug in the clinic's service"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 5
+      },
+      "social": {
+        "value": 3
+      },
+      "mental": {
+        "value": 2
+      }
+    },
+    "exceptionaldicepools": {
+      "brawl": {
+        "value": 6,
+        "active": true
+      },
+      "intimidation": {
+        "value": 6,
+        "active": true
+      },
+      "drive": {
+        "value": 6,
+        "active": true
+      },
+      "firearms": {
+        "value": 5,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 6,
+      "value": 6,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 4,
+      "value": 4,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 2,
+      "strongest": 3
+    },
+    "description": "<p>“Corporate security” personnel hired by Somnia Biotech or its financiers. Mortal, doesn't know (or doesn't want to know) what goes on in the old wing. Drives the company's black cars that watch the homes of the cell's families, “interviews” the PhD Student's former professors, and leans on the PCs' acquaintances.</p><p>Professional and discreet in public, brutal when there are no witnesses.</p>",
+    "biography": "<h3>Weaknesses</h3><ul><li>Mortal: no powers and no Resilience.</li><li>Paid by the hour: if the situation turns supernatural or comes to light, he walks away.</li></ul>",
+    "privatenotes": "<p><strong>Interlude and Act 2:</strong> the pressure on the Touchstones. Use him to make the cell feel that inaction has a price.</p><p><strong>Afterward:</strong> the “Gray Suits” among Somnia's financiers send him to investigate the ruins and go after the Touchstones. Use them in groups equal to the current Danger.</p><p><em>Numbers:</em> suggested, based on the mortals in Chapter Six (human hitwoman 3/2, Health 6, Willpower 4).</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "maton-somnia"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

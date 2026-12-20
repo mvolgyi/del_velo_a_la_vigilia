@@ -1,0 +1,102 @@
+{
+  "_id": "kWQNBnBz3V9gvlnP",
+  "_key": "!actors!kWQNBnBz3V9gvlnP",
+  "name": "Dr. Irene Salas",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/dra-salas.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Dr. Irene Salas",
+    "actorLink": false,
+    "disposition": -1,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/dra-salas.webp"
+    }
+  },
+  "system": {
+    "spcType": "ghoul",
+    "headers": {
+      "concept": "Somnia's medical director, ghoul, surgeon of the Chimeras"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 3
+      },
+      "social": {
+        "value": 5
+      },
+      "mental": {
+        "value": 7
+      }
+    },
+    "exceptionaldicepools": {
+      "medicine": {
+        "value": 10,
+        "active": true
+      },
+      "science": {
+        "value": 9,
+        "active": true
+      },
+      "academics": {
+        "value": 8,
+        "active": true
+      },
+      "insight": {
+        "value": 7,
+        "active": true
+      },
+      "subterfuge": {
+        "value": 7,
+        "active": true
+      },
+      "technology": {
+        "value": 8,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 6,
+      "value": 6,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 6,
+      "value": 6,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 1
+    },
+    "generaldifficulty": {
+      "normal": 3,
+      "strongest": 5
+    },
+    "description": "<p>Medical director of Somnia Biotech and former Orpheus scientist. She designed Compound A (the processed vampire blood) and she operates on the “continuity volunteers”: she had already grafted modifications into three of them weeks before the fire. She visits a satellite lab twice a week and keeps the planner with the data from those three surgeries.</p><p>Brilliant, cold, and guilt-ridden. She justifies herself with science (“What you saw down there isn't hell, it's biology”) and keeps a list of “candidates of interest”: the very night of Act 1, she writes down the name of whoever panics.</p><p><strong>After the chronicle:</strong> a fugitive, her lab coat stained and her eyes bloodshot, she tracks down wounded hunters with her surgical bag to “fix some of what she broke.” A guilt-ridden ally and a moral time bomb for the cell.</p>",
+    "biography": "<h3>Powers</h3><p>Ghoul: she drinks vampire blood, now in the form of the <strong>Compound A</strong> she refines herself.</p><ul><li><strong>Ghoul's vigor</strong> (Potence or Fortitude 1): +1 die to one physical pool per scene or +1 to melee damage.</li><li><strong>Compound A self-dose</strong>: once per scene she injects herself and heals 2 Superficial damage, or ignores wound penalties for the scene.</li><li><strong>The Operation</strong>: she can perform The Tempered Flesh's Operation on a PC (the patient's Stamina + Athletics Diff. 2) and is the gateway to the path of the Flesh.</li></ul><h3>Weaknesses</h3><ul><li><strong>Blood addiction</strong>: without Compound A, −2 dice to all mental pools after one night and tremors that keep her from operating.</li><li><strong>Blood bond</strong> with the vampire who feeds her: before Sister Anunciación she hesitates and obeys.</li><li><strong>Guilt</strong>: in front of a victim of her experiments, the cell gains +2 dice on social rolls to pressure her.</li><li>Mortal in every other way: she has no Resilience and doesn't heal on her own without the Compound.</li></ul>",
+    "privatenotes": "<p><strong>Act 1:</strong> offscreen; she adds whoever fails the Look roll to her list.</p><p><strong>Act 2:</strong> the target of “Follow Salas”: her notebooks give Method and her planner reveals the Chimeras.</p><p><strong>Act 3:</strong> her desk with the hard drive and the vials is the final choice of the escape; if the IT Guy doesn't cut her off, she can watch the cell come down on the cameras.</p><p><strong>Epilogue:</strong> she offers The Operation to the Guard (the Flesh ending). Her dialogue is in Dramatis Personae.</p><p><em>Numbers:</em> the source gives no numbers. All numbers are suggested.</p>",
+    "settings": {
+      "enableDisciplines": true
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "dra-salas"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

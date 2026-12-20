@@ -7,7 +7,7 @@
   "folder": "gn38oQNim6zBkRSS",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Uso</th><td>El arma que la dispara</td></tr><tr><th>Daño</th><td>Daño del arma, agravado contra lupinos</td></tr><tr><th>Regla</th><td>−1 dado a la reserva (balística horrible de la plata)</td></tr><tr><th>Recursos</th><td>2 (fundición casera o contacto)</td></tr></tbody></table>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Uso</th><td>El arma que la dispara</td></tr><tr><th>Daño</th><td>Daño del arma, agravado contra lupinos</td></tr><tr><th>Regla</th><td>−1 dado a la reserva: la plata se deforma y la bala sale torcida. Contra todo lo que no sea un lupino, es una bala común</td></tr><tr><th>Recursos</th><td>2 (fundición casera o contacto)</td></tr></tbody></table>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

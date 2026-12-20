@@ -1,0 +1,90 @@
+{
+  "_id": "zidUsRA9JbyBVyY9",
+  "_key": "!actors!zidUsRA9JbyBVyY9",
+  "name": "Elías's Seat",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/seat-celula.webp",
+  "folder": "SBb8tzJiywySVLxM",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Elías's Seat",
+    "actorLink": false,
+    "disposition": 0,
+    "width": 2,
+    "height": 4,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/seat-celula.webp",
+      "fit": "contain"
+    },
+    "displayName": 30,
+    "lockRotation": false
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Vehicle · 5 seats"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 0
+      },
+      "social": {
+        "value": 0
+      },
+      "mental": {
+        "value": 0
+      }
+    },
+    "exceptionaldicepools": {},
+    "health": {
+      "max": 7,
+      "value": 7,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 0,
+      "value": 0,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 0,
+      "strongest": 0
+    },
+    "description": "<p>A lead-gray 2008 Seat León, the paint on the hood eaten away by the sun and a faded Málaga CF sticker on the rear window. It was the old cell's car: five hunters squeezed in and nobody complained. It has spent nine years under a tarp in the Huelin garage, dust caked onto the seats and the smell of diesel still soaked into the upholstery.</p><p><strong>Glove compartment:</strong> a paper map of Málaga with three crosses in ballpoint pen (Carretería, Gaona, the English Cemetery), a flashlight with no batteries, and the insurance card in a dead man's name.</p><p><strong>Trunk:</strong> a beer crate holding four @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.b0pm2CJKnZing6RL]{Molotovs}, already made up (the wicks dried out), a half-full jerrycan of diesel, and two @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.OJh3OkqAWt9hopa1]{emergency road flares}.</p><table class=\"dvv-ficha\"><tbody><tr><th>Seats</th><td>5</td></tr><tr><th>Structure</th><td>7</td></tr><tr><th>Handling</th><td>+0</td></tr><tr><th>Armor</th><td>0</td></tr><tr><th>Speed</th><td>normal</td></tr></tbody></table>",
+    "privatenotes": "<p><strong>Keys:</strong> hanging from a nail above Mara's workbench, on a Virgen de la Victoria keychain. Elías won't offer them: they have to be asked for or found.</p><p><strong>Starting it:</strong> the battery is dead and the tires are low. With jumper cables and someone else's battery, or <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.craft\" data-dificultad=\"2\" data-label=\"Intelligence + Craft\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Craft</a> with what's on the workbench, it starts in ten minutes. Without that, it isn't going anywhere tonight.</p><p><strong>Paper trail:</strong> the plates are registered to a dead member of the old cell, and the ITV inspection expired seven years ago. Any traffic stop will pull it over. Somnia knows the car: if they see it driving near the clinic, +1 Danger, and someone will go take a look at the garage.</p><p>The Molotovs are nine years old: on a total failure when thrown, the wick doesn't catch.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "vehiculo",
+      "vehiculo": {
+        "id": "seat-celula",
+        "tipo": "coche",
+        "plazas": 5,
+        "estructura": 7,
+        "maniobra": 0,
+        "blindaje": 0,
+        "velocidad": "normal",
+        "ancho": 2,
+        "largo": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

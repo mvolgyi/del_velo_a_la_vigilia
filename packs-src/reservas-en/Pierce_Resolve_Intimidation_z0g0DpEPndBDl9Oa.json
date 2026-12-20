@@ -1,0 +1,46 @@
+{
+  "_id": "z0g0DpEPndBDl9Oa",
+  "_key": "!items!z0g0DpEPndBDl9Oa",
+  "name": "Pierce — Resolve + Intimidation",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "DWIGCWPWQ5ZCDDV3",
+  "sort": 300,
+  "system": {
+    "description": "<p><em>Pierce</em></p>\n<p>The Judge's gaze. The Imbued fixes their eyes on a creature and tears off its mask.</p>\n<p><strong>System.</strong></p><p>Contest: the Imbued's Resolve + Intimidation (Spark kindled) against the target's Composure + Subterfuge. If they win, for the scene the target can't hold supernatural disguises in front of the Imbued and their cell (those present see what the Imbued's Second Sight sees), and suffers +1 difficulty on Social rolls against them. The monster knows it was seen. If they lose, the target notices nothing out of the ordinary.</p>\n<p><em>Activation — Kindle the Spark: add the Cell's Desperation dice to the roll.</em></p><p><em>Contest against the target's Composure + Subterfuge.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-atravesar",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.intimidation"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-imb-atravesar",
+      "camino": "imbuido",
+      "dificultad": 0,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

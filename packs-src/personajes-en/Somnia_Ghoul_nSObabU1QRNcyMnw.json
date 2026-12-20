@@ -1,0 +1,98 @@
+{
+  "_id": "nSObabU1QRNcyMnw",
+  "_key": "!actors!nSObabU1QRNcyMnw",
+  "name": "Somnia Ghoul",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/ghoul-somnia.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Somnia Ghoul",
+    "actorLink": false,
+    "disposition": -1,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/ghoul-somnia.webp"
+    }
+  },
+  "system": {
+    "spcType": "ghoul",
+    "headers": {
+      "concept": "Blood-addicted human servant who cleans up the clinic's tracks"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 5
+      },
+      "social": {
+        "value": 3
+      },
+      "mental": {
+        "value": 2
+      }
+    },
+    "exceptionaldicepools": {
+      "brawl": {
+        "value": 6,
+        "active": true
+      },
+      "melee": {
+        "value": 6,
+        "active": true
+      },
+      "firearms": {
+        "value": 6,
+        "active": true
+      },
+      "intimidation": {
+        "value": 5,
+        "active": true
+      },
+      "larceny": {
+        "value": 5,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 7,
+      "value": 7,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 3,
+      "value": 3,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 1
+    },
+    "generaldifficulty": {
+      "normal": 2,
+      "strongest": 3
+    },
+    "description": "<p>Night nurse, orderly, ambulance driver, or Somnia maintenance staff. Drinks Marcos's blood (or Compound A) and in exchange cleans up the tracks: makes medical records disappear, moves sleepers to the Crypt, and takes care of witnesses. As Elías puts it: “Guys who'd sell their own mother for a drop of that shit.”</p><p>Loyal out of addiction, not conviction. Follows orders, moves in groups, and asks no questions.</p>",
+    "biography": "<h3>Powers</h3><ul><li><strong>Ghoul's vigor</strong> (Potence 1): +1 to melee damage and greater-than-human strength.</li><li>Heals Superficial damage faster than a mortal as long as there's blood in their body.</li></ul><h3>Weaknesses</h3><ul><li><strong>Addiction and blood bond</strong>: can be bribed or rattled with the promise (or the threat) of blood. Without their dose, −2 dice to everything.</li><li>Mortal: without Resilience, takes normal damage from ordinary weapons.</li></ul>",
+    "privatenotes": "<p>Use them in groups equal to the current Danger, as the book suggests for servants. “Ghoul 3” is the book's quick version.</p><p><strong>Act 2:</strong> guards Salas's satellite lab or chases the cell if the infiltration fails.</p><p><strong>Act 3:</strong> tries to get through the stone door while someone holds it during the escape.</p><p><em>Numbers:</em> suggested, based on the “Ghoul 3” example and the servants in Chapter Six.</p>",
+    "settings": {
+      "enableDisciplines": true
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "ghoul-somnia"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

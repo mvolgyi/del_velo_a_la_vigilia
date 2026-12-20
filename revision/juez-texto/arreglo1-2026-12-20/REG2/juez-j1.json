@@ -1,0 +1,146 @@
+{
+  "unidad": "REG2",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {
+      "nota": 3,
+      "motivo": "Casi todo tiene reserva, dificultad y resultado, y hay tabla de consulta. Pero el Narrador tiene que improvisar varias cosas: cuándo se paga la Sobrecarga (la Marca lo dice: «después de tirar, y solo si el Borde funciona»; acá no); cuántas dosis tiene el Inhibidor («la dosis se pierde» sin cantidad ni reposición); qué cubre exactamente un «lote» de Munición Tratada (cuántos cartuchos, qué armas, si dura de una escena a otra sin usar); si Desesperación total aplica cuando se pierde una tirada enfrentada (Designador, Inhibidor); qué pasa si se pierde o destruye la Lente. Además las etiquetas («Sistema.», «Mejora —», «Coste.», «La obsesión.», «Para el Narrador») están en texto plano, sin negrita ni encabezado, y no hay ningún botón @tirada en la página (la Marca los tiene), así que en mitad de la sesión cuesta ubicar el bloque «Sistema» de cada Artefacto."
+    },
+    "agencia": {
+      "nota": 4,
+      "motivo": "Hay decisiones reales: tres Ramas con tres Artefactos cada una, costo extra por salir de la Rama, Mejoras con Sobrecarga que se pagan del pozo compartido, un lote que se puede confiar a un compañero, y costos que pesan (mantenimiento, manos ajenas, falla catastrófica, +1 de Peligro, el Kit con usos limitados). Ningún Artefacto es obligatorio ni inútil; los de Telemetría son de investigación y los de Balística/Contramedidas de escena, y el texto lo asume. Sólo flojea que el Inhibidor, el Designador, el Rastreador y el Reconstructor no tengan Mejora de Sobrecarga y que el Avance del Epílogo decida poco más que el precio (decisión del proyecto, no se penaliza)."
+    },
+    "voz": {
+      "nota": 4,
+      "motivo": "Reglas impersonales y claras, voseo sólo en la sección de Foundry («Cargá», «llevalos»), sin mezcla de personas. Frases cortas y condicionales con su consecuencia pegada. Se le escapan algunas líneas de sabor dentro del bloque de reglas («El compuesto reacciona exactamente con lo que el monstruo tiene en las venas»; «La voz sintética diciendo “movimiento, izquierda, ahora” llega siempre justo a tiempo»), que son prosa de color en un texto para el Narrador, aunque cortas y calcadas del gemelo. «Y este se puede robar» (l. 45) tiene un antecedente ambiguo."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "Ciencia obsesiva, taller, prototipo que no debería funcionar: consistente y con detalles concretos (el capilar con la muestra, la caja del tamaño de un router, la aguja que apunta, el cuaderno de Mara con las medidas de la cripta). El contrato de «parece tecnología de nicho» se sostiene en todos los Artefactos. Lo que falta para un 5 es que los objetos suenen a esta crónica: Málaga, Somnia y la célula casi no aparecen fuera de la nota del comprador y de la mención a Mara, y el costo humano de la obsesión se queda en una lista de rasgos genéricos."
+    },
+    "ritmo": {
+      "nota": 4,
+      "motivo": "Orden lógico y espejo del capítulo gemelo (concepto, Avance, mecánica común, Lente, Artefactos por Rama, equilibrio, Foundry), con tabla de resumen. Se arrastra la sección 2: el Avance mezcla disparador narrativo, disparador mecánico, la tirada del Epílogo, coste y Defecto en párrafos seguidos sin jerarquía, y la tirada que usa el Epílogo (la que más van a buscar) queda enterrada en la línea 31. «Para el Narrador» (l. 163) cuelga como línea suelta dentro de la sección 6 en vez de ser su propio bloque. Artefactos y Mejoras de largo parejo, bien."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "Cuadra con el canon en lo numérico (dif. 2, 3 puntos/6 PX, 2 puntos/4 PX con crítico, 1 de daño superficial en el fallo, definición única de Desesperación total, Lente con Resolución + Tecnología). Pero hay inconsistencias menores: el Motor Predictivo permite repetir tiradas de enemigos, cuando la nota de equilibrio de la Marca limita Presagio justamente a las propias o de un aliado por ser «el más fuerte»; el Avance remite a «la misma excepción de crónicas que arranquen ahí» que el capítulo de la Marca no contiene; el botón Otorgar camino ya carga la Lente pero la sección de Foundry pide cargarla aparte; Munición Tratada incluye armas a distancia sin costo mientras Hendir lo cobra como Mejora."
+    }
+  },
+  "nota_global": 7,
+  "defectos": [
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [25, 36],
+      "descripcion": "Los rótulos de bloque están en texto plano: «Disparador narrativo.», «Disparador mecánico (opcional).», «El Avance del Epílogo.», «Coste.», «La obsesión.», y más abajo «Sistema.», «Mejora — …», «Para el Narrador». En el capítulo gemelo van en negrita y los Artefactos se pueden escanear. Acá, en mitad de la sesión, el Narrador tiene que leer párrafos enteros para encontrar la tirada del Epílogo (l. 31) o el bloque de reglas de un Artefacto. La página tampoco tiene ningún @tirada, así que ni la tirada de Avance ni la de la Lente tienen botón.",
+      "arreglo": "Poner en negrita cada rótulo («**Sistema.**», «**Mejora — X.**», «**Coste.**», etc.), dar a «Para el Narrador» formato de rótulo o subtítulo, y marcar con @tirada la tirada del Avance (Inteligencia + Tecnología, dif. 2), la de la Lente (Resolución + Tecnología, dif. 2) y las de cada Artefacto, como en la Marca."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [44, 44],
+      "descripcion": "«Sobrecarga. Los efectos marcados como Sobrecarga exigen además reducir la Desesperación de la célula en 1.» No dice cuándo se paga ni si se paga cuando la tirada falla. En la Marca, Quemar «se paga después de tirar, y solo si el Borde funciona». Con esta redacción el Narrador no sabe si un fallo con Sobrecarga declarada le cuesta Desesperación a la célula.",
+      "arreglo": "Agregar: «Se declara antes de tirar y se paga después, solo si el Artefacto funciona.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [114, 114],
+      "descripcion": "Inhibidor: «Si pierde, la dosis se pierde y la criatura sabe quién fue.» Habla de dosis sin decir cuántas tiene el Iluminado ni cómo las repone. La mecánica común sólo trata como consumibles el lote y el contenido del Kit (l. 43 y 47), así que no queda claro si el Inhibidor es un aparato con mantenimiento o un consumible con cantidad.",
+      "arreglo": "Fijar cuántas dosis lleva (por ejemplo, tantas como su Ciencia por historia, o una por muestra estudiada) y cómo se reponen, y sumarlo a la lista de consumibles de Mantenimiento si corresponde."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [70, 74],
+      "descripcion": "Munición Tratada: no se define el tamaño del lote («un lote antes de la misión») ni a qué armas alcanza («esa arma o munición»), ni queda claro si los dados de Desesperación entran sólo en el primer ataque («se fuerza el prototipo al declarar el ataque») o en todos. Tampoco dice si un lote preparado y no usado sigue vigente en la escena siguiente («se agota al final de la escena»). Además cubre armas a distancia sin costo, mientras que Hendir (su espejo) lo cobra como Mejora (Sin Distinción), lo que contradice «mismo precio, efectos espejados» (l. 160).",
+      "arreglo": "Decir: un lote cubre una arma (o un cargador/juego de hojas); se fuerza sólo en el primer ataque de la escena, como Hendir; el lote preparado dura hasta que se use. Para equilibrar con Hendir, dejar el uso a distancia como parte de Producción en Serie o limitar el lote base al cuerpo a cuerpo."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [124, 124],
+      "descripcion": "Motor Predictivo: «una vez por escena puede obligar a repetir una tirada recién resuelta, propia, de un aliado o de un enemigo». La Marca limita Presagio (su espejo) a «propia o de un aliado» y justifica la restricción por ser «el más fuerte» (nota de equilibrio de la Marca). Acá se la quita sin compensarlo, y la nota de equilibrio de esta página afirma «efectos espejados».",
+      "arreglo": "Limitar a tiradas propias o de un aliado, como Presagio, o, si se quiere permitir la de un enemigo, anotarlo como diferencia deliberada y explicar su costo."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [25, 25],
+      "descripcion": "«Igual que el Imbuimiento, ocurre en juego, no en creación de personaje (con la misma excepción de crónicas que arranquen ahí).» El capítulo de la Marca dice «nunca en creación de personaje» y no menciona ninguna excepción.",
+      "arreglo": "Quitar el paréntesis o escribir la excepción en las dos páginas."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [42, 43],
+      "descripcion": "La mecánica común sólo habla de «fallo» y Desesperación total con una tirada que falla, pero el Designador y el Inhibidor (y la Mejora de Munición) se resuelven con tiradas enfrentadas. La Marca aclara «o se pierde la enfrentada». Acá el Narrador no sabe si perder la enfrentada con dados de Desesperación puede quemar el Artefacto.",
+      "arreglo": "En «Dificultad y fallo» agregar «o se pierde la enfrentada» y, en Falla catastrófica, «la tirada falle o se pierda la enfrentada»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [56, 57],
+      "descripcion": "La Lente es el único Artefacto gratis, pero depende de un objeto físico («Quitarle el aparato lo deja ciego»). No dice qué pasa si se rompe, se pierde o se la roban (¿se reconstruye en una escena de taller? ¿gratis?), que es lo que la crónica con Somnia como amenaza más probablemente provoque. Tampoco dice si mantenimiento y manos ajenas la afectan: l. 47 la exime del mantenimiento y l. 56 le da −2 a otros.",
+      "arreglo": "Agregar una línea: si se pierde o se destruye, se rehace con una escena de taller y Inteligencia + Tecnología (dif. 2), sin costo."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [171, 173],
+      "descripcion": "«El botón Otorgar camino … carga en la hoja la Lente Espectral, La obsesión y la descripción del camino» y, dos líneas abajo, «La Lente Espectral va como Facultad pasiva separada, con una nota de que requiere el objeto físico equipado.» El Narrador no sabe si tiene que cargarla a mano además del botón.",
+      "arreglo": "Aclarar: el botón la carga como Facultad pasiva; si el Avance llega jugando (sin botón), se carga a mano así."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [45, 45],
+      "descripcion": "«Para un monstruo, un mortal con un arma que no debería existir es tan alarmante como uno que hace milagros, y este se puede robar.» «Este» no tiene antecedente claro (¿el mortal? ¿el arma? ¿el Artefacto?). Además es prosa explicativa dentro de una regla.",
+      "arreglo": "«…y el Artefacto se puede robar (ver Manos ajenas).» o cortar la frase."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [106, 106],
+      "descripcion": "Kit de Trauma: «Sobre uno mismo funciona con −2 dados» y, en Manos ajenas, cualquier otro usuario tira con −2. No dice si se acumulan cuando otro Iluminado lo usa sobre sí mismo. También: el Kit tiene usos «por historia» (varias sesiones), mientras que los Bálsamo del espejo no tienen límite, y no se dice qué pasa si el Kit se queda sin usos a mitad de una escena de peligro.",
+      "arreglo": "Anotar que los −2 no se acumulan (el peor se aplica) y que sin usos no se puede forzar; si hace falta, volver los usos por sesión."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [165, 168],
+      "descripcion": "«Para el Narrador» es lo único que ata los Artefactos a esta crónica y es corto y genérico: «ofrece antes de amenazar» y «para otras crónicas…». No dice cómo se ve Somnia sobre un Iluminado concreto (qué compra, qué ofrece, qué hace cuando un Artefacto aparece en cámara), ni qué aparatos de Mara sirven de punto de partida. El único Artefacto con anclaje en la historia es el cuaderno (l. 27).",
+      "arreglo": "Agregar dos o tres líneas concretas: qué prototipo de Mara corresponde a qué Artefacto, y cómo reacciona Somnia cuando se acumula el Peligro por Artefactos (una oferta por correo, un contacto en la Universidad, un coche estacionado frente al taller)."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [163, 168],
+      "descripcion": "«Para el Narrador» aparece como una línea suelta dentro de la sección 6 («Notas de equilibrio y tono»), sin encabezado ni rótulo; parece parte de las viñetas anteriores y mezcla consejos del Narrador con la discusión de equilibrio.",
+      "arreglo": "Subirlo a su propio subtítulo (### Para el Narrador) o rótulo en negrita, después de las notas de equilibrio."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [62, 62],
+      "descripcion": "La Rama Balística Anómala se define como «neutralizar la amenaza», pero reúne dos Artefactos que no matan nada (Emisor de Perímetro, que es defensivo, y Designador, que desenmascara). La clasificación espeja las Virtudes del libro (Celo = Hendir, Custodia, Atravesar) pero el nombre de la Rama no cubre dos de sus tres miembros, así que el jugador que elige Contramedidas «para proteger» ve el Emisor en la rama equivocada.",
+      "arreglo": "Renombrar la Rama o la descripción a «Balística y Perímetro: neutralizar o contener la amenaza»."
+    }
+  ],
+  "lo_mejor": "La Munición Tratada, el Rastreador de Firma y el Reconstructor están escritos como herramientas reales, con costo, límite y consecuencia (la firma que se degrada con agua corriente, el archivo que se puede mostrar y también robar), y la economía con la Marca —mismo precio, misma Desesperación, fragilidad como costo propio— está explicada en voz alta y se cumple en el diseño. La falla catastrófica con reparación en una escena de taller, las manos ajenas y el mantenimiento le dan al camino un costo que se juega y no sólo se anota."
+}

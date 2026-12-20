@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 6,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y es una página corrible, con voz de Narrador, ramas para la decisión central y tiradas con consecuencias; X es un resumen literario que no sirve en mitad de la sesión.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          3
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          2
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "X es una pagina que el DM puede correr: situacion, pasos, tiradas con resultados, ramas para si/no/division, voseo y caja de lectura breve. Y reemplaza la guia por prosa de diseno y un monologo novelado que adelanta las decisiones y quita a la mesa el descubrimiento, ademas de recortar resultados de tiradas y consecuencias en salas y plaza. Pocas mejoras de Y (el detalle de la foto 'cuatro caras', el 'chiste privado' del crucifijo ya estaba en X de otra forma) no compensan.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          3
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          2
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/base-2026-12-20/INT",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/INT"
+}

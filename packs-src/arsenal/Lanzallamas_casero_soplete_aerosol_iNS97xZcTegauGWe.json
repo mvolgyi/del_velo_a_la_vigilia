@@ -7,7 +7,7 @@
   "folder": "CyTXIpzvobmRjGOW",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Artesanía (o Destreza + Armas de fuego)</td></tr><tr><th>Daño</th><td>+2 agravado</td></tr><tr><th>Dif. / regla</th><td>Dif. 2; fallo total = explota: 2 agravado propio</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>1 (taller)</td></tr></tbody></table><p>Daño: +2 agravado, cono corto</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Artesanía</td></tr><tr><th>Daño</th><td>+3 agravado</td></tr><tr><th>Dif. / regla</th><td>2</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>1 (taller)</td></tr></tbody></table><p>Daño: 3 agravado fijo al objetivo y 1 a quien esté a su lado; no se suma margen. Solo a corta. Con fallo, no prende; con fallo total, explota: 2 agravado a quien lo empuña</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",
@@ -16,7 +16,7 @@
       "page": "El Arsenal de la Vigilia"
     },
     "weaponType": "ranged",
-    "weaponvalue": 2,
+    "weaponvalue": 3,
     "uses": {
       "current": 0,
       "max": 0,

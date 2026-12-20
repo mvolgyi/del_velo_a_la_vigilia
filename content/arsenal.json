@@ -43,13 +43,13 @@
       "agravado": false,
       "dados": [
         "attributes.strength",
-        "skills.brawl"
+        "skills.melee"
       ],
       "dadosAlternativos": [],
-      "dificultad": "Se rompe con fallo total",
+      "dificultad": "—",
       "ocultamiento": "Depende",
       "recursos": "—",
-      "notas": ""
+      "notas": "Se rompe con fallo total"
     },
     {
       "id": "bate",
@@ -131,10 +131,10 @@
         "skills.melee"
       ],
       "dadosAlternativos": [],
-      "dificultad": "−1 a iniciativa; imposible en espacios chicos",
+      "dificultad": "—",
       "ocultamiento": "No",
       "recursos": "2",
-      "notas": ""
+      "notas": "−1 a iniciativa; imposible en espacios chicos"
     },
     {
       "id": "estaca",
@@ -148,10 +148,10 @@
         "skills.melee"
       ],
       "dadosAlternativos": [],
-      "dificultad": "Ver regla de estacar (§5)",
+      "dificultad": "—",
       "ocultamiento": "Campera",
       "recursos": "—",
-      "notas": ""
+      "notas": "Ver Estacar (§5)"
     },
     {
       "id": "motosierra",
@@ -165,10 +165,10 @@
         "skills.melee"
       ],
       "dadosAlternativos": [],
-      "dificultad": "Dif. base: arrancarla cuesta 1 turno; fallo total = 1 daño propio",
+      "dificultad": "—",
       "ocultamiento": "No",
       "recursos": "2",
-      "notas": ""
+      "notas": "Arrancarla ocupa la primera acción; fallo total = 1 daño propio"
     },
     {
       "id": "pistola-liviana",
@@ -229,14 +229,14 @@
       "dano": 4,
       "agravado": false,
       "dados": [
-        "attributes.strength",
+        "attributes.composure",
         "skills.firearms"
       ],
       "dadosAlternativos": [],
-      "dificultad": "A quemarropa/corta; −1 Daño a media distancia",
+      "dificultad": "—",
       "ocultamiento": "Abrigo (recortada: Campera, ilegal)",
       "recursos": "2",
-      "notas": ""
+      "notas": "A quemarropa o a corta; −1 Daño a media distancia"
     },
     {
       "id": "rifle-caza",
@@ -250,10 +250,10 @@
         "skills.firearms"
       ],
       "dadosAlternativos": [],
-      "dificultad": "+1 dado apuntando 1 turno con apoyo",
+      "dificultad": "—",
       "ocultamiento": "No",
       "recursos": "2",
-      "notas": ""
+      "notas": "+1 dado apuntando 1 ronda con apoyo"
     },
     {
       "id": "rifle-tactico",
@@ -267,10 +267,10 @@
         "skills.firearms"
       ],
       "dadosAlternativos": [],
-      "dificultad": "Ráfaga corta: +1 dado, −1 Daño, munición ×3",
+      "dificultad": "—",
       "ocultamiento": "No",
       "recursos": "3 (ilegal en casi todos lados)",
-      "notas": ""
+      "notas": "Ráfaga corta: +1 dado, −1 Daño, gasta 1 cargador"
     },
     {
       "id": "subfusil",
@@ -284,10 +284,10 @@
         "skills.firearms"
       ],
       "dadosAlternativos": [],
-      "dificultad": "Ráfaga: +2 dados a corta, munición ×5",
+      "dificultad": "—",
       "ocultamiento": "Bolso",
       "recursos": "3 (ilegal)",
-      "notas": ""
+      "notas": "Ráfaga: +2 dados a corta, gasta 2 cargadores"
     },
     {
       "id": "ballesta",
@@ -301,10 +301,10 @@
         "skills.firearms"
       ],
       "dadosAlternativos": [],
-      "dificultad": "1 turno recargar; silenciosa; acepta virotes especiales (§4)",
+      "dificultad": "—",
       "ocultamiento": "Bolso",
       "recursos": "2",
-      "notas": ""
+      "notas": "1 ronda para recargar; silenciosa; acepta virotes especiales (§4)"
     },
     {
       "id": "taser",
@@ -318,13 +318,13 @@
         "skills.brawl"
       ],
       "dadosAlternativos": [
-        "attributes.dexterity",
+        "attributes.composure",
         "skills.firearms"
       ],
-      "dificultad": "Con margen 2+: el mortal queda incapacitado 1 turno. A vampiros: solo superficial, no incapacita",
+      "dificultad": "—",
       "ocultamiento": "Bolsillo",
       "recursos": "1",
-      "notas": ""
+      "notas": "Con margen 2+: el mortal queda incapacitado 1 ronda. A vampiros: solo superficial, no incapacita"
     },
     {
       "id": "antorcha",
@@ -338,10 +338,10 @@
         "skills.melee"
       ],
       "dadosAlternativos": [],
-      "dificultad": "Fallo total: 1 superficial propio. Los vampiros chequean terror al fuego (§5)",
+      "dificultad": "—",
       "ocultamiento": "",
       "recursos": "—",
-      "notas": "Daño: +1 agravado a vulnerables al fuego"
+      "notas": "Daño: +1 agravado a vulnerables al fuego. Fallo total: 1 superficial propio. Arde la escena entera. Qué hace ante un vampiro: Llama en la mano (§5)"
     },
     {
       "id": "molotov",
@@ -355,10 +355,10 @@
         "skills.athletics"
       ],
       "dadosAlternativos": [],
-      "dificultad": "Dif. 2 lanzarla a corta, dif. 3 a media. Prende el escenario: la cronista lo va a usar",
+      "dificultad": "2 a corta, 3 a media",
       "ocultamiento": "",
       "recursos": "1 (nafta y trapo)",
-      "notas": "Daño: +2 agravado en el área"
+      "notas": "Daño: 2 agravado fijo a quien está en el punto de impacto; no se suma margen. Quien siga en el fuego recibe 1 agravado por ronda; el fuego dura 3 rondas o hasta que lo apaguen (una acción). La distancia sube la dificultad; no resta dados. Con fallo cae lejos del blanco y arde igual; con fallo total, a los pies de quien la lanzó"
     },
     {
       "id": "bengala",
@@ -372,39 +372,36 @@
         "skills.firearms"
       ],
       "dadosAlternativos": [],
-      "dificultad": "Solo corta distancia; ilumina la escena entera",
+      "dificultad": "—",
       "ocultamiento": "",
       "recursos": "1",
-      "notas": ""
+      "notas": "Disparada, solo a corta distancia. Encendida en la mano arde 3 rondas e ilumina la escena entera: −2 dados de Sigilo para todos mientras arde"
     },
     {
       "id": "lanzallamas",
       "nombre": "Lanzallamas casero (soplete + aerosol)",
       "categoria": "especial",
       "tipo": "ranged",
-      "dano": 2,
+      "dano": 3,
       "agravado": true,
       "dados": [
         "attributes.dexterity",
         "skills.craft"
       ],
-      "dadosAlternativos": [
-        "attributes.dexterity",
-        "skills.firearms"
-      ],
-      "dificultad": "Dif. 2; fallo total = explota: 2 agravado propio",
+      "dadosAlternativos": [],
+      "dificultad": "2",
       "ocultamiento": "",
       "recursos": "1 (taller)",
-      "notas": "Daño: +2 agravado, cono corto"
+      "notas": "Daño: 3 agravado fijo al objetivo y 1 a quien esté a su lado; no se suma margen. Solo a corta. Con fallo, no prende; con fallo total, explota: 2 agravado a quien lo empuña"
     }
   ],
   "equipo": [
     {
       "id": "agua-bendita",
       "nombre": "Agua bendita",
-      "uso": "Destreza + Atletismo (arrojar)",
-      "dano": "1 agravado por contacto a criaturas malditas*",
-      "regla": "*Solo si en tu crónica funciona; la fe del portador puede importar (cronista)",
+      "uso": "Resolución + Ocultismo",
+      "dano": "—",
+      "regla": "Dif. 2. A corta distancia. No quema: arrojada a la cara, el vampiro duda y pierde su siguiente acción, pero solo si quien la arroja cree (lo dice en voz alta y el Narrador se lo acepta). Con fallo, el frasco se desperdicia. Un frasco, una vez",
       "recursos": "— (una parroquia y buena cara)"
     },
     {
@@ -412,7 +409,7 @@
       "nombre": "Sal / hierro frío",
       "uso": "—",
       "dano": "—",
-      "regla": "Barreras y debilidades folclóricas: la cronista decide contra qué aplica. Línea de sal: como Custodia sin tirada contra espíritus menores",
+      "regla": "No lastima. Una línea de sal en un umbral frena a un vampiro mientras alguien detrás crea. Se rompe si la barren o la pisan, o si ese alguien duda",
       "recursos": "—"
     },
     {
@@ -420,7 +417,7 @@
       "nombre": "Virote/bala de plata",
       "uso": "El arma que la dispara",
       "dano": "Daño del arma, agravado contra lupinos",
-      "regla": "−1 dado a la reserva (balística horrible de la plata)",
+      "regla": "−1 dado a la reserva: la plata se deforma y la bala sale torcida. Contra todo lo que no sea un lupino, es una bala común",
       "recursos": "2 (fundición casera o contacto)"
     },
     {
@@ -428,7 +425,7 @@
       "nombre": "Munición incendiaria",
       "uso": "El arma que la dispara",
       "dano": "Daño del arma, +1 y agravado a vulnerables al fuego",
-      "regla": "Ilegal; fallo total: encasquilla el arma",
+      "regla": "Ilegal; fallo total: encasquilla el arma. Un cargador, para el arma que lo dispare",
       "recursos": "3 (contacto)"
     },
     {
@@ -442,9 +439,9 @@
     {
       "id": "estaca-martillo",
       "nombre": "Estaca + martillo",
-      "uso": "Fuerza + Cuerpo a cuerpo",
+      "uso": "Fuerza + Pelea con Armas",
       "dano": "+0",
-      "regla": "Ver §5. El martillo suma +1 dado si el objetivo está inmovilizado",
+      "regla": "Ver Estacar (§5). El martillo suma +1 dado al ataque al corazón",
       "recursos": "—"
     },
     {
@@ -456,15 +453,15 @@
       "recursos": "1"
     }
   ],
-  "distancias": "<p><strong>Distancias rápidas:</strong> corta (misma habitación) sin modificador; media (calle de por medio) −2 dados salvo rifles; larga, solo rifles con apoyo y 1 turno de apuntar.</p>",
-  "reglasRapidas": "<ul><li><strong>Fuego y sol:</strong> daño agravado para vampiros y la mayoría de los no-muertos. Un vampiro que recibe fuego o lo tiene cerca debe resistir el terror (frenesí de miedo); huir es su reacción más probable, y un vampiro huyendo en pánico es un vampiro que comete errores.</li><li><strong>Armas de fuego contra vampiros:</strong> superficial y a la mitad. Un cargador entero molesta, no mata. Sirven para frenar, cegar, derribar y cubrir la retirada. Contra lupinos en forma de guerra: parecido, salvo plata.</li><li><strong>Plata contra lupinos:</strong> agravado, y duele de una forma que no olvidan. Contra todo lo demás, es un metal caro con mala balística.</li><li><strong>Estacar:</strong> una estaca en el corazón paraliza a un vampiro, no lo mata. Requiere: objetivo inmovilizado, sorprendido o incapacitado, ataque dirigido al corazón (−2 dados) y margen de 3+ en el daño. Con el vampiro clavado, decidir qué hacer con él es una escena de roleo, no una tirada.</li><li><strong>Decapitar / destruir:</strong> contra un sobrenatural incapacitado, no se tira: se describe. La pregunta de la mesa nunca es si el hacha corta, es quién de la célula lo hace y cómo duerme después.</li><li><strong>Mortales de por medio:</strong> todo lo de estas tablas mata gente común con una facilidad espantosa. Molotovs en un bar lleno, ráfagas en la calle: el Danger y la policía existen. H5 castiga al cazador descuidado más que ningún monstruo.</li></ul>",
+  "distancias": "<p><strong>Distancias:</strong> corta (misma habitación) sin modificador; media (calle de por medio), −2 dados salvo rifles; larga, solo rifles, −4 dados. Quemarropa es a un paso.</p>",
+  "reglasRapidas": "<ul><li><strong>Sol:</strong> a la luz directa, 3 agravado por ronda a un vampiro; con luz de día indirecta (nublado, detrás de un vidrio), 1 agravado por ronda; a la sombra o bajo techo, nada.</li><li><strong>Fuego:</strong> agravado para vampiros y la mayoría de los no-muertos. Una hoguera o un incendio hacen 1 agravado por ronda a quien se queda en él.</li><li><strong>Llama en la mano:</strong> a un paso de una llama (bengala, antorcha), un vampiro no ataca a quien la sostiene ni a quien está a su lado, mientras el portador no ataque al vampiro; si ataca o avanza sobre él, esa ronda no vale. La bengala arde 3 rondas; la antorcha, la escena. Acercársela a la cara cuenta como avanzar: esa ronda la protección no vale, pero el vampiro retrocede y pierde su siguiente acción. Sin tirada: es lo que mejor los frena, y vale para cualquier vampiro de la crónica.</li><li><strong>Armas de fuego contra vampiros:</strong> superficial y a la mitad (redondeando hacia abajo, mínimo 1). Un cargador entero molesta, no mata. Sirven para frenar, cegar, derribar y cubrir la retirada. Contra lupinos en forma de guerra: parecido, salvo plata (agravado).</li><li><strong>Ghouls, Quimeras y mortales:</strong> las armas hacen el daño de la tabla, sin dividirlo; el fuego es agravado para todos. Lo demás, lo que diga su ficha.</li><li><strong>Estacar:</strong> un ataque dirigido al corazón, con −2 dados (sin penalizador si el objetivo está inmovilizado, sorprendido o incapacitado). Con margen 1 o 2, hace el daño de la estaca y nada más. Con margen 3 o 4, la estaca paraliza al vampiro hasta que alguien se la saque. Con margen 5+, destruye a un vampiro joven (de pocas décadas); a uno antiguo solo lo paraliza, sea cual sea el margen. Con el vampiro clavado, decidir qué hacer con él es una escena de roleo, no una tirada.</li><li><strong>Decapitar / destruir:</strong> contra un sobrenatural incapacitado, no se tira: se describe. La pregunta de la mesa nunca es si el hacha corta, es quién de la célula lo hace y cómo duerme después.</li><li><strong>Mortales de por medio:</strong> todo lo de estas tablas mata a una persona común en dos rondas. Un molotov en un bar lleno del Centro, una ráfaga en la calle a las diez de la noche: alguien graba y la Policía Local llega en cinco minutos. El Peligro sube +1 por disparar en la calle y +2 por un molotov, un lanzallamas o una ráfaga (máximo +2 por escena por el ruido); un cuerpo a la vista suma +1 aparte.</li></ul>",
   "sets": [
     {
       "id": "martir-de-barrio",
       "nombre": "Set del Mártir de Barrio",
       "credo": "underground",
       "credoNombre": "Clandestinos",
-      "recursos": "1",
+      "recursos": "0",
       "lema": "Para el que protege a los suyos con lo que hay.",
       "items": [
         "bate",
@@ -479,12 +476,12 @@
         "Botiquín básico",
         "radios baratas o celulares descartables"
       ],
-      "estilo": "<p><strong>Estilo de juego:</strong> emboscadas, terreno propio, fuego y retirada. Nada que la policía no pueda encontrar en cualquier casa.</p>",
+      "estilo": "<p><strong>Cómo pelea:</strong> emboscadas, terreno propio, fuego y retirada. Todo sale del garaje de la célula o de una ferretería de barrio: nada que la policía no pueda encontrar en cualquier casa.</p>",
       "lineas": [
         "<li>Bate o llave cruz (+2), navaja (+2), manopla (+1)</li>",
-        "<li>2 molotovs preparados, sal gruesa, linterna pesada (improvisada +1)</li>",
+        "<li>2 molotovs preparados, sal, linterna pesada (improvisada +1)</li>",
         "<li>Botiquín básico, radios baratas o celulares descartables</li>",
-        "<li>Estilo de juego: emboscadas, terreno propio, fuego y retirada. Nada que la policía no pueda encontrar en cualquier casa.</li>"
+        "<li>Cómo pelea: emboscadas, terreno propio, fuego y retirada. Todo sale del garaje de la célula o de una ferretería de barrio: nada que la policía no pueda encontrar en cualquier casa.</li>"
       ]
     },
     {
@@ -492,7 +489,7 @@
       "nombre": "Set del Peregrino",
       "credo": "faithful",
       "credoNombre": "Fieles",
-      "recursos": "1",
+      "recursos": "0",
       "lema": "Para el que pelea con fe y con lo que la fe permite cargar.",
       "items": [
         "estaca-martillo",
@@ -509,12 +506,12 @@
         "símbolo sagrado",
         "virotes de madera endurecida"
       ],
-      "estilo": "<p><strong>Estilo de juego:</strong> preparación ritual, barreras, el arma justa para la criatura justa. Débil si lo agarran sin tiempo de preparar.</p>",
+      "estilo": "<p><strong>Cómo pelea:</strong> preparación ritual, barreras, el arma justa para la criatura justa. Débil si lo agarran sin tiempo de preparar.</p>",
       "lineas": [
         "<li>Estaca + martillo, cuchillo (+2), antorcha o spray + encendedor</li>",
-        "<li>Agua bendita ×3, sal consagrada, símbolo sagrado, espejo de bolsillo</li>",
+        "<li>Agua bendita ×3, sal, símbolo sagrado, espejo de bolsillo</li>",
         "<li>Ballesta (+2) con virotes de madera endurecida</li>",
-        "<li>Estilo de juego: preparación ritual, barreras, el arma justa para la criatura justa. Débil si lo agarran sin tiempo de preparar.</li>"
+        "<li>Cómo pelea: preparación ritual, barreras, el arma justa para la criatura justa. Débil si lo agarran sin tiempo de preparar.</li>"
       ]
     },
     {
@@ -522,7 +519,7 @@
       "nombre": "Set del Profesional",
       "credo": "martial",
       "credoNombre": "Marciales",
-      "recursos": "3",
+      "recursos": "0",
       "lema": "Para el que vino de las fuerzas o del otro lado de las fuerzas.",
       "items": [
         "pistola-pesada",
@@ -533,16 +530,16 @@
       ],
       "equipoLibre": [
         "3 cargadores",
-        "chaleco (convierte 2 superficial por escena, cronista mediante)",
+        "chaleco (absorbe hasta 2 de daño superficial por escena)",
         "bridas",
         "capucha"
       ],
-      "estilo": "<p><strong>Estilo de juego:</strong> violencia rápida y planificada, capturar más que matar. El set que más Danger genera si algo sale mal en público.</p>",
+      "estilo": "<p><strong>Cómo pelea:</strong> violencia rápida y planificada, capturar más que matar. El set que más Peligro genera si algo sale mal en público.</p>",
       "lineas": [
         "<li>Pistola pesada (+3) con 3 cargadores, escopeta (+4) en el auto</li>",
-        "<li>Cuchillo táctico (+2), táser (+1), chaleco (convierte 2 superficial por escena, cronista mediante)</li>",
-        "<li>Munición incendiaria (1 cargador, para emergencias), bridas, capucha</li>",
-        "<li>Estilo de juego: violencia rápida y planificada, capturar más que matar. El set que más Danger genera si algo sale mal en público.</li>"
+        "<li>Cuchillo táctico (+2), táser (+1), chaleco (absorbe hasta 2 de daño superficial por escena)</li>",
+        "<li>Munición incendiaria (1 cargador, para la pistola pesada; para emergencias), bridas, capucha</li>",
+        "<li>Cómo pelea: violencia rápida y planificada, capturar más que matar. El set que más Peligro genera si algo sale mal en público.</li>"
       ]
     },
     {
@@ -550,7 +547,7 @@
       "nombre": "Set del Investigador",
       "credo": "inquisitive",
       "credoNombre": "Inquisitivos",
-      "recursos": "2",
+      "recursos": "0",
       "lema": "Para el que primero entiende y después aprieta el gatillo.",
       "items": [
         "pistola-liviana",
@@ -562,14 +559,14 @@
       ],
       "equipoLibre": [
         "kit de forense amateur",
-        "lockpicks"
+        "ganzúas"
       ],
-      "estilo": "<p><strong>Estilo de juego:</strong> identificar la criatura antes del contacto y elegir el arma de la tabla 4 que corresponde. Su verdadera arma es saber qué es lo que caza.</p>",
+      "estilo": "<p><strong>Cómo pelea:</strong> identificar la criatura antes del contacto y elegir el arma de §4 que corresponde. Su verdadera arma es saber qué es lo que caza.</p>",
       "lineas": [
         "<li>Pistola liviana (+2), táser (+1), cuchillo plegable (+2)</li>",
-        "<li>Cámara con térmica, grabadora, kit de forense amateur, lockpicks</li>",
-        "<li>1 molotov \"por si acaso\" en el baúl</li>",
-        "<li>Estilo de juego: identificar la criatura antes del contacto y elegir el arma de la tabla 4 que corresponde. Su verdadera arma es saber qué es lo que caza.</li>"
+        "<li>Cámara con térmica, grabadora, kit de forense amateur, ganzúas</li>",
+        "<li>1 molotov «por si acaso» en el baúl</li>",
+        "<li>Cómo pelea: identificar la criatura antes del contacto y elegir el arma de §4 que corresponde. Su verdadera arma es saber qué es lo que caza.</li>"
       ]
     },
     {
@@ -577,7 +574,7 @@
       "nombre": "Set del Financista",
       "credo": "entrepreneurial",
       "credoNombre": "Emprendedores",
-      "recursos": "3+",
+      "recursos": "0",
       "lema": "Para el que resuelve con la billetera y los contactos.",
       "items": [
         "pistola-pesada"
@@ -585,15 +582,15 @@
       "equipoLibre": [
         "auto confiable",
         "seguro pago",
-        "Acceso: un contacto que consigue munición especial (plata, incendiaria) con 24-48h de aviso",
-        "Equipamiento del resto de la célula mejorado en un nivel (él paga)"
+        "Acceso: un contacto que consigue munición incendiaria con 24-48 h de aviso, sin tirada",
+        "Una vez por escena, un aliado suma +1 dado a una tirada hecha con Equipo del Arsenal, si lo declara antes de tirar"
       ],
-      "estilo": "<p><strong>Estilo de juego:</strong> logística, escape, abogados. No es el que empuña; es el que hace que los demás empuñen mejor.</p>",
+      "estilo": "<p><strong>Cómo pelea:</strong> logística, escape, abogados. No es el que empuña; es el que hace que los demás empuñen mejor.</p>",
       "lineas": [
-        "<li>Pistola pesada (+3) legal y a su nombre, auto confiable, seguro pago</li>",
-        "<li>Acceso: un contacto que consigue munición especial (plata, incendiaria) con 24-48h de aviso</li>",
-        "<li>Equipamiento del resto de la célula mejorado en un nivel (él paga)</li>",
-        "<li>Estilo de juego: logística, escape, abogados. No es el que empuña; es el que hace que los demás empuñen mejor.</li>"
+        "<li>Pistola pesada (+3) legal y a nombre de un abogado, auto confiable, seguro pago</li>",
+        "<li>Acceso: un contacto que consigue munición incendiaria con 24-48 h de aviso, sin tirada</li>",
+        "<li>Una vez por escena, un aliado suma +1 dado a una tirada hecha con Equipo del Arsenal, si lo declara antes de tirar: el Financista se encargó de que estuviera a mano. No se acumula con la repetición de tirada del Epílogo</li>",
+        "<li>Cómo pelea: logística, escape, abogados. No es el que empuña; es el que hace que los demás empuñen mejor.</li>"
       ]
     },
     {
@@ -601,26 +598,20 @@
       "nombre": "Set de Taller",
       "credo": "iluminado",
       "credoNombre": "Iluminado",
-      "recursos": "2 + escenas de taller",
+      "recursos": "0",
       "lema": "",
       "items": [
-        "pistola-liviana",
-        "taser",
-        "cuchillo",
-        "espejo-camara-grabadora",
-        "espejo-camara-grabadora",
-        "molotov",
         "municion-tratada"
       ],
       "equipoLibre": [
+        "herramientas portátiles",
         "kit de forense amateur",
-        "lockpicks",
-        "Emisor de Perímetro si lo compró",
-        "herramientas portátiles"
+        "ganzúas",
+        "Emisor de Perímetro (si ya lo tiene)"
       ],
       "estilo": "<p><strong>Regla de mesa:</strong> sus consumibles se preparan en escenas de taller, no se compran. Sin taller entre misiones, va con la tabla común como todo el mundo.</p>",
       "lineas": [
-        "<li>Lo del Investigador, más: 1 lote de Munición Tratada por misión, Emisor de Perímetro si lo compró, herramientas portátiles</li>",
+        "<li>1 lote de Munición Tratada por misión, herramientas portátiles, kit de forense amateur, ganzúas y, si ya lo tiene, el Emisor de Perímetro de su documento. Fuera de eso, la tabla común.</li>",
         "<li>Regla de mesa: sus consumibles se preparan en escenas de taller, no se compran. Sin taller entre misiones, va con la tabla común como todo el mundo.</li>"
       ]
     },
@@ -633,13 +624,13 @@
       "lema": "",
       "items": [],
       "equipoLibre": [],
-      "estilo": "<p><strong>Regla de mesa:</strong> el Modificado con Osteoinjerto pasa cualquier cacheo de armas. Eso vale más que cualquier fila de esta tabla, y la cronista debería cobrárselo en paranoia ajena.</p>",
+      "estilo": "<p><strong>Regla de mesa:</strong> el Modificado con Osteoinjerto pasa cualquier cacheo de armas. Eso vale más que cualquier fila de estas tablas: cobráselo en paranoia ajena.</p>",
       "lineas": [
-        "<li>El arma ya la lleva puesta. Sumale del set de su Credo lo que quiera cargar encima.</li>",
-        "<li>Regla de mesa: el Modificado con Osteoinjerto pasa cualquier cacheo de armas. Eso vale más que cualquier fila de esta tabla, y la cronista debería cobrárselo en paranoia ajena.</li>"
+        "<li>El arma ya la lleva puesta. Si quiere cargar algo más, lo saca de las tablas como cualquiera.</li>",
+        "<li>Regla de mesa: el Modificado con Osteoinjerto pasa cualquier cacheo de armas. Eso vale más que cualquier fila de estas tablas: cobráselo en paranoia ajena.</li>"
       ]
     }
   ],
-  "notasCronista": "<ul><li><strong>Las armas no escalan; el conocimiento sí.</strong> Un rifle es +4 hoy y +4 en la crónica 20. Lo que crece es saber cuándo usar plata, cuándo fuego y cuándo correr. Mantené las recompensas en información y acceso, no en armas más grandes.</li><li><strong>La munición se cuenta cuando importa.</strong> No lleves inventario grano a grano: usá la regla de que un fallo total en tiradas de armas de fuego puede significar \"última bala\" o encasquillamiento, a tu criterio dramático.</li><li><strong>Recursos y legalidad son fricción jugable.</strong> Conseguir el fierro es una escena. Cruzarlo por un control policial es otra. En España o donde ambientes, un civil con un subfusil es una trama en sí misma.</li><li><strong>Compatibilidad con los tres caminos.</strong> Estas tablas son la línea base mortal. Los documentos de Bordes, Artefactos y Modificaciones se montan encima sin tocar nada de acá: el agravado especial siempre viene de esos sistemas o de la tabla 4, nunca gratis.</li></ul>",
-  "comoLeer": "<ul><li><strong>Reserva:</strong> los dados que se tiran para atacar. En combate contra alguien que se defiende, la tirada es enfrentada (normalmente contra Destreza + Atletismo). El daño final es el margen de éxitos + el valor de Daño del arma.</li><li><strong>Daño:</strong> el modificador del arma. Recordá la regla de oro de H5: las armas comunes infligen daño superficial a vampiros y otras criaturas resistentes (que además lo dividen a la mitad). Para infligir agravado hace falta fuego, luz solar, o el equipamiento especial de las tablas 3 y 4.</li><li><strong>Dif.:</strong> dificultad o penalizador situacional cuando la tirada no es enfrentada, o requisito de uso. \"—\" significa que se usa la enfrentada normal sin nada raro.</li><li><strong>Ocult.:</strong> dónde se esconde el arma. Bolsillo / Campera / Abrigo / Bolso / No. Importa para cacheos, entrar a lugares y no llamar a la policía.</li><li><strong>Rec.:</strong> puntos de Recursos aproximados para conseguirla legalmente o en el mercado que corresponda. Entre paréntesis, si además hace falta un contacto o algo ilegal.</li></ul>"
+  "notasCronista": "<ul><li><strong>Las armas no escalan; el conocimiento sí.</strong> Un rifle es +4 hoy y +4 en la crónica 20. Lo que crece es saber cuándo usar plata, cuándo fuego y cuándo correr. Premiá con información y acceso, no con armas más grandes.</li><li><strong>Recursos y legalidad son fricción jugable.</strong> Conseguir el fierro es una escena: la armería del Perchel pide licencia y deja registro; la ferretería de la avenida de Velázquez vende estacas, sal y sopletes sin preguntar, pero recuerda la cara. Cruzarlo por un control policial es otra escena, y en España un civil con un subfusil es una trama en sí misma.</li><li><strong>Compatibilidad con los tres caminos.</strong> Estas tablas son la línea base mortal. Los documentos de Bordes, Artefactos y Modificaciones se montan encima sin tocar nada de acá: el agravado especial siempre viene de esos sistemas o de §4, nunca gratis.</li></ul>",
+  "comoLeer": "<ul><li><strong>Reserva:</strong> los dados que se tiran para atacar, con los dados de Desesperación de siempre. En combate contra alguien que se defiende, la tirada es enfrentada (normalmente contra Destreza + Atletismo). El daño final es el margen de éxitos + el valor de Daño del arma. Ejemplo: Compostura + Armas de Fuego contra la Destreza + Atletismo del que corre; con margen 2 y una pistola pesada (+3), son 5 de daño.</li><li><strong>Daño:</strong> el modificador del arma. Regla de oro de Cazador 5ª: las armas comunes infligen daño superficial a vampiros y otras criaturas resistentes, y ellos lo dividen a la mitad (redondeando hacia abajo, mínimo 1). Para infligir agravado hace falta fuego, luz solar o el equipamiento especial de §4.</li><li><strong>Dif.:</strong> solo cuando la tirada no es enfrentada y va contra un número. «—» significa la enfrentada normal. Con «Dif. N» no hay margen que sumar: el fuego de área hace su daño fijo y la tirada decide solo si cae donde se apuntó.</li><li><strong>Notas:</strong> la regla propia del arma o de la pieza.</li><li><strong>Fallo total:</strong> una tirada sin ningún éxito. No es la Desesperación total de los caminos.</li><li><strong>Ocult.:</strong> dónde se esconde el arma. Bolsillo / Campera / Abrigo / Bolso / No. Importa para cacheos, entrar a lugares y no llamar a la policía.</li><li><strong>Rec.:</strong> el nivel de Recursos que hace falta para comprar o reponer la pieza durante la crónica. No se gasta ni se tira. Entre paréntesis, si además hace falta un contacto o algo ilegal.</li><li><strong>Munición:</strong> se cuenta en cargadores, solo cuando importa. Pistolas y revólver traen 2; escopeta, rifles y subfusil, 3; la ballesta, 10 virotes; el set puede decir otra cosa. Un fallo total con un arma de fuego vacía el cargador (recargar es una acción) o la encasquilla (destrabarla es otra): lo elige el Narrador según la escena.</li></ul>"
 }

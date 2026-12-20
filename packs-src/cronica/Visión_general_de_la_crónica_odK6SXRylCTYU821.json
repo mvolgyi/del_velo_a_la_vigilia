@@ -44,7 +44,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<ol>\n<li><strong>Acto 1 — La noche que se rompe el Velo:</strong> apagón, Escena del Velo, huida y rescate con fuego.</li>\n<li><strong>Interludio — El Superviviente:</strong> el piso de Elías, sus reglas y las Tres Puertas.</li>\n<li><strong>Acto 2 — La Vigilia:</strong> escenas modulares de preparación y el Plan.</li>\n<li><strong>Acto 3 — La Cripta:</strong> el relicario bajo el convento y la huida al amanecer.</li>\n<li><strong>Epílogo:</strong> dos semanas después, cada personaje recibe su destino.</li>\n</ol>\n"
+        "content": "<ol>\n<li><strong>Acto 1 — La noche que se rompe el Velo:</strong> apagón, Escena del Velo, huida y rescate con fuego.</li>\n<li><strong>Interludio — El Superviviente:</strong> el piso de Elías, sus reglas y las Tres Puertas.</li>\n<li><strong>Acto 2 — La Vigilia:</strong> escenas modulares de preparación y el Plan.</li>\n<li><strong>Acto 3 — La Cripta:</strong> el relicario bajo el convento y la huida al amanecer.</li>\n<li><strong>Epílogo:</strong> dos semanas después, cada jugador elige el camino de su cazador.</li>\n</ol>\n"
       },
       "sort": 100000,
       "ownership": {
@@ -55,7 +55,7 @@
     {
       "_id": "in56duvJzUuRBfOq",
       "_key": "!journal.pages!odK6SXRylCTYU821.in56duvJzUuRBfOq",
-      "name": "Las tres balizas",
+      "name": "Las tres balizas y el camino de cada cazador",
       "type": "text",
       "title": {
         "show": true,
@@ -63,7 +63,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>Las decisiones clave suman a una baliza por personaje: <strong>Fe</strong> (proteger sin cálculo, escuchar a los Heraldos), <strong>Método</strong> (datos, cuadernos, aparatos) o <strong>Carne</strong> (el terror en el cuerpo, el Compuesto A). En el Epílogo la baliza dominante decide el camino: Marca de los Heraldos, Ciencia del Umbral o Carne Templada. Quien no carga ninguna queda como cazador mortal con el Arsenal de la Vigilia.</p>\n"
+        "content": "<p>Las decisiones clave suman a una baliza oculta por personaje: <strong>Fe</strong> (proteger sin cálculo, escuchar a los Heraldos), <strong>Método</strong> (datos, cuadernos, aparatos) o <strong>Carne</strong> (el terror en el cuerpo, el Compuesto A). Las balizas no deciden el final: registran qué puertas tocó cada cazador durante la crónica.</p>\n<p>En el Epílogo <strong>cada jugador elige el camino de su personaje</strong>: la Marca de los Heraldos, la Ciencia del Umbral, la Carne Templada o seguir como cazador mortal con el Arsenal de la Vigilia. Lo que elige, eso es. Ningún personaje tiene un final asignado, y varios pueden elegir el mismo camino. El Narrador usa las balizas para darle color a la escena de cada uno.</p>\n"
       },
       "sort": 200000,
       "ownership": {

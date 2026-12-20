@@ -1,0 +1,120 @@
+{
+  "unidad": "REG6",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {"nota": 3, "motivo": "Casi todo se tira con reserva, dificultad y efecto, y la tabla de vehículos con ubicación es muy usable. Pero el Narrador improvisa varias cosas que la página debería decir: qué da fallar (sin ser fallo total) la tirada de conducción con estrés, qué pasa cuando el contador llega a 0 (más allá de «pueden cerrarle el paso, embestir o disparar») o cuando la patrulla corta y nadie deja el coche, qué reserva usa un PNJ conductor (el matón de Salas, la patrulla), cuándo se puede embestir y si la embestida mueve el contador al ganar, y si el fuego del molotov lo resta el blindaje."},
+    "agencia": {"nota": 4, "motivo": "Decisiones reales con costo: quién elige el camino paga el Peligro, contramano, embestir te daña a vos, el GPS de los sedanes contra el Seat sin blindaje, la matrícula en la lista de Gálvez, el Credo que abre dados de Desesperación, navegar con un pasajero, apuntar a la rueda. Falta el «¿y si…?» de las salidas probables (¿y si la célula persigue en vez de huir?, ¿y si dejan el coche en la ronda seis?) y algunos fracasos sólo frenan (fallo en neumáticos: «el conductor lo oye») en vez de mover la historia."},
+    "voz": {"nota": 4, "motivo": "Voseo directo y corto, sin prosa de novela («Sumá la maniobra», «poné tu token»). Se mezcla a veces el «te» de la mesa con lo impersonal («Con éxito, no te ven. Con fallo, te ven y quien conduce el otro coche…») y «contienda», «tirada enfrentada» y «enfrentados» se usan sin fijar el término. Nada grave."},
+    "tono": {"nota": 4, "motivo": "Málaga concreta (Huelin, Carretería, Martiricos, la Alameda, la terraza del Perchel, la cámara de la Alameda) y una amenaza corporativa (GPS de flota, matones adentro, el coche negro a veinte minutos, la matrícula en la lista de Gálvez). La Extralimitación que deja un testigo con nombre es lo mejor. El resto de las reglas es funcional y el horror casi no aparece fuera de esos detalles."},
+    "ritmo": {"nota": 4, "motivo": "Orden lógico: conducir, vehículos, perseguir, embestir, disparar, daño, robar, subir. Cada sección es corta y se encuentra rápido. Pequeños desajustes: la velocidad aparece en la tabla antes de definirse (recién en Persecución), el Blindaje y la estructura se usan antes de explicarse, y el ejemplo de la persecución es un solo ejemplo de una ronda, sin ver cómo termina."},
+    "coherencia": {"nota": 4, "motivo": "Cierra con el canon (utilitario lento, 5 plazas, estructura 6; seis rondas y patrulla; seguir un coche por tramo; Salas no sube; Seat y lista de Gálvez; tope de dificultad 4; fallo total quita 1; tiros desde el coche −2/−3 y cobertura) y con el Acto 1 (contador de 0 a 4). Frases ambiguas: «Los dos pagan +1 Peligro» cuando el Peligro es de la célula; el fuego del molotov y el blindaje; en el Acto 1 llegar a 0 tiene consecuencia (+1 Peligro y vuelve a 2) y acá no."}
+  },
+  "nota_global": 7.4,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [15, 19],
+      "descripcion": "La tirada de conducción con estrés («Destreza + Conducir (dif. 2)») sólo dice qué pasa en un fallo total («el coche pierde 1 de estructura»). Qué da el éxito al huir o esquivar un choque, y qué pasa con 1 éxito si la dificultad es 2 (fallo sin ser total), no está: el Narrador inventa.",
+      "arreglo": "Agregar una línea con éxito, fallo y fallo total: por ejemplo, «Con éxito, salvás la maniobra. Con fallo, perdés el tramo (el perseguidor sube 1 el contador, o el coche raspa algo y suma +1 Peligro). Con fallo total, el golpe: 1 de estructura.»"
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [55, 55],
+      "descripcion": "«0: lo alcanzan. Pueden cerrarle el paso, embestir o disparar a quemarropa.» No dice qué pasa con el contador después, si la persecución termina, cuántas rondas dura ese estado ni qué cuesta. En el Acto 1 llegar a 0 es +1 Peligro y el contador vuelve a 2; aquí no hay equivalente.",
+      "arreglo": "Fijar qué pasa en 0: p. ej. quien persigue elige una de las tres acciones en esa ronda y, resuelta, el contador vuelve a 1 (o la persecución se convierte en pelea). Si cerrarle el paso es una contienda, darle reserva y dificultad."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [56, 56],
+      "descripcion": "«Seis rondas sin resolverse: entra una patrulla… quien huye se escapa si deja el coche o lo esconde esa misma ronda.» No dice qué pasa si no lo hace (¿lo detienen?, ¿hay tirada?). «Los dos pagan +1 Peligro si el coche es de la célula» es ambiguo: el Peligro es de la célula, y «los dos» no tiene referente si el otro coche es de Somnia.",
+      "arreglo": "Decir el resultado si no cortan (p. ej. la patrulla los alcanza y se abre una escena de control, o +1 Peligro más y pierden el coche) y reescribir la frase del Peligro: «+1 Peligro por cada coche de la célula implicado (la matrícula queda en el parte)»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [52, 52],
+      "descripcion": "La persecución es enfrentada, pero no hay reserva por defecto para un conductor PNJ (el matón de Salas, la patrulla, un taxista). Los vehículos de Somnia son los más probables rivales, y el Narrador tiene que inventar con cuántos dados tiran.",
+      "arreglo": "Agregar una línea: «Un conductor PNJ tira 5 dados (7 si es un matón de Somnia o policía)», o remitir a la ficha de @npc con su reserva de Conducir."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [71, 74],
+      "descripcion": "Embestir: no dice cuándo se puede (¿en cualquier ronda, sólo con el contador en 0 o con la distancia en 1?) ni si ganar mueve el contador o si la embestida sustituye la tirada de la ronda. «Pierde: no hay daño y el rival mueve el contador 1» sí lo dice, pero para el que gana sólo da el daño. Tampoco dice qué pasa en un empate.",
+      "arreglo": "Aclarar que embestir cuesta la acción del conductor en esa ronda y reemplaza la tirada de persecución; que quien gana además mueve el contador 1 (o no) y que un empate no hace daño y no mueve el contador."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [21, 31],
+      "descripcion": "La dificultad tiene tope en 4, pero los dados que se pierden en una contienda se acumulan sin tope («cada +1 resta 1 dado»; la furgoneta en un callejón pierde −4 por la tabla, más lluvia, más sin luces, más maniobra −1). Una furgoneta con Destreza 3 + Conducir 1 llega a cero dados en un callejón con lluvia, sin que el texto diga qué pasa con una reserva en cero.",
+      "arreglo": "Poner un tope a la resta («nunca bajan de 2 dados») o decir qué pasa en cero (sólo dados de Desesperación, o fallo automático)."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [90, 92],
+      "descripcion": "El molotov hace 2 a la estructura y el coche arde «1 más por ronda»; el blindaje «resta su valor al daño de cada impacto». No dice si el 1 por ronda del fuego es un impacto, o sea si un sedán con blindaje 1 arde sin daño. En cambio sí aclara «el blindaje no lo resta» para los ocupantes. Lo mismo vale para un arma de 1 de daño contra un sedán (mitad redondeando abajo, mínimo 1, menos 1 de blindaje = 0).",
+      "arreglo": "Agregar «el fuego no lo resta el blindaje» (o lo contrario) en la línea del molotov, y una frase en «Blindaje»: «las pistolas no rayan un sedán de Somnia; para eso hace falta escopeta, rifle, molotov o embestir»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [82, 82],
+      "descripcion": "Apuntar a un neumático: el éxito baja 2 dados a Conducir «hasta que pare», pero no hay efecto con éxito crítico ni, con éxito, daño a la estructura. «Con fallo, el tiro pega en la chapa y el conductor lo oye» no dice si hay daño a la estructura (¿cuenta como arma de fuego?) ni Peligro por el ruido, que en el canon es +1 por disparar en la calle. Un fracaso que sólo frena la mesa.",
+      "arreglo": "Decir que con fallo el tiro pega en la chapa (daño a la estructura como arma de fuego) y que disparar desde un coche en la calle suma el Peligro de ruido de las reglas de combate."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [53, 53],
+      "descripcion": "«Un pasajero puede gastar su acción en navegar… el conductor suma 1 dado.» No dice si se acumula con varios pasajeros, ni qué pasa en fallo. Con cuatro pasajeros puede dar 4 dados y deja de ser una decisión.",
+      "arreglo": "Agregar «una vez por ronda; no se acumula»."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [22, 22],
+      "descripcion": "«La condición la sufren los dos conductores de la misma calle» y «Quien elige el camino (casi siempre quien huye) es quien paga el Peligro» dejan en el aire cuándo el Narrador puede dar a elegir un camino malo y cuánto Peligro corresponde si el camino no está en la tabla.",
+      "arreglo": "Cambiar a «Quien elige un camino con +1 Peligro en la tabla lo paga; el Narrador da la opción en voz alta antes de la ronda»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [98, 98],
+      "descripcion": "«Antes de desactivarlo se puede leer el historial de rutas: da recorridos y direcciones, y el Narrador decide qué hay.» Es la única pista que da el coche robado y la página la deja entera al Narrador, sin tirada ni ejemplo de qué es lo que más probablemente encuentran.",
+      "arreglo": "Dar una tirada (Inteligencia + Tecnología dif. 2) y una o dos direcciones de ejemplo coherentes con el canon (el laboratorio de Martiricos, el convento de la calle Gaona)."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [42, 44],
+      "descripcion": "El taxi de Málaga y la patrulla están en la tabla, pero el capítulo no dice cómo se usa el taxi (¿con taxista?, ¿se paga?, ¿la maniobra 0 es la del taxista?) ni por qué la célula querría la patrulla en la Comisaría Provincial. «Robar la patrulla suma +2» es lo único.",
+      "arreglo": "Agregar una línea para el taxi («viaja con taxista que no entra en peleas; paga, o pide un favor») y marcar la patrulla como «sólo en emergencia»."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/06-vehiculos-y-persecuciones.md",
+      "lineas": [105, 105],
+      "descripcion": "La sección de Foundry dice cómo subir y bajar, pero no cómo se registra la estructura, el estado «averiado» ni el fuego en la ficha del vehículo, aunque el resto del capítulo depende de esos números.",
+      "arreglo": "Agregar una línea: dónde se ve y se edita la estructura del vehículo en su ficha y dónde se marca averiado/ardiendo."
+    }
+  ],
+  "lo_mejor": "El tratamiento de la Desesperación por Credo (una línea por Credo, cada una con un motivo narrativo claro) y la Extralimitación que deja un testigo con nombre y lugar (la terraza del Perchel, la cámara de la Alameda). También la tabla de vehículos con «Dónde está» y los costos que atan los coches a la crónica (la matrícula en la lista de Gálvez, el GPS de flota, el coche negro a los veinte minutos)."
+}

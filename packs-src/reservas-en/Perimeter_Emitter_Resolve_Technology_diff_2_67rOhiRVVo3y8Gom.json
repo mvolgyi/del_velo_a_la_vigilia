@@ -1,0 +1,46 @@
+{
+  "_id": "67rOhiRVVo3y8Gom",
+  "_key": "!items!67rOhiRVVo3y8Gom",
+  "name": "Perimeter Emitter — Resolve + Technology (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "INScTYsqQGcEdcCX",
+  "sort": 200,
+  "system": {
+    "description": "<p><em>≈ Ward</em></p>\n<p>A box the size of a router that emits something between ultrasound and something else. Supernaturals who get close feel wrong in their own skin.</p>\n<p><strong>System.</strong></p><p>One turn to deploy it covering a room or vehicle, and Resolve + Technology (Diff. 2), pushing the prototype. The successes remain as a pool; each supernatural that tries to cross the perimeter must beat them with Resolve + Stamina or can't cross this turn, and knows something repelled it. Failure: it doesn't deploy. It lasts the scene; the Enlightened can turn it off, and anyone can destroy it with Strength + Brawl (Diff. 2).</p>\n<p><em>Activation — Push the Prototype: add the Cell's Desperation dice to the roll.</em></p><p><em>The successes remain as a pool the supernatural creature must beat. On a failure it doesn't deploy. Destroying it: Strength + Brawl (Diff. 2).</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-emisor-de-perimetro",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.technology"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-ilu-emisor-de-perimetro",
+      "camino": "iluminado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

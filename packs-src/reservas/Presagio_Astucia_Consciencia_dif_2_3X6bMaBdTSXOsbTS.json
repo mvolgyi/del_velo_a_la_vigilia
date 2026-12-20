@@ -7,7 +7,7 @@
   "folder": "DWIGCWPWQ5ZCDDV3",
   "sort": 700,
   "system": {
-    "description": "<p><em>Foresee</em></p>\n<p>Medio segundo de ventaja. El Imbuido ve el cuchillo antes de que la mano se mueva.</p>\n<p><strong>Sistema.</strong></p><p>Se enciende la Chispa al inicio de la escena con Astucia + Consciencia (dif. 2). Si tiene éxito, durante la escena el Imbuido no puede ser emboscado ni sorprendido, y una vez por escena puede obligar a repetir una tirada (propia, de un aliado o de un enemigo) que acabe de resolverse, quedándose con el segundo resultado.</p>\n<p><em>Activación — Encender la Chispa: incluí los dados de Desesperación de la Célula en la tirada.</em></p>",
+    "description": "<p><em>Foresee</em></p>\n<p>Medio segundo de ventaja. El Imbuido ve el cuchillo antes de que la mano se mueva.</p>\n<p><strong>Sistema.</strong></p><p>Se enciende la Chispa al inicio de la escena con Astucia + Consciencia (dif. 2). Con éxito, durante la escena el Imbuido no puede ser emboscado ni sorprendido, y una vez por escena puede obligar a repetir una tirada propia o de un aliado que acabe de resolverse, quedándose con el segundo resultado. Con fallo, no hay ventaja: la escena empieza como empiece.</p>\n<p><em>Activación — Encender la Chispa: incluí los dados de Desesperación de la Célula en la tirada.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

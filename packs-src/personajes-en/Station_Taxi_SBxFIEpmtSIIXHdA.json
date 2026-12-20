@@ -1,0 +1,90 @@
+{
+  "_id": "SBxFIEpmtSIIXHdA",
+  "_key": "!actors!SBxFIEpmtSIIXHdA",
+  "name": "Station Taxi",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/taxi-malaga.webp",
+  "folder": "SBb8tzJiywySVLxM",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Station Taxi",
+    "actorLink": false,
+    "disposition": 0,
+    "width": 2,
+    "height": 4,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/taxi-malaga.webp",
+      "fit": "contain"
+    },
+    "displayName": 30,
+    "lockRotation": false
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Vehicle · 5 seats"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 0
+      },
+      "social": {
+        "value": 0
+      },
+      "mental": {
+        "value": 0
+      }
+    },
+    "exceptionaldicepools": {},
+    "health": {
+      "max": 6,
+      "value": 6,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 0,
+      "value": 0,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 0,
+      "strongest": 0
+    },
+    "description": "<p>A white Toyota Prius hybrid with the City Council crest on the door and the green light on the roof, first in line at the María Zambrano station taxi stand. It's driven by Paco, sixty-something, Radio Marca on, and an opinion about everything.</p><p>Inside: a rosary hanging from the rearview mirror, a card reader that “doesn't work,” and mint candies on the console.</p><table class=\"dvv-ficha\"><tbody><tr><th>Seats</th><td>5</td></tr><tr><th>Structure</th><td>6</td></tr><tr><th>Handling</th><td>+0</td></tr><tr><th>Armor</th><td>0</td></tr><tr><th>Speed</th><td>normal</td></tr></tbody></table>",
+    "privatenotes": "<p>The cheap, anonymous way to get around at night: from the station to Huelin, about 12 €; downtown, 8 €. Paco doesn't ask questions if you pay cash, but he remembers faces.</p><p>“Follow that car” works once with a good tip: Paco drives with Drive 2 and stops dead if he sees a weapon. If the cell takes his taxi, the co-op's dispatch radio puts out the alert within five minutes and the police have the plate: +1 Danger.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "vehiculo",
+      "vehiculo": {
+        "id": "taxi-malaga",
+        "tipo": "taxi",
+        "plazas": 5,
+        "estructura": 6,
+        "maniobra": 0,
+        "blindaje": 0,
+        "velocidad": "normal",
+        "ancho": 2,
+        "largo": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

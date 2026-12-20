@@ -1,0 +1,1488 @@
+{
+  "_id": "bJw96ING0RTnEnNQ",
+  "_key": "!scenes!bJw96ING0RTnEnNQ",
+  "name": "Málaga · La Alameda · The All-Night Pharmacy",
+  "folder": "3juiA14H0J18xQ4h",
+  "navigation": false,
+  "navOrder": 270,
+  "width": 4000,
+  "height": 3000,
+  "padding": 0,
+  "playlist": "snnFlU2hqHvbR946",
+  "playlistSound": "EPFOsEqgJv50zHw9",
+  "grid": {
+    "type": 1,
+    "size": 50,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.8,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "levels": [
+    {
+      "_id": "NkLBnS4N0V4L0ZzQ",
+      "name": "Street",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/del-velo-a-la-vigilia/assets/mapas/sectores/alameda-farmacia.webp",
+        "color": "#0b0d10"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!bJw96ING0RTnEnNQ.NkLBnS4N0V4L0ZzQ"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "3G9gic94zETmuR18",
+      "c": [
+        1236,
+        0,
+        1223,
+        34
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.3G9gic94zETmuR18"
+    },
+    {
+      "_id": "iW6OgHkdF4cXutNe",
+      "c": [
+        1223,
+        34,
+        1215,
+        49
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.iW6OgHkdF4cXutNe"
+    },
+    {
+      "_id": "awDOWWPnSB18WrE7",
+      "c": [
+        1215,
+        49,
+        1207,
+        42
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.awDOWWPnSB18WrE7"
+    },
+    {
+      "_id": "rTHLDrMfkAEqZsih",
+      "c": [
+        1207,
+        42,
+        1138,
+        108
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.rTHLDrMfkAEqZsih"
+    },
+    {
+      "_id": "obEoX74CqcllumUG",
+      "c": [
+        1138,
+        108,
+        1144,
+        116
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.obEoX74CqcllumUG"
+    },
+    {
+      "_id": "muYdBV4hCY7TT579",
+      "c": [
+        1144,
+        116,
+        1109,
+        131
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.muYdBV4hCY7TT579"
+    },
+    {
+      "_id": "5XcBuLwJMXs9jNs8",
+      "c": [
+        1109,
+        131,
+        1092,
+        135
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.5XcBuLwJMXs9jNs8"
+    },
+    {
+      "_id": "zryRc3sVNDP2a9Xh",
+      "c": [
+        1092,
+        135,
+        1091,
+        142
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.zryRc3sVNDP2a9Xh"
+    },
+    {
+      "_id": "LGLTEyGZ6DKNzwcG",
+      "c": [
+        1091,
+        142,
+        0,
+        65
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.LGLTEyGZ6DKNzwcG"
+    },
+    {
+      "_id": "0gV5TKRG3NUJHorF",
+      "c": [
+        992,
+        1481,
+        1142,
+        1427
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.0gV5TKRG3NUJHorF"
+    },
+    {
+      "_id": "m4pd1AcOESpF0j7F",
+      "c": [
+        1142,
+        1427,
+        1320,
+        1332
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.m4pd1AcOESpF0j7F"
+    },
+    {
+      "_id": "kzELfkTvaklSIuxf",
+      "c": [
+        1320,
+        1332,
+        1347,
+        1253
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.kzELfkTvaklSIuxf"
+    },
+    {
+      "_id": "F0WQEDjtbxVd7RBQ",
+      "c": [
+        1347,
+        1253,
+        1327,
+        1029
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.F0WQEDjtbxVd7RBQ"
+    },
+    {
+      "_id": "iZwXwftglT5FGmKD",
+      "c": [
+        1327,
+        1029,
+        1304,
+        766
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.iZwXwftglT5FGmKD"
+    },
+    {
+      "_id": "biMDCNC9EWjldiMZ",
+      "c": [
+        1304,
+        766,
+        1275,
+        700
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.biMDCNC9EWjldiMZ"
+    },
+    {
+      "_id": "5wWT8sQheVCi8pOo",
+      "c": [
+        1275,
+        700,
+        1202,
+        665
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.5wWT8sQheVCi8pOo"
+    },
+    {
+      "_id": "0ExidvIB0helzzJI",
+      "c": [
+        1202,
+        665,
+        1007,
+        655
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.0ExidvIB0helzzJI"
+    },
+    {
+      "_id": "xlivWtxW65HPRYxc",
+      "c": [
+        1007,
+        655,
+        835,
+        645
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.xlivWtxW65HPRYxc"
+    },
+    {
+      "_id": "JumAVDpVLorqI55C",
+      "c": [
+        0,
+        1819,
+        389,
+        1683
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.JumAVDpVLorqI55C"
+    },
+    {
+      "_id": "mwZlDKPxWXMikvzI",
+      "c": [
+        389,
+        1683,
+        483,
+        1650
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.mwZlDKPxWXMikvzI"
+    },
+    {
+      "_id": "JTPcs3OM2IRxk3y9",
+      "c": [
+        483,
+        1650,
+        562,
+        1622
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.JTPcs3OM2IRxk3y9"
+    },
+    {
+      "_id": "zqZFNFpW8rzbYusU",
+      "c": [
+        419,
+        626,
+        0,
+        599
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.zqZFNFpW8rzbYusU"
+    },
+    {
+      "_id": "fidUxOk8gGRaqOZY",
+      "c": [
+        562,
+        1622,
+        686,
+        1582
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.fidUxOk8gGRaqOZY"
+    },
+    {
+      "_id": "1YvvEWXmdJQsugZD",
+      "c": [
+        686,
+        1582,
+        992,
+        1481
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.1YvvEWXmdJQsugZD"
+    },
+    {
+      "_id": "t2xgboMzBm1Bpi3e",
+      "c": [
+        835,
+        645,
+        574,
+        633
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.t2xgboMzBm1Bpi3e"
+    },
+    {
+      "_id": "z3jAI6jbylc3jCqF",
+      "c": [
+        574,
+        633,
+        419,
+        626
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.z3jAI6jbylc3jCqF"
+    },
+    {
+      "_id": "F4QSvWSJk9sQtaxY",
+      "c": [
+        2794,
+        0,
+        2505,
+        292
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.F4QSvWSJk9sQtaxY"
+    },
+    {
+      "_id": "zk8u22r1N5mZFImz",
+      "c": [
+        2505,
+        292,
+        2760,
+        517
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.zk8u22r1N5mZFImz"
+    },
+    {
+      "_id": "3EdjxBuepRdlHgxf",
+      "c": [
+        2760,
+        517,
+        2878,
+        620
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.3EdjxBuepRdlHgxf"
+    },
+    {
+      "_id": "AdXPufEK0EE8Z1lG",
+      "c": [
+        2878,
+        620,
+        3052,
+        773
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.AdXPufEK0EE8Z1lG"
+    },
+    {
+      "_id": "kz40qg1DqKScBb7T",
+      "c": [
+        3052,
+        773,
+        3257,
+        702
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.kz40qg1DqKScBb7T"
+    },
+    {
+      "_id": "5sQs8rxcnSEbMtjb",
+      "c": [
+        3257,
+        702,
+        3621,
+        576
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.5sQs8rxcnSEbMtjb"
+    },
+    {
+      "_id": "qXmdxZePhmbThSsi",
+      "c": [
+        3621,
+        576,
+        3799,
+        514
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.qXmdxZePhmbThSsi"
+    },
+    {
+      "_id": "gO2WkYqmkjCNY3vi",
+      "c": [
+        4000,
+        442,
+        3799,
+        514
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.gO2WkYqmkjCNY3vi"
+    },
+    {
+      "_id": "A3k6n9fHcEwuamqQ",
+      "c": [
+        2269,
+        0,
+        2249,
+        8
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.A3k6n9fHcEwuamqQ"
+    },
+    {
+      "_id": "pIr9R7od3JLp3Ton",
+      "c": [
+        2249,
+        8,
+        2204,
+        8
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.pIr9R7od3JLp3Ton"
+    },
+    {
+      "_id": "yWhFu13yhYVOidz8",
+      "c": [
+        2204,
+        8,
+        2154,
+        0
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!bJw96ING0RTnEnNQ.yWhFu13yhYVOidz8"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "eZLEVYf8s3GAtTvy",
+      "x": 3349,
+      "y": 2069,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.eZLEVYf8s3GAtTvy"
+    },
+    {
+      "_id": "h3g9pprTqXP8h15b",
+      "x": 1347,
+      "y": 2774,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.h3g9pprTqXP8h15b"
+    },
+    {
+      "_id": "a2q8YtPO1pEcTdg4",
+      "x": 2403,
+      "y": 2402,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.a2q8YtPO1pEcTdg4"
+    },
+    {
+      "_id": "asyrgLOqEHAMAipn",
+      "x": 29,
+      "y": 228,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.asyrgLOqEHAMAipn"
+    },
+    {
+      "_id": "o4FbUsQSoYl8zRbd",
+      "x": 1260,
+      "y": 553,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.o4FbUsQSoYl8zRbd"
+    },
+    {
+      "_id": "sWhSiiuQ5pfFiCPl",
+      "x": 1918,
+      "y": 543,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.sWhSiiuQ5pfFiCPl"
+    },
+    {
+      "_id": "BrUf7kthW0LYQ6JZ",
+      "x": 3591,
+      "y": 1028,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.BrUf7kthW0LYQ6JZ"
+    },
+    {
+      "_id": "tTjPHKAYvwbkPNfF",
+      "x": 2367,
+      "y": 1359,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.tTjPHKAYvwbkPNfF"
+    },
+    {
+      "_id": "doOJmteDSofZhh7C",
+      "x": 49,
+      "y": 2500,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.doOJmteDSofZhh7C"
+    },
+    {
+      "_id": "6X8KCRtlc6FYsris",
+      "x": 1140,
+      "y": 1845,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.6X8KCRtlc6FYsris"
+    },
+    {
+      "_id": "uiNPCu12nZXzCi2W",
+      "x": 1465,
+      "y": 1583,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!bJw96ING0RTnEnNQ.uiNPCu12nZXzCi2W"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "LrbxDNDEJM2nK8jN",
+      "name": "Back to the city (north)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "borde-n"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "NgXiAcLJZwOprMmI",
+          "name": "Back to the city (north)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.vdglIQK24os9BiTL"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!bJw96ING0RTnEnNQ.LrbxDNDEJM2nK8jN.NgXiAcLJZwOprMmI"
+        }
+      ],
+      "_key": "!scenes.regions!bJw96ING0RTnEnNQ.LrbxDNDEJM2nK8jN"
+    },
+    {
+      "_id": "cE2wqRlLZ568iK4t",
+      "name": "Back to the city (south)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 2850,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "borde-s"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "SqeEHLPwKH98ypBt",
+          "name": "Back to the city (south)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.vdglIQK24os9BiTL"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!bJw96ING0RTnEnNQ.cE2wqRlLZ568iK4t.SqeEHLPwKH98ypBt"
+        }
+      ],
+      "_key": "!scenes.regions!bJw96ING0RTnEnNQ.cE2wqRlLZ568iK4t"
+    },
+    {
+      "_id": "9L8uveAVuzG4bj02",
+      "name": "Back to the city (west)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "borde-o"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "VpLFhR5WcDcuJvsd",
+          "name": "Back to the city (west)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.vdglIQK24os9BiTL"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!bJw96ING0RTnEnNQ.9L8uveAVuzG4bj02.VpLFhR5WcDcuJvsd"
+        }
+      ],
+      "_key": "!scenes.regions!bJw96ING0RTnEnNQ.9L8uveAVuzG4bj02"
+    },
+    {
+      "_id": "df3XuwxbT8JSvynp",
+      "name": "Back to the city (east)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3850,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "borde-e"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "Lh5VF38VTMx701mF",
+          "name": "Back to the city (east)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.vdglIQK24os9BiTL"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!bJw96ING0RTnEnNQ.df3XuwxbT8JSvynp.Lh5VF38VTMx701mF"
+        }
+      ],
+      "_key": "!scenes.regions!bJw96ING0RTnEnNQ.df3XuwxbT8JSvynp"
+    },
+    {
+      "_id": "zkwCEgWNFrWSm9dE",
+      "name": "Arrival from the city",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2355,
+          "y": 2642,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia",
+          "region": "llegada"
+        }
+      },
+      "behaviors": [],
+      "_key": "!scenes.regions!bJw96ING0RTnEnNQ.zkwCEgWNFrWSm9dE"
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "L3cbviHp0XnMuEuc",
+      "name": "Loose Chimera",
+      "displayName": 30,
+      "actorId": "UpZ0DCdeSgMIlyXC",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/quimera-suelta.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1450,
+      "y": 1800,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "NkLBnS4N0V4L0ZzQ",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": true,
+      "disposition": -1,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "alameda-farmacia",
+          "pnj": "quimera-suelta"
+        }
+      },
+      "_key": "!scenes.tokens!bJw96ING0RTnEnNQ.L3cbviHp0XnMuEuc"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "sWnMhNOkKec62onw",
+      "entryId": "hoj1rJUeaTvA06gq",
+      "pageId": "r1N5PDVgmp5EGVVW",
+      "x": 2000,
+      "y": 120,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "La Alameda · The All-Night Pharmacy",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "alameda-farmacia"
+        }
+      },
+      "_key": "!scenes.notes!bJw96ING0RTnEnNQ.sWnMhNOkKec62onw"
+    },
+    {
+      "_id": "hfDUd2F0OxxRVyLb",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "6To8Yw00K4z0Y2ac",
+      "x": 1554,
+      "y": 1639,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/light.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Alameda All-Night Pharmacy",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "alameda-farmacia",
+          "poi": "farmacia-guardia"
+        }
+      },
+      "_key": "!scenes.notes!bJw96ING0RTnEnNQ.hfDUd2F0OxxRVyLb"
+    }
+  ],
+  "sounds": [],
+  "tiles": [],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "sector:alameda-farmacia",
+      "sector": "alameda-farmacia",
+      "nota": "The Alameda Principal and the corner of Larios in the small hours: the 24-hour pharmacy, drunks, a patrol car. OpenStreetMap data (© OpenStreetMap contributors, ODbL).",
+      "provisional": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

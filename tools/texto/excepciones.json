@@ -1,0 +1,96 @@
+{
+  "_comentario": "Hallazgos revisados a mano que NO son errores. Cada uno: regla (con LT: si es de LanguageTool), frag (el texto marcado), archivo opcional (ruta relativa; sin él vale para todos) y motivo. Se filtran antes del informe.",
+  "excepciones": [
+    {
+      "regla": "LANG_SIN_TRADUCIR",
+      "frag": "DVV.arsenal.set",
+      "archivo": "lang/en.json",
+      "motivo": "«Set» es la misma palabra en los dos idiomas."
+    },
+    {
+      "regla": "LT:MORFOLOGIK_RULE_EN_US",
+      "frag": "fiebre",
+      "archivo": "content/en/malaga/cementerio-ingles.md",
+      "motivo": "Frase bilingüe del guía («Muchos de fiebre»): el personaje mezcla los dos idiomas a propósito."
+    },
+    {
+      "regla": "LT:MORFOLOGIK_RULE_EN_US",
+      "frag": "Muchos",
+      "archivo": "content/en/malaga/cementerio-ingles.md",
+      "motivo": "Ídem."
+    },
+    {
+      "regla": "LT:MORFOLOGIK_RULE_ES",
+      "frag": "roll",
+      "motivo": "Comando del chat de Foundry (/roll)."
+    },
+    {
+      "regla": "LT:OUR_OUT",
+      "frag": "out",
+      "archivo": "content/en/cronica/02-interludio.md",
+      "motivo": "«ask, out loud» es correcto."
+    },
+    {
+      "regla": "LT:A_NNS",
+      "frag": "A notebooks",
+      "motivo": "«Compound A» es un nombre: «the Compound A notebooks» es correcto."
+    },
+    {
+      "regla": "LT:A_NNS",
+      "frag": "A drunk sleeps",
+      "archivo": "content/en/salas/comisaria-interior.md",
+      "motivo": "«a drunk» es sustantivo: la oración es correcta."
+    },
+    {
+      "regla": "LT:NON3PRS_VERB",
+      "frag": "pieces",
+      "archivo": "content/en/cronica/07-dramatis-personae.md",
+      "motivo": "«you pieces of shit» es un insulto de Marcos, correcto."
+    },
+    {
+      "regla": "LT:USE_TO_VERB",
+      "frag": "use to",
+      "archivo": "content/en/salas/convento-planta.md",
+      "motivo": "«the guides use to show» (presente) es correcto."
+    },
+    {
+      "regla": "LT:UNDER_COVER_COMPOUND",
+      "frag": "under cover",
+      "archivo": "content/en/sectores/martiricos-laboratorio.md",
+      "motivo": "«waiting under cover» = a resguardo; no es «undercover»."
+    },
+    {
+      "regla": "LT:AGREEMENT_SENT_START",
+      "frag": "eyes",
+      "archivo": "content/en/reglas/01-la-marca-de-los-heraldos.md",
+      "motivo": "«locks eyes with» es correcto."
+    },
+    {
+      "regla": "LT:NUMBERS_IN_WORDS",
+      "frag": "wod5e",
+      "motivo": "Nombre del sistema de Foundry."
+    },
+    {
+      "regla": "LT:MATE_COMPOUNDS",
+      "frag": "Cell mate",
+      "motivo": "«Cell» es el término de juego con mayúscula; «cellmate» sugiere una cárcel."
+    },
+    {
+      "regla": "LT:MATE_COMPOUNDS",
+      "frag": "Cell mates",
+      "motivo": "Ídem."
+    },
+    {
+      "regla": "LT:A_LOT_OF_NN",
+      "frag": "a lot of local anesthetic",
+      "archivo": "content/en/reglas/03-la-carne-templada.md",
+      "motivo": "Incontable: correcto."
+    },
+    {
+      "regla": "LT:NNP_AGREEMENT",
+      "frag": " get",
+      "archivo": "lang/en.json",
+      "motivo": "El revisor cambia {quienes} por un nombre en singular; la cadena real es plural."
+    }
+  ]
+}

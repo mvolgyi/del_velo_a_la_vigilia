@@ -119,7 +119,7 @@
     "bio": {
       "history": "<p>Pasante de IT en Somnia Biotech: resetea contraseñas, cambia tóner y le prohibieron tocar el rack de la planta vieja, que tiene su propio circuito y sus propios técnicos. Siempre le pareció raro, y eso es todo lo que quiso saber.</p><p>La noche del apagón lo convocan de urgencia para levantar los servidores críticos. Al bajar nota que, mientras la red general está muerta, el consumo eléctrico del rack prohibido sigue al máximo. Siguiendo ese consumo llega al pasillo de cristal. En la huida aprende la lección más dura de su oficio: no se puede hackear una puerta sin energía.</p><p>En el Acto 2 es la llave para anular las alarmas del laboratorio de Salas; en el Acto 3 aísla el rack de la planta vieja y manipula las cámaras para que la célula baje sin ser vista. Es el más evasivo ante la pregunta de Elías, y el más probable de terminar como cazador puramente mortal: sin voces, sin inyecciones, con munición incendiaria, inhibidores de señal y paranoia táctica.</p>"
     },
-    "notes": "<p><strong>Especialidades:</strong> Tecnología (redes y servidores), Artesanía (electrónica), Ciencias (electricidad)</p><p><strong>Ventajas y Defectos sugeridos:</strong></p><ul><li>Facultad: Equipamiento Improvisado</li><li>Facultad: Frustrar lo Antinatural</li><li>Contactos ●●● (foros, pasantes y técnicos de otras empresas)</li><li>Aliados ●● (un amigo administrador de sistemas)</li><li>Recursos ● (sueldo de pasante)</li><li>Lingüística ● (inglés técnico fluido)</li><li>Defecto: Sospechoso ● (los registros de Somnia muestran que tocó el rack prohibido la noche del apagón)</li><li>Defecto: Adicción ● (cafeína y modafinilo)</li></ul><p><strong>Set del Arsenal:</strong> Set del Mártir de Barrio — sin ficha: linterna pesada (improvisada +1), Botiquín básico, radios baratas o celulares descartables</p><p><strong>Camino probable según la crónica:</strong> mortal</p>"
+    "notes": "<p><strong>Especialidades:</strong> Tecnología (redes y servidores), Artesanía (electrónica), Ciencias (electricidad)</p><p><strong>Ventajas y Defectos sugeridos:</strong></p><ul><li>Facultad: Equipamiento Improvisado</li><li>Facultad: Frustrar lo Antinatural</li><li>Contactos ●●● (foros, pasantes y técnicos de otras empresas)</li><li>Aliados ●● (un amigo administrador de sistemas)</li><li>Recursos ● (sueldo de pasante)</li><li>Lingüística ● (inglés técnico fluido)</li><li>Defecto: Sospechoso ● (los registros de Somnia muestran que tocó el rack prohibido la noche del apagón)</li><li>Defecto: Adicción ● (cafeína y modafinilo)</li></ul><p><strong>Set del Arsenal:</strong> Set del Mártir de Barrio — sin ficha: linterna pesada (improvisada +1), Botiquín básico, radios baratas o celulares descartables</p>"
   },
   "items": [
     {
@@ -320,7 +320,7 @@
         }
       },
       "system": {
-        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Atletismo</td></tr><tr><th>Daño</th><td>+2 agravado</td></tr><tr><th>Dif. / regla</th><td>Dif. 2 lanzarla a corta, dif. 3 a media. Prende el escenario: la cronista lo va a usar</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>1 (nafta y trapo)</td></tr></tbody></table><p>Daño: +2 agravado en el área</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Atletismo</td></tr><tr><th>Daño</th><td>+2 agravado</td></tr><tr><th>Dif. / regla</th><td>2 a corta, 3 a media</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>1 (nafta y trapo)</td></tr></tbody></table><p>Daño: 2 agravado fijo a quien está en el punto de impacto; no se suma margen. Quien siga en el fuego recibe 1 agravado por ronda; el fuego dura 3 rondas o hasta que lo apaguen (una acción). La distancia sube la dificultad; no resta dados. Con fallo cae lejos del blanco y arde igual; con fallo total, a los pies de quien la lanzó</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
         "macroid": "",
         "bonuses": [],
         "dataItemId": "",
@@ -364,7 +364,7 @@
         }
       },
       "system": {
-        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Atletismo</td></tr><tr><th>Daño</th><td>+2 agravado</td></tr><tr><th>Dif. / regla</th><td>Dif. 2 lanzarla a corta, dif. 3 a media. Prende el escenario: la cronista lo va a usar</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>1 (nafta y trapo)</td></tr></tbody></table><p>Daño: +2 agravado en el área</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Atletismo</td></tr><tr><th>Daño</th><td>+2 agravado</td></tr><tr><th>Dif. / regla</th><td>2 a corta, 3 a media</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>1 (nafta y trapo)</td></tr></tbody></table><p>Daño: 2 agravado fijo a quien está en el punto de impacto; no se suma margen. Quien siga en el fuego recibe 1 agravado por ronda; el fuego dura 3 rondas o hasta que lo apaguen (una acción). La distancia sube la dificultad; no resta dados. Con fallo cae lejos del blanco y arde igual; con fallo total, a los pies de quien la lanzó</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
         "macroid": "",
         "bonuses": [],
         "dataItemId": "",
@@ -408,7 +408,7 @@
         }
       },
       "system": {
-        "description": "<p>Barreras y debilidades folclóricas: la cronista decide contra qué aplica. Línea de sal: como Custodia sin tirada contra espíritus menores</p>",
+        "description": "<p>No lastima. Una línea de sal en un umbral frena a un vampiro mientras alguien detrás crea. Se rompe si la barren o la pisan, o si ese alguien duda</p>",
         "macroid": "",
         "bonuses": [],
         "dataItemId": "",
@@ -436,7 +436,7 @@
     "del-velo-a-la-vigilia": {
       "origen": "pj",
       "pj": "informatico",
-      "caminoProbable": "mortal"
+      "caminoProbable": ""
     }
   },
   "_stats": {

@@ -1,0 +1,41 @@
+{
+  "_id": "6OkuLJdxFcV1qCkA",
+  "_key": "!items!6OkuLJdxFcV1qCkA",
+  "name": "Holy Water",
+  "type": "gear",
+  "img": "icons/containers/bags/pack-leather-black-brown.webp",
+  "folder": "gn38oQNim6zBkRSS",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Use</th><td>Resolve + Occult</td></tr><tr><th>Damage</th><td>—</td></tr><tr><th>Rule</th><td>Diff. 2. Short range. It doesn't burn: thrown in the face, the vampire hesitates and loses their next action, but only if the thrower believes (they say so out loud and the Storyteller accepts it). On a failure, the vial is wasted. One vial, once</td></tr><tr><th>Resources</th><td>— (a parish and a friendly face)</td></tr></tbody></table>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "equipo",
+      "equipo": "agua-bendita"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

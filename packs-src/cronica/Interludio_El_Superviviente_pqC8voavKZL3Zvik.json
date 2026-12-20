@@ -17,7 +17,7 @@
     {
       "_id": "luskZNkWgvmSj5gU",
       "_key": "!journal.pages!pqC8voavKZL3Zvik.luskZNkWgvmSj5gU",
-      "name": "El Refugio y el Choque Térmico",
+      "name": "Introducción",
       "type": "text",
       "title": {
         "show": false,
@@ -25,7 +25,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>El contraste debe ser absoluto: del terror estroboscópico del apagón en Somnia Biotech al silencio opresivo del piso alquilado de @UUID[Actor.O2GuehcZV88rKsKt]{Elías Roca}. El espacio físico narra su obsesión, dominado por un corcho gigante tapizado con nueve años de fotos clandestinas, recortes y planos de la clínica. El acto de ofrecerles café o mate funciona como un ancla mundana necesaria para que la adrenalina baje y el impacto de la realidad oculta los aplaste.</p>\n<blockquote>\n<p>El texto completo para leer en voz alta está en el handout <em>El monólogo de Elías</em>.</p>\n</blockquote>\n"
+        "content": "<p><strong>Dónde y cuándo.</strong> El piso de @UUID[Actor.O2GuehcZV88rKsKt]{Elías Roca}, en Huelin (salas C1–C6), y la plaza de abajo. Si la célula subió al coche, empieza esa misma madrugada, con la ropa todavía mojada. Si no, al día siguiente a las ocho de la noche, cuando tocan el timbre con el papel. <strong>Qué se juega.</strong> Una escena larga y quieta: el monólogo de Elías, la noche en el piso y la Pregunta al amanecer. Media sesión, o una entera si la mesa se queda.</p>\n<p>Al final tiene que quedar esto: encontraron al único que les cree, ese hombre está roto, y lo que les ofrece no es una salida sino un oficio. Pueden decir que no; Somnia no los va a dejar.</p>\n"
       },
       "sort": 0,
       "ownership": {
@@ -36,7 +36,7 @@
     {
       "_id": "f6ZVhFyOw3ZtUL5A",
       "_key": "!journal.pages!pqC8voavKZL3Zvik.f6ZVhFyOw3ZtUL5A",
-      "name": "El Catálogo de la Supervivencia",
+      "name": "1. El refugio",
       "type": "text",
       "title": {
         "show": true,
@@ -44,7 +44,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>Elías no ofrece un discurso heroico, sino un manual de emergencias dictado por el trauma. Estructura la iniciación en reglas inquebrantables que los jugadores deben asimilar:</p>\n<ul>\n<li><strong>El fuego y el sol:</strong> Las únicas certezas absolutas contra lo que acaban de ver a través del vidrio.</li>\n<li><strong>El apagón digital:</strong> Prohibición estricta de usar nombres reales por teléfono o buscar información en redes; la policía no es una opción porque el enemigo controla esas infraestructuras.</li>\n<li><strong>Biología del depredador:</strong> Les explica cómo se mueve un vampiro y qué es exactamente un @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} (los sirvientes humanos que limpian sus rastros).</li>\n<li><strong>La regla de sangre:</strong> &quot;No se baja a la cripta sin un plan para el amanecer&quot;. Romper esta regla fue lo que aniquiló a sus cuatro amigos de la célula original del &quot;garaje de Huelin&quot;.</li>\n</ul>\n"
+        "content": "<p><strong>Si llegan con Elías,</strong> los hace subir rápido y en silencio por la escalera (C1): no quiere que la vecina les vea las caras. <strong>Si llegan con el papel,</strong> cada uno por su lado o todos juntos, el timbre suena y no pasa nada. Contá hasta diez en voz alta. Después se oye la mirilla, tres cerrojos y un pasador, y Elías los deja pasar: «La próxima, tres golpes. Despacio».</p>\n<p>En el pasillo (C2) les pide los celulares en la mano, con el chip y la batería afuera. Si alguien se niega, no lo echa: lo manda al rellano a apagarlo y lo espera.</p>\n<p>Después, en el living (C3), Elías pone la pava y leé el handout <em>El monólogo de Elías</em>. Dejá que lo interrumpan: si alguien pregunta, Elías contesta corto y sigue. El monólogo termina con Elías en la ventana; desde ahí, la noche es de la mesa.</p>\n<p><strong>La noche en el piso.</strong> Entre el monólogo y el amanecer, los PJ pueden recorrer el piso, hablar con Elías a solas en la cocina (C4), lavarse en el baño (C6), dormir en el sofá o en el suelo. Cada sala tiene algo que tocar. No la llenes: dos o tres escenas cortas, una por jugador que quiera, y pasá a la Pregunta cuando la mesa se quede sin preguntas o cuando alguien bostece.</p>\n"
       },
       "sort": 100000,
       "ownership": {
@@ -55,7 +55,7 @@
     {
       "_id": "PyecTMuFLXbA0MyD",
       "_key": "!journal.pages!pqC8voavKZL3Zvik.PyecTMuFLXbA0MyD",
-      "name": "Las Tres Puertas",
+      "name": "2. Las reglas de Elías",
       "type": "text",
       "title": {
         "show": true,
@@ -63,7 +63,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>Elías esparce orgánicamente las semillas de los tres caminos de progresión mecánica en el entorno, dejándolas a disposición de los jugadores:</p>\n<ul>\n<li><strong>La Puerta de los Despertados (Fe):</strong> Elías cuenta de primera mano qué se siente cuando los Heraldos te eligen y otorgan la Segunda Vista, y el vacío físico del Despair cuando la célula muere y las voces se apagan dejándote solo.</li>\n<li><strong>La Puerta del Taller (Método):</strong> Sobre una mesa descansa el cuaderno de Mara, la &quot;técnica&quot; de su célula muerta. Está lleno de mediciones y diagramas de aparatos a medio diseñar, esperando a que alguien con mente analítica los termine.</li>\n<li><strong>La Puerta de la Quimera (Carne):</strong> Sin ningún cartel que advierta su peligro, en el fondo de la heladera, reposan tres viales intactos del Compuesto A que robaron hace nueve años, esperando a quien esté dispuesto a alterar su propio cuerpo para sobrevivir.</li>\n</ul>\n"
+        "content": "<p>Elías las dice en el monólogo y las repite si le preguntan, con las mismas palabras:</p>\n<ul>\n<li><strong>Fuego y sol.</strong> Es lo único que los lastima. Las balas no.</li>\n<li><strong>Nada de nombres por teléfono.</strong> Celulares apagados, sin chip; nada de mensajes ni de redes. La policía no sirve: Somnia tiene amigos ahí.</li>\n<li><strong>Nunca se baja a la cripta sin un plan para el amanecer.</strong> Esta regla le costó su célula.</li>\n</ul>\n<p><strong>Lo que sabe Elías</strong> (contestalo si preguntan; no lo recites):</p>\n<ul>\n<li><strong>Sabe</strong> que Marcos es «el de la noche» en Somnia y que no corre; que no respiran, que pueden con tres tipos a la vez, que de día duermen; que los ghouls son gente común enganchada a su sangre, y que la garita de Somnia tiene uno. Sabe que la planta vieja y el convento de la calle Gaona están unidos por debajo, y que abajo hay una cripta: bajó una vez.</li>\n<li><strong>Sospecha</strong> que alguien manda más que Marcos, porque abajo «se rezaba». No sabe quién.</li>\n<li><strong>No sabe</strong> qué hace la Dra. Salas: tiene su cara en el corcho y una foto de ella entrando a una torre de Martiricos, y nada más. Tampoco sabe qué es exactamente el Compuesto A, ni adónde van los «transferidos».</li>\n</ul>\n"
       },
       "sort": 200000,
       "ownership": {
@@ -74,7 +74,7 @@
     {
       "_id": "7Q0IrcItAxjd8aiM",
       "_key": "!journal.pages!pqC8voavKZL3Zvik.7Q0IrcItAxjd8aiM",
-      "name": "La Pregunta",
+      "name": "3. Las Tres Puertas",
       "type": "text",
       "title": {
         "show": true,
@@ -82,9 +82,66 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>El clímax de la escena no es de acción, sino de voluntad. Elías se sienta frente a ellos, asume el silencio de la sala y les lanza la pregunta que detonará la campaña: <strong>&quot;¿Volverían a entrar?&quot;</strong>. Los cazadores de verdad nacen de dudar; las respuestas evasivas del informático o el miedo legítimo del limpiador son exactamente el combustible que la narrativa necesita.</p>\n<p>La cacería de Somnia Biotech contra las Piedras de Toque de los personajes es el motor de este acto; el momento en que descubren que en el Mundo de Tinieblas la inacción se cobra en la sangre de los seres queridos. La clínica usará sus recursos corporativos para cercarlos: el guardia notará autos de la empresa vigilando la casa de su familiar, al informático le cortarán las líneas de crédito amenazando su sustento, y el doctorando verá cómo envían @UUID[Actor.9iZfEE32ZgK1g9mi]{matones} a &quot;entrevistar&quot; a sus antiguos profesores. Esta presión transforma el miedo en proactividad.</p>\n"
+        "content": "<p>Las tres están a la vista, sin cartel. Elías nombra el cuaderno y los viales una vez, en el monólogo, como quien cuenta lo que hay en la casa, y no vuelve a hacerlo. No las ofrezcas: que alguien las toque.</p>\n<ul>\n<li><strong>El cuaderno de Mara</strong> (C3, la Puerta del Taller). Quien lo estudie un rato con <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"2\" data-label=\"Inteligencia + Tecnología (dif. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Inteligencia + Tecnología (dif. 2)</a> entiende que no son garabatos: es un detector a medio armar, con las medidas tomadas en la cripta. <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Estudiar el cuaderno de Mara\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Estudiar el cuaderno de Mara</span></button> Con fallo, son dibujos que no cierran; se puede volver a intentar otra noche.</li>\n<li><strong>Los Heraldos</strong> (C3 y C5, la Puerta de los Despertados). En el monólogo, Elías lo dice en dos frases y se calla. Si un PJ le pregunta y lo escucha sin interrumpir hasta el final, Elías le cuenta cómo fue: la noche en que las voces le hablaron, los ojos que se le abrieron, el silencio después. <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"Escuchar a Elías hablar de los Heraldos\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">Escuchar a Elías hablar de los Heraldos</span></button> Si la mesa lo apura, Elías corta: «Otro día».</li>\n<li><strong>Los viales</strong> (C4, la Puerta de la Quimera). Tres viales del Compuesto A al fondo de la heladera. Son tres para cuatro. Las reglas de inyectarse están en C4.</li>\n</ul>\n"
       },
       "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "NTaSx5QOnfBMwfJR",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.NTaSx5QOnfBMwfJR",
+      "name": "4. La Pregunta",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Llega al amanecer, cuando la luz empieza a entrar por la persiana. Elías se sienta frente a la célula. Leé:</p>\n<section class=\"dvv-leer\"><p>La persiana deja pasar una raya gris. Elías apaga la lámpara y se queda un rato mirando la mesa, con el mate frío entre las manos. Afuera, en la plaza, un motor se enciende un rato y se vuelve a apagar. Elías levanta la vista y los mira, de a uno.</p>\n<p>—Esa gente va a seguir ahí adentro, dormida, hasta que alguien la saque. Ustedes saben dónde está la puerta. ¿Volverían a entrar?</p>\n</section><p>Después, callate. Dejá que el silencio dure; si alguien duda o esquiva, es material, y Elías no lo corrige.</p>\n<ul>\n<li><strong>Si dicen que sí,</strong> Elías se levanta, descuelga del corcho el plano de Somnia y lo apoya sobre la mesa: «Entonces primero aprendemos». Empieza el Acto 2.</li>\n<li><strong>Si dicen que no,</strong> Elías no insiste. Les repite las reglas, les recuerda la seña de la puerta y les abre: «La puerta se golpea tres veces». La presión de Somnia los trae de vuelta (ver «Después»).</li>\n<li><strong>Si la mesa se divide,</strong> cada jugador decide por su cazador. El que se va, se va; el que se queda, empieza el Acto 2. El que se fue puede volver cualquier noche con tres golpes, y Elías le abre sin preguntar.</li>\n<li><strong>Si alguien pregunta por qué los ayuda,</strong> Elías no tiene un discurso: «Porque esta vez llegué a tiempo».</li>\n</ul>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "DPvBqZWrP65btsSN",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.DPvBqZWrP65btsSN",
+      "name": "5. ¿Por qué no los matan?",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Los jugadores lo van a preguntar, en voz alta o con sus decisiones. Tené la respuesta en la ficción: cuatro empleados muertos la misma semana del apagón traen policía y prensa a la puerta de Somnia; la @UUID[Actor.kWQNBnBz3V9gvlnP]{Dra. Salas} quiere vivos a los que anotó como candidatos para sus experimentos; y @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} disfruta el juego más que el final. Mostralo así: los matones miran y se dejan ver, pero no tocan; las amenazas llegan por bancos, papeles y llamadas. El día que Somnia decida que son un riesgo de verdad, el juego cambia, y el Peligro de la Célula es la medida de cuánto falta para eso.</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "Cham0SMfnRy1uibJ",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.Cham0SMfnRy1uibJ",
+      "name": "6. Después",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Desde la mañana siguiente, Somnia aprieta. Tiene las fichas de empleado de los cuatro: sabe dónde vive cada uno y a quién quiere. Elegí, para cada PJ, una presión sobre su Piedra de Toque y mostrala en su primera escena del Acto 2: un sedán negro estacionado frente a la casa de un familiar, una tarjeta de crédito que no pasa, un @UUID[Actor.9iZfEE32ZgK1g9mi]{matón} que va a «entrevistar» a un amigo, un papel que se pierde o aparece donde no debía. Que nadie salga lastimado todavía: el mensaje es «sabemos dónde están».</p>\n<ul>\n<li><strong>Los que se quedaron en el piso</strong> salen a la plaza (sector <em>Huelin</em>) y ven el sedán en doble fila frente al portal. No se esconde.</li>\n<li><strong>Los que se fueron</strong> reciben la presión primero, esa misma tarde. Cuando vuelven a golpear tres veces, el Acto 2 empieza para ellos.</li>\n<li><strong>Las Piedras de Toque</strong> son las que escribieron los jugadores; si todavía no las tenés cargadas, usá lo que el jugador cuente de su cazador en la mesa.</li>\n</ul>\n"
+      },
+      "sort": 600000,
       "ownership": {
         "default": -1
       },

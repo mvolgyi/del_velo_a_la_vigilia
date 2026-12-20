@@ -1,0 +1,39 @@
+{
+  "_id": "0tlImuuCAyMuT1pX",
+  "_key": "!items!0tlImuuCAyMuT1pX",
+  "name": "Press Strike (Tear)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Synthetic Myofibers.</em></p><p>By Tearing, one blow (or grapple) adds +2 damage, once per scene. Against a mortal, it breaks ribs.</p><p><em>Tear: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-miofibras-sinteticas",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-miofibras-sinteticas",
+      "camino": "gen2",
+      "mejora": "golpe-de-prensa",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

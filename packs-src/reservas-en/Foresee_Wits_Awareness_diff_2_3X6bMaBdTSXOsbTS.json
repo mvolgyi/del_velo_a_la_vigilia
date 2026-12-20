@@ -1,0 +1,46 @@
+{
+  "_id": "3X6bMaBdTSXOsbTS",
+  "_key": "!items!3X6bMaBdTSXOsbTS",
+  "name": "Foresee — Wits + Awareness (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "DWIGCWPWQ5ZCDDV3",
+  "sort": 700,
+  "system": {
+    "description": "<p><em>Foresee</em></p>\n<p>Half a second of advantage. The Imbued sees the knife before the hand moves.</p>\n<p><strong>System.</strong></p><p>The Spark is kindled at the start of the scene with Wits + Awareness (Diff. 2). On a success, for the scene the Imbued can't be ambushed or surprised, and once per scene they can force a roll of their own or an ally's that has just resolved to be rolled again, keeping the second result. On a failure, there is no advantage: the scene starts however it starts.</p>\n<p><em>Activation — Kindle the Spark: add the Cell's Desperation dice to the roll.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-presagio",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.wits"
+      },
+      "d2": {
+        "path": "skills.awareness"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-imb-presagio",
+      "camino": "imbuido",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

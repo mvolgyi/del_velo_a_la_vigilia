@@ -1,0 +1,46 @@
+{
+  "_id": "I7Sip2GwslupAhCF",
+  "_key": "!items!I7Sip2GwslupAhCF",
+  "name": "Lente Espectral — Resolución + Tecnología (dif. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "INScTYsqQGcEdcCX",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>≈ Segunda Vista</em></p>\n<p>Todo Iluminado la recibe gratis con el Avance. Es el gemelo tecnológico de la Segunda Vista.</p><p>Una cámara modificada, unos anteojos con visor térmico, una app de espectrografía que no debería correr en ese teléfono. A través de la Lente, el vampiro no registra temperatura coherente, el hombre lobo tiene una silueta térmica que no cierra, y hay una figura en el pasillo que el sensor detecta y el ojo no.</p>\n<p><strong>Sistema.</strong></p><p>Pasiva: no se fuerza ni lleva dados de Desesperación. Reemplaza a Sentir lo antinatural y funciona como la Segunda Vista, pero solo mientras el Iluminado mira a través del aparato. Ante un sobrenatural disfrazado, oculto o inmaterial, tira Resolución + Tecnología (dif. 2; 3 o 4 si un poder oculta a la criatura, y entonces la tirada es enfrentada contra la reserva de ocultamiento que fija el Narrador). Éxito: algo está mal. Crítico: sabe qué tipo de criatura es. Fallo: la Lente no muestra nada y el Iluminado no sabe si no hay nada o si no alcanzó. Quitarle el aparato lo deja ciego a lo oculto: ese es el precio de no llevar el don adentro. Si la usa otro, tira con −2 dados.</p><p><em>Dif. 3 o 4 y enfrentada contra la reserva de ocultamiento que fije el Narrador si un poder oculta a la criatura; usada por otro, −2 dados.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "Del Velo a la Vigilia",
+      "page": "La Ciencia del Umbral"
+    },
+    "edge": "dvv-ilu-lente-espectral",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.technology"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-ilu-lente-espectral",
+      "camino": "iluminado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

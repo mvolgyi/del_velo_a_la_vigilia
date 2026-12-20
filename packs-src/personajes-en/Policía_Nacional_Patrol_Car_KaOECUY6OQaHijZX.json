@@ -1,0 +1,90 @@
+{
+  "_id": "KaOECUY6OQaHijZX",
+  "_key": "!actors!KaOECUY6OQaHijZX",
+  "name": "Policía Nacional Patrol Car",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/patrulla-policia.webp",
+  "folder": "SBb8tzJiywySVLxM",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Policía Nacional Patrol Car",
+    "actorLink": false,
+    "disposition": 0,
+    "width": 2,
+    "height": 4,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/patrulla-policia.webp",
+      "fit": "contain"
+    },
+    "displayName": 30,
+    "lockRotation": false
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Vehicle · 5 seats"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 0
+      },
+      "social": {
+        "value": 0
+      },
+      "mental": {
+        "value": 0
+      }
+    },
+    "exceptionaldicepools": {},
+    "health": {
+      "max": 8,
+      "value": 8,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 0,
+      "value": 0,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 0,
+      "strongest": 0
+    },
+    "description": "<p>A white-and-blue Policía Nacional patrol car double-parked in front of the police station on Plaza de Manuel Azaña, next to the vans. Radio, onboard computer, and a partition between the front and back seats; the back doors only open from outside.</p><p><strong>Trunk:</strong> cones, reflective vests, a fire extinguisher, and a first-aid kit.</p><table class=\"dvv-ficha\"><tbody><tr><th>Seats</th><td>5</td></tr><tr><th>Structure</th><td>8</td></tr><tr><th>Handling</th><td>+1</td></tr><tr><th>Armor</th><td>0</td></tr><tr><th>Speed</th><td>fast</td></tr></tbody></table>",
+    "privatenotes": "<p>For the Storyteller, this car is a threat more than a resource. It shows up when a chase makes too much noise: after six rounds of pursuit without resolution, a patrol car enters the scene.</p><p>The officers drive with 5 dice and have the radio: if the cell gets away, in the next scene there are checkpoints at the exits from the neighborhood. Stealing this patrol car is the worst idea of the night: +2 Danger, police GPS, and an APB.</p><p>Back seat: anyone detained in the back can't open the doors or act against those up front.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "vehiculo",
+      "vehiculo": {
+        "id": "patrulla-policia",
+        "tipo": "patrulla",
+        "plazas": 5,
+        "estructura": 8,
+        "maniobra": 1,
+        "blindaje": 0,
+        "velocidad": "rapida",
+        "ancho": 2,
+        "largo": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

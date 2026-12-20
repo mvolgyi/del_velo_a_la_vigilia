@@ -1,0 +1,46 @@
+{
+  "_id": "IUGzMzd0Sf3P2OIA",
+  "_key": "!items!IUGzMzd0Sf3P2OIA",
+  "name": "Predator's Gaze — Resolve + Intimidation",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 300,
+  "system": {
+    "description": "<p><em>≈ Pierce</em></p>\n<p>An iris grafted from something that hunted at night. When the Modified locks eyes with a creature, it recognizes another predator, and masks don't work between predators.</p>\n<p><strong>System.</strong></p><p>Contest: the Modified's Resolve + Intimidation (flesh demanded) against the target's Composure + Subterfuge. If the Modified wins, for the scene the target can't maintain supernatural disguises in front of the Modified and their cell, and suffers +1 Difficulty on Social rolls against them. If they lose (this roll's failure), the creature takes no notice, the turn is lost, and the Desperation dice are risked all the same. If they win, the creature holds that gaze and understands that on the other side is something that is no longer prey.</p>\n<p><em>Activation — Demand the Flesh: add the Cell's Desperation dice to the roll.</em></p><p><em>Contest against the target's Composure + Subterfuge.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-mirada-de-depredador",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.intimidation"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-mirada-de-depredador",
+      "camino": "modificado",
+      "dificultad": 0,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

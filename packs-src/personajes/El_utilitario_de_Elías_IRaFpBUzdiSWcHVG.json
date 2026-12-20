@@ -1,0 +1,90 @@
+{
+  "_id": "IRaFpBUzdiSWcHVG",
+  "_key": "!actors!IRaFpBUzdiSWcHVG",
+  "name": "El utilitario de Elías",
+  "type": "spc",
+  "img": "icons/svg/anchor.svg",
+  "folder": "SBb8tzJiywySVLxM",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "El utilitario de Elías",
+    "actorLink": false,
+    "disposition": 0,
+    "width": 2,
+    "height": 4,
+    "texture": {
+      "src": "icons/svg/anchor.svg",
+      "fit": "contain"
+    },
+    "displayName": 30,
+    "lockRotation": false
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Vehículo · 5 plazas"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 0
+      },
+      "social": {
+        "value": 0
+      },
+      "mental": {
+        "value": 0
+      }
+    },
+    "exceptionaldicepools": {},
+    "health": {
+      "max": 6,
+      "value": 6,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 0,
+      "value": 0,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 0,
+      "strongest": 0
+    },
+    "description": "<p>Un utilitario blanco sucio de quince años, con un golpe en la puerta trasera y los trapos del baúl todavía oliendo a gasolina. Cinco plazas, un motor que tose en frío y un limpiaparabrisas que va a su ritmo. Es lento y no falla: Elías lo conoce como a su propia mano.</p><p><strong>Guantera:</strong> un paquete de pañuelos, una linterna que anda y un rosario de plástico enredado en las llaves.</p><table class=\"dvv-ficha\"><tbody><tr><th>Plazas</th><td>5</td></tr><tr><th>Estructura</th><td>6</td></tr><tr><th>Maniobra</th><td>+0</td></tr><tr><th>Blindaje</th><td>0</td></tr><tr><th>Velocidad</th><td>lenta</td></tr></tbody></table>",
+    "privatenotes": "<p>Lo usa la célula en el Acto 1 y en el Acto 2 hasta que saquen el @UUID[Actor.zidUsRA9JbyBVyY9]{Seat} del garaje. Lo maneja Elías: los lleva y los espera a una cuadra, pero no entra a la torre ni a Somnia.</p><p>Es lento: contra un sedán de Somnia no gana una persecución en recta, pero en los callejones del centro rinde igual que cualquiera.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "vehiculo",
+      "vehiculo": {
+        "id": "utilitario-elias",
+        "tipo": "coche",
+        "plazas": 5,
+        "estructura": 6,
+        "maniobra": 0,
+        "blindaje": 0,
+        "velocidad": "lenta",
+        "ancho": 2,
+        "largo": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

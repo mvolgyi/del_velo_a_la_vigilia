@@ -119,7 +119,7 @@
     "bio": {
       "history": "<p>Becario de investigación con convenio entre la universidad y Somnia Biotech. Le dieron acceso a datos anonimizados de los ensayos del sueño y encontró algo que no cerraba: pacientes con hemogramas imposibles, curvas de anemia que se repetían en ciclos, voluntarios que «salían del estudio» sin alta. Copió el dataset completo sin autorización y desde entonces no piensa en otra cosa.</p><p>La noche del apagón estaba trabajando hasta tarde, consumido por esos números. Cuando su monitor se apaga, sale al pasillo buscando al personal de mantenimiento o al guardia, y termina frente al vidrio del ala de ensayos viendo la explicación de sus gráficos: Marcos bebiendo de un durmiente.</p><p>En el Acto 2 sabe exactamente qué buscar en los servidores del laboratorio de Salas; en el Acto 3 es el traductor del horror, el que entiende la atrocidad biológica de la cripta. Si en la huida salva el disco duro y en el epílogo recibe el cuaderno de Mara, se convierte en el Heredero del Taller.</p>"
     },
-    "notes": "<p><strong>Especialidades:</strong> Medicina (análisis clínicos), Academicismo (bioestadística), Ciencias (hematología)</p><p><strong>Ventajas y Defectos sugeridos:</strong></p><ul><li>Facultad: Acceso Global</li><li>Facultad: Biblioteca</li><li>Contactos ●● (investigadores y técnicos de laboratorio)</li><li>Aliados ●● (dos compañeros del grupo de investigación)</li><li>Estatus ● (becario de la universidad)</li><li>Lingüística ● (inglés y alemán académico)</li><li>Recursos ● (beca)</li><li>Defecto: Secreto Oscuro ● (copió sin autorización el dataset de pacientes de Somnia)</li><li>Defecto: Adicción ● (anfetaminas para estudiar)</li></ul><p><strong>Set del Arsenal:</strong> Set del Investigador — sin ficha: kit de forense amateur, lockpicks</p><p><strong>Camino probable según la crónica:</strong> metodo</p>"
+    "notes": "<p><strong>Especialidades:</strong> Medicina (análisis clínicos), Academicismo (bioestadística), Ciencias (hematología)</p><p><strong>Ventajas y Defectos sugeridos:</strong></p><ul><li>Facultad: Acceso Global</li><li>Facultad: Biblioteca</li><li>Contactos ●● (investigadores y técnicos de laboratorio)</li><li>Aliados ●● (dos compañeros del grupo de investigación)</li><li>Estatus ● (becario de la universidad)</li><li>Lingüística ● (inglés y alemán académico)</li><li>Recursos ● (beca)</li><li>Defecto: Secreto Oscuro ● (copió sin autorización el dataset de pacientes de Somnia)</li><li>Defecto: Adicción ● (anfetaminas para estudiar)</li></ul><p><strong>Set del Arsenal:</strong> Set del Investigador — sin ficha: kit de forense amateur, ganzúas</p>"
   },
   "items": [
     {
@@ -232,7 +232,7 @@
         }
       },
       "system": {
-        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Pelea (o Destreza + Armas de fuego)</td></tr><tr><th>Daño</th><td>+1</td></tr><tr><th>Dif. / regla</th><td>Con margen 2+: el mortal queda incapacitado 1 turno. A vampiros: solo superficial, no incapacita</td></tr><tr><th>Ocultamiento</th><td>Bolsillo</td></tr><tr><th>Recursos</th><td>1</td></tr></tbody></table><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Pelea (o Compostura + Armas de fuego)</td></tr><tr><th>Daño</th><td>+1</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>Bolsillo</td></tr><tr><th>Recursos</th><td>1</td></tr></tbody></table><p>Con margen 2+: el mortal queda incapacitado 1 ronda. A vampiros: solo superficial, no incapacita</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
         "macroid": "",
         "bonuses": [],
         "dataItemId": "",
@@ -390,7 +390,7 @@
         }
       },
       "system": {
-        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Atletismo</td></tr><tr><th>Daño</th><td>+2 agravado</td></tr><tr><th>Dif. / regla</th><td>Dif. 2 lanzarla a corta, dif. 3 a media. Prende el escenario: la cronista lo va a usar</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>1 (nafta y trapo)</td></tr></tbody></table><p>Daño: +2 agravado en el área</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Atletismo</td></tr><tr><th>Daño</th><td>+2 agravado</td></tr><tr><th>Dif. / regla</th><td>2 a corta, 3 a media</td></tr><tr><th>Ocultamiento</th><td>—</td></tr><tr><th>Recursos</th><td>1 (nafta y trapo)</td></tr></tbody></table><p>Daño: 2 agravado fijo a quien está en el punto de impacto; no se suma margen. Quien siga en el fuego recibe 1 agravado por ronda; el fuego dura 3 rondas o hasta que lo apaguen (una acción). La distancia sube la dificultad; no resta dados. Con fallo cae lejos del blanco y arde igual; con fallo total, a los pies de quien la lanzó</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
         "macroid": "",
         "bonuses": [],
         "dataItemId": "",
@@ -427,7 +427,7 @@
     "del-velo-a-la-vigilia": {
       "origen": "pj",
       "pj": "doctorando",
-      "caminoProbable": "metodo"
+      "caminoProbable": ""
     }
   },
   "_stats": {

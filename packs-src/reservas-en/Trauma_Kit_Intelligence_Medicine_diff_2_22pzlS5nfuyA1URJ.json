@@ -1,0 +1,46 @@
+{
+  "_id": "22pzlS5nfuyA1URJ",
+  "_key": "!items!22pzlS5nfuyA1URJ",
+  "name": "Trauma Kit — Intelligence + Medicine (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "INScTYsqQGcEdcCX",
+  "sort": 500,
+  "system": {
+    "description": "<p><em>≈ Donate</em></p>\n<p>An emergency case that does things a case doesn't do: clotting agents that don't exist on the market, a stimulator that restarts what shouldn't be restarted.</p>\n<p><strong>System.</strong></p><p>One turn of work on the patient and Intelligence + Medicine (Diff. 2), pushing the prototype. Each success heals 1 level of the target's Superficial damage. Unlike Donate, the damage isn't transferred: the case pays for it, and it allows (the Enlightened's Intelligence) uses per story before it needs a workshop scene to restock reagents. On oneself it works at −2 dice. On a failure, it heals nothing and the use is spent anyway.</p>\n<p><em>Activation — Push the Prototype: add the Cell's Desperation dice to the roll.</em></p><p><em>On oneself, −2 dice.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-kit-de-trauma",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.intelligence"
+      },
+      "d2": {
+        "path": "skills.medicine"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-ilu-kit-de-trauma",
+      "camino": "iluminado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

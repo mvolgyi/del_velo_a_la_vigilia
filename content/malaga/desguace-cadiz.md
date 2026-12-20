@@ -18,7 +18,7 @@ Horario: 9-14 y 16-19, cerrado domingos. Sin DNI.
 
 - @item{bate|Llaves cruz, barras y cadenas}: sin coste.
 - Garrafas de gasoil y botellas para @item{molotov|molotovs}: 1 Recurso.
-- Un coche viejo sin papeles en regla para una noche: 2 Recursos. Que arranque cuando haga falta: @tirada{attributes.intelligence+skills.drive|2|Inteligencia + Conducción}.
+- Un coche viejo sin papeles en regla para una noche: 2 Recursos. Que arranque cuando haga falta: @tirada{attributes.intelligence+skills.drive|2|Inteligencia + Conducir}.
 - Chapa y piezas para blindar algo o montar un Artefacto: @tirada{attributes.dexterity+skills.craft|3|Destreza + Artesanía}.
 
 ## Riesgo

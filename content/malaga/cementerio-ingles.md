@@ -15,7 +15,7 @@ De día, Mr. Alan Hughes, voluntario británico jubilado que hace las visitas gu
 ## Qué se consigue
 
 - Un lugar tranquilo para reunirse lejos de cámaras de calle.
-- Tierra sagrada: pasar la noche aquí da a un PJ creyente +1 dado a una tirada de Resolución + Convicción al día siguiente.
+- Tierra sagrada: pasar la noche aquí da a un PJ creyente +1 dado a una tirada de Resolución + Ocultismo al día siguiente.
 - Rastrear una tumba sin nombre de nueve años atrás (alguien enterró algo de la célula de Elías): @tirada{attributes.wits+skills.investigation|3|Astucia + Investigación}.
 
 ## Riesgo

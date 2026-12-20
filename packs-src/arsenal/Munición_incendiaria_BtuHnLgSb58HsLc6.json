@@ -7,7 +7,7 @@
   "folder": "gn38oQNim6zBkRSS",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Uso</th><td>El arma que la dispara</td></tr><tr><th>Daño</th><td>Daño del arma, +1 y agravado a vulnerables al fuego</td></tr><tr><th>Regla</th><td>Ilegal; fallo total: encasquilla el arma</td></tr><tr><th>Recursos</th><td>3 (contacto)</td></tr></tbody></table>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Uso</th><td>El arma que la dispara</td></tr><tr><th>Daño</th><td>Daño del arma, +1 y agravado a vulnerables al fuego</td></tr><tr><th>Regla</th><td>Ilegal; fallo total: encasquilla el arma. Un cargador, para el arma que lo dispare</td></tr><tr><th>Recursos</th><td>3 (contacto)</td></tr></tbody></table>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

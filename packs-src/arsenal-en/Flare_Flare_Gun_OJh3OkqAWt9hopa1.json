@@ -1,0 +1,52 @@
+{
+  "_id": "OJh3OkqAWt9hopa1",
+  "_key": "!items!OJh3OkqAWt9hopa1",
+  "name": "Flare / Flare Gun",
+  "type": "weapon",
+  "img": "icons/weapons/guns/gun-pistol-brass.webp",
+  "folder": "CyTXIpzvobmRjGOW",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Composure + Firearms</td></tr><tr><th>Damage</th><td>+1 aggravated</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>—</td></tr><tr><th>Resources</th><td>1</td></tr></tbody></table><p>Fired, short range only. Lit in the hand it burns 3 rounds and lights up the whole scene: −2 dice to Stealth for everyone while it burns</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "weaponType": "ranged",
+    "weaponvalue": 1,
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {
+      "d1": {
+        "path": "attributes.composure"
+      },
+      "d2": {
+        "path": "skills.firearms"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "arma",
+      "arma": "bengala",
+      "categoria": "especial",
+      "agravado": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

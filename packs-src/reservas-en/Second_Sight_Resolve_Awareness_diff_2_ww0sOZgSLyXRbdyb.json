@@ -1,0 +1,46 @@
+{
+  "_id": "ww0sOZgSLyXRbdyb",
+  "_key": "!items!ww0sOZgSLyXRbdyb",
+  "name": "Second Sight — Resolve + Awareness (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "DWIGCWPWQ5ZCDDV3",
+  "sort": 0,
+  "system": {
+    "description": "<p>Every Imbued receives it for free at the Imbuing. It replaces and surpasses the standard Edge Sense the Unnatural.</p><p>The Imbued sees the world as it is. There are no dramatic visual effects: the vampire simply looks dead, the werewolf's skin never quite stays still, the ghost is standing right there even though no one else sees it.</p>\n<p><strong>System.</strong></p><p>Passive. When facing a disguised, hidden, or immaterial supernatural creature, the Storyteller calls for Resolve + Awareness (Diff. 2). If a power hides the creature (Obfuscate, Mask of a Thousand Faces), the difficulty rises to 3 or 4 and the roll is a contest against the concealment pool the Storyteller sets. It doesn't require kindling the Spark. On a success, the Imbued senses that something is wrong; on a critical, what kind of creature it is, if they have met one like it before. On a failure, they perceive nothing, and the Storyteller neither confirms nor denies.</p><p><em>Diff. 3 or 4 and a contest against the concealment pool the Storyteller sets if a power hides the creature.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-segunda-vista",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.awareness"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-imb-segunda-vista",
+      "camino": "imbuido",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

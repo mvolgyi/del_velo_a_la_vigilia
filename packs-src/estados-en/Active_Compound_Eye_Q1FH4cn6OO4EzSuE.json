@@ -1,0 +1,51 @@
+{
+  "_id": "Q1FH4cn6OO4EzSuE",
+  "_key": "!items!Q1FH4cn6OO4EzSuE",
+  "name": "Active Compound Eye",
+  "type": "condition",
+  "img": "icons/svg/eye.svg",
+  "folder": "6usSnsq06I0UhvAh",
+  "sort": 0,
+  "system": {
+    "description": "<p>For the scene: <strong>+2 dice to perception</strong> (reads lips, hears through thin walls, recognizes perfumes). Its own price: <strong>−2 dice to resist sensory attacks</strong>; a flash, a siren, or a nearby scream stuns for one turn (Composure + Athletics, Diff. 2). With the <em>Filter</em> perk, the penalty goes away.</p>",
+    "macroid": "",
+    "bonuses": [
+      {
+        "source": "Compound Eye",
+        "value": "2",
+        "paths": [
+          "skills.awareness"
+        ],
+        "displayWhenInactive": false,
+        "activeWhen": {
+          "check": "always",
+          "path": "",
+          "value": ""
+        }
+      }
+    ],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "ojo-compuesto-activo",
+      "camino": "gen2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

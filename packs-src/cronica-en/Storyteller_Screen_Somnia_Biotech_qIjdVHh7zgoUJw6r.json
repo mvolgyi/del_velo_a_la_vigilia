@@ -1,0 +1,118 @@
+{
+  "_id": "qIjdVHh7zgoUJw6r",
+  "_key": "!journal!qIjdVHh7zgoUJw6r",
+  "name": "Storyteller Screen — Somnia Biotech",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 70,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/08-pantalla-del-narrador.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "9bZri5bMRMOzplgv",
+      "_key": "!journal.pages!qIjdVHh7zgoUJw6r.9bZri5bMRMOzplgv",
+      "name": "Introduction",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Cell:</strong> Test Subjects · <strong>Threat Level:</strong> Critical · <strong>Rules:</strong> 5th ed.</p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "8jmdtB21qoGR34RM",
+      "_key": "!journal.pages!qIjdVHh7zgoUJw6r.8jmdtB21qoGR34RM",
+      "name": "1. Core of the Game: Desperation and Danger",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The cell&#39;s state is governed by <strong>Danger</strong> (the threat of the world) and <strong>Desperation</strong> (the cell&#39;s urgency).</p>\n<p>Desperation dice are added to pools according to the hunter&#39;s Creed and the tactical situation at hand:</p>\n<table>\n<thead>\n<tr>\n<th>Creed</th>\n<th>Desperation Field</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Underground</td>\n<td>Stealth and subterfuge in direct service of the Hunt.</td>\n</tr>\n<tr>\n<td>Entrepreneurial</td>\n<td>Building, inventing, upgrading, or repairing devices during the Hunt.</td>\n</tr>\n<tr>\n<td>Faithful</td>\n<td>Any direct physical, social, or mental conflict with the supernatural.</td>\n</tr>\n<tr>\n<td>Inquisitive</td>\n<td>Obtaining vital information, breaking into properties, and interrogations.</td>\n</tr>\n<tr>\n<td>Martial</td>\n<td>Crushing the threat through devotion to weapons, tactics, and brute force.</td>\n</tr>\n</tbody></table>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "2uLyVoDks2UrVZgn",
+      "_key": "!journal.pages!qIjdVHh7zgoUJw6r.2uLyVoDks2UrVZgn",
+      "name": "2. House Rules: The Three Paths",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Quick-activation rules for the powers acquired in the epilogue. All cost <strong>3 Advantage points (or 6 XP in play)</strong> and require a mandatory <strong>1-point Flaw</strong> to reflect their price.</p>\n<h3>🕊️ The Mark of the Heralds (Imbued — Faith)</h3>\n<ul>\n<li><strong>Activation (Kindle the Spark):</strong> The player must include Desperation dice in the roll.</li>\n<li><strong>Total Failure (Silence):</strong> If they fail with a “1” on the Desperation dice, they fall into Despair, the Heralds go temporarily silent, and they lose access to their Edges.</li>\n<li><strong>Passive Power:</strong> Second Sight for free (they see the hidden world as it is, with no dramatic effects or lights).</li>\n<li><strong>Burn the Spark:</strong> Some powers require reducing the cell&#39;s Desperation by 1.</li>\n<li><strong>Consequence:</strong> Using an Edge against a supernatural being that survives adds +1 Danger at the end of the session.</li>\n</ul>\n<h3>⚙️ The Science of the Threshold (Enlightened — Method)</h3>\n<ul>\n<li><strong>Activation (Push the Prototype):</strong> The player must include Desperation dice.</li>\n<li><strong>Catastrophic Failure:</strong> The Artifact burns out and is unusable until it receives a repair scene (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"3\" data-label=\"Intelligence + Technology (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 3)</a>). It may deal 1 Superficial damage to the user.</li>\n<li><strong>Passive Power:</strong> Spectral Lens for free (lets them see the hidden, but only by looking through the device).</li>\n<li><strong>Overload:</strong> Some powerful effects require reducing the cell&#39;s Desperation by 1.</li>\n<li><strong>Maintenance:</strong> Artifacts operate at −1 die if they don&#39;t receive maintenance between stories.</li>\n</ul>\n<h3>🧬 The Tempered Flesh (Modified — Flesh)</h3>\n<ul>\n<li><strong>Activation (Demand the Flesh):</strong> The player must include Desperation dice.</li>\n<li><strong>Rejection Crisis (Total Failure):</strong> The Modified suffers 1 Aggravated damage to themselves and the Graft shuts down until it receives medical care (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"3\" data-label=\"Intelligence + Medicine Diff. 3\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine Diff. 3</a>).</li>\n<li><strong>Passive Power:</strong> Vestigial Sense for free (they sense the supernatural through physical stimuli: chills, metallic tastes, aches).</li>\n<li><strong>The Scent of the Chimera:</strong> Supernatural beings gain +1 die to detect that the Modified isn&#39;t a normal human. Using powers in front of them adds +1 Danger.</li>\n<li><strong>Flesh Limit:</strong> The body can only withstand a number of Modifications equal to its Stamina rating.</li>\n</ul>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "0xYG6t301olsNK6E",
+      "_key": "!journal.pages!qIjdVHh7zgoUJw6r.0xYG6t301olsNK6E",
+      "name": "3. The Vigil's Arsenal (Quick Combat)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Contests are generally against the target&#39;s <strong>Dexterity + Athletics</strong>. <strong>Total damage = margin of successes + weapon damage.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Weapon / Attack</th>\n<th>Pool</th>\n<th>Damage</th>\n<th>Special / Difficulty</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Light / heavy pistol</td>\n<td>Composure + Firearms</td>\n<td>+2 / +3</td>\n<td>Easily concealed in a pocket (light) or jacket (heavy).</td>\n</tr>\n<tr>\n<td>Shotgun</td>\n<td>Strength + Firearms</td>\n<td>+4</td>\n<td>Devastating attack at point-blank/close range; −1 damage at medium range.</td>\n</tr>\n<tr>\n<td>Taser / Stun baton</td>\n<td>Dexterity + Brawl (or Firearms)</td>\n<td>+1</td>\n<td>Incapacitates a mortal for 1 full turn if the margin of successes is 2+.</td>\n</tr>\n<tr>\n<td>Silver ammunition</td>\n<td>The weapon that fires it</td>\n<td>Base</td>\n<td>Aggravated damage against lupines; suffers −1 die to the attack pool.</td>\n</tr>\n<tr>\n<td>Molotov cocktail</td>\n<td>Dexterity + Athletics</td>\n<td>+2 (agg.)</td>\n<td>Area Aggravated damage. Difficulty 2 at close range, Difficulty 3 at medium.</td>\n</tr>\n</tbody></table>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "TFiw8KQ7NfuSHyq7",
+      "_key": "!journal.pages!qIjdVHh7zgoUJw6r.TFiw8KQ7NfuSHyq7",
+      "name": "4. Dramatis Personae and Campaign Status",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h3>💀 Main NPCs</h3>\n<ul>\n<li><strong>@UUID[Actor.eBmvQ8uA5fSN65xZ]{Sister Anunciación}:</strong> Vampire, main antagonist, and a nightmare figure. She&#39;s alive and without her “blood farm” at the clinic, which means she&#39;s very hungry.</li>\n<li><strong>@UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas}:</strong> Guilt-ridden ally, surgeon of the Chimeras, and former Orpheus scientist. She holds the notebook with the data on the three previous surgeries; she&#39;s a moral time bomb for the cell.</li>\n<li><strong>@UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos}:</strong> Young vampire and the clinic&#39;s former muscle. Obsessed with the cell for having burned him twice; he now bears a grotesque burn scar and seeks personal revenge.</li>\n<li><strong>@UUID[Actor.O2GuehcZV88rKsKt]{Elías Roca}:</strong> Former Imbued trapped in chronic Despair. Attributes: Physical 4, Mental 7. Skills: Occult 8. Health: 5. He has high Conviction and intact Second Sight, but his Edges have been permanently silenced by the Heralds.</li>\n</ul>\n<h3>🕸️ Open Plot Threads (Epilogue Consequences)</h3>\n<ul>\n<li><strong>The Awakened Sleepers:</strong> The discharged @UUID[Actor.62xFjZPXiec7OFTE]{test subjects} from the lower floor now share a side effect: they have recurring, shared nightmares, dreaming of the woman who prays (Sister Anunciación).</li>\n<li><strong>The Loose Chimeras:</strong> Dr. Salas had already grafted Modifications onto three @UUID[Actor.UpZ0DCdeSgMIlyXC]{“continuity volunteers”} weeks before the clinic fire. The players&#39; cell isn&#39;t the first, and those early abominations are loose in the city.</li>\n<li><strong>The Gray Suits / Technocracy:</strong> Somnia Biotech didn&#39;t operate in a vacuum. It had powerful corporate backers who have just lost their invaluable source of “Compound A.” They&#39;ll start investigating the ruins and will relentlessly go after the cell&#39;s Touchstones to force them out into the light.</li>\n</ul>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

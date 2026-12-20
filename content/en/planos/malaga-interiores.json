@@ -1,0 +1,117 @@
+{
+  "_fuente": {
+    "comisaria-interior": "7108c0f191f392c6",
+    "laboratorio-satelite": "e4014609d9502d58"
+  },
+  "planos": {
+    "comisaria-interior": {
+      "nombre": "Málaga · Inside the Provincial Police Headquarters",
+      "nota": "The ground floor of the Provincial Police Headquarters on Plaza de Manuel Azaña. The public areas lie to the south (lobby, security arch, citizen services); behind the security door, the service hallway with the offices, Sub-Inspector Gálvez's office, interrogation, the armory, and the duty room with the cameras. To the east, the detainee circuit: garage, booking, and holding cells. The main door connects to the plaza (region).",
+      "luces": [
+        {
+          "nombre": "Offices"
+        },
+        {
+          "nombre": "Gálvez's lamp"
+        },
+        {
+          "nombre": "Observation monitors"
+        },
+        {
+          "nombre": "Interrogation fluorescent tube"
+        },
+        {
+          "nombre": "Duty room monitors"
+        },
+        {
+          "nombre": "Service hallway"
+        },
+        {
+          "nombre": "Access control"
+        },
+        {
+          "nombre": "Lobby"
+        },
+        {
+          "nombre": "Citizen services"
+        },
+        {
+          "nombre": "Booking"
+        },
+        {
+          "nombre": "Garage"
+        },
+        {
+          "nombre": "Holding cell hallway"
+        },
+        {
+          "nombre": "Cell 1"
+        },
+        {
+          "nombre": "Cell 2"
+        },
+        {
+          "nombre": "Cell 3"
+        }
+      ],
+      "regiones": [
+        {
+          "nombre": "Arrival from the street (The Provincial Police Headquarters)"
+        },
+        {
+          "nombre": "Exit to the street (The Provincial Police Headquarters)"
+        }
+      ]
+    },
+    "laboratorio-satelite": {
+      "nombre": "Martiricos · The Tower and the Satellite Lab",
+      "nota": "Two floors of the same tower in Martiricos. On the left, the ground floor: the lobby with the turnstiles and Rafa's desk, the elevators, and the emergency stairwell, whose door opens onto the riverside promenade. On the right, the 6th floor, leased by a Somnia shell company: an airlock with a card reader, the technicians' room, the lab, the servers, the cold room, Salas's office, and the procedures room. The elevator and the stairs connect the two floors (regions). At night the 6th floor is dark except for the screens and the vial refrigerator.",
+      "luces": [
+        {
+          "nombre": "Lobby (always on)"
+        },
+        {
+          "nombre": "Night watchman's monitor"
+        },
+        {
+          "nombre": "Landing exit sign"
+        },
+        {
+          "nombre": "Hallway exit sign"
+        },
+        {
+          "nombre": "Salas's desk lamp"
+        }
+      ],
+      "regiones": [
+        {
+          "nombre": "Up to the 6th floor (elevator)"
+        },
+        {
+          "nombre": "Up to the 6th floor (stairs)"
+        },
+        {
+          "nombre": "Arrival at the 6th floor"
+        },
+        {
+          "nombre": "Down to the ground floor"
+        },
+        {
+          "nombre": "Arrival at the ground floor"
+        },
+        {
+          "nombre": "Arrival from the street (Martiricos · the satellite lab)"
+        },
+        {
+          "nombre": "Exit to the street (Martiricos · the satellite lab)"
+        },
+        {
+          "nombre": "Arrival from the street (Martiricos · the satellite lab)"
+        },
+        {
+          "nombre": "Exit to the street (Martiricos · the satellite lab)"
+        }
+      ]
+    }
+  }
+}

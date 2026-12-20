@@ -1,0 +1,41 @@
+{
+  "_id": "adQoTBsj0Oe2UHxc",
+  "_key": "!items!adQoTBsj0Oe2UHxc",
+  "name": "Treated Ammunition / Osteograft / Cleave",
+  "type": "gear",
+  "img": "icons/containers/bags/pack-leather-black-brown.webp",
+  "folder": "gn38oQNim6zBkRSS",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Use</th><td>Per the corresponding document</td></tr><tr><th>Damage</th><td>Aggravated against anything supernatural</td></tr><tr><th>Rule</th><td>Requires the corresponding path (Enlightened, Modified, or Imbued)</td></tr><tr><th>Resources</th><td>—</td></tr></tbody></table>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "equipo",
+      "equipo": "municion-tratada"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

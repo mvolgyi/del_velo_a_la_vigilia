@@ -1,0 +1,41 @@
+{
+  "_id": "RLoD9Mt78DqaqwVe",
+  "_key": "!items!RLoD9Mt78DqaqwVe",
+  "name": "Silver Bolt/Bullet",
+  "type": "gear",
+  "img": "icons/containers/bags/pack-leather-black-brown.webp",
+  "folder": "gn38oQNim6zBkRSS",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Use</th><td>The weapon that fires it</td></tr><tr><th>Damage</th><td>Weapon damage, Aggravated against werewolves</td></tr><tr><th>Rule</th><td>−1 die to the pool: silver warps and the shot flies crooked. Against anything that isn't a werewolf, it is an ordinary bullet</td></tr><tr><th>Resources</th><td>2 (home casting or contact)</td></tr></tbody></table>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "equipo",
+      "equipo": "municion-plata"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

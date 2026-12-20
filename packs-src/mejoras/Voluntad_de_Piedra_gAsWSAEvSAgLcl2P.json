@@ -7,7 +7,7 @@
   "folder": "V5MBsMZ65ACU9A1P",
   "sort": 0,
   "system": {
-    "description": "<p><em>Mejora de Sondear.</em></p><p>Las visiones violentas normalmente cuestan 1 de Fuerza de Voluntad. Con esta mejora, no. El Imbuido ya vio demasiado como para que una más lo tumbe.</p>",
+    "description": "<p><em>Mejora de Sondear.</em></p><p>Las visiones violentas ya no cuestan el 1 de Fuerza de Voluntad de Sondear. El Imbuido ya vio demasiado como para que una más lo tumbe.</p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

@@ -1,0 +1,51 @@
+{
+  "_id": "qkZ3pE7jhfPQK0UW",
+  "_key": "!items!qkZ3pE7jhfPQK0UW",
+  "name": "Active Dermal Mimicry",
+  "type": "condition",
+  "img": "icons/svg/invisible.svg",
+  "folder": "6usSnsq06I0UhvAh",
+  "sort": 0,
+  "system": {
+    "description": "<p>For the scene: <strong>+3 dice to Stealth</strong> while they stay still or move slowly, with skin exposed. Running breaks the effect that turn.</p>",
+    "macroid": "",
+    "bonuses": [
+      {
+        "source": "Dermal Mimicry",
+        "value": "3",
+        "paths": [
+          "skills.stealth"
+        ],
+        "displayWhenInactive": false,
+        "activeWhen": {
+          "check": "always",
+          "path": "",
+          "value": ""
+        }
+      }
+    ],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "mimetismo-activo",
+      "camino": "gen2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

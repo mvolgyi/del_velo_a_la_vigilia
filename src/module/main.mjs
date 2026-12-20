@@ -22,7 +22,7 @@ export { DVV, Caminos, TresPuertas, Desesperacion, Balizas, Arsenal, PanelCronic
 /* -------------------------------------------- */
 
 Hooks.once("init", () => {
-  console.log(`${DVV.ID} | Inicializando Del Velo a la Vigilia`);
+  console.log(`${DVV.ID} | Inicializando Del Velo a la Vigilia (From Veil to Vigil)`);
   Desesperacion.registrarSettings();
 });
 
@@ -80,12 +80,16 @@ function cronicaImportada() {
 }
 
 /** Importa (o actualiza) todo el contenido de la crónica en el mundo. */
-async function importarCronica({ silencioso = false } = {}) {
+async function importarCronica({ silencioso = false, idioma = null } = {}) {
   if (!game.user.isGM) return ui.notifications.warn(game.i18n.localize("DVV.soloNarrador"));
+  if (idioma && idioma !== DVV.idioma()) await game.settings.set(DVV.ID, DVV.SETTINGS.IDIOMA_CRONICA, idioma);
   const doc = await aventura();
   if (!doc) return ui.notifications.error(game.i18n.localize("DVV.importar.sinAventura"));
+  // Los _id son los mismos en los dos idiomas: importar en el otro idioma
+  // actualiza los documentos que ya están (PJs, tokens y notas del mundo aparte).
   const resultado = await doc.import({ dialog: false });
   await game.settings.set(DVV.ID, DVV.SETTINGS.IMPORTACION_OFRECIDA, true);
+  await game.settings.set(DVV.ID, DVV.SETTINGS.IDIOMA_IMPORTADO, DVV.idioma());
   // La portada queda como escena activa la primera vez (después el Narrador manda).
   const landing = game.scenes.find(s => s.getFlag(DVV.ID, "landing"));
   if (landing && !game.scenes.active?.getFlag(DVV.ID, "escena")) await landing.activate();
@@ -108,6 +112,10 @@ async function ofrecerImportacion() {
   if (!doc) return;
   const version = game.modules.get(DVV.ID).version;
 
+  // La crónica está en otro idioma que el elegido en los ajustes: ofrecer cambiarla.
+  const idiomaImportado = game.settings.get(DVV.ID, DVV.SETTINGS.IDIOMA_IMPORTADO);
+  if (cronicaImportada() && idiomaImportado && idiomaImportado !== DVV.idioma()) return ofrecerCambioDeIdioma();
+
   if (cronicaImportada()) {
     const importada = versionImportada(doc);
     const ofrecida = game.settings.get(DVV.ID, DVV.SETTINGS.VERSION_OFRECIDA);
@@ -125,16 +133,46 @@ async function ofrecerImportacion() {
   }
 
   if (game.settings.get(DVV.ID, DVV.SETTINGS.IMPORTACION_OFRECIDA)) return;
-  const si = await foundry.applications.api.DialogV2.confirm({
+  // Primera vez: se elige el idioma de la crónica (por defecto, el de Foundry).
+  const opciones = Object.entries(DVV.IDIOMAS)
+    .map(([k, nombre]) => `<option value="${k}"${k === DVV.idioma() ? " selected" : ""}>${nombre}</option>`).join("");
+  const idioma = await foundry.applications.api.DialogV2.wait({
     window: { title: game.i18n.localize("DVV.importar.titulo") },
     classes: ["dvv-dialogo"],
-    content: `<p>${game.i18n.localize("DVV.importar.pregunta")}</p>${doc.description}`,
-    yes: { label: game.i18n.localize("DVV.importar.si"), default: true },
-    no: { label: game.i18n.localize("DVV.importar.no") }
+    content: `<p>${game.i18n.localize("DVV.importar.pregunta")}</p>
+      <div class="form-group"><label>${game.i18n.localize("DVV.importar.idioma")}</label><select name="idioma">${opciones}</select></div>
+      ${doc.description}`,
+    buttons: [
+      { action: "si", label: game.i18n.localize("DVV.importar.si"), default: true, callback: (_event, boton) => boton.form.elements.idioma.value },
+      { action: "no", label: game.i18n.localize("DVV.importar.no") }
+    ],
+    rejectClose: false
   });
   await game.settings.set(DVV.ID, DVV.SETTINGS.IMPORTACION_OFRECIDA, true);
-  if (si) await importarCronica();
+  if (idioma && idioma in DVV.IDIOMAS) await importarCronica({ idioma });
 }
+
+/** Se cambió el idioma de la crónica en los ajustes: ofrecer reimportarla en ese idioma. */
+async function ofrecerCambioDeIdioma() {
+  if (!game.user.isGM || !cronicaImportada()) return;
+  const idioma = DVV.idioma();
+  if (game.settings.get(DVV.ID, DVV.SETTINGS.IDIOMA_IMPORTADO) === idioma) return;
+  const si = await foundry.applications.api.DialogV2.confirm({
+    window: { title: game.i18n.localize("DVV.importar.idiomaTitulo") },
+    classes: ["dvv-dialogo"],
+    content: `<p>${game.i18n.format("DVV.importar.idiomaPregunta", { idioma: DVV.IDIOMAS[idioma] })}</p>`,
+    yes: { label: game.i18n.localize("DVV.importar.actualizarSi"), default: true },
+    no: { label: game.i18n.localize("DVV.importar.no") }
+  });
+  if (si) await importarCronica({ idioma });
+}
+
+/** Al cambiar el idioma: los datos en vivo se recargan y el Narrador decide si reimporta. */
+Hooks.on("dvvIdioma", () => {
+  Caminos.cargar().catch(err => console.warn(`${DVV.ID} | caminos:`, err));
+  Arsenal.cargar().catch(err => console.warn(`${DVV.ID} | arsenal:`, err));
+  if (game.user.isGM) ofrecerCambioDeIdioma().catch(err => console.warn(`${DVV.ID} | idioma:`, err));
+});
 
 /* -------------------------------------------- */
 /*  Hooks del sistema                           */

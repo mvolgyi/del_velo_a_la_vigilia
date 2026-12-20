@@ -1,0 +1,90 @@
+{
+  "_id": "0E2C7SibFCw5AFRl",
+  "_key": "!actors!0E2C7SibFCw5AFRl",
+  "name": "Rafa, the Night Watchman",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/rafa-vigilante.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Rafa, the Night Watchman",
+    "actorLink": false,
+    "disposition": 0,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/rafa-vigilante.webp"
+    }
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Night watchman at the Martiricos tower"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 2
+      },
+      "social": {
+        "value": 4
+      },
+      "mental": {
+        "value": 3
+      }
+    },
+    "exceptionaldicepools": {
+      "awareness": {
+        "value": 4,
+        "active": true
+      },
+      "persuasion": {
+        "value": 4,
+        "active": true
+      },
+      "technology": {
+        "value": 3,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 4,
+      "value": 4,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 3,
+      "value": 3,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 2,
+      "strongest": 3
+    },
+    "description": "<p>Rafael, sixty-one, a guard for a security company ever since his workshop closed. He does crosswords, listens to the radio, and knows everyone who comes in at night. On Tuesdays and Fridays he sees “the doctor” arrive, and he doesn't like the way the thug with her looks at people.</p>",
+    "biography": "<h3>Weaknesses</h3><ul><li>Mortal, unarmed (a flashlight and the radio).</li><li>He wants to retire without trouble: he won't risk his job for anyone, but not for Somnia either.</li></ul>",
+    "privatenotes": "<p><strong>Martiricos Tower:</strong> in the lobby (F1). Treated with respect, he radios a warning when Salas comes down; treated badly, he calls his dispatch.</p><p><em>Numbers:</em> suggested.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "rafa-vigilante"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

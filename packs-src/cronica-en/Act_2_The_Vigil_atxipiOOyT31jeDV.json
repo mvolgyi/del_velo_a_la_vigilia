@@ -1,0 +1,175 @@
+{
+  "_id": "atxipiOOyT31jeDV",
+  "_key": "!journal!atxipiOOyT31jeDV",
+  "name": "Act 2 — The Vigil",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 30,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/04-acto-2.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "6kbSEsn2QZ548LSz",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.6kbSEsn2QZ548LSz",
+      "name": "Introduction",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where and when.</strong> Málaga, from the night after the Question (Interlude) until the cell goes down to the crypt. The base is @UUID[Actor.O2GuehcZV88rKsKt]{Elías}&#39;s apartment in Huelin; the city map is the <em>Málaga</em> scene. <strong>What gets played.</strong> Two to four sessions of loose scenes the table picks in whatever order it likes, with two clocks running: the Cell&#39;s Danger and the Vigil clock. It ends in the Plan.</p>\n<p><strong>How to start.</strong> Each PC&#39;s first scene is Somnia&#39;s pressure on their Touchstone, at rung 1 (below). After that, ask the table what it wants to do tonight and let it choose from what it knows: Salas&#39;s photo on the corkboard, Mara&#39;s notebook, the convent on Calle Gaona, the old cell&#39;s garage, whatever each place in Málaga has to offer.</p>\n<p><strong>One night, one outing.</strong> Each night the cell does one big thing (an infiltration, a visit, a stakeout, a night at the garage) or stays in the apartment. Outings advance the Vigil clock; nights at home don&#39;t, but they raise the pressure (below). By day the cell can go to open places (the convent at ten, the market, the archive, the garage when Antonio is there) without moving the clock: by day, the sun rules. Until they take the Seat out of the garage, the car is Elías&#39;s old beater, which he drives: he takes them and waits a block away, but he won&#39;t go into the tower or Somnia.</p>\n<p><strong>The pressure ladder.</strong> Each PC has a pressure rung on their Touchstone, from 1 to 4. Everyone starts at 1. It goes up a rung when the cell spends a night at home (choose whose), when Marcos names that person (below), or when the PC shows up under their real name where Somnia is watching.</p>\n<ol>\n<li><strong>Watching.</strong> A black sedan parked outside their house, a face that keeps turning up at the bus stop. Nobody speaks.</li>\n<li><strong>Touching what they have.</strong> A card that won&#39;t go through, a firing with no reason, a paper from the bank or the school that gets lost.</li>\n<li><strong>Speaking to them.</strong> A thug speaks to the Touchstone in the street, politely, and leaves a message for the PC. <strong>+1 Desperation</strong> for the cell.</li>\n<li><strong>Taking them.</strong> The Touchstone doesn&#39;t come home one night. In the morning they turn up at the door, with no memory of where they&#39;ve been, a Band-Aid in the crook of the arm and a Somnia leaflet in their pocket. <strong>+1 Desperation</strong> for the cell. Never reach this rung without having shown rung 3.</li>\n</ol>\n<p><strong>Lowering the pressure</strong> is a decision with a cost: a PC who spends a night protecting their Touchstone (getting them out of the city, staying at their house, facing down the sedan) drops it to 1, and that night counts as an outing for the Vigil clock.</p>\n<p><strong>What if the table does something else?</strong></p>\n<ul>\n<li><strong>What if nobody follows Salas?</strong> The Vigil clock runs anyway (below): the transfer happens and the table finds out late, in the crypt.</li>\n<li><strong>What if they kill a thug or a ghoul?</strong> Somnia stops pretending: <strong>+2 Danger</strong>, everyone&#39;s pressure goes up a rung, and Gálvez (police station) starts looking for the cell with names and photos.</li>\n<li><strong>What if they stay in the apartment three nights running?</strong> The pressure goes up every night and, on the third, Elías looks at them and says: “That&#39;s no way to win. That&#39;s how you wait.”</li>\n<li><strong>What if they go to the police?</strong> The police station (G1–G16) has Gálvez, who is on Somnia&#39;s payroll: reporting under a real name is +1 Danger and a call to the clinic.</li>\n<li><strong>What if Elías doesn&#39;t want to go?</strong> He won&#39;t go to the tower or to Somnia: he waits for them in the car or at the apartment. He doesn&#39;t go out by day, not even to the convent: the ten o&#39;clock visit belongs to the cell.</li>\n</ul>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "LA8KyAYIlULm3MWH",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.LA8KyAYIlULm3MWH",
+      "name": "1. Following Salas (the Infiltration)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>@UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas} goes to the satellite lab in the Martiricos tower on Tuesdays and Fridays at eleven, with a @UUID[Actor.9iZfEE32ZgK1g9mi]{thug} at the wheel, and comes down around one. The cell knows from the photo on the corkboard (on the back, in Elías&#39;s handwriting: “Tuesday and Friday, 11 p.m.”) or by tailing the black car from Carretería. If they go on a night that isn&#39;t Tuesday or Friday, the sixth floor is empty: they can get in without Salas, at less risk and without the schedule. The street is the <em>Martiricos · The Satellite Lab</em> sector; the tower inside is the <em>Martiricos — The Tower and the Satellite Lab</em> scene (F1–F12), with its rolls room by room. Anyone can go; a PC who knows about systems or medicine will find more.</p>\n<ul>\n<li><strong>What they gain.</strong> The Compound A notebooks (F11), for +1 Method: the beacon button is in F11, where the roll happens. Studying them in depth at Elías&#39;s apartment, with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.science\" data-dificultad=\"2\" data-label=\"Intelligence + Science (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Science (Diff. 2)</a> and a night at home, earns <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Studying the notebooks thoroughly\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Studying the notebooks thoroughly</span></button> and tells them how to separate a sleeper from the reliquary without killing them: by closing the line before pulling the needle (in Act 3, disconnecting a sleeper takes no roll). On a failure, it&#39;s just columns of numbers; they can try again another night at home. Salas&#39;s schedule is also in F11 while she works: photographing it takes no roll, and making sense of it (Intelligence + Investigation) turns up the word “@UUID[Actor.UpZ0DCdeSgMIlyXC]{Chimera}” and the Vigil clock.</li>\n<li><strong>What it costs.</strong> If they&#39;re detected (the thug comes up, Salas gets away, the F11 roll fails, they take the notebook computer): <strong>+1 Danger</strong>, and @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} visits Elías&#39;s apartment that night.</li>\n</ul>\n<p><strong>Marcos at the apartment.</strong> He doesn&#39;t come to kill: he comes to show he can. He knocks on the door three times, slowly, their own signal. Whether they open or not, Elías draws the Ward in the hallway (C2): a line of salt across the threshold. The salt doesn&#39;t hurt Marcos: it stops him, if someone behind it believes. Each PC who prays aloud rolls <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.occult\" data-dificultad=\"2\" data-label=\"Resolve + Occult (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Resolve + Occult (Diff. 2)</a>; those who don&#39;t pray don&#39;t roll. If even one gets a success, the salt holds.</p>\n<ul>\n<li><strong>If the salt holds,</strong> Marcos stays on the landing and talks through the door. He names one of their Touchstones, with name and address, and leaves. The following night, the pressure on that person hits one step harder.</li>\n<li><strong>If the salt doesn&#39;t hold,</strong> Marcos steps into the hallway. Fire drives him out (the Molotov kit is right there), but first he gets to the living room and tears Elías&#39;s corkboard off the wall: nine years in that apartment. Elías doesn&#39;t say a word all night.</li>\n</ul>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "fW6s8vqNpf4lolIq",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.fW6s8vqNpf4lolIq",
+      "name": "2. The Discharged Sleeper",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Somnia “discharges” some sleepers: they go back to the street switched off, wristband on, and dream of a woman praying. There are three in the city, three different people: the one asleep on a bench outside María Zambrano station (<em>El Perchel · The Station and the Hostal</em> sector), the one unloading crates at the back door of Atarazanas, and the one in cell 1 at the police station (G14). Use whichever the table finds first. Anyone who asks around the street for “people who came out strange from that clinic” rolls <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.streetwise\" data-dificultad=\"2\" data-label=\"Wits + Streetwise (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Streetwise (Diff. 2)</a>: on a success, they&#39;re told where the ones at the station and Atarazanas are; on a failure, they find them anyway, but the question reaches Somnia first: +1 Danger. The one in the cell can&#39;t be found by asking in the street: whoever ends up at the police station runs into him.</p>\n<p>He speaks little and in the present tense: “She prays. She asks me to come back.” He doesn&#39;t know his name; the wristband says it, in code.</p>\n<ul>\n<li><strong>If they look after him</strong> or get him help without asking for anything in return: <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"Caring for the sleeper without asking for anything\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">Caring for the sleeper without asking for anything</span></button>. It costs: after two nights, Somnia&#39;s lightless ambulance comes to collect him wherever he is. Hiding him somewhere else (the Perchel hostal, the garage, someone&#39;s apartment) is one more outing and buys two nights; if they hide him in Elías&#39;s apartment, the ambulance comes to the Huelin square. Somnia finds him through the code on his wristband: if they cut it off, the ambulance doesn&#39;t come, though Somnia knows who took him (+1 Danger).</li>\n<li><strong>If they study him</strong> and draw his blood: <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Treating the sleeper as a test subject\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Treating the sleeper as a test subject</span></button>. With <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine (Diff. 2)</a>, the blood carries the <em>CA-</em> mark and is missing something that has no name: proof that Compound A comes from the sleepers. On a failure, it&#39;s anemic blood and nothing more. The sleeper doesn&#39;t complain; he watches whoever stuck him until they leave.</li>\n<li><strong>If they leave him,</strong> nothing happens that night. What happens to him afterward, the table doesn&#39;t know.</li>\n</ul>\n<p>Don&#39;t tell the table which option is the right one: this is the scene where each of them shows what kind of hunter they&#39;ll be.</p>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "CWzy9FH3TSUmmdE1",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.CWzy9FH3TSUmmdE1",
+      "name": "3. The Vials in the Fridge",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The three vials of Compound A are still at the back of Elías&#39;s fridge (C4). Don&#39;t offer them: let Somnia&#39;s pressure do its work. The rules for injecting, the fever roll, and the beacon are in the apartment&#39;s kitchen (C4) and hold throughout the act. If someone injects on an outing night, the fever hits them in the middle of the scene: roll it right there.</p>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "4ttWqb3gX9QPNHF4",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.4ttWqb3gX9QPNHF4",
+      "name": "4. The Chapel, by Day",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The convent on Calle Gaona can be visited legally: Julián, the caretaker, opens at ten (<em>Gaona · The Deconsecrated Convent</em> sector; the convent inside, D1–D13). If a PC asks him for some time to pray, Julián leaves them alone for five minutes and goes out to sweep the doorstep.</p>\n<ul>\n<li><strong>Praying alone at the altar:</strong> the roll and the beacon (+1 Faith on a success) are in the chapel (D1). On a critical, an unlit candle flares to life for a second. On a failure, nothing: silence, and the feeling that someone is listening from below.</li>\n<li><strong>For the Plan:</strong> the sacristy (D2) has the stone door that goes down to the crypt: a lock that can be picked and a bar that can only be lifted from below. Looking at it by day is what the table needs to decide where it goes in. Julián doesn&#39;t ask for ID; the gate camera records everyone, but nobody watches that footage unless someone touches the gate that night.</li>\n<li>The PC who heard the prayers in Somnia recognizes the smell of wax from the street, no roll.</li>\n</ul>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "itYzJMyBLunw9Kp0",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.itYzJMyBLunw9Kp0",
+      "name": "5. The Vigil Clock",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Somnia doesn&#39;t wait for the cell to be ready. <strong>The clock runs from the first night of the act</strong>, whether the table knows it or not. In @UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas}&#39;s schedule (F11), in the printouts in the new wing&#39;s offices (A5), or in the notebook in consulting room 3 of the old wing (B6), the next <strong>continuity transfer</strong> turns up: a @UUID[Actor.62xFjZPXiec7OFTE]{sleeper} leaves the crypt for Salas&#39;s operating table and never comes back.</p>\n<ul>\n<li>The clock has <strong>4 nights</strong>. Mark one for each night of the Vigil on which the cell goes out to do something (an infiltration, a visit, a stakeout), from the first one, even if the table doesn&#39;t know the clock exists yet.</li>\n<li>Nights of rest don&#39;t advance the clock, but each one raises the pressure on someone&#39;s Touchstone by one rung (see “The pressure ladder”).</li>\n<li>If the clock reaches 4 before they go down, the transfer happens: <strong>five</strong> beds are occupied in the crypt instead of six (hide one sleeper token), and a new @UUID[Actor.UpZ0DCdeSgMIlyXC]{Chimera} turns up in Málaga. The clock starts over.</li>\n</ul>\n<p>Tell the table the clock exists as soon as they discover the transfer, with the nights already gone marked: it&#39;s the best reason to stop preparing and go down. If they never discover it, the transfer happens anyway.</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "dMJWvNftoTZUPxex",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.dMJWvNftoTZUPxex",
+      "name": "6. The Cell's Garage",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The old cell&#39;s garage is in a lane of lock-up garages in Huelin, next to the Carretera de Cádiz (<em>Huelin · The Cell&#39;s Garage</em> sector). Elías has the address and not the key: he hasn&#39;t opened it since the night he came back alone. Inside wait Mara&#39;s workbench, an old @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Py5ozbh2UAqChiok]{ballesta} and, under a tarp, the @UUID[Actor.zidUsRA9JbyBVyY9]{cell&#39;s Seat}, its trunk full of Molotovs and road flares.</p>\n<p>You can go by day, when Antonio is in the lane and sells the key, or at night, by lock-pick (it counts as an outing).</p>\n<ul>\n<li><strong>Taking the Seat</strong> gives the cell a car for the rest of the act and for Act 3. Its plates end up on Gálvez&#39;s list (police station, G5) the following night.</li>\n<li><strong>Mara&#39;s workbench</strong> can be used to finish the device from her notebook: a night of work and a <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.craft\" data-dificultad=\"3\" data-label=\"Intelligence + Craft (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Craft (Diff. 3)</a> roll. The night at the garage counts as an outing. On a success, the detector works: in Act 3, whoever carries it hears Marcos coming one round early. On a failure, a part is missing: they can try again another night.</li>\n</ul>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "0NPvXXXdQXpEcjGb",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.0NPvXXXdQXpEcjGb",
+      "name": "7. Crossroads Moment II — The Plan",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>With what they&#39;ve gathered, the cell decides how to go down into the crypt for Act 3. The Plan doesn&#39;t decide what kind of hunters they become (each player chooses that in the Epilogue): it decides how the crypt plays out.</p>\n<p><strong>Elías&#39;s three questions.</strong> Elías won&#39;t sign off on a plan that doesn&#39;t answer them. Ask them in his voice, across the living room table:</p>\n<ol>\n<li><strong>How do you get in?</strong> Through Somnia&#39;s old wing (the side passage), or through the convent sacristy: the bar on the stone door can only be lifted from below, so they have to break it (Strength + Athletics, Diff. 4, and the ghouls below hear it) or send someone through the old wing first to lift it. Both lead to the crypt; the escape at dawn always goes out through the side passage.</li>\n<li><strong>What are you bringing?</strong> Whatever you&#39;ve got: Molotovs and flares (the Seat&#39;s trunk, Elías&#39;s kitchen), salt, Salas&#39;s notebooks, Mara&#39;s device if you finished it, access to the rack, the one who injected.</li>\n<li><strong>How do you last until dawn?</strong> What time you go down, how long until sunrise, who holds the door and who does the carrying. <strong>If there&#39;s no time and no name for each task, the sun takes longer: the dawn clock in Act 3 starts at 8 rounds instead of 6, two more rounds in the dark with Marcos.</strong></li>\n</ol>\n<p><strong>The three approaches.</strong> Each approach counts if the cell has what&#39;s listed next to its name. It gives an advantage in Act 3, and they can be combined.</p>\n<ul>\n<li><strong>Fire, Faith, and Sacrifice</strong> (at least three Molotovs or flares, salt, and someone who says out loud they&#39;re staying behind): in the escape, the stone door holds one more turn with no roll.</li>\n<li><strong>Data, Gadgets, and Chemistry</strong> (the notebooks studied or Mara&#39;s device finished, and someone who goes to isolate the old wing&#39;s rack): Somnia&#39;s alarms don&#39;t go off, and the @UUID[Actor.nSObabU1QRNcyMnw]{ghouls} reach the crypt two rounds late, whichever way they come in.</li>\n<li><strong>Our Own Weapon</strong> (someone with Compound A in their veins): that person carries a sleeper up the stairs with no roll and stands up to Marcos hand to hand without being pushed back.</li>\n</ul>\n<p>If the Plan arrives with no approach prepared, Act 3 is still played: without advantages.</p>\n"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

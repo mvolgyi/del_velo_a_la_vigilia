@@ -1,0 +1,99 @@
+{
+  "_id": "rapIAfZov76WTn7l",
+  "_key": "!journal!rapIAfZov76WTn7l",
+  "name": "Legal Notice and Credits",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 90,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/09-aviso-legal.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "vzs9U3s5cTQf7w0w",
+      "_key": "!journal.pages!rapIAfZov76WTn7l.vzs9U3s5cTQf7w0w",
+      "name": "Introduction",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><img class=\"dvv-logo-dark-pack\" src=\"modules/del-velo-a-la-vigilia/assets/legal/dark-pack-logo.webp\" alt=\"Dark Pack\" width=\"96\" height=\"97\"></p><p><em>From Veil to Vigil</em> is <strong>unofficial</strong> World of Darkness fan material, published under the <a href=\"https://www.paradoxinteractive.com/games/world-of-darkness/community/dark-pack-agreement\">Dark Pack</a>. Portions of these materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information, visit <a href=\"https://www.worldofdarkness.com\">worldofdarkness.com</a>.</p>\n<p><em>Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href=\"https://www.worldofdarkness.com\">worldofdarkness.com</a>.</em></p>\n<p><em>This is not official World of Darkness material.</em></p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "gUiGe0Fve9YGoWxR",
+      "_key": "!journal.pages!rapIAfZov76WTn7l.gUiGe0Fve9YGoWxR",
+      "name": "Free, with Donations Kept Separate",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The module is <strong>free</strong> and will stay that way: it is not for sale. If donations are accepted (on Patreon, for example), they are kept separate: they don&#39;t buy anything exclusive or early, and all content is the same for everyone.</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "XMhdF2b2izRntHZV",
+      "_key": "!journal.pages!rapIAfZov76WTn7l.XMhdF2b2izRntHZV",
+      "name": "Art, Music, and Maps",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>All the art (maps, portraits, tokens, tiles, Creed photos, and cover) is original and <strong>AI-generated</strong>. It contains no official art from Paradox or White Wolf; the only official logo is the Dark Pack logo, displayed as the agreement requires.</li>\n<li>The music and ambient tracks are also <strong>AI-generated</strong>.</li>\n<li>The Málaga street maps use data from <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> (© OpenStreetMap contributors, ODbL license).</li>\n</ul>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "qFD6PD0EsbIuV54p",
+      "_key": "!journal.pages!rapIAfZov76WTn7l.qFD6PD0EsbIuV54p",
+      "name": "Rules",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The rules for the three paths, The Vigil&#39;s Arsenal, and the <em>Somnia Biotech</em> chronicle are original material, written for this module. To play, you need the <em>Hunter: The Reckoning</em> core rulebook (the Spanish-language edition by Nosolorol), which the module neither includes nor reproduces.</p>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

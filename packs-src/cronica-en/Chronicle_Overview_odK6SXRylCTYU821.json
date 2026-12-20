@@ -1,0 +1,99 @@
+{
+  "_id": "odK6SXRylCTYU821",
+  "_key": "!journal!odK6SXRylCTYU821",
+  "name": "Chronicle Overview",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/00-vision-general.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "i7moKzIa8Wue11Mx",
+      "_key": "!journal.pages!odK6SXRylCTYU821.i7moKzIa8Wue11Mx",
+      "name": "Premise",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Málaga. <strong>Somnia Biotech</strong>, a sleep-trial clinic, secretly feeds an ancient vampire with the blood of its “sleeper” patients and distills it into <strong>Compound A</strong>. Four employees—the <strong>Guard</strong>, three weeks on the job; the <strong>IT Guy</strong>, an IT intern; the <strong>PhD Student</strong>, obsessed with a forbidden dataset; and the <strong>Cleaner</strong>, who used to hear prayers behind a stone door—see what they shouldn&#39;t during a blackout. From that night on, the clinic hunts them and their Touchstones.</p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "7ikINOe6rCkFbvlt",
+      "_key": "!journal.pages!odK6SXRylCTYU821.7ikINOe6rCkFbvlt",
+      "name": "Structure",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ol>\n<li><strong>Act 1 — The Night the Veil Breaks:</strong> blackout, Veil Scene, escape, and rescue by fire.</li>\n<li><strong>Interlude — The Survivor:</strong> Elías&#39;s apartment, his rules, and the Three Doors.</li>\n<li><strong>Act 2 — The Vigil:</strong> modular preparation scenes and the Plan.</li>\n<li><strong>Act 3 — The Crypt:</strong> the reliquary beneath the convent and the escape at dawn.</li>\n<li><strong>Epilogue:</strong> two weeks later, each player chooses their hunter&#39;s path.</li>\n</ol>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "in56duvJzUuRBfOq",
+      "_key": "!journal.pages!odK6SXRylCTYU821.in56duvJzUuRBfOq",
+      "name": "The Three Beacons and Each Hunter's Path",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Key decisions add to one hidden beacon per character: <strong>Faith</strong> (protecting without calculation, listening to the Heralds), <strong>Method</strong> (data, notebooks, devices), or <strong>Flesh</strong> (terror in the body, Compound A). The beacons don&#39;t decide the ending: they record which doors each hunter touched during the chronicle.</p>\n<p>In the Epilogue, <strong>each player chooses their character&#39;s path</strong>: the Mark of the Heralds, the Science of the Threshold, Tempered Flesh, or staying a mortal hunter with the Vigil&#39;s Arsenal. Whatever they choose, that&#39;s the path. No character has an assigned ending, and several can choose the same path. The Storyteller uses the beacons to color each character&#39;s scene.</p>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "g10plcXALnNVepzQ",
+      "_key": "!journal.pages!odK6SXRylCTYU821.g10plcXALnNVepzQ",
+      "name": "Storyteller Characters",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>@UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} — Somnia security, a young, arrogant vampire.</li>\n<li>@UUID[Actor.eBmvQ8uA5fSN65xZ]{Sister Anunciación} — prioress, an ancient vampire asleep in the reliquary.</li>\n<li>@UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Irene Salas} — medical director, ghoul, surgeon of the Chimeras.</li>\n<li>@UUID[Actor.O2GuehcZV88rKsKt]{Elías Roca} — survivor of the Huelin garage cell, former Imbued.</li>\n<li>@UUID[Actor.62xFjZPXiec7OFTE]{Sleeper} — missing patient connected to the reliquary.</li>\n<li>@UUID[Actor.nSObabU1QRNcyMnw]{Somnia Ghoul} — human servant addicted to blood.</li>\n<li>@UUID[Actor.9iZfEE32ZgK1g9mi]{Somnia Thug} — the clinic&#39;s corporate thug.</li>\n<li>@UUID[Actor.UpZ0DCdeSgMIlyXC]{Loose Chimera} — “continuity volunteer” with a graft.</li>\n</ul>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

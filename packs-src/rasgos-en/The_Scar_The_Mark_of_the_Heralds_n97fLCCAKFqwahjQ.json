@@ -1,0 +1,41 @@
+{
+  "_id": "n97fLCCAKFqwahjQ",
+  "_key": "!items!n97fLCCAKFqwahjQ",
+  "name": "The Scar (The Mark of the Heralds)",
+  "type": "feature",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": null,
+  "sort": 0,
+  "system": {
+    "description": "<p>Every Imbued also gains a 1-point Flaw reflecting how the contact changed them: insomnia, a tic, mild burns on the palms, an inability to stand mirrors. The player proposes the Flaw when receiving the Mark and the Storyteller approves it; afterward it comes into play once per session, like any Flaw. The Heralds don't touch without leaving a mark.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "points": 1,
+    "featuretype": "flaw"
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "rasgo",
+      "camino": "imbuido"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

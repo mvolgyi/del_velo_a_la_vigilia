@@ -1,0 +1,501 @@
+{
+  "unidad": "REG3",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 4.0,
+    "agencia": 4.0,
+    "voz": 4.0,
+    "tono": 4.0,
+    "ritmo": 4.0,
+    "coherencia": 3.5
+  },
+  "nota": 7.56,
+  "notas_por_juez": [
+    7.75,
+    7.38
+  ],
+  "spread": 0.37,
+  "pasa": true,
+  "motivos": [],
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        35,
+        35
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "El límite de Modificaciones es regla propia y es lo que distingue a este camino, pero al pasarse sólo dice «es un arco de crónica, y probablemente uno que termina mal». La sección 6 (línea 161) repite que el Narrador «lo juega», sin decir cómo. Un Narrador con un jugador que quiere la décima Modificación no tiene qué ofrecer ni qué cobrar.",
+        "«La Línea queda fijada por la primera Modificación que compra el Modificado», pero el Sentido Vestigial no tiene Línea y la regla de «otras cuestan 1 punto/2 PX más» no dice si se puede cambiar de Línea por una Operación nueva ni qué ocurre con Mejoras de otra Línea. El límite (Resistencia) no dice si se mide con la Resistencia con la que se creó o la actual, por si una herida o una Mejora la cambia."
+      ],
+      "arreglo": [
+        "Dar una consecuencia usable en 2 o 3 líneas: por ejemplo, la Modificación de más sólo se injerta con un Defecto nuevo o con 1 punto de Humanidad perdida, la Operación vuelve a tirarse a dif. 4, o se dice que el Narrador elige entre pérdida de Salud máxima, un Defecto de Quimera o retirar al personaje.",
+        "Una frase: la Línea es de por vida (o cuesta una Operación nueva); el límite usa la Resistencia actual."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        48,
+        48
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "El régimen mide el tiempo en «una dosis por semana de juego», pero la crónica se corre por noches y sesiones. No dice cuántos días pasan entre sesiones ni quién lleva la cuenta. «Todas las exigencias activas operan a −1 dado» no aclara si es cada tirada de Modificación o la reserva de la Modificación activa. La tirada al final de cada sesión no tiene botón ni ancla en la Operación.",
+        "El Desgarro se paga «después de tirar, y solo si la Modificación funciona», pero Estocada Visceral dice «Desgarrando, el próximo ataque que impacte suma +2 más». No queda claro si se declara antes de la tirada de activación (Osteoinjerto: el primer ataque), si se aplica a ese mismo ataque o a otro, ni qué pasa si el primer ataque falla (la Modificación no se activó, ¿se paga igual?). Lo mismo con Vigilia de la Piel («Desgarrando al marcar»)."
+      ],
+      "arreglo": [
+        "Fijar una regla simple: una dosis cada 3 sesiones, o «se tira la semana cuando el Narrador marca el salto de tiempo». Escribir «las tiradas que exigen la carne llevan −1 dado». Si hace falta, repetir la tirada con su etiqueta de la hoja.",
+        "Agregar una línea en «Desgarro»: se declara antes de tirar; si la Modificación funciona, se baja 1 de Desesperación y el efecto extra se aplica a esa misma tirada (o al próximo ataque que impacte); si falla, no se paga."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        154,
+        154
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Memoria Táctil cuesta 1 Fuerza de Voluntad al intentar «haya éxito o no», y el jugador no sabe si el lugar guarda un hecho violento. Sondear, su gemelo del Imbuido, cobra sólo si la visión es violenta y se recibe. Es un costo extra sobre los dados de Desesperación, contra el principio de que el camino cuesta lo mismo que los otros.",
+        "Memoria Táctil cuesta 1 de Fuerza de Voluntad «haya éxito o no» si el lugar guarda un hecho violento, pero el Narrador debe haber decidido antes que el lugar es violento, lo que avisa al jugador por el costo. Con Fuerza de Voluntad en 0 la regla no dice qué ocurre. La Marca resuelve esto cobrándolo «al recibirla»."
+      ],
+      "arreglo": [
+        "Igualar a Sondear: la Fuerza de Voluntad se paga sólo si el intento tiene éxito y el lugar guarda un hecho violento. O mantener el costo y decirlo en la línea de comparación de la sección 6.",
+        "Cobrar el punto al recibir la visión violenta (también con fallo) y decir que sin Fuerza de Voluntad la lectura no se intenta."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        102,
+        102
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "El párrafo de Mirada de Depredador va «Si gana…», «Si pierde…», «Si gana, la criatura sostiene esa mirada…». La última frase es color y llega después del fallo, como si hablara de él.",
+        "El Sistema de Mirada de Depredador se contradice en orden: «Si gana, durante la escena el objetivo no puede sostener disfraces…» / «Si pierde (el fallo de esta tirada), la criatura no se da por enterada, el turno se pierde y los dados de Desesperación se arriesgan igual. Si gana, la criatura sostiene esa mirada y entiende que del otro lado hay algo que ya no es presa.» La segunda mitad es color que quedó pegado como un segundo «Si gana», y el paréntesis es residuo de edición."
+      ],
+      "arreglo": [
+        "Mover «la criatura sostiene esa mirada y entiende que del otro lado hay algo que ya no es presa» a la introducción de la Modificación (línea 100), o cerrar el bloque con el fallo.",
+        "Pasar «la criatura sostiene esa mirada y entiende…» al párrafo de color de arriba o quitarlo; dejar «Si pierde, la criatura no se da por enterada; se aplica el fallo común (turno perdido, dados arriesgados)»; sacar «(el fallo de esta tirada)»."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        43,
+        43
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "«al menos un dado de Desesperación del Modificado sale 1». Los dados de Desesperación son los de la célula (línea 41 y canon). Con dos Modificados en la célula, la frase deja la duda de quién los aporta.",
+        "El régimen dice «todas las exigencias activas operan a −1 dado». «Exigencias activas» no está definido en ningún otro lugar (¿las Modificaciones de escena ya encendidas?, ¿cada tirada que exige la carne?). Y tras la semana sin dosis, la tirada de síntomas es «al final de cada sesión»: si la semana de juego no coincide con las sesiones, el Narrador no sabe cuándo empieza."
+      ],
+      "arreglo": [
+        "«…al menos un dado de Desesperación de esa tirada sale 1.»",
+        "Reemplazar por «cada tirada que exige la carne lleva −1 dado» y aclarar que la cuenta de la semana se anota en la crónica y se revisa al empezar cada sesión."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        29,
+        31
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La primera Operación tiene tirada, cirujano y dificultad. Las Modificaciones siguientes se injertan «en una escena breve de cirugía, sin tirada, que cuenta el Narrador», pero no dice quién opera cuando Salas ya no está (muerta, presa, huida: tres de las posibilidades del Epílogo) ni si hace falta material de criatura. Sin tirada, una Modificación nunca falla; esa decisión no está dicha."
+      ],
+      "arreglo": [
+        "Una línea: «Cada injerto posterior necesita a alguien que sepa operar (Salas, una Quimera, un cirujano de clínica) y una muestra de la criatura; sin cirujano, el cazador lo hace solo con la tirada de la Operación a dif. 3. Esa tirada ya no cambia el precio, sólo si hay rechazo (1 de daño agravado).»"
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        41,
+        43
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La Desesperación es un pozo de la célula y la sección lo dice («los dados de Desesperación de la célula»), pero la definición de Desesperación total dice «al menos un dado de Desesperación del Modificado sale 1». El jugador puede leer que el Modificado tiene un pozo propio."
+      ],
+      "arreglo": [
+        "Cambiar a «al menos un dado de Desesperación sale 1» (o «de la célula»)."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        84,
+        86
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Osteoinjerto exige la carne en el primer ataque y el Desgarro se paga «después de tirar, y solo si la Modificación funciona». Estocada Visceral dice «el próximo ataque que impacte suma +2 más al daño (+4 en total)»: no se entiende si el ataque de activación ya cuenta, si es un solo golpe o todos los de la escena, ni si el Desgarro se paga aunque el próximo ataque falle."
+      ],
+      "arreglo": [
+        "Escribir: «Si el primer ataque funciona y se paga el Desgarro, el siguiente ataque que impacte esa escena suma +2 más al daño (+4 en total). Es un solo golpe; el Desgarro se paga igual aunque ese golpe falle.»"
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        128,
+        128
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Mismo residuo en el Toque Supresor: «Si pierde (el fallo de esta tirada), la dosis se gasta, el turno se pierde…». Además la regla de la dosis dice «una muestra de ese tipo de criatura» sin decir qué pasa si el Modificado la usa contra otro tipo."
+      ],
+      "arreglo": [
+        "Reescribir el fallo sin paréntesis y agregar una frase: si la muestra no es del tipo del objetivo, la dosis no sirve (o dif. +1), a elección del proyecto."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        84,
+        86
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Osteoinjerto suma «+2 al daño (margen de éxitos + 2)» durante toda la escena y +4 con Desgarro. Su equivalente en la Marca, Hendir, no da bonificación al daño (el +2 sólo llega con Quemar), y el capítulo promete que los caminos cuestan lo mismo y se juegan igual. Además es la Modificación sin dificultad propia ni riesgo adicional más sencilla de comprar para Refuerzo."
+      ],
+      "arreglo": [
+        "Bajar el base a sólo agravado/superficial sin +2 y dejar el +2 al Desgarro, o dejar el +2 y decir a propósito que el Osteoinjerto es el golpe fuerte de Refuerzo y que Glándula y Mirada compensan con utilidad; no dejarlo sin explicar."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        44,
+        44
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Crisis de rechazo: «esa Modificación queda inerte hasta que reciba una escena de cuidados (Inteligencia + Medicina, dif. 3…; si falla, sigue inerte hasta el amanecer siguiente)». «Amanecer siguiente» es ambiguo si ya pasó la medianoche y no dice si se puede reintentar. No está como @tirada ni se aclara quién gasta la escena. Además «sufre 1 de daño agravado» no dice si se aplica antes o después de lo que la Modificación hubiera hecho (que no hizo, porque la tirada falló)."
+      ],
+      "arreglo": [
+        "Redactar: «si falla, sigue inerte hasta el próximo amanecer; no se reintenta antes». Opcional: poner la tirada como botón."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        162,
+        162
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«El Toque Supresor pide material de criaturas, igual que la Munición Tratada del Iluminado (el Olfato Quimérico, solo si no hay rastro previo).» El paréntesis no se entiende: el Olfato pide haber olido o una muestra, pero la sección 5 no dice «sólo si no hay rastro previo». Además remite a un capítulo hermano sin nombrarlo."
+      ],
+      "arreglo": [
+        "Reescribir: «El Toque Supresor y el Olfato Quimérico piden muestras de la criatura, igual que la Munición Tratada de La Ciencia del Umbral.»"
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        94,
+        120
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Glándula Apotropaica, Feromonas de Calma y Plasma Universal no dicen qué pasa con fallo ni con crítico; Olfato y Memoria sí. Funciona por la regla común (línea 42), pero en la mesa hay que ir a buscarla. Mirada y Toque, en cambio, repiten la regla común con «(el fallo de esta tirada)».",
+        "Glándula Apotropaica usa Resolución + Atletismo para marcar un umbral con una secreción: la Custodia de la Marca usa Ocultismo. La reserva no se explica y se siente arbitraria (¿Atletismo por el esfuerzo de sudar?)."
+      ],
+      "arreglo": [
+        "Una línea de fallo por Modificación («Con fallo, no hay barrera y la Desesperación se arriesga») o quitar la repetición en Mirada y Toque para ser consistente.",
+        "Cambiar a una habilidad coherente (Medicina o Ciencia, por el compuesto) o justificarla en una línea de color."
+      ]
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        58,
+        58
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Un éxito dice que hay algo y dónde; nunca dice qué es, ni con crítico». El canon dice que la Lente Espectral y el Sentido Vestigial usan el mismo esquema que la Segunda Vista, cuyo crítico dice qué es. Es una decisión de diseño, pero contradice la frase del canon y no está justificada ahí."
+      ],
+      "arreglo": [
+        "Corregir el canon («el Sentido Vestigial usa el esquema de la Segunda Vista, pero ubica y no identifica; el crítico no cambia eso») o hacer que el crítico dé «qué tipo de criatura» y que Paladar Educado dé el nombre."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        25,
+        29
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Compuesto A es la puerta a este camino en la crónica (el Epílogo dice que el Sentido Vestigial ocupa el lugar de sus efectos y que no se suman) y esta página no lo menciona. Las Modificaciones quedan desligadas de lo que la mesa ya tiene en la heladera."
+      ],
+      "arreglo": [
+        "Agregar una línea al disparador narrativo: «Si alguien se inyectó el Compuesto A, el Sentido Vestigial reemplaza esos efectos; no se suman.»"
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        33,
+        88
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La marca de la carne dice que cada Modificación deja una marca «que un examen médico detectaría al instante», pero Retráctiles afirma que los espolones «se ocultan por completo bajo la piel en reposo: ni un cacheo los encuentra». Un cacheo no es un examen médico, pero la mesa va a discutirlo. También: el Defecto lista consecuencias («no puede sacarse la remera en público, los perros le ladran») como si fueran rasgos físicos."
+      ],
+      "arreglo": [
+        "En Retráctiles: «ni un cacheo los encuentra; un examen médico sí detecta las cicatrices». En La marca de la carne, separar «rasgo» (la marca) de «lo que pesa» (la consecuencia)."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        146,
+        146
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Olfato Quimérico: «Fallo: el olor se pierde… y no se puede volver a intentar hasta la próxima escena». La Marca pone en su Señalar «hasta el próximo amanecer». Con una Modificación gemela, la diferencia no está justificada y el Narrador no sabe qué regla manda."
+      ],
+      "arreglo": [
+        "Igualar a «hasta el próximo amanecer» o decir por qué la carne reintenta antes."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        160,
+        162
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La sección 6 repite el límite («Cuando se cruza el límite…»), ya dicho en las líneas 35 y 161, y la lista de costos de la línea 160 repite lo de las secciones 2 y 3. El paréntesis sobre Olfato Quimérico («solo si no hay rastro previo») confunde: la Modificación exige muestra u olor previo, no lo contrario."
+      ],
+      "arreglo": [
+        "Dejar en la sección 6 sólo lo que es nuevo (la sospecha, la escala, las muestras compartidas) y corregir o quitar el paréntesis del Olfato."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        62,
+        156
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Las fichas de Modificación son correctas y genéricas: casi ninguna usa Málaga, Somnia, la Dra. Salas o las Quimeras como detalle de ambientación. La crónica aparece sólo en la Operación y el régimen. Es el camino que más puede apoyarse en el horror corporativo de Somnia."
+      ],
+      "arreglo": [
+        "En tres o cuatro Modificaciones, un detalle propio de la crónica en la frase de ambientación: las muestras salen de las cámaras de Somnia, el neuroinhibidor del Toque sale de la sangre que la clínica destila, el injerto lo hizo Salas."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        168,
+        172
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La implementación en Foundry no dice dónde se lleva la cuenta de la dosis semanal ni de las dosis de Toque preparadas, que son lo que cambia entre sesiones. Sólo el límite, la Línea y el Desgarro tienen lugar asignado."
+      ],
+      "arreglo": [
+        "Una viñeta más: «El régimen y las dosis de Toque se anotan en las notas de la Célula o como contador en el ítem; el Narrador las revisa al final de cada sesión.»"
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        35,
+        162
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«El límite» se explica en la sección 2 y se repite en las notas de la sección 6 (Cuando se cruza el límite…). La sección 6 vuelve a explicar el precio distintivo ya dicho en las secciones 2 y 3. «Es una regla propia de este camino: los otros dos no la tienen» es meta-comentario del diseñador, no regla."
+      ],
+      "arreglo": [
+        "Dejar la regla en la sección 2 y en las notas sólo la consecuencia narrativa; sacar el meta-comentario o llevarlo a las notas de equilibrio."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        66,
+        76
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La tabla se llama «Mejora de Desgarro» y las otras Mejoras (Retráctiles, Jerarquía, Confesor Químico, Archivo Olfativo, Callo, Paladar Educado) no figuran en ningún resumen; en mitad de una sesión hay que releer cada Modificación para saber qué Mejoras tiene. Tampoco hay botones @tirada, que la Marca sí usa."
+      ],
+      "arreglo": [
+        "Agregar una columna «Otras Mejoras» y, donde hay tirada fija, usar @tirada como en La Marca de los Heraldos."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        164,
+        164
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Como los otros dos documentos: nivel 1-2 de la edición vieja». El módulo habla de capítulos y no de documentos; «nivel» no existe en Cazador 5ª y sólo funciona como referencia a una edición que el jugador puede no conocer."
+      ],
+      "arreglo": [
+        "«Como en La Marca de los Heraldos y La Ciencia del Umbral: poder de calle, sin regeneración instantánea…» y dejar la referencia a la edición vieja en una nota."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/03-la-carne-templada.md",
+      "lineas": [
+        25,
+        26
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El capítulo es la puerta de Somnia (Salas, el Compuesto A, las tres Quimeras), pero sólo nombra a la Dra. Salas una vez y el Perchel dos. No aparece el costo humano concreto (quién fue operada, quién entró y no salió), que es lo que convierte la regla en horror de esta crónica y no en una lista de mejoras."
+      ],
+      "arreglo": [
+        "Una frase de color con nombre propio (por ejemplo una Quimera de Salas que repite sus cortes) en el disparador narrativo o en las notas de tono."
+      ]
+    }
+  ],
+  "sha": "868448263f60f333",
+  "lo_mejor": [
+    "La disciplina de costos: todo lo que da el camino se paga en el cuerpo (crisis de rechazo, régimen, límite, olor), y cada pago tiene su número. La tirada de la Operación decide el precio y no si se cruza, y el crítico, el éxito y el fallo están cerrados contra el canon. La sección 5 combina tabla de consulta rápida con fichas cortas de reserva, dificultad y duración, y las nueve Modificaciones tienen usos distintos. El tono por detalle cotidiano («tatuajes que tapan suturas», «los perros le ladran») es el de la crónica.",
+    "La economía está bien pensada y se nota que es un camino propio: el cuerpo es el costo (crisis de rechazo, régimen semanal, olor de la quimera, límite igual a Resistencia), la Operación tira para decidir el precio y no si se cruza, y el Defecto «La marca de la carne» convierte lo físico en una decisión de rol. Cada Modificación sigue el mismo molde (color, Sistema, Mejora) y el arranque («se abrió con un bisturí y se cosió el arma adentro») fija el tono en una línea."
+  ]
+}

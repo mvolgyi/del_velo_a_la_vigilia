@@ -1,0 +1,79 @@
+# Diccionario del proyecto para LanguageTool (tools/texto/revisar.mjs): palabras correctas que su diccionario
+# no trae. Los nombres propios que aparecen 2+ veces en el corpus y los nombres de los PNJ se agregan solos;
+# acá va el resto. Una palabra por línea; sin tildes o con, da igual.
+
+# Abreviaturas de la casa
+dif
+pts
+px
+agr
+agg
+
+# Términos de Cazador, del Mundo de Tinieblas y de la crónica
+ghoul
+ghouls
+auspex
+lucidum
+desconsagrado
+teletransporte
+neuroinhibidor
+neuroinhibitor
+subdérmicas
+nictitante
+sobrevivible
+sicaria
+hitwoman
+lupines
+
+# Jerga de mesa virtual (decisión del proyecto: se usa así en castellano)
+token
+tokens
+handout
+handouts
+reroll
+roleplaying
+
+# Equipo y objetos
+molotov
+molotovs
+táser
+tonfa
+semiauto
+pallet
+pallets
+tubuladuras
+isopropílico
+modafinilo
+modafinil
+minicámara
+antipánico
+ganzuar
+keycard
+lockpicks
+corkboard
+pushpins
+doorframe
+degreaser
+knockoff
+rideshare
+longshoreman
+
+# Rioplatense (la voz del Narrador)
+berreta
+bombita
+laburan
+vigilador
+vigiladores
+estampita
+pickles
+
+# Color local de Málaga que la edición inglesa deja en castellano a propósito
+hostal
+coplas
+boquerones
+cortado
+espetos
+deconsecration
+disentailment
+sixtyish
+fiftyish

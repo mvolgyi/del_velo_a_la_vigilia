@@ -33,8 +33,15 @@ export class DVV {
     /** Si ya se le ofreció al Narrador importar la crónica en este mundo. */
     IMPORTACION_OFRECIDA: "importacion-ofrecida",
     /** Última versión del módulo para la que se ofreció actualizar la crónica importada. */
-    VERSION_OFRECIDA: "version-ofrecida"
+    VERSION_OFRECIDA: "version-ofrecida",
+    /** Idioma de la crónica en este mundo: "es" o "en". Elige compendios y datos. */
+    IDIOMA_CRONICA: "idioma-cronica",
+    /** Idioma con el que se importó la crónica por última vez ("" si nunca). */
+    IDIOMA_IMPORTADO: "idioma-importado"
   };
+
+  /** Idiomas de la crónica. Cada uno tiene sus compendios (`<pack>` y `<pack>-en`). */
+  static IDIOMAS = { es: "Español", en: "English" };
 
   static BALIZAS = ["fe", "metodo", "carne"];
 
@@ -52,8 +59,27 @@ export class DVV {
     MACROS: "macros"
   };
 
-  static pack(nombre) {
-    return game.packs.get(`${this.ID}.${nombre}`);
+  /** Idioma de la crónica de este mundo (antes de registrar el setting, el de Foundry). */
+  static idioma() {
+    try {
+      return game.settings.get(this.ID, this.SETTINGS.IDIOMA_CRONICA);
+    } catch {
+      return game.i18n?.lang === "en" ? "en" : "es";
+    }
+  }
+
+  /**
+   * Compendio del módulo por nombre corto, en el idioma de la crónica: en
+   * inglés, `<nombre>-en` (si no estuviera, el castellano).
+   */
+  static pack(nombre, idioma = this.idioma()) {
+    const base = `${this.ID}.${nombre}`;
+    return (idioma === "en" && game.packs.get(`${base}-en`)) || game.packs.get(base);
+  }
+
+  /** Datos que el módulo lee en vivo (caminos, arsenal), en el idioma de la crónica. */
+  static rutaDatos(archivo, idioma = this.idioma()) {
+    return this.ruta(idioma === "en" ? `data/en/${archivo}` : `content/${archivo}`);
   }
 
   static ruta(rel) {

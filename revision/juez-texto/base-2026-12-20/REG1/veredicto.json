@@ -1,0 +1,469 @@
+{
+  "unidad": "REG1",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 3.0,
+    "agencia": 4.0,
+    "voz": 3.0,
+    "tono": 3.5,
+    "ritmo": 3.0,
+    "coherencia": 3.0
+  },
+  "nota": 6.06,
+  "notas_por_juez": [
+    5.88,
+    6.25
+  ],
+  "spread": 0.37,
+  "pasa": false,
+  "motivos": [
+    "nota 6.06 < 7.0",
+    "1 defecto(s) A acordado(s) de CANON/CONTRADICCION/HUECO"
+  ],
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        77,
+        137
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Custodia, Iluminar, Bálsamo, Señalar y Sondear se tiran sin dificultad («Resolución + Ocultismo encendiendo la Chispa», «Carisma + Empatía…»), mientras Presagio y Leer la Herida sí la traen. Casi ninguno dice qué pasa con el fallo (aparte de la Chispa encendida). El brief pide tirada, dificultad, éxito y fallo.",
+        "Seis tiradas sin dificultad fija: Custodia («Resolución + Ocultismo encendiendo la Chispa»), Iluminar, Bálsamo, Señalar, Sondear y la Segunda Vista pasiva. La guía de estilo exige «toda tirada con su dificultad y lo que da cada resultado». Además casi ningún Borde dice qué pasa si la tirada falla (sólo cuenta el Silencio de los Heraldos); el Narrador improvisa en la mesa el caso más común."
+      ],
+      "arreglo": [
+        "Fijar una dificultad por Borde (2 o 3, o 0 con éxitos como reserva si es a propósito y decirlo). Añadir una línea de fallo tipo «Con fallo: no pasa nada y no se gasta la escena; los dados de Desesperación siguen contando».",
+        "Fijar «(dif. N)» en cada una (o decir 'sin dificultad: se cuentan éxitos' donde corresponda, como Iluminar y Bálsamo) y agregar una línea de regla general en la sección 3: «Si falla, no hay efecto y los dados de Desesperación cuentan igual; la Chispa se gastó» o la que decidan."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "A",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        52,
+        52
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La Segunda Vista, el único poder que todo Imbuido recibe gratis y que se usa en cada sesión, se tira con «Resolución + Percepción». Percepción no existe en Cazador 5ª ni en la tabla de la guía (la habilidad es Consciencia). Además la dificultad es «según el poder que lo oculte» y la enfrentada no dice contra qué reserva, así que el Narrador improvisa la tirada central.",
+        "«Resolución + Percepción»: en Cazador 5ª no existe Percepción como atributo ni habilidad. Es además la tirada más usada del capítulo (la pasiva que todos los Imbuidos tienen gratis). Tampoco da dificultad: «dificultad según el poder que lo oculte»."
+      ],
+      "arreglo": [
+        "Reescribir: «Resolución + Consciencia (dif. 2; dif. 3 si el sobrenatural se oculta activamente)». Para poderes de ocultamiento, enfrentada contra la reserva del monstruo (o «contra el Peligro de la célula + 2»). Decir qué da el fallo (nada, y el Narrador no confirma). Alinear con la Lente Espectral de la Ciencia del Umbral.",
+        "Resolución + Consciencia (dif. 2 por defecto; +1 si el poder es de Obfuscate/Máscara) y el resultado de éxito, fallo y crítico en tres líneas."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "A",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        139,
+        139
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Voluntad de Piedra: «Las visiones violentas normalmente cuestan 1 de Fuerza de Voluntad. Con esta mejora, no.» El Sistema de Sondear (l. 137) no dice en ningún lado que las visiones cuesten Fuerza de Voluntad ni cuándo se paga. La Mejora quita un costo que el Borde no tiene: comprada, no hace nada, o el Narrador tiene que inventar el costo base."
+      ],
+      "arreglo": [
+        "Escribir el costo en el Sistema de Sondear («Si la visión es violenta, perdés 1 de Fuerza de Voluntad al recibirla») y dejar la Mejora tal cual."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        40,
+        43
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Hendir dice «Se enciende la Chispa al declarar el ataque» y «durante la escena», pero no tiene tirada propia: no se sabe si los dados de Desesperación se meten en cada ataque, sólo en el primero o en ninguno. «Un Borde Imbuido por turno» no lo aclara. La Chispa de Hendir es la que más se va a usar.",
+        "Con Desesperación 0 de la célula, «encender la Chispa» no suma dados: el Borde sale gratis y sin riesgo de Silencio. El texto sólo prevé que con 0 no se puede Quemar. Vacía la economía que el Epílogo presume igual en los tres caminos."
+      ],
+      "arreglo": [
+        "Aclarar que Hendir se activa una vez por escena con el gasto de Desesperación asociado (por ejemplo, el primer ataque incluye dados de Desesperación) y que los demás ataques de la escena ya no los suman, o decir expresamente cada ataque.",
+        "Fijar un piso: «Encender la Chispa suma siempre al menos 1 dado de Desesperación, aunque la célula esté en 0» (o prohibir el Borde con 0)."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        95,
+        111
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Iluminar y Sosegar usan «Carisma + Empatía». Empatía no está en la hoja de Foundry en castellano ni en la tabla de habilidades de la guía; el botón de tirada quedaría roto.",
+        "Iluminar y Sosegar tiran «Carisma + Empatía». Empatía no existe en la hoja de wod5e (la habilidad es Perspicacia). El Narrador tiene que adivinar qué botón tirar."
+      ],
+      "arreglo": [
+        "Cambiar a Carisma + Perspicacia (insight) y confirmar en wod5e/lang/es/core-es.json. Usar las etiquetas «Carisma + Perspicacia».",
+        "Carisma + Perspicacia en los dos, con la etiqueta de la hoja en castellano."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        19,
+        153
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "«La cronista» aparece en las líneas 19, 30, 33, 52, 53 y 138; también «mensaje de GM» (153). El proyecto llama al que dirige «Narrador» y el brief dice que «cronista» no se usa. En un capítulo que leen jugadores es lo primero que choca.",
+        "Usa «la cronista» unas 20 veces («La cronista nunca lo confirma», «La cronista decide», «elección de la cronista»). El proyecto llama Narrador a quien dirige y el brief aclara que «cronista» no se usa. Además la página es para jugadores y el Narrador."
+      ],
+      "arreglo": [
+        "Reemplazar «la cronista» por «el Narrador» en todo el capítulo («a elección del Narrador», «el Narrador decide») y «mensaje de GM» por «mensaje del Narrador».",
+        "Reemplazar «cronista» por «Narrador» en todo el archivo (líneas 19, 29, 30, 33, 52, 53, 137, etc.)."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        52,
+        59
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Inglés dentro del castellano, contra la decisión de «cada idioma en su idioma»: «Obfuscate o Mask of a Thousand Faces» (52); «Martial y Faithful, Underground y Entrepreneurial, Inquisitive» (59), que tampoco coinciden con los nombres de Credos en castellano de la hoja wod5e; «Blaze, Smite» (146); y los títulos (Cleave), (Ward), (Pierce), (Illuminate), (Donate), (Becalm), (Foresee), (Pinpoint), (Delve).",
+        "Términos en inglés dentro del castellano: «Obfuscate», «Mask of a Thousand Faces» (l. 52), los Credos «Martial», «Faithful», «Underground», «Entrepreneurial», «Inquisitive» (l. 59), y las referencias a «Blaze, Smite» (l. 146), contra la decisión del proyecto de que cada idioma sea 100% en su idioma. La mayoría de los nombres de Borde también llevan el inglés entre paréntesis (Cleave, Ward, Pierce...)."
+      ],
+      "arreglo": [
+        "Poner los Credos y las disciplinas con sus nombres castellanos de la hoja (Ofuscación, Máscara de las Mil Caras). Si se quieren conservar los nombres de la edición del '99 como guiño, ponerlos una sola vez en una nota, no en cada título, y quitar Blaze y Smite en favor de «llamas, golpe sagrado».",
+        "Usar los nombres en castellano de la hoja para los Credos (Marcial, Fiel, Clandestino, Emprendedor, Inquisitivo, o los que figuren en wod5e/lang/es), decir «Ofuscación» o describir el poder, y dejar el inglés sólo en la versión inglesa; quitar los paréntesis ingleses de los títulos."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        17,
+        21
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "El concepto y las notas son genéricos de Cazador: no hay un solo detalle de Málaga, de Somnia ni de la célula, y la crónica tiene un ejemplo perfecto (Elías Roca, ex Imbuido, con la Segunda Vista y los Bordes callados). El lector no sabe que esto es La Marca de esta crónica, que arrancará en el Despertar del Acto.",
+        "Texto del libro del '99 trasplantado: no tiene un solo detalle de Málaga, Somnia o la célula; abre con «la edición del '99» y cierra con «el gancho de trama que la edición vieja hacía mejor que nadie», una vara interna que la mesa no necesita. Abrevia «H5» en lugar del nombre del juego."
+      ],
+      "arreglo": [
+        "Cerrar la sección 1 o el Silencio con un caso de la crónica: «Elías conserva la Segunda Vista; sus Bordes callaron hace nueve años», y mencionar que el camino se propone en el Despertar del Acto 1 y en el Epílogo.",
+        "Un ejemplo o dos de la crónica (Elías sin Bordes por la Desesperanza, un cuchillo de cocina en una cripta de Huelin), quitar las referencias comparativas a la edición vieja y escribir «Cazador 5ª» en vez de «H5»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        42,
+        42
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«La Marca atrae» suma +1 de Peligro por «un Borde usado frente a un sobrenatural que sobrevive a la escena». No dice si es +1 por uso, por escena o por sesión, ni si se acumula entre Imbuidos de la célula. La sección de notas (línea 145) lo llama «+1 de Peligro por usar Bordes frente a testigos». Sin tope, una sesión con cinco Bordes dispara el Peligro."
+      ],
+      "arreglo": [
+        "Fijar «+1 de Peligro por sesión (como máximo), sin importar cuántos Bordes se usaron ni cuántos Imbuidos» o «+1 por escena con testigos». Repetirlo igual en la sección 6."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        39,
+        41
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Con Desesperación en 0, encender la Chispa no suma dados, así que no hay riesgo de Silencio (nunca puede haber un 1 en los dados de Desesperación). El texto sólo cierra el caso de Quemar («no se puede»), y las notas dicen que «la Desesperación es el freno». El freno desaparece justo cuando la célula está mejor."
+      ],
+      "arreglo": [
+        "Añadir la línea explícita: «A Desesperación 0 la Chispa no cuesta dados ni riesgo; el único precio es el Peligro» (o fijar un mínimo, como al menos 1 dado de Desesperación). Corregir la nota del equilibrio para que lo diga."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        32,
+        32
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Las Mejoras cuestan lo mismo que un Beneficio normal» no da número, mientras que el Borde sí (3 puntos / 6 PX). El jugador que arma la hoja no puede calcular el gasto. La Ciencia del Umbral dice lo mismo, pero ésta es la página que las usa."
+      ],
+      "arreglo": [
+        "Poner el número del libro básico (el de un Beneficio normal) y, si cabe, la cuenta de ejemplo: «Borde Hendir 6 PX + Filo Paciente (Mejora) X PX»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        135,
+        139
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Voluntad de Piedra dice «Las visiones violentas normalmente cuestan 1 de Fuerza de Voluntad. Con esta mejora, no». Sondear no establece ese coste en ninguna parte, así que la Mejora quita algo que no existe y la regla base queda abierta (¿cuándo se paga?)."
+      ],
+      "arreglo": [
+        "Agregar al Sistema de Sondear: «Si la visión es violenta, el Imbuido pierde 1 de Fuerza de Voluntad (o hace una tirada de Compostura dif. 2)», y que Voluntad de Piedra lo elimina."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        27,
+        138
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Ninguno de los rótulos («Disparador narrativo.», «Coste.», «Sistema.», «Mejora —») va en negrita, y los nueve Bordes son bloques de prosa casi idénticos de aspecto. No hay tabla Borde / Virtud / reserva / dificultad / Quemar. En mitad de una sesión hay que releer todo para saber qué se tira."
+      ],
+      "arreglo": [
+        "Poner en negrita los rótulos (**Sistema.**, **Mejora.**) y agregar al final de la sección 5 una tabla de una línea por Borde con reserva y dificultad, si usa Chispa o Quemar, y duración."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        42,
+        42
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«suma +1 de Peligro al final de la sesión»: no dice si es +1 por cada uso, por cada sesión en que se usó o por cada testigo. La sección 6 (l. 145) lo describe como «+1 de Peligro por usar Bordes», que lo vuelve a dejar abierto."
+      ],
+      "arreglo": [
+        "«Una vez por sesión, si algún Borde se usó frente a un sobrenatural que sobrevivió: +1 de Peligro» (o la regla que quieran), y repetirla igual en la sección 6."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        147,
+        147
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Ignorarlos no quita poderes, pero los mensajes se vuelven más insistentes». El Epílogo (Fallo del Despertar) fija una consecuencia mecánica: si no se cumple lo que piden los Heraldos al final de la próxima sesión, +1 Desesperación de la célula. La sección 6 no la menciona y deja creer que ignorarlos es gratis."
+      ],
+      "arreglo": [
+        "Agregar «En esta crónica, ignorar un pedido concreto cuesta +1 Desesperación de la célula (ver Epílogo)» o igualar la regla en las dos páginas."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        152,
+        155
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La implementación manual no menciona el botón «Otorgar camino» del Panel del Narrador, que según el Epílogo carga la Segunda Vista, el Defecto y la descripción. El Narrador que arma un Imbuimiento en juego fuera del Epílogo no sabe si usarlo."
+      ],
+      "arreglo": [
+        "Agregar «Si el Imbuimiento llega por el Epílogo, usá el botón Otorgar camino del Panel; para los que llegan jugando, cargalo a mano como acá»."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        144,
+        147
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Las notas de equilibrio repiten lo que la sección 3 ya dice: la Desesperanza «pega más fuerte» (reglas del Silencio, 40) y el +1 de Peligro «convierte cada milagro en deuda» (42). Un jugador lee tres veces lo mismo."
+      ],
+      "arreglo": [
+        "Reducir la sección 6 a lo que no está antes: escala, Heraldos con agenda, y advertencia sobre Presagio. Quitar la repetición."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        121,
+        122
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Presagio da no ser emboscado, más repetir una tirada de cualquiera una vez por escena, por una sola tirada dif. 2. Es mucho más fuerte que Custodia o Atravesar al mismo precio de 3 puntos. El capítulo promete «cuesta lo mismo que los otros caminos» y equilibrio."
+      ],
+      "arreglo": [
+        "Limitar la repetición a las tiradas propias o de un aliado, o ponerla como Mejora de pago (Quemar). Dejar la inmunidad a la sorpresa como base."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        57,
+        58
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Las tres elecciones del Imbuimiento (línea 27: «proteger, castigar o comprender») no coinciden con las tres Virtudes: Celo se define como «castigar y proteger por la fuerza» y Misericordia como «amparar», así que «proteger» cae en dos."
+      ],
+      "arreglo": [
+        "Alinear: Celo = castigar, Misericordia = proteger y redimir, Visión = comprender, en el disparador y en la sección 5."
+      ]
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        33,
+        33
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Todo Imbuido gana también un Defecto de 1 punto a elección de la cronista»: el jugador no tiene voz en cómo lo cambió el contacto, que es parte de la identidad de su personaje, y el Epílogo da ejemplos sueltos sin decir quién elige."
+      ],
+      "arreglo": [
+        "«El jugador propone el Defecto y el Narrador lo aprueba»; dejar los ejemplos de la lista como sugerencia."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        40,
+        41
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Desesperación total (falla con 1s en los dados de Desesperación)» es un término nuevo que se solapa con Desesperanza (la guía fija Despair = Desesperanza, «cuando la célula la pierde»). No dice si se trata de un solo 1 o de todos, ni en qué orden se Quema respecto de la tirada (reducir la Desesperación antes recorta los dados que se tiran)."
+      ],
+      "arreglo": [
+        "Reemplazar por «Si falla y algún dado de Desesperación muestra 1 (Desesperanza)» y aclarar «Quemar se paga después de tirar»."
+      ]
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "C",
+      "archivo": "content/reglas/01-la-marca-de-los-heraldos.md",
+      "lineas": [
+        142,
+        148
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Sección 6 mezcla consejos al Narrador (Heraldos con agenda, 'opcional pero recomendado') con reglas que los jugadores necesitan (Silencio, Peligro) y repite la sección 3. La página tiene jugadores: sí, así que el gancho de los Heraldos queda a la vista de la mesa. No hay tabla resumen por Borde (reserva, dificultad, Chispa/Quemar, duración) que permita encontrar algo en medio de la sesión."
+      ],
+      "arreglo": [
+        "Agregar una tabla de una línea por Borde y mover «Los Heraldos tienen agenda» a una nota para el Narrador; resumir la sección 6 sin repetir la 3."
+      ]
+    }
+  ],
+  "sha": "4138f3a91cfeee04",
+  "lo_mejor": [
+    "El contrato de tono («si un poder se podría filmar y subir a internet como prueba de lo sobrenatural, es demasiado poder») y la economía que se paga con el pozo compartido: «cada milagro que pedís se lo sacás a tus compañeros». Hace que el camino sea una decisión con peso y que Quemar se sienta en la mesa. Los Bordes están bien escritos como pares Sistema + Mejora, con líneas cortas y negables («Duele exactamente lo que parece»; «el cuchillo simplemente muerde donde no debería»).",
+    "El contrato de tono («si un poder se podría filmar y subir a internet como prueba, es demasiado poder») y el diseño de Quemar como pozo compartido, que convierte cada milagro en un costo para los compañeros, dan decisiones con peso. Los Bordes tienen imágenes precisas y concretas («duele exactamente lo que parece») y las Mejoras ofrecen elecciones reales."
+  ]
+}

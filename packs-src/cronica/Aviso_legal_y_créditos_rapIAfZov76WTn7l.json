@@ -1,0 +1,99 @@
+{
+  "_id": "rapIAfZov76WTn7l",
+  "_key": "!journal!rapIAfZov76WTn7l",
+  "name": "Aviso legal y créditos",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 90,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/09-aviso-legal.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "vzs9U3s5cTQf7w0w",
+      "_key": "!journal.pages!rapIAfZov76WTn7l.vzs9U3s5cTQf7w0w",
+      "name": "Introducción",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><img class=\"dvv-logo-dark-pack\" src=\"modules/del-velo-a-la-vigilia/assets/legal/dark-pack-logo.webp\" alt=\"Dark Pack\" width=\"96\" height=\"97\"></p><p><em>Del Velo a la Vigilia</em> es material fan y <strong>no oficial</strong> de World of Darkness, publicado bajo el <a href=\"https://www.paradoxinteractive.com/games/world-of-darkness/community/dark-pack-agreement\">Dark Pack</a>. Partes de estos materiales son copyright y marcas registradas de Paradox Interactive AB, y se usan con permiso. Todos los derechos reservados. Más información en <a href=\"https://www.worldofdarkness.com\">worldofdarkness.com</a>.</p>\n<p><em>Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit <a href=\"https://www.worldofdarkness.com\">worldofdarkness.com</a>.</em></p>\n<p><em>This is not official World of Darkness material.</em></p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "gUiGe0Fve9YGoWxR",
+      "_key": "!journal.pages!rapIAfZov76WTn7l.gUiGe0Fve9YGoWxR",
+      "name": "Gratis, con donaciones aparte",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>El módulo es <strong>gratuito</strong> y lo va a seguir siendo: no se vende. Si se aceptan donaciones (por ejemplo en Patreon), van aparte: no compran nada exclusivo ni adelantado, y todo el contenido es el mismo para todos.</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "XMhdF2b2izRntHZV",
+      "_key": "!journal.pages!rapIAfZov76WTn7l.XMhdF2b2izRntHZV",
+      "name": "Arte, música y mapas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>Todo el arte (mapas, retratos, tokens, tiles, fotos de los Credos y portada) es original y está <strong>generado con IA</strong>. No contiene arte oficial de Paradox ni de White Wolf; el único logo oficial es el del Dark Pack, que se muestra como lo pide el acuerdo.</li>\n<li>La música y los ambientes también están <strong>generados con IA</strong>.</li>\n<li>Los mapas de calle de Málaga usan datos de <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> (© colaboradores de OpenStreetMap, licencia ODbL).</li>\n</ul>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "qFD6PD0EsbIuV54p",
+      "_key": "!journal.pages!rapIAfZov76WTn7l.qFD6PD0EsbIuV54p",
+      "name": "Reglas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Las reglas de los tres caminos, el Arsenal de la Vigilia y la crónica <em>Somnia Biotech</em> son material propio, escrito para este módulo. Para jugar hace falta el libro básico de <em>Cazador: La Venganza</em> (edición en castellano de Nosolorol), que el módulo no incluye ni reproduce.</p>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

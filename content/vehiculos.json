@@ -1,6 +1,20 @@
 {
   "vehiculos": [
     {
+      "id": "utilitario-elias",
+      "nombre": "El utilitario de Elías",
+      "tipo": "coche",
+      "plazas": 5,
+      "estructura": 6,
+      "velocidad": "lenta",
+      "blindaje": 0,
+      "maniobra": 0,
+      "descripcion": "<p>Un utilitario blanco sucio de quince años, con un golpe en la puerta trasera y los trapos del baúl todavía oliendo a gasolina. Cinco plazas, un motor que tose en frío y un limpiaparabrisas que va a su ritmo. Es lento y no falla: Elías lo conoce como a su propia mano.</p><p><strong>Guantera:</strong> un paquete de pañuelos, una linterna que anda y un rosario de plástico enredado en las llaves.</p>",
+      "duenio": "elias-roca",
+      "oculto": false,
+      "notas": "<p>Lo usa la célula en el Acto 1 y en el Acto 2 hasta que saquen el @vehiculo{seat-celula|Seat} del garaje. Lo maneja Elías: los lleva y los espera a una cuadra, pero no entra a la torre ni a Somnia.</p><p>Es lento: contra un sedán de Somnia no gana una persecución en recta, pero en los callejones del centro rinde igual que cualquiera.</p>"
+    },
+    {
       "id": "seat-celula",
       "nombre": "El Seat de Elías",
       "tipo": "coche",
@@ -110,7 +124,7 @@
       "sector": "comisaria",
       "poi": "comisaria-provincial",
       "oculto": false,
-      "notas": "<p>Para el Narrador, este coche es una amenaza más que un recurso. Aparece cuando una persecución hace demasiado ruido: tras dos turnos de persecución en zona urbana con choques o disparos, entra una patrulla en la escena.</p><p>Los agentes conducen con 5 dados y tienen la emisora: si la célula escapa, en la siguiente escena hay controles en las salidas del barrio. Robar esta patrulla es la peor idea de la noche: +2 Peligro, GPS policial y orden de búsqueda.</p><p>Asiento trasero: quien vaya detenido atrás no puede abrir las puertas ni actuar contra los de delante.</p>"
+      "notas": "<p>Para el Narrador, este coche es una amenaza más que un recurso. Aparece cuando una persecución hace demasiado ruido: tras seis rondas de persecución sin resolverse entra una patrulla en la escena.</p><p>Los agentes conducen con 5 dados y tienen la emisora: si la célula escapa, en la siguiente escena hay controles en las salidas del barrio. Robar esta patrulla es la peor idea de la noche: +2 Peligro, GPS policial y orden de búsqueda.</p><p>Asiento trasero: quien vaya detenido atrás no puede abrir las puertas ni actuar contra los de delante.</p>"
     }
   ]
 }

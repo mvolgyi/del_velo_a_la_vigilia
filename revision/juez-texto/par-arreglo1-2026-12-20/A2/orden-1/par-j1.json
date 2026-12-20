@@ -1,0 +1,20 @@
+{"criterios": {
+ "mesa": {"gana": "Y", "fuerza": 3, "motivo": "Y abre con dónde/cuándo/qué se juega, da arranque (presión sobre la Piedra de Toque), horarios de Salas, consecuencias del fallo, qué se gana y cuesta en cada escena, y remite a salas (F11, C2, C4, D2). X es un esqueleto: pocas CD, sin horarios ni adónde ir, el Plan sin reglas ni ventajas concretas, el garaje ni aparece en el acto."},
+ "agencia": {"gana": "Y", "fuerza": 3, "motivo": "Y prevé salidas: tres durmientes a elegir, cuidar/estudiar/dejar con consecuencias, Marcos con sal que aguanta o no, tres preguntas del Plan y tres enfoques combinables con ventajas por lo que consiguieron de verdad. X deja al Plan como descripción sin consecuencias de elegir."},
+ "voz": {"gana": "Y", "fuerza": 2, "motivo": "Y usa voseo directo y corto (preguntale, usá, tiralo, no le digas a la mesa). X mezcla tuteo ('No los ofrezcas; deja que...') y prosa abstracta ('utilizando los talentos específicos... para cargar las balizas')."},
+ "tono": {"gana": "Y", "fuerza": 2, "motivo": "Y construye con detalles: Marcos golpeando tres veces, el corcho arrancado, el durmiente que mira a quien lo pinchó, la ambulancia sin luces, la persiana como uña en pizarra. X queda en lo genérico."},
+ "ritmo": {"gana": "Y", "fuerza": 2, "motivo": "Y numera las escenas, ordena arranque, escenas modulares, reloj y Plan, y dosifica la extensión según importancia (Plan y Salas más largos). X es corto y plano; el Plan, escena clave, apenas se desarrolla. El garaje al final de Y queda algo fuera de orden, detalle menor."},
+ "coherencia": {"gana": "Y", "fuerza": 2, "motivo": "Y conecta el acto con las páginas de sector y Málaga (Seat, garaje, Julián, Marcos, Carretería) y cierra cabos (quién forzó el candado, qué pasa con la puerta tapiada). X deja cruces sin amarrar, aunque sin contradicciones graves."}},
+ "global": {"gana": "Y", "fuerza": 3, "motivo": "Y convierte un esquema delgado en un acto jugable: arranque, horarios, tiradas con resultados, costos, salidas del fallo, preguntas y ventajas del Plan, y refuerzos en los sectores. Un DM llevaría Y sin dudar."},
+ "diferencias": [
+  {"archivo": "content/cronica/04-acto-2.md", "que": "Y agrega cabecera con dónde/cuándo, cómo arrancar y regla 'una noche, una salida'; X tiene una sola frase genérica", "a_favor": "Y"},
+  {"archivo": "content/cronica/04-acto-2.md", "que": "Seguir a Salas: Y da horarios, fuente de la pista, qué se gana/cuesta y una escena de Marcos con ramas según la sal; X tiene un éxito/crítico/fallo escueto", "a_favor": "Y"},
+  {"archivo": "content/cronica/04-acto-2.md", "que": "Durmiente: Y ofrece tres ubicaciones, tirada para encontrarlo, tres opciones con costo; X solo dos opciones morales", "a_favor": "Y"},
+  {"archivo": "content/cronica/04-acto-2.md", "que": "Viales y capilla: Y remite a la cocina del piso y agrega gancho al Plan (sacristía D2); X incluye la reacción física pero con tuteo", "a_favor": "Y"},
+  {"archivo": "content/cronica/04-acto-2.md", "que": "El Plan: Y agrega tres preguntas de Elías, penalidad de reloj y ventajas mecánicas concretas por enfoque; X da tres descripciones sin efecto", "a_favor": "Y"},
+  {"archivo": "content/cronica/04-acto-2.md", "que": "Y agrega la escena del garaje de la célula (Seat, banco de Mara); X no la cubre en el acto", "a_favor": "Y"},
+  {"archivo": "content/malaga/00-malaga.md", "que": "Y agrega 'Cómo usarla', menciona el Seat en Coche y arregla la referencia a la clínica", "a_favor": "Y"},
+  {"archivo": "content/sectores/martiricos-laboratorio.md", "que": "Y da resultados de éxito/fallo a las tiradas de cámaras, seguimiento y matón, y enlaza con el Acto 2", "a_favor": "Y"},
+  {"archivo": "content/sectores/convento-gaona.md", "que": "Y explica la puerta tapiada, concreta la consecuencia de ser visto (sedán negro) y enlaza con la capilla de día", "a_favor": "Y"},
+  {"archivo": "content/sectores/huelin-garaje.md", "que": "Y suma el Seat, precio de Antonio, imagen de la persiana y el dato de Elías que forzó el candado", "a_favor": "Y"}
+ ]}

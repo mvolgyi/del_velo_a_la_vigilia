@@ -1,0 +1,98 @@
+{
+  "_id": "McivGNzuW5ztXdJP",
+  "_key": "!actors!McivGNzuW5ztXdJP",
+  "name": "Sub-Inspector Gálvez",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/galvez.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Sub-Inspector Gálvez",
+    "actorLink": false,
+    "disposition": 0,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/galvez.webp"
+    }
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Judicial Police sub-inspector on Somnia's payroll"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 3
+      },
+      "social": {
+        "value": 5
+      },
+      "mental": {
+        "value": 4
+      }
+    },
+    "exceptionaldicepools": {
+      "investigation": {
+        "value": 6,
+        "active": true
+      },
+      "insight": {
+        "value": 6,
+        "active": true
+      },
+      "intimidation": {
+        "value": 6,
+        "active": true
+      },
+      "persuasion": {
+        "value": 5,
+        "active": true
+      },
+      "firearms": {
+        "value": 4,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 5,
+      "value": 5,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 5,
+      "value": 5,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 2,
+      "strongest": 3
+    },
+    "description": "<p>Twenty-five years in the Policía Nacional, the last ten in Judicial. Tired, sharp, and in debt. Somnia has been paying him in envelopes for years: he files away the complaints that get in the way, tips them off about license plates that are asking questions, and looks the other way when a black sedan takes someone out of the holding cells without paperwork.</p><p>He's not a monster; he's convinced himself it's all “private security going a little too far.” He smokes on the sidewalk at eleven.</p>",
+    "biography": "<h3>Weaknesses</h3><ul><li>Mortal.</li><li>The envelope in his tray and the list of license plates sink him if they come to light: pressured with evidence, he gives in.</li><li>He's afraid of Marcos even though he doesn't know what he is.</li></ul>",
+    "privatenotes": "<p><strong>Police station:</strong> in his office (G5) or smoking in the plaza. He can be a problem the cell leans on or a threat who knows about them.</p><p><em>Numbers:</em> suggested.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "galvez"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

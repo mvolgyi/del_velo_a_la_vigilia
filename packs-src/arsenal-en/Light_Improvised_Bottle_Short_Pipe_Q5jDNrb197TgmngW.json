@@ -1,0 +1,52 @@
+{
+  "_id": "Q5jDNrb197TgmngW",
+  "_key": "!items!Q5jDNrb197TgmngW",
+  "name": "Light Improvised (Bottle, Short Pipe)",
+  "type": "weapon",
+  "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+  "folder": "vg9D2hi3tw8xzwvf",
+  "sort": 0,
+  "system": {
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Strength + Melee</td></tr><tr><th>Damage</th><td>+1</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Depends</td></tr><tr><th>Resources</th><td>—</td></tr></tbody></table><p>Breaks on a total failure</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Vigil's Arsenal"
+    },
+    "weaponType": "melee",
+    "weaponvalue": 1,
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "quantity": 1,
+    "dicepool": {
+      "d1": {
+        "path": "attributes.strength"
+      },
+      "d2": {
+        "path": "skills.melee"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "arma",
+      "arma": "improvisada-liviana",
+      "categoria": "cuerpo",
+      "agravado": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

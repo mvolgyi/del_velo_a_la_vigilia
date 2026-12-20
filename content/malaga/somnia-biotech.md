@@ -14,7 +14,7 @@ Una clínica privada de ensayos del sueño en el borde del centro histórico, en
 
 ## Qué se consigue
 
-- Vigilar desde la esquina de Carretería: horarios de turnos, matrículas de los autos negros. @tirada{attributes.wits+skills.awareness|2|Astucia + Atención}
+- Vigilar desde la esquina de Carretería: horarios de turnos, matrículas de los autos negros. @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia}
 - Sacarle a un ex compañero de turno qué cambió desde el apagón. @tirada{attributes.charisma+skills.persuasion|3|Carisma + Persuasión}
 
 ## Riesgo

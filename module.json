@@ -1,7 +1,7 @@
 {
   "id": "del-velo-a-la-vigilia",
-  "title": "Del Velo a la Vigilia",
-  "description": "<p><strong>Del Velo a la Vigilia</strong> es un módulo para <em>Hunter: The Reckoning 5e</em> (Cazador: La Venganza) sobre el sistema wod5e.</p><p>Trae los <strong>tres caminos</strong> de reglas caseras (Bordes Imbuidos, Artefactos Iluminados y Modificaciones Humanas, con los Injertos de Segunda Generación), <strong>El Arsenal de la Vigilia</strong> con sets de armas por Credo, y la crónica <strong>Somnia Biotech</strong> lista para dirigir: actos, handouts, PNJs, plantillas de cazador, escenas y un panel del Narrador con Desesperación, Peligro y balizas.</p>",
+  "title": "Del Velo a la Vigilia · From Veil to Vigil (fan, no oficial)",
+  "description": "<p><strong>Del Velo a la Vigilia</strong> es un módulo fan, no oficial, para <em>Hunter: The Reckoning 5e</em> (Cazador: La Venganza) sobre el sistema wod5e, en castellano y en inglés.</p><p>Trae los <strong>tres caminos</strong> de reglas caseras (Bordes Imbuidos, Artefactos Iluminados y Modificaciones Humanas, con los Injertos de Segunda Generación), <strong>El Arsenal de la Vigilia</strong> con sets de armas por Credo, y la crónica <strong>Somnia Biotech</strong> lista para dirigir: actos, handouts, PNJs, plantillas de cazador, escenas y un panel del Narrador con Desesperación, Peligro y balizas.</p><p><strong>From Veil to Vigil</strong> is a fan, unofficial module for <em>Hunter: The Reckoning 5e</em> on the wod5e system, in English and Spanish: three house-rule paths, The Vigil's Arsenal and the chronicle <strong>Somnia Biotech</strong>, ready to run.</p><p>Material fan y no oficial de World of Darkness, publicado bajo el Dark Pack. Partes de estos materiales son copyright y marcas registradas de Paradox Interactive AB, y se usan con permiso. Todos los derechos reservados. Más información en worldofdarkness.com.</p><p>Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. All rights reserved. For more information please visit worldofdarkness.com.</p><p>This is not official World of Darkness material.</p>",
   "version": "0.6.5",
   "authors": [
     {
@@ -189,6 +189,138 @@
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "aventura-en",
+      "label": "Somnia Biotech — Import the chronicle",
+      "path": "packs/aventura-en",
+      "type": "Adventure",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "reservas-en",
+      "label": "Paths — Power pools",
+      "path": "packs/reservas-en",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "mejoras-en",
+      "label": "Paths — Perks",
+      "path": "packs/mejoras-en",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "estados-en",
+      "label": "Paths — Conditions",
+      "path": "packs/estados-en",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rasgos-en",
+      "label": "Paths — Flaws",
+      "path": "packs/rasgos-en",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "arsenal-en",
+      "label": "The Vigil's Arsenal",
+      "path": "packs/arsenal-en",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "reglas-en",
+      "label": "House rules",
+      "path": "packs/reglas-en",
+      "type": "JournalEntry",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cronica-en",
+      "label": "Somnia Biotech — Chronicle",
+      "path": "packs/cronica-en",
+      "type": "JournalEntry",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "personajes-en",
+      "label": "Somnia Biotech — Characters",
+      "path": "packs/personajes-en",
+      "type": "Actor",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "escenas-en",
+      "label": "Somnia Biotech — Scenes",
+      "path": "packs/escenas-en",
+      "type": "Scene",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros-en",
+      "label": "From Veil to Vigil — Macros",
+      "path": "packs/macros-en",
+      "type": "Macro",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "playlists-en",
+      "label": "Somnia Biotech — Music and ambience",
+      "path": "packs/playlists-en",
+      "type": "Playlist",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -221,6 +353,39 @@
             "personajes",
             "escenas",
             "playlists"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "From Veil to Vigil",
+      "sorting": "m",
+      "color": "#5c1f1f",
+      "packs": [
+        "aventura-en",
+        "macros-en",
+        "reglas-en",
+        "arsenal-en"
+      ],
+      "folders": [
+        {
+          "name": "The Three Paths",
+          "sorting": "m",
+          "packs": [
+            "reservas-en",
+            "mejoras-en",
+            "estados-en",
+            "rasgos-en"
+          ]
+        },
+        {
+          "name": "Somnia Biotech",
+          "sorting": "m",
+          "packs": [
+            "cronica-en",
+            "personajes-en",
+            "escenas-en",
+            "playlists-en"
           ]
         }
       ]
@@ -403,7 +568,7 @@
     "postImport": true,
     "world": {
       "background": "modules/del-velo-a-la-vigilia/assets/mapas/landing.webp",
-      "description": "<p>Hunter: The Reckoning 5e — la crónica Somnia Biotech con los tres caminos y El Arsenal de la Vigilia.</p>",
+      "description": "<p>Hunter: The Reckoning 5e — la crónica Somnia Biotech con los tres caminos y El Arsenal de la Vigilia. / The Somnia Biotech chronicle with the three paths and The Vigil's Arsenal. Fan, no oficial / unofficial.</p>",
       "cover": "modules/del-velo-a-la-vigilia/assets/portadas/portada.webp"
     }
   },

@@ -1,0 +1,46 @@
+{
+  "_id": "RJ93yQLPby2rPPhW",
+  "_key": "!items!RJ93yQLPby2rPPhW",
+  "name": "Apotropaic Gland — Resolve + Athletics (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 200,
+  "system": {
+    "description": "<p><em>≈ Ward</em></p>\n<p>A gland cultured from supernatural tissue that secretes a compound the creatures of the night can't stand. The Modified sweats it, smears it, marks territory with it.</p>\n<p><strong>System.</strong></p><p>One turn to mark the threshold of a room or vehicle with the secretion, and Resolve + Athletics (Diff. 2) while demanding the flesh. The successes become a pool; each supernatural being that tries to cross must beat them with Resolve + Stamina or it can't cross this turn, and it knows something rejected it. It lasts for the scene or until the Modified crosses outward.</p>\n<p><em>Activation — Demand the Flesh: add the Cell's Desperation dice to the roll.</em></p><p><em>The successes remain as a pool the supernatural creature must beat.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-glandula-apotropaica",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.athletics"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-glandula-apotropaica",
+      "camino": "modificado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

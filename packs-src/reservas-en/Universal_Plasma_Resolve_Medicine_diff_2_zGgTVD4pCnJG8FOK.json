@@ -1,0 +1,46 @@
+{
+  "_id": "zGgTVD4pCnJG8FOK",
+  "_key": "!items!zGgTVD4pCnJG8FOK",
+  "name": "Universal Plasma — Resolve + Medicine (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 500,
+  "system": {
+    "description": "<p><em>≈ Donate</em></p>\n<p>The Modified's blood, saturated with clotting factors and regenerative compounds, is a walking trauma serum. The problem is that it has to be drawn out.</p>\n<p><strong>System.</strong></p><p>One turn of field transfusion (the kit fits in a pocket) and Resolve + Medicine (Diff. 2) while demanding the flesh. For each success, heal 1 level of the target's Superficial damage, and the Modified suffers 1 level of Superficial damage for each level healed: somebody has to pay for it, and here it's paid in blood. It doesn't work on oneself.</p>\n<p><em>Activation — Demand the Flesh: add the Cell's Desperation dice to the roll.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-plasma-universal",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.medicine"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-plasma-universal",
+      "camino": "modificado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

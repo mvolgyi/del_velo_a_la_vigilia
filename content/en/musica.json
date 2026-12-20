@@ -1,0 +1,96 @@
+{
+  "_fuente": {
+    "ambientes": "cb73b12d9418f832",
+    "manzanas": "36eea987829fe94d"
+  },
+  "listas": {
+    "ambientes": {
+      "nombre": "Somnia Biotech — Ambience",
+      "pistas": [
+        {
+          "nombre": "Cover · The Corkboard Wall"
+        },
+        {
+          "nombre": "Break · Bossa Nova"
+        },
+        {
+          "nombre": "Act 1 · Somnia, the Blackout"
+        },
+        {
+          "nombre": "Acts 1 and 3 · The Old Wing"
+        },
+        {
+          "nombre": "Interlude · Elías's Apartment"
+        },
+        {
+          "nombre": "Act 2 · The Convent, by Day"
+        },
+        {
+          "nombre": "Act 3 · The Reliquary Crypt"
+        },
+        {
+          "nombre": "Málaga · the street at night"
+        },
+        {
+          "nombre": "Martiricos · The Tower and the Lab"
+        },
+        {
+          "nombre": "Málaga · Inside the Police Station"
+        },
+        {
+          "nombre": "Act 1 · The Escape Through the Hallways"
+        },
+        {
+          "nombre": "Act 3 · Combat in the Crypt"
+        },
+        {
+          "nombre": "The Heralds (The Weight of Grace)"
+        },
+        {
+          "nombre": "Dawn (The Final Escape)"
+        },
+        {
+          "nombre": "Sister Anunciación (Sitis Sacra)"
+        }
+      ]
+    },
+    "manzanas": {
+      "nombre": "Málaga — The Blocks",
+      "pistas": [
+        {
+          "nombre": "Málaga · Carretería, Somnia's Facade"
+        },
+        {
+          "nombre": "Málaga · Gaona, the Deconsecrated Convent"
+        },
+        {
+          "nombre": "Málaga · Huelin, the Plaza and Elías's Doorway"
+        },
+        {
+          "nombre": "Málaga · Huelin, the Cell's Garage"
+        },
+        {
+          "nombre": "Málaga · Martiricos, the Satellite Lab"
+        },
+        {
+          "nombre": "Málaga · El Perchel, the Station and the Hostal"
+        },
+        {
+          "nombre": "Málaga · La Alameda, the All-Night Pharmacy"
+        },
+        {
+          "nombre": "Málaga · Provincial Police Headquarters"
+        },
+        {
+          "nombre": "Málaga · The Port, Muelle Uno"
+        },
+        {
+          "nombre": "Málaga · La Malagueta at Night"
+        },
+        {
+          "nombre": "Málaga · The English Cemetery"
+        }
+      ]
+    }
+  }
+}

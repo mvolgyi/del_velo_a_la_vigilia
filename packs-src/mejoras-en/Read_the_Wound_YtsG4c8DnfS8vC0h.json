@@ -1,0 +1,39 @@
+{
+  "_id": "YtsG4c8DnfS8vC0h",
+  "_key": "!items!YtsG4c8DnfS8vC0h",
+  "name": "Read the Wound",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "V5MBsMZ65ACU9A1P",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Second Sight.</em></p><p>With one turn of observation and an Intelligence + Occult (Diff. 3) roll, the Imbued intuits a general vulnerability of the creature (fire, the sun, silver, its anchor). The Storyteller gives a clue, not a stat block. On a failure, they get nothing useful.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-segunda-vista",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-imb-segunda-vista",
+      "camino": "imbuido",
+      "mejora": "leer-la-herida",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

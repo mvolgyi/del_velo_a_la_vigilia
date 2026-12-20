@@ -16,7 +16,7 @@ Turistas trasnochados, un vendedor de latas que va y viene, y Sebas, el vigilant
 
 - Un sitio abierto, sin techos ni sombras donde esconderse: si hay que negociar con alguien peligroso, aquí se ve venir.
 - Ver el amanecer sobre el mar: el sol sale de frente.
-- Vigilar el puerto: @tirada{attributes.wits+skills.awareness|2|Astucia + Atención}.
+- Vigilar el puerto: @tirada{attributes.wits+skills.awareness|2|Astucia + Consciencia}.
 
 ## Riesgo
 

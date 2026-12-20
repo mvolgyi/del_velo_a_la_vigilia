@@ -1,0 +1,39 @@
+{
+  "_id": "ytYjs5BgGNwQEadt",
+  "_key": "!items!ytYjs5BgGNwQEadt",
+  "name": "Chain of Custody",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "OfRFmL1eZGRDgg7u",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Reconstructor.</em></p><p>The Reconstructor's files are encrypted and carry an integrity signature. They can convince a skeptical contact, a cop, a journalist, a sponsor, that what the Cell says it saw really happened. The Storyteller decides how much weight that evidence carries, but it carries weight.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-reconstructor",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-ilu-reconstructor",
+      "camino": "iluminado",
+      "mejora": "cadena-de-custodia",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

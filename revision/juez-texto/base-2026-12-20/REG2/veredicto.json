@@ -1,0 +1,523 @@
+{
+  "unidad": "REG2",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 3.0,
+    "agencia": 4.0,
+    "voz": 3.0,
+    "tono": 3.5,
+    "ritmo": 3.5,
+    "coherencia": 3.0
+  },
+  "nota": 6.25,
+  "notas_por_juez": [
+    5.88,
+    6.62
+  ],
+  "spread": 0.74,
+  "pasa": false,
+  "motivos": [
+    "nota 6.25 < 7.0",
+    "1 defecto(s) A acordado(s) de CANON/CONTRADICCION/HUECO"
+  ],
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        40,
+        40
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "'Si la tirada resulta en Desesperación total... el Artefacto se quema.' No se define 'Desesperación total' (la Marca lo definía como 'falla con 1s en los dados de Desesperación') y en 'Manos ajenas' (l.43) aparece 'cualquier 1', lo que confunde. Tampoco dice qué pasa si la reparación (Inteligencia + Tecnología o Artesanía, dif. 3) falla.",
+        "La falla catastrófica se dispara con «Desesperación total» («Si la tirada resulta en Desesperación total, además de las consecuencias normales el Artefacto se quema») y para manos ajenas con «cualquier 1 en los dados de Desesperación, no solo en Desesperación total». El capítulo nunca define «Desesperación total». La Marca lo define entre paréntesis (falla con 1s en los dados de Desesperación) y acá no está. Sin eso el Narrador no sabe cuándo se quema el Artefacto, que es la regla central del costo del camino."
+      ],
+      "arreglo": [
+        "Definir 'Desesperación total' en la misma línea que la Marca. Agregar: 'Si la reparación falla, el Artefacto sigue inservible y hace falta otra escena de taller; con 1s en los dados de Desesperación, además pierde un componente que hay que conseguir'.",
+        "Definirlo en la propia regla: «Desesperación total: la tirada falla (sin éxitos) y al menos un dado de Desesperación sale 1». Y aclarar la diferencia con las manos ajenas: «con cualquier 1 en los dados de Desesperación, aunque la tirada tenga éxitos»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        53,
+        53
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La Lente Espectral pide 'Resolución + Tecnología' al estilo de la Segunda Vista, pero no da dificultad ni dice qué da el éxito y el crítico (la Segunda Vista en la Marca sí: 'Un éxito revela que algo está mal; un crítico revela qué tipo de criatura es'). El Narrador tiene que improvisar qué ve el cazador. Tampoco dice si la Lente cuenta para Mantenimiento o Manos ajenas.",
+        "La Lente «funciona como la Segunda Vista», pero no dice qué da el éxito ni qué da el crítico: no hay equivalente de «un éxito revela que algo está mal; un crítico revela qué tipo de criatura es». Tampoco dice si reemplaza a Sentir lo antinatural, ni qué pasa si se roba o se presta (¿cuenta como Artefacto con −2 dados?) o si pide mantenimiento."
+      ],
+      "arreglo": [
+        "Agregar 'dif. 2 (o enfrentada contra el poder de ocultamiento)', 'Éxito: algo está mal; Crítico: qué criatura es, si ya conocías una igual', y una línea sobre la Lente prestada (usa Manos ajenas, pero el Mantenimiento no la afecta si es sólo pasiva).",
+        "Agregar: «Éxito: el Iluminado ve que algo no es lo que parece. Crítico: sabe qué tipo de criatura es, si ya conoció una igual.» Aclarar que reemplaza a Sentir lo antinatural mientras mira por la Lente, y una línea sobre manos ajenas y mantenimiento de la Lente."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        33,
+        33
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "'La obsesión. Todo Iluminado gana un Defecto de 1 punto... no puede dejar un problema sin resolver, habla solo, desconfía de todo lo que no midió él mismo, duerme en el taller.' No dice quién elige cuál de los cuatro rasgos ni cuándo pesa en la mesa (la Marca decía 'a elección de la cronista'). Son cuatro cosas a la vez, no un Defecto jugable.",
+        "«La obsesión» es un Defecto de 1 punto, pero el texto sólo lista conductas sin efecto en la mesa («no puede dejar un problema sin resolver, habla solo, desconfía… duerme en el taller»). No dice si elige el jugador o el Narrador (la Marca dice «a elección de la cronista») ni cuándo pesa en una tirada."
+      ],
+      "arreglo": [
+        "Decir que el jugador elige uno de los rasgos (o el Narrador, si prefiere), y cuándo se invoca: por ejemplo, el Narrador pide una tirada de Compostura o el Iluminado no puede abandonar la escena de taller sin resolver el problema que lo atrapó.",
+        "Agregar una línea de efecto, por ejemplo: «Cuando el Iluminado deja un problema sin resolver, −1 dado en tiradas Sociales hasta cerrarlo», y decir quién elige."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        19,
+        139
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "'La cronista' aparece en l.19 ('La cronista nunca lo confirma'), l.29 ('La cronista decide'), l.40 ('la cronista puede añadir 1 de daño superficial') y l.53 ('la cronista pide Resolución + Tecnología'), y de nuevo en l.139 ('La cronista decide cuánto pesa esa prueba'). El proyecto llama Narrador a quien dirige.",
+        "«Cronista» aparece en las líneas 19 («La cronista nunca lo confirma»), 29, 40, 53 y 139. El proyecto llama Narrador a quien dirige (guía de estilo y términos)."
+      ],
+      "arreglo": [
+        "Reemplazar cada 'la cronista' por 'el Narrador' (o la construcción impersonal) en las cinco apariciones, y cuidar los artículos y el género.",
+        "Reemplazar «la cronista» por «el Narrador» en las cinco líneas."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        17,
+        21
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La sección 1 es prosa literaria para el Narrador ('Los que saben, saben.', '¿Es genio puro? ¿Es la misma fuerza...?'). La guía pide información, no novela, fuera de las cajas de lectura.",
+        "La página es de jugadores (jugadores: sí) pero §1 y §6 hablan al Narrador: «La cronista nunca lo confirma» y «El origen ambiguo de la Ciencia del Umbral es un arco de campaña esperando a que lo tires». Los jugadores leen consejos de diseño y ganchos de trama reservados al Narrador. Además §1 abre con prosa de novela y preguntas retóricas («¿Es genio puro? ¿Es la misma fuerza de los Heraldos…?») que no son información."
+      ],
+      "arreglo": [
+        "Recortar a tres frases: qué es el Iluminado, la regla de tono (nada que parezca magia) y el contraste con el Imbuido.",
+        "Mover los consejos al Narrador (§6, «¿De dónde salió esto?», «Materiales como gancho de trama») a una caja «Para el Narrador» al final, y en §1 dejar dos o tres frases: qué es, qué cuesta y qué tono tiene."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        25,
+        31
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Avance exige 'al menos 3 en Ciencias, Tecnología o Artesanía' y que el Narrador lo decida (l.29). El Epílogo (content/cronica/06-epilogo.md, 'La Ciencia del Umbral — El Heredero del Taller') hace que cualquier cazador que elige el Método tire Inteligencia + Tecnología (dif. 2) y deja que el crítico baje el primer Artefacto a 2 puntos y el fallo cueste 1 de daño superficial. El capítulo de reglas no menciona esa tirada ni su resultado."
+      ],
+      "arreglo": [
+        "Agregar un párrafo 'Si el Avance llega en el Epílogo' con la tirada, el crítico (primer Artefacto a 2 puntos o 4 PX), el éxito y el fallo (1 daño superficial). Aclarar que el requisito de 3 puntos es para el Avance durante la campaña, no para el del Epílogo."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        40,
+        40
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La reparación del Artefacto quemado pide «una escena de taller completa y una tirada de Inteligencia + Tecnología o Artesanía, dif. 3», pero no dice qué pasa si la tirada falla (¿se repite? ¿la escena se pierde? ¿el Artefacto queda destruido?) ni qué da un crítico. Además, un lote de Munición Tratada o el contenido del Kit se queman igual y «repararlos» no tiene sentido porque son consumibles."
+      ],
+      "arreglo": [
+        "Agregar: «Con fallo, la escena se gasta y el Artefacto sigue quemado: hace falta otra escena. Con fallo y un 1 en los dados de Desesperación, queda destruido.» Para los consumibles: «un lote quemado se pierde y hay que prepararlo de nuevo»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        111,
+        111
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Inhibidor se aplica con «ataque a distancia corta o contacto» pero no dice con qué se tira ese ataque (¿Destreza + Armas de Fuego? ¿Pelea?), si es una segunda tirada además de Compostura + Ciencias, ni cuál de las dos fuerza el prototipo. Tampoco dice si el aerosol falla con una tirada fallida de ataque."
+      ],
+      "arreglo": [
+        "Resolverlo en una línea: «Es una sola tirada: Compostura + Ciencia, forzando el prototipo, enfrentada a Resolución + Compostura. Si el objetivo no está a distancia corta o al alcance, no hay tirada.» O, si hay ataque, indicar la reserva."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        77,
+        77
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Emisor de Perímetro dura «hasta que se quede sin batería», pero no hay ninguna regla de batería; el Narrador tiene que inventar cuánto. Tampoco se dice si el Emisor es un Artefacto aparte con su propia falla catastrófica y cómo se «destruye» (¿con qué dificultad? ¿cuántos éxitos?)."
+      ],
+      "arreglo": [
+        "Fijar la duración: «Dura la escena. Si la célula lo ataca, se rompe con un éxito de Fuerza + Pelea. Se apaga a mano.» Borrar «batería»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        95,
+        137
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Varios Artefactos no dan dificultad ni dicen cuántos éxitos hacen falta: Difusor de Calma («Carisma + Tecnología forzando el prototipo»), Rastreador de Firma («Resolución + Ciencias forzando el prototipo. Éxito… Crítico…») y Reconstructor («Inteligencia + Investigación forzando el prototipo. Éxito… Crítico…»). El Motor Predictivo sí dice «dif. 2». Un número que falta es un defecto para el Narrador en vivo."
+      ],
+      "arreglo": [
+        "Poner dificultad a cada uno (por ejemplo Rastreador dif. 2, Reconstructor dif. 3 si la escena es vieja) o escribir «dif. 2 por defecto, +1 si…». Para el Difusor, decir que la dificultad la fija el número de mortales o dar «dif. 2»."
+      ]
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        29,
+        29
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Un jugador con al menos 3 en Ciencias, Tecnología o Artesanía puede proponer su Avance.» El Epílogo (contexto-5) deja que cualquier cazador del Método haga el Avance con Inteligencia + Tecnología (dif. 2) y no pide 3 puntos. Además «Ciencias» no es el nombre de la hoja: es Ciencia."
+      ],
+      "arreglo": [
+        "Decir que el Avance de la crónica sale del Epílogo sin requisito, y que el requisito de 3 puntos es para otras crónicas. Corregir «Ciencias» por «Ciencia» en las líneas 29, 55, 111 y 129."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        29,
+        129
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Las tiradas y el requisito de 'Ciencias' (l.29, 55, 111, 129) usan un nombre que no es el de la hoja de Foundry en castellano (Ciencia). Los botones y la etiqueta de la tirada no van a coincidir con el texto."
+      ],
+      "arreglo": [
+        "Cambiar 'Ciencias' por 'Ciencia' en las cuatro apariciones: 'Inteligencia + Ciencia (dif. 3)', 'Compostura + Ciencia', 'Resolución + Ciencia'."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        95,
+        137
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Varias tiradas no traen dificultad ni lo que da el éxito, que el brief pide para 'jugar sin improvisar': Difusor (l.95, sin dif. ni mínimo de éxitos), Inhibidor (l.111, no aclara si el 'ataque a distancia corta o contacto' es otra tirada), Rastreador (l.129, 'Éxito' y 'Crítico' sin dificultad) y Reconstructor (l.137, igual)."
+      ],
+      "arreglo": [
+        "Fijar una dificultad por Artefacto (por ejemplo dif. 2 para el Rastreador, dif. 3 para el Reconstructor) o decir 'enfrentada' donde corresponda. En el Inhibidor, dejar claro que el aplicar el dardo es la misma tirada, no un ataque aparte."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        57,
+        140
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Nueve Artefactos con reservas, resistencias y duraciones distintas, sin una tabla de consulta. En mitad de la sesión el Narrador tiene que releer cada entrada para saber con qué se tira, qué dura y si es Sobrecarga."
+      ],
+      "arreglo": [
+        "Agregar al final de la sección 5 una tabla de una línea por Artefacto: Rama, equivalente en la Marca, reserva, duración y Mejoras con (Sobrecarga)."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        13,
+        146
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El capítulo se apoya en otros juegos (l.13 'La Tecnocracia de Mago', l.19 'convención de trajes grises', l.146 'trajes grises que quieren saber quién filtró qué') y en 'Si en tu crónica existen las organizaciones'. En esta crónica la organización existe y se llama Somnia; el capítulo no la nombra, ni a Málaga, ni al Compuesto A ni al cuaderno de Mara. Suena a regla genérica."
+      ],
+      "arreglo": [
+        "Sustituir las referencias externas por detalles de la crónica: Somnia pagaría por un prototipo que funcione, el Compuesto A como material de estudio, el taller en un garaje de Huelin. Dejar la nota genérica para otras crónicas en una línea aparte."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        45,
+        45
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Un Artefacto forzado por turno. La Lente Espectral en modo pasivo no cuenta.» La Lente nunca se fuerza ni tiene un modo activo en el texto (§4 y la implementación en Foundry la tratan como Facultad pasiva). «Modo pasivo» sugiere que existe un modo activo que no está descrito."
+      ],
+      "arreglo": [
+        "Cambiar por: «La Lente Espectral es pasiva y no cuenta», o describir el modo activo si existe."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        103,
+        103
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Se contradice: «No funciona sobre el propio Iluminado con las manos temblando: sobre uno mismo, −2 dados.» Dice que no funciona y a continuación que funciona con −2 dados. Además, «lo paga el maletín» no es un costo mecánico hasta que se llega a «(Inteligencia del Iluminado) usos por historia», y el Kit no tiene el costo en Salud que sí tiene el Bálsamo, así que es la opción más cómoda de la Rama."
+      ],
+      "arreglo": [
+        "Elegir una: «Sobre uno mismo funciona con −2 dados» (y borrar «No funciona»). Y mover «lo paga el maletín» junto a los usos por historia para que el costo quede en una frase."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        146,
+        146
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El gancho de trama es genérico («patrocinadores que quieren el prototipo, trajes grises que quieren saber quién filtró qué», «Si en tu crónica existen las organizaciones») y remite a la Tecnocracia de Mago. En *Somnia Biotech* ese comprador ya existe: es la empresa que persigue a la célula, y un prototipo que funciona es exactamente lo que Somnia querría comprar o confiscar. El capítulo no menciona Somnia, Málaga ni el cuaderno de Mara."
+      ],
+      "arreglo": [
+        "Reescribir el punto para la crónica: «Somnia paga por un prototipo que funcione y envía una oferta antes que una amenaza» y dar al Narrador una regla de uso (+1 Peligro si el Iluminado usa el Artefacto frente a alguien de Somnia). Dejar la versión genérica en una frase para otras crónicas."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        151,
+        155
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La sección de Foundry no menciona el botón 'Otorgar camino' del Panel del Narrador, que según el Epílogo carga la Lente, el Defecto y la descripción en la hoja. 'Historia' en 'Mantenimiento... entre historias' (l.44) y 'usos por historia' (l.103) tampoco se define.",
+        "La implementación en Foundry no dice que el botón «Otorgar camino» del Panel del Narrador entrega la Lente, el Defecto y la descripción (contexto-5), así que el Narrador puede cargarlos a mano y duplicarlos. Tampoco dice dónde se registran el mantenimiento, el −2 de manos ajenas ni los usos del Kit."
+      ],
+      "arreglo": [
+        "Agregar: 'El botón Otorgar camino del Panel carga la Lente y La obsesión en la hoja'. Definir 'historia' como el arco de varias sesiones que cierra el Narrador.",
+        "Agregar una línea: «La Lente Espectral y La obsesión los carga el botón Otorgar camino; los Artefactos, a mano». Y una para los contadores que el sistema no lleva."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        143,
+        143
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "'Paridad deliberada con los Bordes Imbuidos. Mismos costes...' pero el Iluminado paga además Mantenimiento por Artefacto (l.44), Manos ajenas (l.43) y reparación (l.40), que el Imbuido no paga. A la inversa, Munición Tratada (l.67) cubre armas a distancia sin Mejora, lo que Hendir sólo logra con Sin Distinción."
+      ],
+      "arreglo": [
+        "Reformular como 'Mismo precio de compra; el costo extra del Iluminado es la fragilidad', y revisar Munición Tratada para que a distancia sea una Mejora o limitar el lote a un arma."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        44,
+        44
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Entre historias (no entre sesiones), cada Artefacto exige una escena breve de taller». No se explica qué es una historia en esta crónica (¿un acto?) ni si la Lente y los consumibles (el lote, el Kit) entran. El −1 dado se aplica «hasta recibirla» sin decir a qué tirada."
+      ],
+      "arreglo": [
+        "Decir «una vez por acto» (o lo que corresponda a la crónica) y «−1 dado a toda tirada del Artefacto», y aclarar que la Lente y los lotes no piden mantenimiento."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        43,
+        44
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Humor del texto: 'Nadie salvo el que lo construyó sabe exactamente qué cinta aislante está aguantando qué' y 'Los prototipos no perdonan el abandono'. La guía manda: humor sólo de los personajes."
+      ],
+      "arreglo": [
+        "Reemplazar por la regla seca: 'Quien no lo construyó no conoce sus puntos débiles' y 'Sin Mantenimiento el prototipo se degrada'."
+      ]
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        146,
+        155
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El capítulo es impersonal o en tercera persona y de golpe cambia a voseo ('lo tires', 'Cargá', 'bajá') sin separar las secciones. La rúbrica del brief pide no mezclar."
+      ],
+      "arreglo": [
+        "Dejar el voseo sólo en Foundry y en las notas para el Narrador, y marcar esas secciones como 'Para el Narrador'. Mantener lo demás impersonal."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        143,
+        147
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Las Notas de equilibrio y tono son consejos de diseño para el Narrador ('un arco de campaña esperando a que lo tires', 'cada cadáver de monstruo en botín') en un capítulo que los jugadores también leen (jugadores: si)."
+      ],
+      "arreglo": [
+        "Separar 'Notas para el Narrador' del resto o marcar la sección como sólo Narrador."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/02-la-ciencia-del-umbral.md",
+      "lineas": [
+        143,
+        147
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "§6 repite lo que ya dicen §2 y §3 («mismos costes, misma activación por Desesperación, mismo +1 de Peligro») y mezcla notas de diseño con consejos al Narrador; «H5» (línea 13) y «edición vieja» (línea 147) son atajos que el resto del módulo no usa."
+      ],
+      "arreglo": [
+        "Dejar §6 en dos viñetas (por qué cuesta lo mismo y qué es la fragilidad) y sacar «H5» por «Cazador: La Venganza 5ª»."
+      ]
+    }
+  ],
+  "sha": "2607a02a0d319f6f",
+  "lo_mejor": [
+    "El diseño de la fragilidad: el Artefacto se quema, se roba, se presta mal y exige taller. Hace que el camino del Método se sienta distinto de la Marca sin darle más poder, y cada Artefacto de las Ramas tiene un espejo claro con el Borde correspondiente y un gancho de trama (muestras, autopsias, archivos que se pueden robar).",
+    "Las descripciones de los Artefactos: cada uno abre con una imagen concreta y propia (la caja del tamaño de un router, el teléfono reforzado que susurra probabilidades, «qué cinta aislante está aguantando qué»), seguida de una regla corta con reserva, efecto y duración. La economía espejada de la Marca (misma activación, mismo Peligro, costo de Desesperación compartida) deja la decisión del camino como una elección de personaje, y la fragilidad (quemado, robo, mantenimiento) da al Iluminado un costo distinto al del Imbuido."
+  ]
+}

@@ -1,0 +1,892 @@
+{
+  "_id": "jp0NVVq8htpFKq6a",
+  "_key": "!scenes!jp0NVVq8htpFKq6a",
+  "name": "Málaga · La Malagueta by Night",
+  "folder": "3juiA14H0J18xQ4h",
+  "navigation": false,
+  "navOrder": 300,
+  "width": 6000,
+  "height": 4500,
+  "padding": 0,
+  "playlist": "snnFlU2hqHvbR946",
+  "playlistSound": "SsCrreUVJhcsrJyT",
+  "grid": {
+    "type": 1,
+    "size": 50,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.8,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "levels": [
+    {
+      "_id": "BR1oG7ZCnnPSDxUz",
+      "name": "Street",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/del-velo-a-la-vigilia/assets/mapas/sectores/malagueta.webp",
+        "color": "#0b0d10"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!jp0NVVq8htpFKq6a.BR1oG7ZCnnPSDxUz"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "aEPXCPKuIX0NEub2",
+      "c": [
+        2163,
+        84,
+        2132,
+        0
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!jp0NVVq8htpFKq6a.aEPXCPKuIX0NEub2"
+    },
+    {
+      "_id": "vUXRvWtqFXv8kU4G",
+      "c": [
+        2414,
+        0,
+        2258,
+        55
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!jp0NVVq8htpFKq6a.vUXRvWtqFXv8kU4G"
+    },
+    {
+      "_id": "KGx9CUYPzlcqCYCo",
+      "c": [
+        2258,
+        55,
+        2255,
+        47
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!jp0NVVq8htpFKq6a.KGx9CUYPzlcqCYCo"
+    },
+    {
+      "_id": "2RQCl4hlhHhk3No1",
+      "c": [
+        2255,
+        47,
+        2163,
+        84
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!jp0NVVq8htpFKq6a.2RQCl4hlhHhk3No1"
+    },
+    {
+      "_id": "3DICuSUxREwQX4Mh",
+      "c": [
+        1435,
+        0,
+        1602,
+        442
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!jp0NVVq8htpFKq6a.3DICuSUxREwQX4Mh"
+    },
+    {
+      "_id": "uWRHkbKl2bIEeqW1",
+      "c": [
+        1602,
+        442,
+        1563,
+        453
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!jp0NVVq8htpFKq6a.uWRHkbKl2bIEeqW1"
+    },
+    {
+      "_id": "1SaHnuy95LHafKuO",
+      "c": [
+        1563,
+        453,
+        1230,
+        555
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!jp0NVVq8htpFKq6a.1SaHnuy95LHafKuO"
+    },
+    {
+      "_id": "knoUDK1GqdYl9GXD",
+      "c": [
+        1230,
+        555,
+        1063,
+        0
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!jp0NVVq8htpFKq6a.knoUDK1GqdYl9GXD"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "Gh1n6ESxFgQd0Sgr",
+      "x": 460,
+      "y": 2094,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.Gh1n6ESxFgQd0Sgr"
+    },
+    {
+      "_id": "oPhmK6lGHUt83J2f",
+      "x": 2647,
+      "y": 1880,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.oPhmK6lGHUt83J2f"
+    },
+    {
+      "_id": "dG9HGp6j4QT7V4Cd",
+      "x": 3970,
+      "y": 132,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.dG9HGp6j4QT7V4Cd"
+    },
+    {
+      "_id": "HWIFQgbGRpmUht3b",
+      "x": 3804,
+      "y": 780,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.HWIFQgbGRpmUht3b"
+    },
+    {
+      "_id": "sHdOF0EoHjb0OKsV",
+      "x": 1569,
+      "y": 221,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.sHdOF0EoHjb0OKsV"
+    },
+    {
+      "_id": "vJcFicDC7vb4Rae6",
+      "x": 345,
+      "y": 3361,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.vJcFicDC7vb4Rae6"
+    },
+    {
+      "_id": "BKT2Wp6DrkB7z4XX",
+      "x": 1940,
+      "y": 2151,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.BKT2Wp6DrkB7z4XX"
+    },
+    {
+      "_id": "MWFistDQO71ynxgk",
+      "x": 3799,
+      "y": 1375,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.MWFistDQO71ynxgk"
+    },
+    {
+      "_id": "ypuCOOkk9WS86pwl",
+      "x": 5440,
+      "y": 210,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!jp0NVVq8htpFKq6a.ypuCOOkk9WS86pwl"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "5C6zUYtM5R83v6hd",
+      "name": "Back to the city (north)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 6000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "malagueta",
+          "region": "borde-n"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "AvNoCg0I38zPv1gP",
+          "name": "Back to the city (north)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.arR9XwkbZtPyLGiH"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!jp0NVVq8htpFKq6a.5C6zUYtM5R83v6hd.AvNoCg0I38zPv1gP"
+        }
+      ],
+      "_key": "!scenes.regions!jp0NVVq8htpFKq6a.5C6zUYtM5R83v6hd"
+    },
+    {
+      "_id": "RUv1A23LFAZGmg25",
+      "name": "Back to the city (south)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 4350,
+          "width": 6000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "malagueta",
+          "region": "borde-s"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "p07jqrKiXgfDVvZM",
+          "name": "Back to the city (south)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.arR9XwkbZtPyLGiH"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!jp0NVVq8htpFKq6a.RUv1A23LFAZGmg25.p07jqrKiXgfDVvZM"
+        }
+      ],
+      "_key": "!scenes.regions!jp0NVVq8htpFKq6a.RUv1A23LFAZGmg25"
+    },
+    {
+      "_id": "FBzW6N0gI8HoHw2D",
+      "name": "Back to the city (west)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 150,
+          "width": 150,
+          "height": 4200,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "malagueta",
+          "region": "borde-o"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "JJFroXpIb1Oeh5y4",
+          "name": "Back to the city (west)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.arR9XwkbZtPyLGiH"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!jp0NVVq8htpFKq6a.FBzW6N0gI8HoHw2D.JJFroXpIb1Oeh5y4"
+        }
+      ],
+      "_key": "!scenes.regions!jp0NVVq8htpFKq6a.FBzW6N0gI8HoHw2D"
+    },
+    {
+      "_id": "kmmtVlr16Skmwpjc",
+      "name": "Back to the city (east)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 5850,
+          "y": 150,
+          "width": 150,
+          "height": 4200,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "malagueta",
+          "region": "borde-e"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "LwWE6cM5FsInS8LV",
+          "name": "Back to the city (east)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.arR9XwkbZtPyLGiH"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!jp0NVVq8htpFKq6a.kmmtVlr16Skmwpjc.LwWE6cM5FsInS8LV"
+        }
+      ],
+      "_key": "!scenes.regions!jp0NVVq8htpFKq6a.kmmtVlr16Skmwpjc"
+    },
+    {
+      "_id": "RmMFRCyayrh7P97h",
+      "name": "Arrival from the city",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2449,
+          "y": 1351,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "malagueta",
+          "region": "llegada"
+        }
+      },
+      "behaviors": [],
+      "_key": "!scenes.regions!jp0NVVq8htpFKq6a.RmMFRCyayrh7P97h"
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "CaWSCPJ0H4kKazS9",
+      "name": "Loose Chimera",
+      "displayName": 30,
+      "actorId": "UpZ0DCdeSgMIlyXC",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/quimera-suelta.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 3100,
+      "y": 3900,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "BR1oG7ZCnnPSDxUz",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": -1,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "malagueta",
+          "pnj": "quimera-suelta"
+        }
+      },
+      "_key": "!scenes.tokens!jp0NVVq8htpFKq6a.CaWSCPJ0H4kKazS9"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "8ZezKlwCiMRVlIck",
+      "entryId": "hoj1rJUeaTvA06gq",
+      "pageId": "jsCUSEwA8wLGKRhI",
+      "x": 3000,
+      "y": 120,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "La Malagueta by Night",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "malagueta"
+        }
+      },
+      "_key": "!scenes.notes!jp0NVVq8htpFKq6a.8ZezKlwCiMRVlIck"
+    },
+    {
+      "_id": "6bA0jCNWPxU7CFoD",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "rO9TxQCGNXGO5MqJ",
+      "x": 3223,
+      "y": 3753,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/light.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "La Malagueta Beach",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "malagueta",
+          "poi": "malagueta"
+        }
+      },
+      "_key": "!scenes.notes!jp0NVVq8htpFKq6a.6bA0jCNWPxU7CFoD"
+    }
+  ],
+  "sounds": [],
+  "tiles": [],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "sector:malagueta",
+      "sector": "malagueta",
+      "nota": "The beach in darkness, the beach bars closed, the promenade with its streetlights. The Loose Chimera hunts around here. OpenStreetMap data (© OpenStreetMap contributors, ODbL).",
+      "provisional": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "_id": "9ypDcVGaJFr0RcLE",
+  "_key": "!journal!9ypDcVGaJFr0RcLE",
+  "name": "Málaga — Points of Interest",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/malaga"
+    }
+  },
+  "pages": [
+    {
+      "_id": "6a5ne6eoCXsCYedG",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.6a5ne6eoCXsCYedG",
+      "name": "Málaga",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>A city of six hundred thousand that lives facing the sea and turns its back on what happens at night. Cruise ships, café terraces, and a historic center full of tourists; behind them, working-class neighborhoods, industrial parks, and, on Calle Carretería, a sleep-trial clinic that feeds a vampire. This scene is the map of the Vigil (Act 2): the cell moves through here to shop, investigate, hide, and prepare the descent.</p>\n<p><strong>How to use it.</strong> When the table asks “where can we go?”, open this scene and let them choose on the map. Each place has its own page with what can be found there and what it costs. A night outing advances the Vigil clock; a daytime visit to an open place doesn&#39;t.</p>\n<h2>How the Cell Gets Around</h2>\n<ul>\n<li><strong>On foot:</strong> the historic center can be crossed in 15 minutes. From the center to La Malagueta, 15; to El Perchel and María Zambrano, 15; to Huelin, 30.</li>\n<li><strong>Metro:</strong> Line 1 links Atarazanas with Teatinos (the Clínico) in about 20 minutes; Line 2 runs down through Huelin and the Carretera de Cádiz. It runs from 6:30 a.m. to 11:00 p.m. (later on weekends) and is full of cameras.</li>\n<li><strong>Bus:</strong> the EMT goes everywhere; in the small hours only the night lines are left, every 30-60 minutes.</li>\n<li><strong>Car:</strong> at first, Elías&#39;s old beater, which he drives; later, the old cell&#39;s Seat, if they take it out of the Huelin garage (Act 2). A PC&#39;s own car works, but Somnia already has the plate. From Huelin to Teatinos, 15 minutes; from Huelin to the center, 10; from Teatinos to the center, 15. Parking in the center is impossible: the old town is pedestrian-only.</li>\n<li><strong>Taxi / rideshare:</strong> fast, but it leaves a record (the app, the card, the driver&#39;s face).</li>\n</ul>\n<h2>The Neighborhoods</h2>\n<table>\n<thead>\n<tr>\n<th>Neighborhood</th>\n<th>What it is for the chronicle</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Teatinos</strong></td>\n<td>University campus and hospital. Wide avenues, few people at night: you can see who&#39;s watching.</td>\n</tr>\n<tr>\n<td><strong>Huelin / Carretera de Cádiz</strong></td>\n<td>Working-class neighborhood by the sea. Elías&#39;s apartment, his cell&#39;s garage, repair shops, and scrapyards.</td>\n</tr>\n<tr>\n<td><strong>Historic center</strong></td>\n<td>Narrow streets, churches, tourists. The deconsecrated convent on Calle Gaona.</td>\n</tr>\n<tr>\n<td><strong>Soho / Alameda</strong></td>\n<td>Archive, pharmacy, market. The hinge between the center and the port.</td>\n</tr>\n<tr>\n<td><strong>El Perchel / La Trinidad</strong></td>\n<td>Working-class neighborhoods across the Guadalmedina. Gun shop, call shops, cheap hostels, the police station.</td>\n</tr>\n<tr>\n<td><strong>Martiricos</strong></td>\n<td>Office towers by the river and La Rosaleda. Salas&#39;s satellite lab.</td>\n</tr>\n<tr>\n<td><strong>Port / Malagueta / Gibralfaro</strong></td>\n<td>Docks, beach, and the castle hill. Smuggling, surveillance, and sunrises.</td>\n</tr>\n</tbody></table>\n<h2>How Somnia Operates in the City</h2>\n<ul>\n<li><strong>Black cars:</strong> dark sedans and vans from a “corporate security” company. They&#39;re driven by @UUID[Actor.9iZfEE32ZgK1g9mi]{thugs}; they park in front of the Touchstones&#39; homes and don&#39;t hide: they want to be seen.</li>\n<li><strong>Police contacts:</strong> someone at the Provincial Police Headquarters buries the complaints against the clinic. Calling 091 under your real name means tipping off Somnia.</li>\n<li><strong>People on the inside:</strong> @UUID[Actor.nSObabU1QRNcyMnw]{ghouls} working as orderlies, nurses, and ambulance drivers. They know the Clínico, the ER, and the shifts.</li>\n<li><strong>Money:</strong> the financiers can cut off credit, buy witnesses, and pay a dockworker to look the other way.</li>\n<li><strong>At night, @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} is in charge.</strong> By day, the clinic is just a company: the sun is the cell&#39;s best ally.</li>\n</ul>\n<p><strong>Quick Danger rule:</strong> add +1 Danger every time the cell visits a location marked <em>danger</em> in the table at night, buys something on the black market, or uses a real ID where Somnia can look. Each location&#39;s “Risk” section says what else it costs there.</p>\n<h2>Points of Interest</h2>\n<table>\n<thead>\n<tr>\n<th>Location</th>\n<th>Type</th>\n<th>Neighborhood</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Somnia Biotech</td>\n<td>chronicle</td>\n<td>Center (Carretería / Gaona)</td>\n</tr>\n<tr>\n<td>Elías&#39;s Apartment</td>\n<td>safe house</td>\n<td>Huelin</td>\n</tr>\n<tr>\n<td>The Huelin Garage</td>\n<td>chronicle</td>\n<td>Huelin</td>\n</tr>\n<tr>\n<td>Bar Casa Paco</td>\n<td>services</td>\n<td>Huelin</td>\n</tr>\n<tr>\n<td>The Deconsecrated Convent</td>\n<td>chronicle</td>\n<td>Historic center</td>\n</tr>\n<tr>\n<td>Salas&#39;s Satellite Lab</td>\n<td>chronicle</td>\n<td>Martiricos</td>\n</tr>\n<tr>\n<td>Hospital Clínico Universitario</td>\n<td>services</td>\n<td>Teatinos</td>\n</tr>\n<tr>\n<td>Provincial Police Headquarters (Policía Nacional)</td>\n<td>danger</td>\n<td>South Perchel</td>\n</tr>\n<tr>\n<td>Perchel Gun Shop</td>\n<td>shopping</td>\n<td>El Perchel</td>\n</tr>\n<tr>\n<td>Velázquez Industrial Hardware</td>\n<td>shopping</td>\n<td>Carretera de Cádiz</td>\n</tr>\n<tr>\n<td>Alameda All-Night Pharmacy</td>\n<td>services</td>\n<td>Center / Alameda</td>\n</tr>\n<tr>\n<td>English Cemetery</td>\n<td>religion</td>\n<td>Malagueta</td>\n</tr>\n<tr>\n<td>Gibralfaro Castle</td>\n<td>investigation</td>\n<td>Gibralfaro</td>\n</tr>\n<tr>\n<td>Church of Santiago</td>\n<td>religion</td>\n<td>Historic center</td>\n</tr>\n<tr>\n<td>Atarazanas Market</td>\n<td>shopping</td>\n<td>Center / Soho</td>\n</tr>\n<tr>\n<td>Municipal Archive</td>\n<td>investigation</td>\n<td>Alameda</td>\n</tr>\n<tr>\n<td>Muelle Uno and the Port</td>\n<td>shopping</td>\n<td>Port</td>\n</tr>\n<tr>\n<td>La Malagueta Beach</td>\n<td>danger</td>\n<td>Malagueta</td>\n</tr>\n<tr>\n<td>Hostal Andalucía and Call Shop</td>\n<td>safe house</td>\n<td>El Perchel (María Zambrano)</td>\n</tr>\n<tr>\n<td>Hermanos Ruiz Scrapyard</td>\n<td>shopping</td>\n<td>Carretera de Cádiz</td>\n</tr>\n</tbody></table>\n<blockquote>\n<p><strong>For the Storyteller:</strong> the Cathedral, the Alcazaba, and the Parque de Málaga don&#39;t have their own pages, but they&#39;re on the map; use them as a backdrop for chases and meetings.</p>\n</blockquote>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "tYEoGwG4ged58nEq",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.tYEoGwG4ged58nEq",
+      "name": "Somnia Biotech",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Chronicle</strong> · Calle Carretería at the corner of Gaona, historic center · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>A private sleep-trial clinic on the edge of the historic center, between Carretería and Calle Gaona: smoked glass over a 19th-century facade, a discreet sign promising “evidence-based restorative rest,” and, pressed up against its back, the old deconsecrated convent. The old wing is the order&#39;s former hospital; the crypt runs beneath both buildings. Inside, the new wing gleams; the old wing has its own electrical circuit and its own staff.</p>\n<h2>Who&#39;s There</h2>\n<p>@UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} runs things at night; @UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas} signs off during the day. Nurses and orderlies who are @UUID[Actor.nSObabU1QRNcyMnw]{ghouls}, @UUID[Actor.9iZfEE32ZgK1g9mi]{thugs} in the guard booth, and, in the clinical trials wing, the @UUID[Actor.62xFjZPXiec7OFTE]{sleepers}.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>Stake it out from the corner of Carretería: shift schedules, license plates of the black cars. <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness</a></li>\n<li>Get a former shift partner to say what&#39;s changed since the blackout. <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.charisma skills.persuasion\" data-dificultad=\"3\" data-label=\"Charisma + Persuasion\"><i class=\"fa-solid fa-dice-d10\"></i> Charisma + Persuasion</a></li>\n</ul>\n<h2>Risk</h2>\n<p>Cameras cover the entire perimeter, and the security booth has photos of the cell. +1 Danger if anyone from Act 1 is seen within a hundred meters.</p>\n<h2>For the Storyteller</h2>\n<p>An ambulance without lights leaves at 3 a.m., heading downtown. Whoever follows it discovers where they take the sleepers who get “discharged.”</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "somnia-biotech",
+          "tipo": "cronica"
+        }
+      }
+    },
+    {
+      "_id": "taGqdILqin3gVyNO",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.taGqdILqin3gVyNO",
+      "name": "Elías's Apartment",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Safehouse</strong> · Backstreet two blocks from Parque de Huelin · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>A third-floor walk-up on a backstreet in Huelin, two blocks from the park. The stairwell smells of bleach and stew; the apartment, of black tobacco and damp. Three deadbolts, blinds always down, and a giant corkboard holding nine years of photos, clippings, and Somnia floor plans tied together with red string. It&#39;s the cell&#39;s safe house for as long as the Vigil lasts.</p>\n<h2>Who&#39;s There</h2>\n<p>@UUID[Actor.O2GuehcZV88rKsKt]{Elías Roca}, almost always. The fourth-floor neighbor, Doña Remedios, a widow and a gossip, who watches the landing through her peephole: “That man doesn&#39;t even go out for bread, dear.”</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>Rest and coffee. A night here recovers Superficial damage without a roll.</li>\n<li>Mara&#39;s notebook and the clinic&#39;s floor plans: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.investigation\" data-dificultad=\"2\" data-label=\"Intelligence + Investigation\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Investigation</a> to find the maintenance route nobody watches.</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.9uIcOChKOVSuh3Nk]{Coarse salt} and @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.6OkuLJdxFcV1qCkA]{holy water} for an improvised Ward.</li>\n</ul>\n<h2>Risk</h2>\n<p>If the cell fails while tailing Salas, @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} comes here that same night (see Act 2). A black car parked on the corner two nights in a row: +1 Danger.</p>\n<h2>For the Storyteller</h2>\n<p>The three vials of Compound A are at the back of the fridge. Don&#39;t show them; let someone open it looking for milk.</p>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "piso-elias",
+          "tipo": "refugio"
+        }
+      }
+    },
+    {
+      "_id": "Jtm28xDJqABX0pBZ",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.Jtm28xDJqABX0pBZ",
+      "name": "The Huelin Garage",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Chronicle</strong> · Lockup-garage alley beside the Carretera de Cádiz, Huelin · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>A lockup with a metal roll-up door in an alley of garages off the Carretera de Cádiz. Nine years ago it was the workshop and headquarters of Elías&#39;s cell: five hunters, a workbench, and too much confidence. They went down into the Crypt without a plan for dawn, and only one came back. The lockup is still rented in a dead man&#39;s name; Elías pays for it in cash and never opens it.</p>\n<h2>Who&#39;s There</h2>\n<p>Nobody. Sometimes the owner of the lockups, Antonio, a Renfe retiree who takes cash in hand and asks no questions: “As long as he pays, he could keep an elephant in there for all I care.”</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>Mara&#39;s workbench: tools, a welder, and half-assembled parts. It works as a workshop for Artifacts and for building a @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.iNS97xZcTegauGWe]{homemade flamethrower}.</li>\n<li>A box with what was left of the cell: @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Py5ozbh2UAqChiok]{a crossbow}, rusted @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.RLoD9Mt78DqaqwVe]{silver crossbow bolts}, and photos. <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.occult\" data-dificultad=\"3\" data-label=\"Intelligence + Occult\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Occult</a> to read in those notes what went wrong.</li>\n</ul>\n<h2>Risk</h2>\n<p>Somnia knows the garage existed. Rolling up the door after nine years makes noise: +1 Danger if no one is watching the alley.</p>\n<h2>For the Storyteller</h2>\n<p>An ideal scene for the Workshop Door. If Elías comes along, don&#39;t let him cross the threshold.</p>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "garaje-huelin",
+          "tipo": "cronica"
+        }
+      }
+    },
+    {
+      "_id": "CldMbiTko4XwkSQC",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.CldMbiTko4XwkSQC",
+      "name": "Bar Casa Paco",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Services</strong> · Corner of the Plaza de Huelin, sixty meters from Elías's front door · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>A neighborhood bar on a corner of the Plaza de Huelin: steel counter, a TV showing soccer on mute, toast with tomato, and coffee from an old machine. It opens at six for the early-shift crowd and closes when Paco gets tired. It&#39;s where Elías has his coffee every morning, always at the back table, his back to the wall.</p>\n<h2>Who&#39;s There</h2>\n<p>Paco, the owner, sixtyish, in an apron, with a memory like an elephant: “Elías&#39;s friends? Well, sit down, coffee doesn&#39;t drink itself.” Retirees, construction workers, and, now and then, @UUID[Actor.O2GuehcZV88rKsKt]{Elías}.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>A public place to meet, safe by day.</li>\n<li>Neighborhood gossip: who&#39;s asking about Elías, which cars aren&#39;t from around here. <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.charisma skills.streetwise\" data-dificultad=\"2\" data-label=\"Charisma + Streetwise\"><i class=\"fa-solid fa-dice-d10\"></i> Charisma + Streetwise</a></li>\n<li>Paco will keep an envelope or a bag behind the counter if asked nicely.</li>\n</ul>\n<h2>Risk</h2>\n<p>Low. But if Somnia is looking for Elías, this is where they start: an unfamiliar @UUID[Actor.9iZfEE32ZgK1g9mi]{thug} in a suit, nursing a cortado, is the sign. +1 Danger if the cell gets into a fight inside.</p>\n<h2>For the Storyteller</h2>\n<p>A good place for Elías to share something he doesn&#39;t want to say at home, “in case there are bugs.”</p>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "bar-huelin",
+          "tipo": "servicios"
+        }
+      }
+    },
+    {
+      "_id": "J09ygli2UDFEFeLv",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.J09ygli2UDFEFeLv",
+      "name": "The Deconsecrated Convent",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Chronicle</strong> · Calle Gaona, between Carretería and San Felipe Neri · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>A seventeenth-century cloistered convent on Calle Gaona, between Carretería and San Felipe Neri. It was deconsecrated decades ago and is now listed as a “cultural space under restoration”: an empty chapel, a cloister with dried-out orange trees, and a construction sign for work that never moves forward. A foundation tied to Somnia bought it years ago. Beneath the sacristy, a stone door leads down to the crypt.</p>\n<h2>Who&#39;s There</h2>\n<p>By day, Julián, the foundation&#39;s caretaker, who opens the chapel for visits and exhibitions: “You can come in, but don&#39;t touch anything. This is a protected landmark.” By night, @UUID[Actor.nSObabU1QRNcyMnw]{ghouls}. In the crypt, @UUID[Actor.eBmvQ8uA5fSN65xZ]{Sister Anunciación}.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>A legal daytime visit (the “The Chapel, by Day” scene in Act 2). Whoever prays alone at the altar rolls <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.occult\" data-dificultad=\"2\" data-label=\"Resolve + Occult\"><i class=\"fa-solid fa-dice-d10\"></i> Resolve + Occult</a>.</li>\n<li>Plans of the chapel and the sacristy: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.investigation\" data-dificultad=\"2\" data-label=\"Wits + Investigation\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Investigation</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>Foundation cameras on the main gate. At night, going in without a plan is suicide. +1 Danger if anyone forces the stone door before Act 3.</p>\n<h2>For the Storyteller</h2>\n<p>The Cleaner recognizes the smell of wax and damp stone. Have him say it out loud.</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "convento-desconsagrado",
+          "tipo": "cronica"
+        }
+      }
+    },
+    {
+      "_id": "5pgA3PZAb8wsp59B",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.5pgA3PZAb8wsp59B",
+      "name": "Salas's Satellite Lab",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Chronicle</strong> · Avenida de Martiricos, office tower beside the Guadalmedina · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>Two leased floors in an office tower in Martiricos, beside the Guadalmedina and in the shadow of La Rosaleda. The mailbox reads “Somnia Biotech — Analysis Unit.” A reception desk shared with an insurance company and an English academy, keycard access control, and private servers in a refrigerated room. The doctor comes twice a week, always at night.</p>\n<h2>Who&#39;s There</h2>\n<p>@UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas}, Tuesdays and Fridays. A night watchman for the tower, Rafa, who does crossword puzzles: “Nobody goes up at this hour without a card, eh?” A @UUID[Actor.9iZfEE32ZgK1g9mi]{thug} who drives her in a black car and waits in the parking garage.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>The Compound A notebooks and, on a critical, the surgery schedule (the “Follow Salas” scene in Act 2).</li>\n<li>Getting in unseen: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"3\" data-label=\"Dexterity + Stealth\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth</a>.</li>\n<li>Disabling the server room alarm: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"3\" data-label=\"Intelligence + Technology\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>The tower&#39;s cameras, the keycard log, and the thug in the garage. If they&#39;re spotted, @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} visits Elías&#39;s apartment that night. +1 Danger on any total failure.</p>\n<h2>For the Storyteller</h2>\n<p>A night match at La Rosaleda floods the area with police and crowds: perfect cover or a disaster.</p>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "laboratorio-salas",
+          "tipo": "cronica"
+        }
+      }
+    },
+    {
+      "_id": "kPq5bFF40KlDLyjO",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.kPq5bFF40KlDLyjO",
+      "name": "Hospital Clínico Universitario",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Services</strong> · Campus de Teatinos s/n</p><h2>What It Is</h2>\n<p>The Hospital Clínico Virgen de la Victoria, on the Teatinos Campus: a huge concrete block with a 24-hour emergency room and a parking lot that&#39;s always full. Somnia is twenty minutes away by car, and it&#39;s no accident that the two know each other: a good share of the clinic&#39;s “volunteers” arrive on referral from the hospital&#39;s sleep disorder clinics, and more than one orderly gets paid to refer them.</p>\n<h2>Who&#39;s There</h2>\n<p>Orderlies, ER nurses, and Lucía Benítez, a third-year neurology resident, exhausted and honest: “Three of my patients signed up for that trial. None of them has come back for a follow-up.”</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>ER: treatment for Aggravated damage or wounds that can&#39;t be explained, in exchange for a medical report. Lying about how they happened: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.subterfuge\" data-dificultad=\"3\" data-label=\"Manipulation + Subterfuge\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Subterfuge</a>.</li>\n<li>Medical records of @UUID[Actor.62xFjZPXiec7OFTE]{sleepers} referred to Somnia: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"3\" data-label=\"Intelligence + Medicine\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>A gunshot wound or a severe burn forces the hospital to notify the police. A @UUID[Actor.nSObabU1QRNcyMnw]{ghoul} works as an orderly on the night shift. +1 Danger if a PC checks in under their real name.</p>\n<h2>For the Storyteller</h2>\n<p>A good setting for the Cleaner&#39;s Epilogue: the hallway of a public hospital, the dust hanging in the air, the Heralds.</p>\n"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "hospital-clinico",
+          "tipo": "servicios"
+        }
+      }
+    },
+    {
+      "_id": "10x4h3vmAfug0Ufl",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.10x4h3vmAfug0Ufl",
+      "name": "Provincial Police Headquarters (Policía Nacional)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Danger</strong> · Plaza de Manuel Azaña, 3</p><h2>What It Is</h2>\n<p>The Provincial Police Headquarters, on Plaza de Manuel Azaña: an institutional building with vans double-parked out front and the flag at the door. This is where people file complaints and renew their DNI and passports. For a cell of hunters, it&#39;s enemy territory: Elías already told them the police aren&#39;t an option.</p>\n<h2>Who&#39;s There</h2>\n<p>The officer at the door, and Sub-Inspector Gálvez of the Judicial Police, who has two missing Somnia patients on his desk and an order from above not to touch them: “This comes from way up, kid. I never saw you.”</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>Find out what complaints have been filed against the clinic and who shelved them: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.persuasion\" data-dificultad=\"3\" data-label=\"Manipulation + Persuasion\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Persuasion</a> with Gálvez.</li>\n<li>Learn whether the police are looking for any PC: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.streetwise\" data-dificultad=\"2\" data-label=\"Wits + Streetwise\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Streetwise</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>High. Somnia has contacts in the police: filing a report under a real name puts the Touchstone on a list. Walking in with a concealed weapon and having the metal detector catch it means a night in a holding cell. +1 Danger per visit.</p>\n<h2>For the Storyteller</h2>\n<p>Gálvez could be a future ally, if he survives his bosses.</p>\n"
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "comisaria-provincial",
+          "tipo": "peligro"
+        }
+      }
+    },
+    {
+      "_id": "kIBXorGN2R2oW4My",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.kIBXorGN2R2oW4My",
+      "name": "Perchel Gun Shop",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Shopping</strong> · Calle Hilera, El Perchel · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>An old-school gun shop in El Perchel: a display window with hunting knives, air rifles, and a sign reading “D and E Licenses — Processed Here.” It smells of gun oil and leather. In Spain you don’t buy a pistol over the counter: you need a license, an ownership certificate, and weeks of paperwork.</p>\n<h2>Who&#39;s There</h2>\n<p>Don Manuel Ortega, third-generation gunsmith, gray mustache and a sharp eye: “Without a license, the only things you’re leaving here with are a knife and some advice.”</p>\n<h2>What You Can Get</h2>\n<p>Hours: 10 a.m.–2 p.m. and 5–8:30 p.m., closed Sundays.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ECrwLZYDlZRuqKHd]{Hunting knives} and @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.cdeuZf80iKLfhZ5o]{machetes}: 1 Resource, no paperwork (adults only).</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Py5ozbh2UAqChiok]{Crossbow}: 2 Resources, with a national ID card.</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.GwXtVmxTMvt2GXhM]{Shotgun}: 2 Resources, requires an E license and an ownership certificate. @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.MssfRH2Ko2amj8Zw]{Hunting rifle}: 2 Resources, D license.</li>\n<li>Pepper spray, tactical flashlights, hunting vests: 1 Resource.</li>\n<li>Convincing Ortega to “hold” a shotgun for someone with a license: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.persuasion\" data-dificultad=\"4\" data-label=\"Manipulation + Persuasion\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Persuasion</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>A camera over the door and a sales log. Buying under a real name leaves a trail Somnia can look up. +1 Danger if anyone asks about silver ammunition.</p>\n<h2>For the Storyteller</h2>\n<p>Ortega hunts in the Serranía and tells stories about “wolves” that weren’t wolves. He knows more than he lets on.</p>\n"
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "armeria-perchel",
+          "tipo": "compras"
+        }
+      }
+    },
+    {
+      "_id": "jypJJmv0RQHRaXIS",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.jypJJmv0RQHRaXIS",
+      "name": "Velázquez Industrial Hardware",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Shopping</strong> · Avenida de Velázquez (Carretera de Cádiz) · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>A big hardware store on Avenida de Velázquez, with a warehouse in back, hand trucks, and a trade counter. It supplies the workshops and construction sites along the Carretera de Cádiz. They sell everything and ask nothing, as long as you pay.</p>\n<h2>Who&#39;s There</h2>\n<p>Encarni, the manager, efficient and in a hurry: “Invoice or receipt? I&#39;ve got a line.” Two young clerks restocking and a bricklayer always haggling over a price.</p>\n<h2>What You Can Get</h2>\n<p>Hours: 8 a.m.–2 p.m. and 4:30–8 p.m., Saturday mornings. No ID.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ZNBhG8seVR7fKwja]{Tire irons and pry bars}, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.cdeuZf80iKLfhZ5o]{machetes and hatchets}: Resources 1.</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Wb2JGFSZgDzJoTGc]{Woodcutter&#39;s axe} or @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.bMsapEWIOzFwTvbc]{sledgehammer}: Resources 2.</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.sCNBbRM2Du1IwT4T]{Chainsaw}: Resources 2.</li>\n<li>Blowtorch, gas canisters, and aerosol cans for a @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.iNS97xZcTegauGWe]{homemade flamethrower}: Resources 1.</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.OTQUuLhfGodusCKF]{Wooden stakes and a hammer}, chains, @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.9uIcOChKOVSuh3Nk]{sacks of rock salt}: no cost.</li>\n<li>Putting together something useful from the purchases: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.craft\" data-dificultad=\"2\" data-label=\"Intelligence + Craft\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Craft</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>Low. But a blowtorch, jerry cans, chains, and stakes in the same visit make for an odd shopping list: if Encarni remembers the face, so will the police. +1 Danger if they pay by card.</p>\n<h2>For the Storyteller</h2>\n<p>A quick, comic shopping scene that works as a breather before Act 3.</p>\n"
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "ferreteria-velazquez",
+          "tipo": "compras"
+        }
+      }
+    },
+    {
+      "_id": "6To8Yw00K4z0Y2ac",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.6To8Yw00K4z0Y2ac",
+      "name": "Alameda All-Night Pharmacy",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Services</strong> · Alameda Principal, at the corner of Calle Larios</p><h2>What It Is</h2>\n<p>The pharmacy on the Alameda Principal, at the mouth of Calle Larios, open 24 hours for generations. At night, customers are served through an armored window with a buzzer; the green cross blinks over a sidewalk full of tourists and delivery riders.</p>\n<h2>Who&#39;s There</h2>\n<p>Carmen Ruiz, the night-shift pharmacist, fiftyish, glasses perched on the tip of her nose: “I can&#39;t give you that without a prescription, sweetheart. I&#39;ll give you gauze and hydrogen peroxide, which is what you need.”</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>Full first-aid kit, bandages, saline, painkillers: no significant cost, no ID.</li>\n<li>Syringes, needles, and wound-care supplies: 1 Resource.</li>\n<li>Sedatives, strong antibiotics, or anticoagulants require a prescription. Getting them without one: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.subterfuge\" data-dificultad=\"3\" data-label=\"Manipulation + Subterfuge\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Subterfuge</a> or <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.charisma skills.medicine\" data-dificultad=\"3\" data-label=\"Charisma + Medicine\"><i class=\"fa-solid fa-dice-d10\"></i> Charisma + Medicine</a> if someone knows what they&#39;re talking about.</li>\n</ul>\n<h2>Risk</h2>\n<p>A camera over the window. Buying wound-care supplies in the small hours with blood on your clothes is exactly what Carmen remembers. +1 Danger if a wounded PC shows up in person.</p>\n<h2>For the Storyteller</h2>\n<p>One night, Carmen mentions a feverish regular who buys bandages every day: a @UUID[Actor.UpZ0DCdeSgMIlyXC]{loose Chimera}.</p>\n"
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "farmacia-guardia",
+          "tipo": "servicios"
+        }
+      }
+    },
+    {
+      "_id": "oRyUrlX9QmHYqC76",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.oRyUrlX9QmHYqC76",
+      "name": "English Cemetery",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Religion</strong> · Avenida de Pries, 1</p><h2>What It Is</h2>\n<p>The oldest Protestant cemetery in Spain, on Avenida de Pries, at the foot of Gibralfaro. Graves of sailors, consuls, and poets among cypresses, geraniums, and cats. It closes at dusk, but its walls are low on the hillside. Consecrated ground, though not Catholic: Sister Anunciación despises it.</p>\n<h2>Who&#39;s There</h2>\n<p>By day, Mr. Alan Hughes, a retired British volunteer who gives the guided tours: “Most of them died of fever, you know. Muchos de fiebre.” By night, cats and silence.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>A quiet place to meet, far from street cameras.</li>\n<li>Holy ground: spending the night here gives a believing PC +1 die on a Resolve + Occult roll the next day.</li>\n<li>Tracking down a nameless grave from nine years ago (someone buried something belonging to Elías&#39;s cell): <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.investigation\" data-dificultad=\"3\" data-label=\"Wits + Investigation\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Investigation</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>Climbing the wall at night is trespassing. The Policía Local patrol drives down the avenue every hour. +1 Danger if they&#39;re caught inside.</p>\n<h2>For the Storyteller</h2>\n<p>The ideal setting for Elías&#39;s funeral, if he dies in Act 3.</p>\n"
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "cementerio-ingles",
+          "tipo": "religion"
+        }
+      }
+    },
+    {
+      "_id": "ZBftBSLCqtzf3fsf",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.ZBftBSLCqtzf3fsf",
+      "name": "Gibralfaro Castle",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Investigation</strong> · Camino de Gibralfaro</p><h2>What It Is</h2>\n<p>The Nasrid fortress that crowns the hill above the Alcazaba. From its walls and the lookout along the path, all of Málaga lies in view: the port, La Malagueta, the old town, and, in the distance, the lights of Teatinos. The path up is steep, all stone and pine, and at night it is almost empty. It is the highest point in the city: perfect for watching, and for being seen.</p>\n<h2>Who&#39;s There</h2>\n<p>By day, tourists and Rocío, the ticket clerk, who closes right on time: “We close at eight, all right? Don&#39;t come complaining after.” By night, couples at the lookout and the odd jogger.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>Surveillance: with binoculars you can make out the rooftops of Calle Gaona and who goes into the convent. <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness</a>.</li>\n<li>A meeting point with exits along three different routes.</li>\n<li>Watching the sunrise: the eastern horizon is the first to light up. Knowing how many minutes are left until the sun comes up is no small thing.</li>\n</ul>\n<h2>Risk</h2>\n<p>Isolated at night: if a @UUID[Actor.yWZmWOJ2RbCdY4Dq]{vampire} follows them up here, no one hears a thing. The way down in the dark calls for <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.athletics\" data-dificultad=\"2\" data-label=\"Dexterity + Athletics\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Athletics</a> if they run. +1 Danger if they stay past midnight.</p>\n<h2>For the Storyteller</h2>\n<p>A quiet scene before Act 3: the cell looking out over the city, counting the hours until dawn.</p>\n"
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "gibralfaro",
+          "tipo": "investigacion"
+        }
+      }
+    },
+    {
+      "_id": "J6wP2jmHGVC6LMvH",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.J6wP2jmHGVC6LMvH",
+      "name": "Church of Santiago",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Religion</strong> · Calle Granada, 78</p><h2>What It Is</h2>\n<p>One of the oldest parishes in Málaga, on Calle Granada, with a brick Mudéjar tower and the font where Picasso was baptized. Inside: gilding, wax, and gloom. It closes to the public at night, but the parish priest lives next door and opens the side door to anyone who knocks with enough desperation.</p>\n<h2>Who&#39;s There</h2>\n<p>Father Ignacio Llamas, sixty-something, former missionary, insomniac: “I don&#39;t know what you&#39;re running from, son, but nothing&#39;s going to happen to you in here. Or so the boss says.” Doña Pura, the sacristan, who scolds him for opening up at all hours.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.6OkuLJdxFcV1qCkA]{Holy water}: free, with a smile. Filling bottles from the font on the sly: no roll, but Doña Pura is watching.</li>\n<li>One night of shelter in the sacristy: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.charisma skills.persuasion\" data-dificultad=\"2\" data-label=\"Charisma + Persuasion\"><i class=\"fa-solid fa-dice-d10\"></i> Charisma + Persuasion</a>.</li>\n<li>Parish archive: news of the convent on Calle Gaona and its prioress. <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.academics\" data-dificultad=\"3\" data-label=\"Intelligence + Academics\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Academics</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>Low. Calle Granada is full of people and shop cameras. +1 Danger if there&#39;s a fight inside: Father Ignacio will call the police.</p>\n<h2>For the Storyteller</h2>\n<p>Father Ignacio can hear in confession what the cell can&#39;t bring itself to say out loud to one another. A good scene for building Faith.</p>\n"
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "iglesia-santiago",
+          "tipo": "religion"
+        }
+      }
+    },
+    {
+      "_id": "biInG8ACyTapiOBN",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.biInG8ACyTapiOBN",
+      "name": "Atarazanas Market",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Shopping</strong> · Calle Atarazanas, 10</p><h2>What It Is</h2>\n<p>Málaga&#39;s central market, housed in an old Nasrid shipyard with its horseshoe arch and an enormous stained-glass window. Fish, meat, spices, olives, and noise. It opens in the morning, and by one o&#39;clock they&#39;re already hosing down the floor. All around it, breakfast bars and shops selling a bit of everything.</p>\n<h2>Who&#39;s There</h2>\n<p>Pepe “the Butcher,” stall 14, hands like shovels and a dark sense of humor: “Pig&#39;s blood? For blood sausage, I&#39;ll give it to you. For the other thing, I don&#39;t want to know.” Tourists snapping photos of the boquerones.</p>\n<h2>What You Can Get</h2>\n<p>Hours: Monday to Saturday, 8 a.m.–2 p.m.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ECrwLZYDlZRuqKHd]{Butcher&#39;s knives} and hooks: 1 Resource, no ID needed.</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.9uIcOChKOVSuh3Nk]{Coarse salt} by the sack, garlic, spices: no cost.</li>\n<li>Fresh animal blood (for bait or to fool a @UUID[Actor.nSObabU1QRNcyMnw]{ghoul}): a favor from Pepe. <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.charisma skills.streetwise\" data-dificultad=\"2\" data-label=\"Charisma + Streetwise\"><i class=\"fa-solid fa-dice-d10\"></i> Charisma + Streetwise</a>.</li>\n<li>Information on the port and downtown: the wholesalers know everything.</li>\n</ul>\n<h2>Risk</h2>\n<p>Lots of cameras and lots of eyes, but nobody looks at anybody. Minimal: +1 Danger only if a fight breaks out in the market.</p>\n<h2>For the Storyteller</h2>\n<p>A discharged @UUID[Actor.62xFjZPXiec7OFTE]{Sleeper} works unloading crates at the back door: the “The Discharged Sleeper” scene in Act 2.</p>\n"
+      },
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "atarazanas",
+          "tipo": "compras"
+        }
+      }
+    },
+    {
+      "_id": "paaJdEG9XB9z5X2N",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.paaJdEG9XB9z5X2N",
+      "name": "Municipal Archive",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Investigation</strong> · Alameda Principal, 23</p><h2>What It Is</h2>\n<p>The Municipal Archive of Málaga, in a small palace on the Alameda Principal: marble stairs, a reading room with green desk lamps, bundled files, historical maps, and the newspaper archive on microfilm. Quiet, air-conditioned, with public Wi-Fi: the best place in the city to dig without leaving searches on your own cell phone.</p>\n<h2>Who&#39;s There</h2>\n<p>Begoña Cifuentes, archivist, meticulous and curious: “For the building file I need your DNI and the reason for the request. ‘Curiosity’ doesn&#39;t cut it, okay?”</p>\n<h2>What You Can Get</h2>\n<p>Hours: Monday to Friday, mornings. DNI required to request files.</p>\n<ul>\n<li>History of the convent on Calle Gaona, its seizure in the disentailment, and the foundation that bought it: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.academics\" data-dificultad=\"3\" data-label=\"Intelligence + Academics\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Academics</a>.</li>\n<li>Building permits for Somnia and for the “restoration” of the convent, with the names of the backers: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.finance\" data-dificultad=\"3\" data-label=\"Intelligence + Finance\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Finance</a>.</li>\n<li>Newspapers from nine years ago: four Huelin residents vanished the same night, “a settling of scores,” according to the paper. <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.investigation\" data-dificultad=\"2\" data-label=\"Resolve + Investigation\"><i class=\"fa-solid fa-dice-d10\"></i> Resolve + Investigation</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>The DNI gets logged. If someone requests the same files as the Somnia foundation, Begoña mentions it. +1 Danger if they request the convent file under their real name.</p>\n<h2>For the Storyteller</h2>\n<p>A loan slip reveals that Dr. Salas consulted the same plans a year ago.</p>\n"
+      },
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "archivo-municipal",
+          "tipo": "investigacion"
+        }
+      }
+    },
+    {
+      "_id": "5DECGf999anMY4HG",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.5DECGf999anMY4HG",
+      "name": "Muelle Uno and the Port",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Shopping</strong> · Muelle Uno, Paseo del Parque</p><h2>What It Is</h2>\n<p>The port&#39;s shopping promenade, beside the white pergola of the Palmeral de las Sorpresas, with shops, café terraces, and the Pompidou Cube. To the north, the Paseo del Parque and its giant ficus trees. Beyond the fences, the real port: containers, cranes, ferries to Melilla, and cruise ships. At night, the promenade empties out and the cargo docks keep working.</p>\n<h2>Who&#39;s There</h2>\n<p>Joaquín, a longshoreman and small-time smuggler who sells whatever “falls off” the containers: “There&#39;s nothing here, okay? And if there is, it costs double.” A marine supply shop in the marina, and bored private security guards.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.OJh3OkqAWt9hopa1]{Hand flares and a flare gun} at the marine supply shop: 1 Resource, no license.</li>\n<li>From Joaquín, on the black market: @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.C9FmdnppITizz2QD]{heavy pistol} (2 Resources), @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.u0aSGOOp7pCJDisy]{Taser} (1 Resource, banned in Spain), @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.BtuHnLgSb58HsLc6]{incendiary ammunition} (3 Resources). Earning his trust: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.streetwise\" data-dificultad=\"3\" data-label=\"Manipulation + Streetwise\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Streetwise</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>The Guardia Civil and port security patrol the cargo docks. Getting caught with a contraband weapon means prison. +1 Danger for each black-market purchase.</p>\n<h2>For the Storyteller</h2>\n<p>Joaquín also sells to Somnia. If the cell pays him well, he can tell them which crates the clinic receives.</p>\n"
+      },
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "muelle-uno",
+          "tipo": "compras"
+        }
+      }
+    },
+    {
+      "_id": "rO9TxQCGNXGO5MqJ",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.rO9TxQCGNXGO5MqJ",
+      "name": "La Malagueta Beach",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Danger</strong> · Paseo Marítimo Pablo Ruiz Picasso</p><h2>What It Is</h2>\n<p>The city beach a stone&#39;s throw from downtown, between the port and the tall buildings along the seafront promenade. By day, towels and beach bars grilling espetos. By night, dark sand, the Farola&#39;s light turning, and the murmur of the sea drowning out any scream. The giant “Malagueta” letters are a meeting point well into the small hours.</p>\n<h2>Who&#39;s There</h2>\n<p>Late-night tourists, a guy selling cans of beer who comes and goes, and Sebas, the watchman at the El Espeto beach bar, who sleeps in a hammock: “I haven&#39;t seen anything, same as always.”</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>An open space, with no roofs or shadows to hide in: if you have to negotiate with someone dangerous, here you&#39;ll see them coming.</li>\n<li>Watch the sunrise over the sea: the sun comes up dead ahead.</li>\n<li>Keep watch on the port: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>At night, the beach is the territory of the @UUID[Actor.UpZ0DCdeSgMIlyXC]{loose Chimera}: it sleeps under the boardwalks, hungry. The Policía Local sweeps the sand for street drinking parties. +1 Danger if they&#39;re still on the sand after 2 a.m.</p>\n<h2>For the Storyteller</h2>\n<p>The setting for the first encounter with a Chimera: a feverish man standing waist-deep in the water, at night, in October.</p>\n"
+      },
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "malagueta",
+          "tipo": "peligro"
+        }
+      }
+    },
+    {
+      "_id": "pv4EdjdoMhyMhbPi",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.pv4EdjdoMhyMhbPi",
+      "name": "Hostal Andalucía and Call Shop",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Safehouse</strong> · Explanada de la Estación, across from María Zambrano · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>A one-star hostal across from María Zambrano station, above a call shop with phone booths, money transfers, and secondhand cell phones. Rooms with a sink, thin curtains, and a noisy fan. Payment is cash, by the night. From the door, the station (AVE, commuter rail, airport buses) is two minutes away.</p>\n<h2>Who&#39;s There</h2>\n<p>Doña Concha, the owner, who smokes at the front desk: “We don&#39;t ask questions here, sweetheart, but you pay up front.” Downstairs, Karim, the call-shop guy, who unlocks cell phones and writes nothing down.</p>\n<h2>What You Can Get</h2>\n<ul>\n<li>A room, no questions asked: 1 Resource per week. They ask for a DNI; handing over a fake one or “forgetting” it: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.manipulation skills.subterfuge\" data-dificultad=\"2\" data-label=\"Manipulation + Subterfuge\"><i class=\"fa-solid fa-dice-d10\"></i> Manipulation + Subterfuge</a>.</li>\n<li>Burner cell phones with prepaid SIM cards: 1 Resource for three. In Spain a SIM card requires a DNI; Karim has “a few already registered.”</li>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Us4TeIQ579i0taLv]{Secondhand recorders and cameras}: 1 Resource.</li>\n<li>Escape route: a train or bus to another city in minutes.</li>\n</ul>\n<h2>Risk</h2>\n<p>The station is full of cameras and police. The hostal isn&#39;t. +1 Danger if a PC uses their real DNI at the front desk.</p>\n<h2>For the Storyteller</h2>\n<p>A perfect hideout for a Touchstone while the Vigil lasts.</p>\n"
+      },
+      "sort": 1900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "hostal-perchel",
+          "tipo": "refugio"
+        }
+      }
+    },
+    {
+      "_id": "PmYmKo8M1WM3kLps",
+      "_key": "!journal.pages!9ypDcVGaJFr0RcLE.PmYmKo8M1WM3kLps",
+      "name": "Hermanos Ruiz Scrapyard",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"dvv-ficha-poi\"><strong>Shopping</strong> · Backstreet off the Carretera de Cádiz, toward La Misericordia · <em>fictional location of the chronicle</em></p><h2>What It Is</h2>\n<p>A scrapyard and junk dealer at the end of a street of auto shops, near La Misericordia, west of the Carretera de Cádiz. Stacks of crushed cars, a chained dog, a rusted crane, and a sheet-metal gate with a padlock. They sell loose parts and cars “for parts” that sometimes start.</p>\n<h2>Who&#39;s There</h2>\n<p>The Ruiz brothers: Juanma, who does the haggling, and Chico, who doesn&#39;t talk and fixes engines. “Everything here&#39;s paid in cash, pal, and whatever&#39;s not in the book doesn&#39;t exist.”</p>\n<h2>What You Can Get</h2>\n<p>Hours: 9 a.m.–2 p.m. and 4–7 p.m., closed Sundays. No ID required.</p>\n<ul>\n<li>@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ZNBhG8seVR7fKwja]{Tire irons, bars, and chains}: free.</li>\n<li>Jerry cans of diesel and bottles for @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.b0pm2CJKnZing6RL]{Molotovs}: 1 Resource.</li>\n<li>An old car with papers not quite in order, for one night: 2 Resources. Getting it to start when it counts: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.drive\" data-dificultad=\"2\" data-label=\"Intelligence + Drive\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Drive</a>.</li>\n<li>Sheet metal and parts to armor something or build an Artifact: <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.craft\" data-dificultad=\"3\" data-label=\"Dexterity + Craft\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Craft</a>.</li>\n</ul>\n<h2>Risk</h2>\n<p>Low, unless the car turns up at a checkpoint. The Guardia Civil inspects the scrapyard every so often over catalytic converter thefts. +1 Danger if the “borrowed” car gets caught on camera near Somnia.</p>\n<h2>For the Storyteller</h2>\n<p>Nine years ago, Chico found a burned-out car with symbols painted on the hood. He still has it.</p>\n"
+      },
+      "sort": 2000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "poi",
+          "poi": "desguace-cadiz",
+          "tipo": "compras"
+        }
+      }
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "PlePzQhBrf4UrhII",
+  "_key": "!items!PlePzQhBrf4UrhII",
+  "name": "Interrogation Window",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "OfRFmL1eZGRDgg7u",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Inhibitor.</em></p><p>If the Inhibitor took effect, the cocktail loosens more than the fury: the Enlightened can ask a single question that the creature answers truthfully. What the creature does with its moment of lucidity is up to it.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-inhibidor",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-ilu-inhibidor",
+      "camino": "iluminado",
+      "mejora": "ventana-de-interrogacion",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

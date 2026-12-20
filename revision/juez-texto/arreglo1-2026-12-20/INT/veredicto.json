@@ -1,0 +1,574 @@
+{
+  "unidad": "INT",
+  "jueces": 2,
+  "criterios": {
+    "mesa": 4.0,
+    "agencia": 4.0,
+    "voz": 4.0,
+    "tono": 4.0,
+    "ritmo": 3.0,
+    "coherencia": 3.5
+  },
+  "nota": 7.19,
+  "notas_por_juez": [
+    7.38,
+    7.0
+  ],
+  "spread": 0.38,
+  "pasa": true,
+  "motivos": [],
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        43,
+        43
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La puerta de Fe no le da al Narrador nada para contar. «Elías le cuenta cómo fue: la noche en que las voces le hablaron, los ojos que se le abrieron, el silencio después» son tres etiquetas, no una escena. Tampoco se sabe qué cuenta «escuchar sin interrumpir hasta el final» ni qué es «apurar». El momento que da la baliza de Fe y funda el camino de los Despertados queda para improvisar, y puede contradecir lo que se diga en el Acto 2 y el 3 (Segunda Vista, Bordes que callaron).",
+        "La Puerta de los Despertados (Fe) depende de que el Narrador cuente cómo fue la noche de los Heraldos, y la página sólo da una frase: «la noche en que las voces le hablaron, los ojos que se le abrieron, el silencio después». Es la única de las tres puertas sin contenido propio: el cuaderno tiene tirada y resultado, los viales tienen reglas, ésta tiene que improvisarse. El Narrador no sabe qué decían las voces, ni qué sintió, ni qué pasó con el silencio."
+      ],
+      "arreglo": [
+        "Agregar 4 o 5 líneas con lo que cuenta Elías, en su voz y con detalles concretos: qué decían las voces, qué vio cuando se le abrieron los ojos (la Segunda Vista del canon), cuándo se callaron y qué le dejó. Dar un criterio de baliza (por ejemplo: sin tirada, la baliza se gana si el PJ no corta el relato ni cambia de tema) y qué hace Elías si lo apuran (la frase «Otro día», más cuándo vuelve a tocar el tema).",
+        "Escribir tres o cuatro líneas de lo que Elías cuenta, en su voz (qué le dijeron, el momento en que mató a su célula sin darse cuenta de que lo estaban preparando, cuántos días pasaron hasta que se callaron) y una frase para el Narrador que diga qué no cuenta (el número de Heraldos, quién es el que los envía)."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        65,
+        65
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La escena que debería poner nombres al costo humano está vacía: «Elías nombra a sus cuatro amigos uno por uno, Mara la última, y cuenta cómo murió cada uno en la cripta. Los nombres de los otros tres los elegís vos». El Narrador tiene que inventar tres nombres, cuatro muertes y la geografía de la cripta, justo la escena que «hace entender la regla del amanecer» y que se tiene que cerrar con el Acto 3. Lo que invente puede pisar al canon (la mochila de Mara en el osario).",
+        "«Elías nombra a sus cuatro amigos uno por uno, Mara la última, y cuenta cómo murió cada uno en la cripta. Los nombres de los otros tres los elegís vos.» Es la escena con más peso del piso y el Narrador tiene que inventar tres nombres y cuatro muertes en vivo; además la guía pide que el costo humano tenga nombre y aquí lo deja en blanco."
+      ],
+      "arreglo": [
+        "Fijar en el canon los tres nombres (de Málaga) y dar una línea por cada muerte, siempre ligada a la regla del amanecer (a quién lo agarró el sol o la falta de luz, quién se quedó atrás, cómo murió Mara con el aparato). Dejar para el Narrador sólo el color. La página y el monólogo (línea 34, «mis cuatro amigos») ganan peso con los nombres.",
+        "Fijar en el canon los tres nombres (de Málaga, como pide la página) y una línea de cómo murió cada uno ligada a la regla del amanecer (el que se quedó atrás para cerrar la puerta y no vio el sol; el que corrió hacia la calle equivocada, etc.). Que Mara muera de una manera ligada al cuaderno. Anotarlo en canon.md antes de cargarlo."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        39,
+        39
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "Con un crítico en el corcho aparece «una foto reciente de la Dra. Salas entrando a su laboratorio satélite, la semilla de 'Seguir a Salas'». Pero el Interludio dice (línea 36) que Elías «no sabe nada de la Dra. Salas más allá de su cara en el corcho». O alguien le sacó esa foto y Elías sabe que va al laboratorio, o la foto no puede estar. Y la semilla de la escena clave del Acto 2 queda encerrada tras un crítico: si no sale, el Narrador no tiene en esta unidad cómo plantarla.",
+        "Con un crítico en el corcho encuentran «una foto reciente de la Dra. Salas entrando a su laboratorio satélite», pero el Interludio dice que Elías «No sabe nada de la Dra. Salas más allá de su cara en el corcho». Nueve años de vigilancia y una foto reciente de ella entrando a un laboratorio es saber algo. También sobra que Elías no sepa si lo tiene a la vista."
+      ],
+      "arreglo": [
+        "Decidir quién sacó la foto (Elías, con la rutina de los martes y viernes; o Mara hace años, y la foto es de otra época) y cambiar la línea 36 en consecuencia. Si Elías la tiene, la semilla sale con éxito normal y el crítico agrega el dato extra (el matón al volante, la hora). Si no la tiene, sacar la foto y plantar la semilla con otro recurso.",
+        "Elegir una. O el Interludio dice que Elías la fotografió una vez entrando al laboratorio sin saber qué había adentro («sabe adónde va, no qué hace»), o la foto del corcho es una foto de la Dra. Salas saliendo de Somnia en coche, sin dirección, y la semilla de «Seguir a Salas» es la matrícula."
+      ]
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        23,
+        24
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "La noche es un tramo plano: «dos o tres escenas cortas, una por jugador que quiera, y pasá a la Pregunta cuando la mesa se quede sin preguntas o cuando alguien bostece». Nada ocurre por sí mismo. La Plaza ya trae el suceso que falta (a las seis, antes de que aclare, Elías baja al bar de Paco entre los matones y vuelve con el diario; Pepa lo menciona en C1), pero el Interludio nunca lo usa ni dice qué hacen los PJ solos en el piso. Es el único momento del Interludio en que la amenaza de afuera podría tocar la escena.",
+        "«La noche en el piso» es una lista de cosas para tocar y ningún acontecimiento: nada sube la tensión entre el monólogo y el amanecer. Con una mesa tímida o cansada, el tramo se arrastra y la Pregunta llega sin carga. La amenaza existe (el sedán), pero no se mueve."
+      ],
+      "arreglo": [
+        "Poner un único suceso fijo de la noche, el de las seis: Elías les pide que no se asomen, baja, y desde la ventana se ve cómo pasa junto al sedán sin mirarlo y vuelve con el diario y el pan. Que el Narrador pueda correr ahí la tirada de Consciencia sobre los matones o que un PJ lo acompañe, y que ese regreso marque el comienzo de la Pregunta (la luz en la persiana). Da escalada y deja el tiempo marcado.",
+        "Agregar uno o dos eventos que el Narrador pueda sacar si la mesa se calma: el sedán apaga las luces y alguien baja y mira la ventana; un vecino sube a golpear («¿quién anda ahí?»); la vecina Pepa toca el timbre a las cuatro; Elías se despierta gritando. Que sea opcional y marque el reloj de la noche."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        75,
+        75
+      ],
+      "jueces": [
+        "j1",
+        "j2"
+      ],
+      "acordado": true,
+      "descripcion": [
+        "«La toalla que tapa el espejo esconde una costumbre: Elías revisa con él, cada noche, si hay 'algo' detrás de él en la habitación (@item{espejo-camara-grabadora|espejo}).» Se lee dos veces para entenderla. No dice qué busca (¿los Heraldos?, ¿otros Despertados?, ¿un vampiro que no se refleja?), por qué la toalla, ni qué pasa si alguien la saca (la línea 79 sólo habla de las pupilas). El enlace de ítem sugiere una cámara-grabadora y no un espejo, y el Narrador no sabe si importa para el juego.",
+        "«La toalla que tapa el espejo esconde una costumbre: Elías revisa con él, cada noche, si hay «algo» detrás de él en la habitación (@item{espejo-camara-grabadora|espejo}).» La frase tiene dos «él» que no se distinguen y el enlace a un objeto del Arsenal (espejo-cámara-grabadora) no se explica: no se sabe si el espejo es una herramienta, si muestra algo, si un PJ puede llevárselo ni qué pasa si lo destapan. Y el Narrador no sabe qué ve la mesa."
+      ],
+      "arreglo": [
+        "Reescribir en dos frases: qué revisa Elías y qué cree que podría ver (según el canon: la Segunda Vista que le queda), y qué ve un PJ que la saca. Si el ítem es de otro uso (el Arsenal), explicarlo; si no, quitar el enlace o dejar sólo el espejo con su dato.",
+        "Decir qué hace: por ejemplo, «Elías mira por el espejo los rincones del cuarto antes de dormir, porque cree que las voces volvieron a veces por ahí; el espejo es una cámara/grabadora de mano que él pegó al revés» o lo que corresponda a la ficha. Partir la frase en dos y decir si hay tirada o consecuencia al sacar la toalla."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        23,
+        24
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La noche no prevé las salidas más probables de la mesa. Ningún «¿Y si…?»: ¿y si un PJ quiere llamar o ir a ver a su familia esta noche (su Piedra de Toque, lo que más moviliza al jugador)? ¿Y si quieren irse antes del amanecer? ¿Y si no le creen y deciden ir a la policía pese a la regla? ¿Y si atacan o roban a Elías? El texto sólo cubre que alguien se niegue a entregar el celular (línea 19) y el «no» de la Pregunta (línea 59). Con esto el Narrador improvisa lo más importante del interludio justo antes de que empiece la presión de Somnia."
+      ],
+      "arreglo": [
+        "Agregar dos o tres «¿Y si…?» en negrita, cortos: (1) quieren avisar o ir a ver a un familiar: Elías no los retiene pero les pone el costo (el sedán los sigue, +1 Peligro, y la presión de «Después» sobre esa Piedra llega primero a ese PJ); (2) la policía: qué pasa si lo intentan y qué le sale a Elías; (3) se van de madrugada: la puerta queda sin retener y se cuenta como el «no» de la línea 59."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        11,
+        24
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Se les dice a los PJ que están en la lista de Somnia y que Somnia sabe dónde vive cada uno («Tiene las fichas de empleado de los cuatro»), pero la página no prevé la reacción más probable de la mesa esa misma noche: querer salir a avisar a la Piedra de Toque, llamar a casa o ir a buscar a alguien. Elías les prohíbe el teléfono y la página no dice qué hace él, qué pasa si un PJ sale y qué da la plaza (el sedán, los matones)."
+      ],
+      "arreglo": [
+        "Agregar un «¿Y si…?» en «La noche en el piso»: si un PJ quiere ir a ver a su familia, Elías no lo retiene pero le dice qué va a encontrar; si sale, el sedán lo sigue y cuenta como +1 Peligro (o la presión de «Después» llega antes y a él); si quiere avisar de otra forma, Elías le ofrece ir con él a la hora en que baja al bar. Que la salida tenga consecuencia y no sea un no."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        51,
+        71
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La caja de la Pregunta dice «Afuera arranca un motor y se va» al amanecer; «Después» manda a los que se quedaron a salir a la plaza y ver «el sedán en doble fila frente al portal. No se esconde». Además la ficha de la plaza dice que los matones están de noche y que de día sólo hay jubilados y Paco."
+      ],
+      "arreglo": [
+        "Unificar. Si el motor que se va es el sedán, «Después» tiene que decir que lo que ven es otro (una camioneta de reparto, un coche gris con una cara conocida) o que el sedán vuelve a media mañana. O sacar el motor de la caja y dejar que el sedán esté cuando salgan."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        63,
+        65
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "En el estante del ropero hay dos bengalas «de la misma tanda» que le quemó la cara a Marcos, un recurso decisivo para el Acto 3, y la página no dice si Elías las da, las presta o si tomarlas a escondidas cuenta como el «revolver» que lo vuelve violento. La tirada de Latrocinio sólo cubre encontrar la caja de zapatos sin desordenar, no el estante alto; el fallo «algo queda fuera de lugar y Elías lo va a notar» no dice cuándo ni qué cambia."
+      ],
+      "arreglo": [
+        "Agregar: Elías se las da si se las piden con la Pregunta contestada («Para el que baje»); si las toman sin avisar y fallan el Latrocinio, la violencia de Elías es la consecuencia y +1 Peligro o la pérdida de confianza no es necesaria. Dar la tirada del estante y decir cuándo lo nota (al amanecer, cuando cuenta las cajas)."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/huelin-plaza.md",
+      "lineas": [
+        16,
+        18
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La ficha dice que Elías baja a las seis al bar de Paco antes de que aclare, y el canon también; pero el Interludio no dice qué hace él esa primera mañana con cuatro huidos en el piso y un sedán en la plaza. Tampoco dice si la salida de las seis ocurre antes de la Pregunta (al amanecer) o después. Y la regla del +1 Peligro «la primera vez que un PJ entra o sale del portal a la vista del sedán» no aclara si la llegada de esa madrugada ya cuenta."
+      ],
+      "arreglo": [
+        "Una línea en el Interludio: la primera mañana Elías sale como siempre y vuelve con el diario (pan, leche y un diario para cuatro), o se queda por primera vez en nueve años (señal para la mesa). Y en la plaza: la llegada con Elías no cuenta; cuenta la primera salida."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "B",
+      "archivo": "content/cronica/03-interludio-monologo-de-elias.md",
+      "lineas": [
+        14,
+        14
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Narrador lee tres cajas seguidas con la misma imagen. C2: «Tres cerrojos, uno después del otro, y un pasador oxidado». C3: «un corcho reventado de fotos, recortes de diarios, planos manchados de café y kilómetros de hilo rojo que unen caras con fechas… Huele a tabaco negro y a humedad». Handout: «Elías traba la puerta con tres cerrojos, corre un pasador oxidado… Adentro huele a tabaco negro y a humedad. Una pared entera es un corcho: fotos, recortes de diarios de Málaga, planos con manchas de café, hilo rojo que une caras con fechas». La segunda lectura suena a eco. Además el handout hace que Elías vaya a buscar las tazas y el termo cuando el Interludio ya lo puso a poner la pava (línea 21)."
+      ],
+      "arreglo": [
+        "Dejar el corcho y el olor sólo en la caja de C3 y empezar el handout directamente en las tazas y el termo, o en «Elías no los mira enseguida». Sacar del handout la puerta, el pasador y el corcho, que la mesa ya oyó en C2 y C3. Si se quiere conservar un detalle propio del handout, que sea el sol que dejó azules las fotos de hace nueve años."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        16,
+        28
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La línea del umbral se contradice entre salas y con su propia tirada. C1: Marcos «sube por esta escalera esa misma noche y se detiene en el umbral». C2: se detiene sólo si la sal aguanta («con un éxito, la sal aguanta»), y si no, «la línea se rompe». Además la tirada es dif. 2 pero el texto da el resultado «con un éxito», y no dice si basta uno de los PJ que rezan o si hay que sumar éxitos. El Narrador decide en vivo, delante de la mesa, si Marcos entra o no."
+      ],
+      "arreglo": [
+        "En C1 decir sólo «sube por esta escalera y se enfrenta con la Custodia (ver C2)». En C2 aclarar la regla: una tirada colectiva (cada PJ que reza tira; si el total llega a 2 éxitos, aguanta) o una por PJ con «basta un éxito», y qué pasa en cada caso."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/sectores/huelin-plaza.md",
+      "lineas": [
+        18,
+        18
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«La primera vez que un PJ entra o sale del portal a la vista del sedán, +1 Peligro.» Pero el Interludio empieza justo con esa entrada (los PJ suben al piso de Elías, o tocan el timbre con el papel) y ni la Plaza ni la crónica dicen si esa primera entrada ya está pagada o no. La tirada de Sigilo para entrar «sin que lo noten» se plantea como si hubiera elección, pero en la llegada con Elías el Acto 1 ya dice que el sedán los siguió dos calles. El Narrador tiene que decidir en el primer minuto del Interludio si suma Peligro."
+      ],
+      "arreglo": [
+        "Aclarar en la Plaza o en «El refugio»: la llegada del Acto 1 no cuenta (Somnia ya los siguió); el +1 Peligro es por la primera salida a la plaza a la vista del sedán o la primera entrada de quien no vino con Elías. Si es el caso, decirlo en la línea 18 y en la 17 del Interludio."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        23,
+        36
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Las cajas de C2 y C3 y la del monólogo, que el Narrador lee una tras otra, repiten las mismas imágenes: «Tres cerrojos… un pasador oxidado» (C2) y «Elías traba la puerta con tres cerrojos, corre un pasador oxidado» (monólogo); «corcho reventado de fotos, recortes de diarios, planos manchados de café y kilómetros de hilo rojo» (C3) y «Una pared entera es un corcho: fotos, recortes de diarios de Málaga, planos con manchas de café, hilo rojo» (monólogo); tabaco negro, humedad y tazas cachadas en las dos."
+      ],
+      "arreglo": [
+        "Dejar que la caja de C3 describa el living y que el monólogo arranque en acción («Elías va hasta la cocina…») sin volver a presentar el corcho, los cerrojos ni el olor. Si el corcho necesita su toque propio, que sea sólo el dato nuevo: las fotos azules por el sol."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        21,
+        21
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La página dice «leé el handout El monólogo de Elías. Dejá que lo interrumpan: si alguien pregunta, Elías contesta corto y sigue». El handout es un solo bloque de unas 550 palabras con indicaciones de escena («Levanta un dedo», «Señala con la pera hacia la cocina», «Se levanta despacio») pensadas para leerse de corrido. El Narrador no sabe dónde cortar ni cómo retomar."
+      ],
+      "arreglo": [
+        "Partir el monólogo en tres o cuatro tramos (las tres reglas, el cuaderno y los viales, los Heraldos, la ventana) con una línea de Narrador entre ellos («Si hablan, contestá corto y retomá en…»). O decidir que se lee entero y quitar «Dejá que lo interrumpan»."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        53,
+        53
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El párrafo «Qué pasa» de C4 mezcla en cinco oraciones el consejo al Narrador («No ofrezcas los viales»), la regla de balizas (+2 Carne), la tirada de la fiebre con sus dos resultados, el efecto permanente (+1 dado a oído, heridas dobles) y un «cuenta como noche de descanso» sin definir. Es lo que el Narrador más va a necesitar buscar en vivo (alguien dice «me inyecto»)."
+      ],
+      "arreglo": [
+        "Poner las reglas de inyectarse en una lista corta: quién, baliza, tirada, éxito, fallo, efecto permanente. Dejar la prosa para el consejo («no los ofrezcas»). Definir qué es «noche de descanso» o quitarlo."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        71,
+        71
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Los que se quedaron en el piso salen a la plaza y ven el sedán en doble fila frente al portal» a la mañana siguiente. La Plaza (línea 16) pone a los matones en el auto sólo «de noche» y dice que «de día» hay jubilados y Paco. El Narrador no sabe si el sedán está de día."
+      ],
+      "arreglo": [
+        "En «Quién anda» agregar «De día, el sedán sigue en doble fila, y en los dos primeros días nadie lo mueve». O cambiar la línea 71 del Interludio a «el sedán sigue ahí»."
+      ]
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        14,
+        18
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Dos cosas sin pago. La tirada de Consciencia por el pelo pegado con saliva sólo da color (y el crítico, una línea de sal que ya se ve en C2), no cambia nada del juego. Y Pepa cuenta que «unos señores de traje preguntaron por Elías hace años»: no se dice quiénes eran, así que el Narrador improvisa si fue Somnia y desde cuándo lo vigilan."
+      ],
+      "arreglo": [
+        "Dar al pelo un uso: quien lo ve sabe que Elías sabría si alguien entró (ayuda en la regla de revolver C5). Responder lo de los señores de traje en una línea (Somnia, hace seis años, y Elías cambió de piso)."
+      ]
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        14,
+        14
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "C1 describe «El descanso compartido de un edificio de los sesenta» y la ficha de la plaza dice «Bloques obreros de los setenta». Es el mismo edificio."
+      ],
+      "arreglo": [
+        "Elegir una década (setenta, que va con los bloques obreros) y corregir las dos."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        53,
+        53
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«Con fallo, sufre 2 de daño superficial a la Salud y al día siguiente no puede hacer nada (cuenta como noche de descanso).» La paréntesis no se entiende (¿descansa por la noche o pierde el día?). Y no dice qué pasa si ese PJ está en la Pregunta del amanecer con fiebre, ni qué pasa con el Acto 2 si la mesa dice que sí y alguien está fuera de combate."
+      ],
+      "arreglo": [
+        "Reescribir: «al día siguiente no puede actuar (pierde la jornada)». Agregar una línea en el Interludio, §4: si alguien se inyectó, participa en la Pregunta sin tirar y el Acto 2 empieza para él una jornada después."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        17,
+        19
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La llegada está dicha tres veces (Interludio §1, C1 «Qué pasa», C2 «Qué pasa»): «los hace subir rápido y en silencio», «no quiere que la vecina les vea las caras», el timbre sin respuesta, los celulares «con el chip y la batería afuera». Cada texto con ligeras diferencias de palabras. Hay que leer tres páginas para correr un minuto de escena."
+      ],
+      "arreglo": [
+        "Dejar la llegada completa en el Interludio y que C1 y C2 se queden con lo que se puede tocar (el pelo, la sal, el kit molotov, la Custodia). O al revés: que el Interludio diga «llegada: ver C1 y C2» y no la repita."
+      ]
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        36,
+        36
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "«kilómetros de hilo rojo que unen caras con fechas» es el cliché del investigador obsesivo y se repite casi igual en el handout (línea 14 de ese archivo). El detalle propio de la casa (las fotos que el sol dejó azules) está en el handout y no en la sala."
+      ],
+      "arreglo": [
+        "Cambiar el hilo por algo específico (una sola foto con tres chinchetas, las fechas anotadas con tres tintas distintas) y llevar la imagen de las fotos azules a la caja de C3."
+      ]
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        48,
+        48
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Varias cajas de interior terminan en una descripción o en un símil y no en algo que invite a actuar: C4 «una heladera vieja zumba como un animal dormido», C6 «Gotea una canilla, a ritmo de reloj», C2 el crucifijo. El símil de la heladera además es el único adjetivo de relleno en una página que se apoya en detalles."
+      ],
+      "arreglo": [
+        "Cerrar cada caja con un movimiento o un sonido que se pueda tocar: la heladera que se apaga de golpe y vuelve a arrancar; el goteo que se corta cuando alguien se acerca al espejo. No cambiar más."
+      ]
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        42,
+        42
+      ],
+      "jueces": [
+        "j1"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "La puerta del Taller da una baliza y nada más: «es un detector a medio armar, con las medidas tomadas en la cripta». No dice si el PJ puede usarlo, qué le falta ni si cada PJ gana la baliza una vez o cada vez que estudia (sólo el fallo dice «se puede volver a intentar otra noche»). Las otras dos puertas dan al menos un efecto de juego."
+      ],
+      "arreglo": [
+        "Agregar: «Una vez por PJ». Y una línea de qué queda en la mesa (una pista que el Acto 2 retoma, o la pieza que falta para terminarlo)."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        26,
+        26
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "C2 guarda «un bidón de nafta»; en el Acto 1 Elías usa un bidón de gasoil. Es un detalle, pero el combustible es lo que le da fuego a la línea en el muelle, y el kit de molotov con nafta es lo que se usa contra Marcos."
+      ],
+      "arreglo": [
+        "Unificar: gasoil en el bidón y nafta en las botellas, o decir que hay dos bidones. El Narrador debería poder decir qué es cada cosa."
+      ]
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [
+        39,
+        39
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "El Interludio dice que Elías sabe que «la planta vieja y el convento de la calle Gaona están unidos por debajo» y lo contesta si le preguntan; C3 pone una tirada de Inteligencia + Investigación (dif. 2) en el corcho para descubrir lo mismo. La tirada no abre nada que la mesa no obtenga preguntando y el fallo («una pared de caras que no dicen nada todavía») no tiene consecuencia ni dice si se puede reintentar."
+      ],
+      "arreglo": [
+        "Quitar de la tirada el dato que Elías da gratis y dejarla para lo que el corcho tiene y Elías no cuenta (la foto de Salas, una fecha, una matrícula), o decir que el corcho confirma lo que él dice y la tirada sólo da el crítico."
+      ]
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        17,
+        19
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Se pide el celular «con el chip y la batería afuera» (y el monólogo repite «sin chip, sin batería»). Los celulares de hoy casi no tienen batería extraíble: el Narrador, o un jugador, lo va a notar. La regla es buena pero la forma no sirve."
+      ],
+      "arreglo": [
+        "Cambiar a «apagados y en la bolsa de tela, o con el chip afuera» y que Elías tenga una lata o un horno de microondas vacío para guardarlos. Es también un detalle de tono doméstico."
+      ]
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "C",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [
+        38,
+        44
+      ],
+      "jueces": [
+        "j2"
+      ],
+      "acordado": false,
+      "descripcion": [
+        "Cuaderno, viales y Heraldos están repartidos como puertas «para cada uno» pero ninguna se ata a los oficios (el Guardia, el Informático, el Doctorando, el Limpiador). Es decir, nadie tiene una razón propia para ir hacia una puerta: el Limpiador oyó los rezos y es el candidato natural a la de los Heraldos; el Informático al cuaderno; el Doctorando a los viales; el Guardia queda sin gancho."
+      ],
+      "arreglo": [
+        "Una línea por oficio en «Las Tres Puertas»: qué puerta le queda cerca y por qué, y un gancho para el Guardia (por ejemplo, Elías le pide que se quede en la ventana toda la noche, que vigile el sedán)."
+      ]
+    }
+  ],
+  "sha": "fad5b842a9121f6d",
+  "lo_mejor": [
+    "El tono doméstico: el pelo pegado con saliva en la puerta, el crucifijo cabeza abajo, la estampita quemada, los somníferos que Elías no toma para no dormir profundo, el termo y la frazada que deja al día siguiente a quien se inyectó. La Pregunta al amanecer, con su ramificación (sí, no, mesa dividida, y la frase «Porque esta vez llegué a tiempo»). El bloque «sabe, sospecha, no sabe» de Elías y las tres puertas que se tocan sin que nadie las ofrezca: tres viales para cuatro es una decisión de verdad.",
+    "El tono doméstico del piso de Elías y la Pregunta al amanecer. El corcho de fotos azules por el sol, el crucifijo de lata cabeza abajo, la estampita quemada, los somníferos vencidos que no toma «porque no quiere dormir profundo», la plaza con nombres (Manolo, Rubén, Doña Remedios, Paco) y la línea «Porque esta vez llegué a tiempo» construyen un hombre roto sin adjetivos. El diseño de las Tres Puertas (se tocan, no se ofrecen, y cada una cuesta algo) y la lista «Sabe / Sospecha / No sabe» son lo más útil para el Narrador."
+  ]
+}

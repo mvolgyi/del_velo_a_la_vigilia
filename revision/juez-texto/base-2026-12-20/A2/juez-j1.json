@@ -1,0 +1,176 @@
+{
+  "unidad": "A2",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {"nota": 3, "motivo": "Las tres calles (Martiricos, Gaona, Huelin) están muy bien armadas: caja, Qué hay, Quién anda, Qué pasa, tiradas con dificultad. Pero la página que manda, la del Acto 2, deja al Narrador improvisando mucho: la tirada central de «Seguir a Salas» es dif. 0 con «éxito/crítico/fallo» sin definir, el Durmiente no tiene dónde, quién ni tirada, la Capilla no dice qué pasa con el fallo, el Plan no dice qué da cada opción ni nada del amanecer, y casi ninguna tirada de las calles dice qué se obtiene con el éxito. Faltan los «¿Y si…?»."},
+    "agencia": {"nota": 3, "motivo": "El módulo es de verdad modular y hay decisiones con peso moral (cuidar o sacar sangre al durmiente, inyectarse o no, el Plan). Pero varias escenas asignan papeles por oficio («El Informático es clave», «el Doctorando sabe exactamente qué buscar»), el Plan sólo ofrece tres paquetes cerrados sin mezcla ni caso «nadie se inyectó», y los fracasos casi no tienen salidas previstas (la sal, el reloj sí)."},
+    "voz": {"nota": 3, "motivo": "Las calles y Málaga están en voseo directo y las cajas son plurales, presentes y sensoriales. La página del Acto 2 desentona: «utilizando los talentos específicos… para cargar las balizas hacia su transformación final», «deja que la presión exterior», «nevera», «forzando una escena de dilema moral» (meta), y un cierre que es un encargo («pensá cómo vas a manejar el terreno…») en vez de información."},
+    "tono": {"nota": 3, "motivo": "Hay detalle propio y cotidiano en las calles y en la ciudad (Rafa y sus crucigramas, Fali cantando coplas, Julián que no abre antes de las diez, el sedán que pasa despacio, el partido en La Rosaleda). Pero la página de crónica es plana y mecánica, el costo humano de los durmientes no tiene nombres (el canon da tres) y aparece «chirría de forma terrible», palabra que la guía prohíbe."},
+    "ritmo": {"nota": 3, "motivo": "El reloj de 4 noches da escalada real y la Encrucijada II cierra bien el acto. Pero las cinco escenas son todas iguales de forma (una tirada, una baliza), no hay un set piece social o de acción, la escena espina (Salas) ocupa tan poco como las menores, y no hay orientación de cuántas noches ni qué sube primero."},
+    "coherencia": {"nota": 3, "motivo": "Casi todo cierra con el canon (días y hora de Salas, nueve años, Julián a las diez, tres viales). Inconsistencias menores o medianas: efectos del Compuesto A distintos del canon y repetidos con el Interludio; «transformación final» y «fichas definitivas» contra «el Epílogo lo elige cada jugador»; la tirada de la página del acto no coincide con las tres de la calle; la fuente del reloj en A5/B6 exige volver a la clínica sin decir cómo."}
+  },
+  "nota_global": 5.5,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [19, 19],
+      "descripcion": "El fallo de «Seguir a Salas» es la consecuencia más fuerte del acto y queda en el aire: «Esa misma noche Marcos visita el piso franco de Elías. Se improvisa una Custodia (rezos y sal). Solo un personaje que tire Resolución + Ocultismo y logre un éxito hace que la sal resista un empujón antinatural.» No dice qué quiere Marcos, qué pasa si nadie tiene éxito, si Elías o la célula sufren algo, si sube el Peligro, ni cuánto tiempo dura la Custodia. Contra el canon (Marcos juega, no mata; la sal frena en el umbral si alguien detrás cree) el Narrador tiene que reinventar la escena.",
+      "arreglo": "Escribir la escena en tres líneas: Marcos llega caminando, no entra sin invitación, habla desde el umbral (qué dice, a quién nombra). Con éxito en la tirada de Custodia (dif. 2) frena en el umbral y se va; con fallo entra, agarra a alguien, le susurra una amenaza sobre su Piedra de Toque, sin daño, +1 Peligro. Decir si el piso queda quemado como base."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [17, 19],
+      "descripcion": "La escena central usa una sola tirada con dificultad 0 («Destreza + Sigilo / Inteligencia + Tecnología») y da «Éxito», «Crítico» y «Fallo» sin decir qué los separa (la guía dice que 0 es tirada enfrentada o para contar éxitos). La página de la calle de Martiricos, en cambio, tiene tres tiradas con dificultad y otras habilidades (Conducir, Sigilo dif. 3, Subterfugio). Dos fuentes de verdad para la misma infiltración.",
+      "arreglo": "Reemplazar el bloque por la secuencia de la calle (seguir, entrar, distraer) con un grado de éxito por etapa, o fijar una dificultad (por ejemplo 3, contando éxitos: 1 = nada, 2 = cuadernos, 3 = agenda) y remitir a la página de la calle y al interior para el detalle."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [23, 24],
+      "descripcion": "«Quienes conocen la calle localizan a un durmiente…»: no dice dónde, quién lo cuida, cómo lo encuentran, qué tirada, qué cuesta cuidarlo (¿Somnia lo viene a buscar?), qué le pasa si le sacan sangre, ni qué dice o sueña (el canon: vuelve «apagado» y sueña con la mujer que reza). Es una de las cinco escenas del acto y no tiene ni tirada ni costo ni PNJ.",
+      "arreglo": "Darle un nombre (hay tres sin salida en el libro de visitas del canon: Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos), un lugar (un banco de la Alameda, una pensión), una tirada para encontrarlo (Callejeo o Investigación), qué hace si lo cuidan (sueña en voz alta con la mujer que reza: pista de la cripta) y qué trae encima: +1 Peligro y un sedán si lo mantienen a la vista de Somnia."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [45, 52],
+      "descripcion": "La Encrucijada II promete decidir «cómo se juega la cripta y qué ventajas llevan» pero no dice cuáles: sólo hay tres descripciones de ánimo («Brilla en el cara a cara», «Brilla en el sigilo»). No hay efecto en el Acto 3 (dados, bonos, rutas), no se nombra la regla de Elías (plan para el amanecer) ni las dos entradas de la cripta ni la huida por el pasillo lateral. «Nuestra Propia Arma» depende de «quien se inyectó» sin prever que nadie lo haya hecho. El plan menciona piezas que ninguna escena da (la radio de los ghouls, cámaras muertas, molotovs, el rack).",
+      "arreglo": "Para cada plan: qué piezas hacen falta (de qué escena salen), qué entrada usa, qué plan de amanecer implica y qué ventaja concreta da en el Acto 3 (por ejemplo +1 dado en tal reserva, o un elemento ya colocado en el mapa). Añadir un cuarto caso «plan mixto» o regla para combinar, y qué pasa si nadie se inyectó (la punta de lanza es otro, o se cae la opción)."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [11, 52],
+      "descripcion": "La apertura dice que las escenas sirven «para cargar las balizas hacia su transformación final» y el cierre que «esta decisión moldeará sus fichas definitivas», pero el párrafo anterior (línea 45) y el canon dicen lo contrario: «El plan no decide en qué cazadores se convertirán (eso lo elige cada jugador en el Epílogo)». Además la línea 52 es un encargo («pensá cómo vas a manejar el terreno…»), no información.",
+      "arreglo": "Quitar «transformación final» y «fichas definitivas». Reemplazar el recuadro final por dos o tres líneas útiles: qué cambia en la cripta según el plan elegido."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [27, 27],
+      "descripcion": "Los viales: «Esa noche sufrirá fiebre violenta, audición agudizada y sus moretones cerrarán en horas». El canon fija una tirada (Resistencia + Resolución dif. 3; con fallo, 2 de daño superficial y un día sin hacer nada), +1 dado a las tiradas de oído y heridas superficiales que cierran el doble de rápido. Aquí no hay tirada ni mecánica y el efecto no coincide («en horas»). Además el Interludio (C4) ya cubre las reglas de inyectarse y da el mismo +2 Carne: riesgo de contar dos veces, y no se dice cuántos de los tres viales quedan.",
+      "arreglo": "Remitir a las reglas del Interludio (C4) en una línea y aclarar que la baliza se otorga una sola vez por cazador. Sacar «moretones cierran en horas» y usar los números del canon. Si la escena sirve para algo nuevo en el Acto 2 (decidir quién se inyecta ahora que se acerca el Plan), decirlo."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [31, 32],
+      "descripcion": "La Capilla: la tirada Resolución + Ocultismo dif. 2 sólo tiene éxito y crítico; el fallo no existe. No dice cómo quedarse «a solas en el altar» con Julián barriendo (ver la calle Gaona), ni aprovecha la visita para lo que más sirve al Plan: ver la sacristía y la puerta de piedra. Además «el Limpiador… puede sentir el peso del lugar» contradice el canon (reconoce el rezo sin tirada) y es prosa.",
+      "arreglo": "Añadir el fallo (el conserje se acerca, se corta el momento, sin costo o con una sospecha), cómo despistar a Julián, y una línea «Mientras están ahí, pueden ver la sacristía y la puerta de piedra: dáselo a quien lo pida como información para el Plan». Quitar el sentir del Limpiador o darle el reconocimiento del rezo sin tirada."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [11, 52],
+      "descripcion": "Registros mezclados y lenguaje de oficina en la página de crónica: «deja que la presión exterior haga su trabajo» (tú, no voseo: «dejá»), «descansan en el fondo de la nevera» bajo un título que dice «Heladera», «utilizando los talentos específicos de los cuatro personajes», «forzando una escena de dilema moral en la mesa» (el texto explica la intención en vez de dar la escena), «la certeza de que el monstruo ahora vive en él» (prosa de novela para el Narrador).",
+      "arreglo": "Voseo y vocabulario rioplatense («dejá», «heladera»). Reemplazar las frases de intención por lo que pasa y qué se tira. Mover «el monstruo ahora vive en él» a una caja o a un diálogo."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [35, 41],
+      "descripcion": "El reloj es el mejor mecanismo de la página, pero tiene huecos: una de las tres fuentes es «las impresiones de las oficinas de la planta nueva (A5)» y «la libreta del consultorio 3 de la planta vieja (B6)», es decir, volver al edificio donde Marcos los caza, sin decir cómo se llega ni qué cuesta. No dice si la visita de día a la capilla cuenta como noche (línea 37). «Sube un escalón la presión» (línea 38) no define los escalones. Si la transferencia ocurre, no se dice si Salas lo comenta o si la mesa lo nota.",
+      "arreglo": "Fijar que sólo se marcan noches de acción (las visitas diurnas no). Poner una escalera de presión de tres peldaños (sedán estacionado, tarjeta rechazada, matón que «entrevista»), enlazada con el «Después» del Interludio. Decir que A5/B6 sólo son fuente si alguien volvió a la clínica (con +1 Peligro) y que la agenda de Salas es la vía normal."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [9, 15],
+      "descripcion": "La página no abre con la situación: no dice cuándo empieza (después de la Pregunta), dónde está la base (el piso de Elías), cuántas sesiones ni qué se espera. No arranca con la primera presión sobre la Piedra de Toque, que el Interludio promete mostrar «en su primera escena del Acto 2». No dice qué días va Salas (martes y viernes), ni remite a las calles de Martiricos, Gaona y Huelin, ni a lugares de la ciudad (Comisaría, Clínico, Archivo, Armería) donde la mesa puede conseguir lo que pide el Plan. Tampoco menciona el Peligro, que sube cuando se dejan ver.",
+      "arreglo": "Añadir una línea de situación y una primera escena corta («la presión»). Añadir una lista «Lo que ofrece la ciudad» con los lugares clave (incluido el durmiente del calabozo 1 de la comisaría, que el canon fecha a las 04:30) y una regla de Peligro para el acto."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [15, 27],
+      "descripcion": "El texto reparte roles por oficio y predice decisiones: «El Informático es clave aquí para anular las alarmas, mientras el Doctorando sabe exactamente qué buscar en los servidores» y «(casi siempre quien está más desesperado por proteger a su Piedra de Toque)». Sin tirada que lo refleje, es un riel suave: si el Informático no va, no hay salida prevista.",
+      "arreglo": "Pasarlo a «con el Informático, +1 dado a anular las alarmas», y dar una vía alternativa para los demás (llave, distraer, trepar por la puerta del río). Sacar el «casi siempre»."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [13, 33],
+      "descripcion": "Las cinco escenas del Acto 2 tienen la misma forma (una tirada, una baliza) y la misma extensión; la escena espina («Seguir a Salas», que además sirve de infiltración) ocupa lo mismo que la Capilla. No hay una escena social con Elías, un respiro o un encuentro táctico fuera del fallo. No se sugiere un orden ni qué sube de apuesta con cada noche.",
+      "arreglo": "Dar más cuerpo a «Seguir a Salas» (remitiendo a las tres calles y al interior), añadir una escena de respiro en el piso (Elías, la heladera, el cuaderno) y marcar qué sube de intensidad a medida que corre el reloj."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [23, 24],
+      "descripcion": "El costo humano aparece sin nombre: «un ex voluntario “apagado”». El canon da tres nombres con entrada y sin salida. La escena moral más importante del acto se resuelve diciendo «forzando una escena de dilema moral» en vez de mostrar el detalle (la pulsera, la cama, qué sueña).",
+      "arreglo": "Nombrarlo, darle pulsera y un detalle (pantuflas de hospital en la calle, repite una oración que no conoce) y dejar que el dilema surja de eso."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/martiricos-laboratorio.md",
+      "lineas": [14, 18],
+      "descripcion": "Casi ninguna tirada dice qué da el éxito ni qué pasa con el fallo: Inteligencia + Tecnología dif. 2 «para leer el sistema» (¿qué se lee?), Astucia + Conducir «seguir el auto negro» (¿para qué: adónde lleva, de dónde viene?), Subterfugio «distraer al matón del garaje» (¿qué se gana si se entra por el río?). El único resultado es «Un fallo total: +1 Peligro y Marcos visita el piso de Elías» y «fallo total» no está definido.",
+      "arreglo": "Una línea por tirada con éxito y fallo. Ejemplo: seguir el auto con éxito revela que sale de la clínica por Carretería (da la hora y la ruta), con fallo el matón da una vuelta de más y se ve que lo siguen (+1 Peligro). Cambiar «fallo total» por «fallo con 1 en el dado de Hambre» o por «si fallan dos tiradas»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/convento-gaona.md",
+      "lineas": [14, 20],
+      "descripcion": "«Si los ve, no ataca: llama por teléfono.» No dice a quién ni qué llega después (¿un sedán en diez minutos?, ¿Marcos?). «+1 Peligro si alguien toca la puerta tapiada» no explica qué se obtiene tocándola y el rastro del mortero rascado queda como pista sin respuesta. La visita diurna, que usa la página del acto, no figura aquí: ni cómo conseguir quedarse a solas ni cómo ver la sacristía. La «fundación» del chaleco y la cámara no se define.",
+      "arreglo": "Decir qué pasa tras la llamada (a los quince minutos pasa un sedán despacio por la calle; si siguen ahí, aparece un segundo ghoul). Explicar qué arrastraron por la puerta tapiada. Añadir una línea de la visita de día (Julián, el altar, la sacristía, la puerta de piedra)."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/sectores/huelin-garaje.md",
+      "lineas": [17, 17],
+      "descripcion": "«Abrir la persiana chirría de forma terrible»: la guía de estilo prohíbe «terrible» como atajo del miedo; además es el único adjetivo vacío en una página que de lo demás es concreta. Dice qué cuesta abrir en silencio pero no qué ruido hace ni a quién llama la atención.",
+      "arreglo": "Mostrar el ruido: «chirría como una uña en un pizarrón y despierta al camionero de la cabina». Dejar el +1 Peligro con su razón."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/huelin-garaje.md",
+      "lineas": [13, 19],
+      "descripcion": "La página no dice para qué sirve el garaje en el Acto 2. Adentro hay «el banco de Mara y una ballesta vieja», sin tirada ni qué se consigue con ellos (¿se arma algo?, ¿cuánto lleva?), no se menciona el Seat de la célula bajo la lona (canon) y la llave de Antonio «cobra en mano» sin precio. La pista del suelo («alguien más forzó el candado hace años y lo volvió a cerrar») queda sin dueño ni consecuencia.",
+      "arreglo": "Añadir qué da el banco (por ejemplo una tirada de Artesanía para armar un aparato con los diagramas de Mara, con qué piezas) y qué se puede hacer con el Seat (movilidad, rastreo de Somnia). Decir quién forzó el candado (alguien de Somnia que buscó los viales) y qué rastro dejó."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/malaga/00-malaga.md",
+      "lineas": [39, 64],
+      "descripcion": "La regla de Peligro dice «el Narrador puede sumar +1» sin umbrales ni techo ni qué provoca cada nivel (qué cambia con Peligro 3, 5…). La tabla de «Puntos de interés» tiene un tipo («compras», «investigación») pero no dice qué se consigue ni a qué escena sirve, así que el promesa de la introducción («para comprar, investigar, esconderse») no se cumple en la página. Además la regla habla de «puntos marcados como peligro» cuando sólo dos filas lo son y las calles de Martiricos y Gaona tienen sus propios disparadores.",
+      "arreglo": "Añadir dos o tres escalones de Peligro con efecto visible. Agregar una columna «Se consigue» (sal en la ferretería, bengalas en el desguace, un vial en la farmacia de guardia) y alinear los marcadores de Peligro con los de las calles."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/malaga/00-malaga.md",
+      "lineas": [9, 9],
+      "descripcion": "«Esta escena es el mapa de la Vigilia»: la página de ciudad habla de sí misma como escena y la apertura es prosa literaria («vive de cara al mar y de espaldas a lo que pasa de noche») antes de la información; revela además la vampira y la clínica al Narrador en el primer párrafo como contexto, bien, pero con la misma frase decorativa.",
+      "arreglo": "«Esta página es el mapa de la Vigilia». Dejar la imagen de la ciudad pero en una sola oración y pasar enseguida a qué hace la célula acá."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [18, 19],
+      "descripcion": "«La palabra “Quimera” (los voluntarios de continuidad) entra en juego» no dice qué se ve (la lista de tres nombres del canon, F11). «piso franco» (línea 19) no se usa en ninguna otra página, que dice «el piso de Elías».",
+      "arreglo": "«La agenda lista tres nombres: las Quimeras». Usar «el piso de Elías» siempre."
+    }
+  ],
+  "lo_mejor": "Las tres manzanas de Málaga: cada una abre con una caja corta, concreta y sin decidir por la mesa (la rampa del garaje «iluminada como un quirófano», el empedrado con olor a azahar podrido, las persianas con óxido de nueve años), y siguen con Qué hay, Quién anda por franja horaria y Qué pasa con tiradas con dificultad. Los detalles propios (Rafa y sus crucigramas, Julián que no abre antes de las diez, Fali que canta coplas, el partido en La Rosaleda que llena la calle de policía) construyen el horror corporativo por acumulación. El reloj de la Vigilia (4 noches, se marca sólo cuando salen, 5 camillas, una Quimera nueva) es un mecanismo claro que da presión sin decirla."
+}

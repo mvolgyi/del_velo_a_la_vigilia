@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 6,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y es mucho más corrible en mesa: un reloj explícito, reglas de detección unificadas, el matón con comportamiento claro, Salas descubierta resuelta, y un toque más preciso de tono. La contrapartida es densidad y bookkeeping, pero cambia cómo se juega la infiltración de forma clara.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          2
+        ],
+        "voz": [
+          "igual",
+          1
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          1
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "X es la versión que un DM llevaría a la mesa: reglas concretas de ruido, ronda y matón, fallos con consecuencia y una revelación central (agenda, reloj de la Vigilia) que no depende de un crítico. Y simplifica y aclara el vocabulario de detección con 'Alerta', pero pierde consecuencias, detalle de tono y coherencia, y rompe la entrega de la agenda.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          1
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          1
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/base-2026-12-20/LAB",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/LAB"
+}

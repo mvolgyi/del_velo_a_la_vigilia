@@ -1,0 +1,37 @@
+{
+  "_id": "sAileiDe90kJkLYY",
+  "_key": "!items!sAileiDe90kJkLYY",
+  "name": "Rejection Crisis",
+  "type": "condition",
+  "img": "icons/svg/biohazard.svg",
+  "folder": "vOmF0XU1AZwclWxF",
+  "sort": 0,
+  "system": {
+    "description": "<p>A Modification roll ended in Despair and the body rebelled: the Modified takes <strong>1 Aggravated damage</strong> (fever, local necrosis, the suture that splits open) and <strong>that Modification goes inert</strong> until it gets a care scene (Intelligence + Medicine, Diff. 3, their own or someone else's). Note in the condition's name which Modification it is.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "crisis-de-rechazo",
+      "camino": "modificado"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

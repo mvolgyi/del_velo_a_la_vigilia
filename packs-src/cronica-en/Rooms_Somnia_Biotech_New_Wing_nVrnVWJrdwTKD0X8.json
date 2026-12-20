@@ -1,0 +1,407 @@
+{
+  "_id": "nVrnVWJrdwTKD0X8",
+  "_key": "!journal!nVrnVWJrdwTKD0X8",
+  "name": "Rooms · Somnia Biotech — New Wing",
+  "folder": "jcMvTH4WzA9DN1fp",
+  "sort": 505,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "escena": "somnia-planta-nueva"
+    }
+  },
+  "pages": [
+    {
+      "_id": "JlWPDJ8DWRkTxfn9",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.JlWPDJ8DWRkTxfn9",
+      "name": "Rooms",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The modern building of the sleep-trial clinic, on the night of the blackout (Act 1). The four employees start out in different corners, converge in the glass hallway facing the clinical trials wing, and flee from Marcos to the loading dock, where Elías comes in with fire.</p><p>Each numbered pin on the map opens its room's page. The NPC tokens are already placed; hidden ones are revealed from the token layer.</p><ul><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.TkSKdqMg1EpC4wh2]{A1. Lobby}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.YlrMLF254MD1sThJ]{A2. Reception}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.IwPJOagZD4W4zeOf]{A3. Security}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.fBpWYwjWlfT9V8y0]{A4. Central Hallway}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.CHwuHk7HbTIKUdZ9]{A5. Offices}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.L49MNNrdDUq9N9co]{A6. Server Room}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.vkVO36AWetUq1xf4]{A7. Locker Room}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.K75hytuuiNsAY7Of]{A8. Janitor's Closet}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.9lgl0LKcW5upXPsl]{A9. Service Hallway}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.6Tcq01ZQnkkyDm7c]{A10. Storeroom}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.bfBx5lsgbBDUCzYA]{A11. Glass Hallway}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.BYLgVBIku61LZDrw]{A12. Clinical Trials Wing}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.DcuAVwKUB6Zhtu7o]{A13. Loading Dock}</li><li>@UUID[JournalEntry.nVrnVWJrdwTKD0X8.JournalEntryPage.GDygwqbVEPnJ6VOt]{A14. Border with the Old Wing}</li></ul>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "TkSKdqMg1EpC4wh2",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.TkSKdqMg1EpC4wh2",
+      "name": "A1. Lobby",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Two faux-leather sofas, a coffee table with wellness magazines, and a glass wall facing the wet street. Outside, the streetlights are still on, and on the opposite sidewalk two black sedans sit with their windows fogged. Inside, the only light is the reddish glow coming from the hallway. A forgotten umbrella drips onto the floor.</p>\n</section><p><strong>What&#39;s here.</strong> The main entrance is a glass double door with a magnetic lock: without power, it stays <strong>locked</strong>, and the reader beside the frame only beeps red. The glass is laminated safety glass; breaking it requires <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.strength skills.athletics\" data-dificultad=\"4\" data-label=\"Strength + Athletics (Diff. 4)\"><i class=\"fa-solid fa-dice-d10\"></i> Strength + Athletics (Diff. 4)</a> and makes a crash that can be heard throughout the building. In the umbrella stand there&#39;s a long umbrella with a metal tip (@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Q5jDNrb197TgmngW]{light improvised weapon}). On the table, Somnia brochures: “Sleep better. Live longer. Join our paid studies.” Pressed against the glass, a cell phone finds a bar of signal that comes and goes: it&#39;s the only spot in the wing with any (Act 1, “If they call the police”).</p>\n<p><strong>What happens.</strong> Let the table feel the street <em>right there</em>, two meters away, with no way out. If the PCs come running from reception with @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} behind them, describe how they see their own reflection in the glass and, behind the reflection, Marcos&#39;s silhouette walking unhurried. From here, the only way is back to reception.</p>\n<p><strong>For the Storyteller.</strong> If a player insists on breaking the glass and succeeds, don&#39;t punish them: Marcos lets that PC leave alone and stays with the others. Splitting the group is also a way to win. Outside, the thugs watch him from the car without getting out. That PC can reappear through the alley just as Elías reaches the dock.</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Hall de entrada",
+          "codigo": "A1"
+        }
+      }
+    },
+    {
+      "_id": "YlrMLF254MD1sThJ",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.YlrMLF254MD1sThJ",
+      "name": "A2. Reception",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A long white counter, with a dead monitor that throws their own faces back at them in black. Behind it, the Somnia logo is barely visible on the wall. To the north, the glass access control leading to the central hallway; to the east, a gray service door.</p>\n</section><p><strong>What&#39;s here.</strong> Behind the counter: the paper visitor log (required by regulations), a drawer with visitor access cards, candy, and a flashlight charger. The access control is a <strong>locked</strong> glass door: the reader beeps red. It has a green emergency release button, but someone disconnected it: the wires hang loose behind the cover. The Guard knows the access control has a mechanical override cylinder in the frame, with a lock on both sides… and the key isn&#39;t on its hook at the console: Marcos carries it hanging from his belt (Act 1, “The Chase”).</p>\n<p><strong>What happens.</strong> Anyone who leafs through the visitor log with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.investigation\" data-dificultad=\"2\" data-label=\"Intelligence + Investigation (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Investigation (Diff. 2)</a> notices that almost all the “volunteers” check in at night, and that three names have a check-in but no check-out: Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos. On a failure, they see only a list of names and times; they can look again if there&#39;s time. Forcing the access control door requires <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.strength skills.athletics\" data-dificultad=\"3\" data-label=\"Strength + Athletics (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Strength + Athletics (Diff. 3)</a> or picking the lock with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.larceny\" data-dificultad=\"3\" data-label=\"Dexterity + Larceny (Diff. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Larceny (Diff. 3)</a>; either one takes a turn. On a failure, the door doesn&#39;t give, and the blow is heard throughout the wing: the lead drops by 1 more, and they can try again. From here, the service door (no reader) leads to the service hallway and from there to the dock.</p>\n<p><strong>For the Storyteller.</strong> A ripped-out emergency button is the first clue that the system is designed so no one gets out. The IT Guy understands it immediately: the locks are deliberately configured to <strong>stay locked</strong> if the power goes out.</p>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Recepción",
+          "codigo": "A2"
+        }
+      }
+    },
+    {
+      "_id": "IwPJOagZD4W4zeOf",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.IwPJOagZD4W4zeOf",
+      "name": "A3. Security",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A wall of CCTV monitors, all black. The guard&#39;s chair is still warm. It smells of reheated coffee and the plastic of electronic equipment. An orange indicator light blinks, alone, under the desk.</p>\n</section><p><strong>What&#39;s here.</strong> The Guard&#39;s base. The orange light is the camera recorder: it has its own battery and kept recording for a few minutes after the outage. There&#39;s a metal locker with flashlights, a first-aid kit, and a regulation tonfa (@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ZNBhG8seVR7fKwja]{tonfa}). On the whiteboard, the week&#39;s shifts: Marcos&#39;s name appears only on night shifts, always on the “lower level and old wing.”</p>\n<p><strong>What happens.</strong> Checking the recorder with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"2\" data-label=\"Intelligence + Technology (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 2)</a> shows the last images before the battery dies: the empty glass hallway, the clinical trials wing door opening by itself, a figure walking in without swiping a card. On a failure, the battery dies sooner, and the image cuts out on the door opening. Pulling the drive from the recorder takes one turn and a tool; whoever takes it has the night&#39;s first physical evidence <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Take the drive from the Security recorder\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Take the drive from the Security recorder</span></button>. The only exit is the door to the central hallway.</p>\n<p><strong>For the Storyteller.</strong> The Guard starts the scene here: the cameras going down forces him to make his rounds on foot. If they come back later, the locker is the best place in the wing to get portable light.</p>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Seguridad",
+          "codigo": "A3"
+        }
+      }
+    },
+    {
+      "_id": "fBpWYwjWlfT9V8y0",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.fBpWYwjWlfT9V8y0",
+      "name": "A4. Central Hallway",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A long hallway of gray linoleum, lit in stretches by two emergency lights that stain everything red. Between one light and the next, darkness. Every card reader along the wall has a red light on.</p>\n</section><p><strong>What&#39;s here.</strong> The backbone of the wing: doors to the Offices, the Server Room (with reader, <strong>locked</strong>), the Locker Room, Security, and the Janitor&#39;s Closet; to the south, the glass access control leading to reception (<strong>locked</strong> from the other side); to the east, the glass door to the glass hallway. On the wall, a laminated evacuation map: the old wing is crossed out with black tape.</p>\n<p><strong>What happens.</strong> Before the Veil Scene, three of the four cross through here on their way to the glass hallway: the PhD Student comes out of the offices looking for someone, the Guard makes his rounds, the IT Guy comes out of the servers. The Cleaner reaches the glass from the other side, from the dock. During the escape, it&#39;s a funnel: all its exits lead to dead-end rooms, except the locked access control. Slapping cards against the readers only produces red beeps; describe them every time, faster, louder.</p>\n<p><strong>For the Storyteller.</strong> Marcos doesn&#39;t run. If the PCs hide in a side room, let him pass slowly in front of the door, trailing his fingers along the wall. Call for <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.composure skills.stealth\" data-dificultad=\"2\" data-label=\"Composure + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Composure + Stealth (Diff. 2)</a> to stay quiet. On a success, he walks past (the turn adds 1 to the lead). On a failure, he raps twice on the door with his knuckles, greets them by name, and keeps walking: the failure subtracts, like any failed roll.</p>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Pasillo central",
+          "codigo": "A4"
+        }
+      }
+    },
+    {
+      "_id": "CHwuHk7HbTIKUdZ9",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.CHwuHk7HbTIKUdZ9",
+      "name": "A5. Offices",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Four desks under an acoustic-tile ceiling. The screens have just died, and you can still hear the click of drives spinning down. One desk disappears under stacks of printouts highlighted in three colors and a cup of cold coffee that left a ring on a data table.</p>\n</section><p><strong>What&#39;s here.</strong> The PhD Student&#39;s desk, buried in printouts from the forbidden dataset: hemoglobin series from the sleeping volunteers, with weekly drops no one explains. In the low filing cabinet there are unsigned “informed consent” folders. In a drawer of another desk, a keychain flashlight and a doctor&#39;s access card.</p>\n<p><strong>What happens.</strong> Anyone who studies the printouts with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine (Diff. 2)</a> grasps the pattern: the drops match someone losing half a liter of blood, always at night, always in the same beds; and three patients are listed as “transferred to continuity” with no destination facility. On a failure, they see numbers going down and don&#39;t know why; the PhD Student can look at the sheets again in Act 2, calmly. Taking those sheets changes nothing tonight, but in Act 2 they&#39;re worth their weight in gold for the PhD Student&#39;s plan <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Rescue the dataset printouts\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Rescue the dataset printouts</span></button>. The doctor&#39;s card opens nothing tonight: the new wing&#39;s readers are dead, and the one on the clinical trials wing, still green, rejects it with a red beep (it only opens with Marcos&#39;s card or Dr. Salas&#39;s). Useful in Act 3.</p>\n<p><strong>For the Storyteller.</strong> The PhD Student starts here when the monitor goes dark. If someone spends too long reading during the escape, Marcos appears in the doorway and leans against the frame: “Interesting? I wrote it, in part. With my mouth.”</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Oficinas",
+          "codigo": "A5"
+        }
+      }
+    },
+    {
+      "_id": "L49MNNrdDUq9N9co",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.L49MNNrdDUq9N9co",
+      "name": "A6. Server Room",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>The air is colder in here, and still. The rows of racks are silent; only the panel of a console by the wall is still alive, running on a battery, with a green graph rising and falling. It smells of hot dust and ozone.</p>\n</section><p><strong>What&#39;s here.</strong> The door has a <strong>locked</strong> reader, but the IT Guy carries the cylinder key to this room: they called him in to bring the servers back up. The new wing&#39;s racks are off. The monitoring console shows the power grid of both wings but doesn&#39;t control it: the panel is in the old wing, on the other side of <em>PV-07</em>. Bringing the power back up from here gets no response. What it does show is something impossible: while the entire new wing reads zero, a circuit labeled <em>PV-07</em> (old wing) is drawing at maximum from a dedicated line that appears on no blueprint. Two readers hang off that same line and are still green: the one on the clinical trials wing door and the one on the heavy door to the old wing.</p>\n<p><strong>What happens.</strong> With <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"2\" data-label=\"Intelligence + Technology (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 2)</a>, the IT Guy confirms that <em>PV-07</em> powers a rack in the old wing and that the line runs “down below,” to an unnamed point. On a critical, he sees the draw rise and fall with the rhythm of breathing, and that the old wing door didn&#39;t release because of the blackout: someone opened it from the other side. On a failure, the console freezes and takes a turn to come back. Trying to cut <em>PV-07</em> from here doesn&#39;t work: the line is protected from the other side.</p>\n<p><strong>For the Storyteller.</strong> Let the IT Guy keep the name <em>PV-07</em>: in Act 3 he comes back to this circuit to isolate the rack. If someone locks themselves in here during the escape, it&#39;s a good hiding place (the door is heavy), but there&#39;s no other exit: Marcos sits down in the hallway to wait.</p>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Sala de servidores",
+          "codigo": "A6"
+        }
+      }
+    },
+    {
+      "_id": "vkVO36AWetUq1xf4",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.vkVO36AWetUq1xf4",
+      "name": "A7. Locker Room",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A row of steel lockers, a bench bolted to the floor, the smell of deodorant and damp clothes. One of the metal doors is ajar and still sways slightly, as if someone had just let go of it.</p>\n</section><p><strong>What&#39;s here.</strong> Staff lockers with combination padlocks. The Cleaner&#39;s holds his street clothes and whatever his player wants him to keep there. The open locker is Marcos&#39;s: three identical white shirts, pressed, a bottle of expensive cologne, and nothing else. No personal items, no photos. On the floor of another locker, a maintenance toolbox with a tire iron (@UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.ZNBhG8seVR7fKwja]{tire iron}).</p>\n<p><strong>What happens.</strong> Anyone who checks Marcos&#39;s shirts with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.investigation\" data-dificultad=\"2\" data-label=\"Wits + Investigation (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Investigation (Diff. 2)</a> finds a brown stain on the cuff of one of them, washed a thousand times, that never quite came out; on a failure, they&#39;re three clean shirts. On the bench, someone left a visitor badge in the name of Carmen Fajardo Gil, one of those who, according to the reception log (A2), never left. The only exit is the central hallway.</p>\n<p><strong>For the Storyteller.</strong> The locker room is a dead end, and Marcos knows it. If someone hides inside a locker, have Marcos open all the others, one by one, unhurried. He doesn&#39;t open the last one: he laughs and leaves. Let that weigh more than an attack.</p>\n"
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Vestuario",
+          "codigo": "A7"
+        }
+      }
+    },
+    {
+      "_id": "K75hytuuiNsAY7Of",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.K75hytuuiNsAY7Of",
+      "name": "A8. Janitor's Closet",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Shelves of chemicals with color-coded labels, a bucket with a mop leaning against the shelf, a smell of bleach that stings the throat. The door has no reader, just an old key lock.</p>\n</section><p><strong>What&#39;s here.</strong> The Cleaner&#39;s territory, and he has the key. Isopropyl alcohol, degreaser aerosols, glass bottles of concentrated glass cleaner, rags, a lighter someone forgot in the pocket of a work coat. With what&#39;s here, you can improvise an @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.lWuwMs7bkGhBbTvz]{aerosol and lighter} or a @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.b0pm2CJKnZing6RL]{Molotov cocktail} with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.craft\" data-dificultad=\"2\" data-label=\"Intelligence + Craft (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Craft (Diff. 2)</a>. Hanging behind the door, the cleaning schedule: the old wing appears with a handwritten note, “DO NOT ENTER. Management&#39;s orders.”</p>\n<p><strong>What happens.</strong> If the PCs discover here that fire can help, they get Elías&#39;s lesson early: a flame in the face makes him back off (+2 to the lead), though it doesn&#39;t burn him; that&#39;s left for the flare. Use it, but make it cost: putting something together takes a turn (Act 1, “The Chase”), and on a failure the mixture doesn&#39;t catch. The exit is the central hallway.</p>\n<p><strong>For the Storyteller.</strong> From here, the Cleaner pushes his cart toward the dock at the start of the act, which is how he reaches the border with the old wing. If someone lights a fire near the shelves, the room burns: smoke fills the central hallway, Marcos won&#39;t come in while there are flames (the lead goes up 2, once), and the cell loses this room and everything in it. It&#39;s a desperate resource, not a clean weapon.</p>\n"
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Cuarto de limpieza",
+          "codigo": "A8"
+        }
+      }
+    },
+    {
+      "_id": "9lgl0LKcW5upXPsl",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.9lgl0LKcW5upXPsl",
+      "name": "A9. Service Hallway",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A narrow hallway with unpainted walls and cart-wheel marks on the floor. A single emergency light, halfway down, turns everything red. At the far end, the dock door.</p>\n</section><p><strong>What&#39;s here.</strong> It connects reception with the loading dock. It has no readers: it&#39;s the route used by the cleaning staff and delivery drivers. On one wall, a dry-powder extinguisher and a first-aid box. Taped up, a handmade sign: “Old wing deliveries: only Marcos signs.”</p>\n<p><strong>What happens.</strong> It&#39;s the most direct escape route once the PCs manage to get past reception. Running here meets no obstacles, and that&#39;s what makes it unsettling: when they reach the dock, Marcos is already closer than he should be. The extinguisher can blind Marcos for an instant (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.athletics\" data-dificultad=\"2\" data-label=\"Dexterity + Athletics (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Athletics (Diff. 2)</a>): it doesn&#39;t hurt him, but it adds 1 to the lead. On a failure, the powder hits the wall and Marcos laughs.</p>\n<p><strong>For the Storyteller.</strong> The sign is a clue for Act 2: someone receives shipments for the old wing. If the PCs return in Act 3 through the back door, they come in through exactly this hallway.</p>\n"
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Pasillo de servicio",
+          "codigo": "A9"
+        }
+      }
+    },
+    {
+      "_id": "6Tcq01ZQnkkyDm7c",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.6Tcq01ZQnkkyDm7c",
+      "name": "A10. Storeroom",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Metal shelving up to the ceiling, boxes sealed with blue tape, a pallet wrapped in plastic film. The air smells of cardboard and new plastic. The storeroom has no door to the hallway: it opens fully onto the dock, like a mouth.</p>\n</section><p><strong>What&#39;s here.</strong> Clinic supplies: disposable sheets, gloves, boxes of IV lines, and <strong>empty</strong> transfusion bags, far more than a sleep study could justify. The labels on some lots carry the code <em>CA-</em> and a number. On the back wall, a fire cabinet with its @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.Wb2JGFSZgDzJoTGc]{fire axe} behind glass. The pallet is full of boxes of saline.</p>\n<p><strong>What happens.</strong> Anyone who checks the boxes with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Intelligence + Medicine (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Medicine (Diff. 2)</a> realizes the volume of collection bags is enough to drain several patients a week (on a failure, they&#39;re boxes of supplies and nothing more); the code <em>CA-</em> is Compound A: let them see it, even if they don&#39;t yet know what it is. Breaking the axe cabinet makes noise, but the weapon is real. The shelves offer a place to hide (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"2\" data-label=\"Dexterity + Stealth (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Dexterity + Stealth (Diff. 2)</a>) while Marcos crosses the dock: on a success, he walks past and the turn adds 1.</p>\n<p><strong>For the Storyteller.</strong> If someone takes the axe, don&#39;t turn it into a solution: a blow to Marcos enrages him more than it stops him (Act 1, “The Chase”). Fire stops him for a few steps; what burns him is Elías&#39;s flare.</p>\n"
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Depósito",
+          "codigo": "A10"
+        }
+      }
+    },
+    {
+      "_id": "bfBx5lsgbBDUCzYA",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.bfBx5lsgbBDUCzYA",
+      "name": "A11. Glass Hallway",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A narrow corridor with one wall made entirely of thick glass. On the other side, the clinical trials wing: gurneys in a row under the flickering red light, shapes covered with thin blankets. The glass lets no sound through. You see everything. You hear nothing.</p>\n</section><p><strong>What&#39;s here.</strong> Two emergency lights, one at each end. The soundproof glass of the clinical trials wing is a wall: it doesn&#39;t open and doesn&#39;t break. At the south end there are two doors. On the wing&#39;s wall, the clinical trials wing door: <strong>locked</strong> for the PCs, its reader green (it&#39;s on the <em>PV-07</em> line). At the far end of the hallway, an emergency door with a panic bar and no reader, leading down to the loading dock: that&#39;s where the Cleaner comes up. To the west, the glass door to the central hallway.</p>\n<p><strong>What happens.</strong> This is where the four PCs converge and where the <strong>Veil Scene</strong> plays out (Marcos feeding on a @UUID[Actor.62xFjZPXiec7OFTE]{Sleeper}). The box, the roll, and its beacons are in Act 1, “The Veil Scene” and “Look”: use them from there, only once. Afterward, Marcos&#39;s voice reaches them inside their heads (Dramatis Personae) and he leaves the wing through his door, which opens without a card.</p>\n<p><strong>For the Storyteller.</strong> Marcos comes out right in front of the emergency door: he ends up standing between the PCs and the dock, and pushes them west, into the central hallway. That&#39;s the start of the chase (Act 1, “The Chase”). If someone tries to slip past him, he catches them: apply “If the lead reaches 0.” Have the reader&#39;s little red eye go dark on its own when Marcos passes in front of it.</p>\n"
+      },
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Pasillo de cristal",
+          "codigo": "A11"
+        }
+      }
+    },
+    {
+      "_id": "BYLgVBIku61LZDrw",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.BYLgVBIku61LZDrw",
+      "name": "A12. Clinical Trials Wing",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>Nine gurneys anchored to the floor, two facing rows, dark monitors above each headboard. The blankets rise and fall very slowly. The air is warm, still, and smells of iron and disinfectant. On one of the eastern gurneys, the blanket barely moves.</p>\n</section><p>This box isn&#39;t read before the Veil, which has its own in Act 1: it&#39;s for whoever returns to the glass after the chase.</p>\n<p><strong>What&#39;s here.</strong> Six sleeping patients, sedated and monitored by equipment that is now dead. The monitors have no battery, but the patients are still asleep and alive, including the one Marcos fed on: in the morning his chart reads “anemia, transfusion.” Each wears a wristband with a code, no name. Three gurneys are empty, with freshly changed sheets. A sealed supply cabinet holds sedatives, IV lines, and collection bags labeled with names. @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} is bent over the eastern gurney closest to the glass.</p>\n<p><strong>What happens.</strong> In Act 1, the PCs see this room <strong>from outside</strong>: the glass is soundproof, and the door locks behind Marcos. Tonight nobody goes in. Through the glass you can see the puncture marks on the neck of the patient he fed on; the rest (the punctures on the arm, the severe anemia) is told by the PhD Student&#39;s printouts in A5. The three empty gurneys are the “transferred to continuity.”</p>\n<p><strong>For the Storyteller.</strong> Don&#39;t let the PCs take a sleeper out tonight: they have no way in and nowhere to take them. It&#39;s the debt they&#39;ll pay in Act 3, when someone carries one up the stairs. Marcos&#39;s token leaves here for the glass hallway as soon as the Veil Scene ends.</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} · @UUID[Actor.62xFjZPXiec7OFTE]{Sleeper} ×6</p>"
+      },
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Ala de ensayos clínicos",
+          "codigo": "A12"
+        }
+      }
+    },
+    {
+      "_id": "DcuAVwKUB6Zhtu7o",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.DcuAVwKUB6Zhtu7o",
+      "name": "A13. Loading Dock",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>A concrete shed with oil stains, stacked pallets, and a closed metal roll-up door that rattles in the wind from the street. It smells of stale diesel and rain. The only way out left is a sheet-metal service door with a panic bar, next to a green dumpster you can make out on the other side.</p>\n</section><p><strong>What&#39;s here.</strong> The dock&#39;s roll-up door runs on an electric motor: <strong>locked</strong>. The service door has its panic bar tied down with a chain and padlock: Somnia locks it at night. There are pallet racks and, on the east wall, the heavy door to the old wing, <strong>wide open</strong>. In the northwest corner, the emergency door that goes up to the glass hallway (no reader): that&#39;s where Marcos comes from. To the west, the service hallway and the storeroom.</p>\n<p><strong>What happens.</strong> The end of Act 1. The PCs arrive cornered; Marcos comes out of the emergency door, kicking a useless card ahead of him, and says his line (Dramatis Personae). The chain, the entrance of @UUID[Actor.O2GuehcZV88rKsKt]{Elías} with the jerrycan and the @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.OJh3OkqAWt9hopa1]{bengala}, and what happens if someone breaks the chain first are in Act 1, “The Dock and the Fire.” Marcos hisses, covers his face, and retreats into the shadows.</p>\n<p><strong>For the Storyteller.</strong> If the PCs flee through the old wing door, Marcos follows them unhurried; Elías comes in through the service door anyway, crosses the dock with the flare, and gets them out the way they came in. If they arrive with fire of their own, Marcos stops to watch the flame and smiles: it slows him, it doesn&#39;t burn him. The burn from the flare marks Marcos for Act 3.</p>\n<p class=\"dvv-tokens\"><strong>Tokens in the room:</strong> @UUID[Actor.O2GuehcZV88rKsKt]{Elías Roca} (hidden)</p>"
+      },
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Muelle de carga",
+          "codigo": "A13"
+        }
+      }
+    },
+    {
+      "_id": "GDygwqbVEPnJ6VOt",
+      "_key": "!journal.pages!nVrnVWJrdwTKD0X8.GDygwqbVEPnJ6VOt",
+      "name": "A14. Border with the Old Wing",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<section class=\"dvv-leer\"><p>On the other side of the heavy door, the floor changes: it stops being concrete and becomes old terrazzo, worn down in the middle. The air coming through is colder and smells of damp, of stone, and, far beneath it all, of candle wax. Far away, a hum of machinery.</p>\n</section><p><strong>What&#39;s here.</strong> A short stretch of hallway between the two buildings. The heavy door, always closed and off-limits to staff, stands <strong>wide open</strong>. It didn&#39;t release because of the blackout: its reader still shows green, on the <em>PV-07</em> line. Someone opened it from the other side. A “No Entry — Authorized Personnel Only” sign hangs crooked. This is the way into the old wing.</p>\n<p><strong>What happens.</strong> The Cleaner finds the door open at the start of the act while mopping near the border. Far beneath the hum there is a rhythmic murmur: someone praying in Latin. The Cleaner hears it with no roll: it&#39;s the prayer he used to hear behind the stone door weeks ago. The others pick it out from the hum with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.awareness\" data-dificultad=\"2\" data-label=\"Wits + Awareness (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Awareness (Diff. 2)</a>; on a failure, they hear only machinery. Crossing leads to the old wing (B1).</p>\n<p><strong>For the Storyteller.</strong> Don&#39;t force anyone to go in during Act 1: the open door is an invitation, not a corridor. If they cross, have the murmur stop abruptly, as if someone below had stopped praying to listen. In Act 3, this border is where the cell goes down and where it comes back out at dawn.</p>\n"
+      },
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "sala",
+          "escena": "somnia-planta-nueva",
+          "sala": "Frontera con la planta vieja",
+          "codigo": "A14"
+        }
+      }
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

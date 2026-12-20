@@ -25,7 +25,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>La preparación se juega a través de escenas modulares que la mesa puede abordar en el orden que prefiera, utilizando los talentos específicos de los cuatro personajes para cargar las balizas hacia su transformación final.</p>\n"
+        "content": "<p><strong>Dónde y cuándo.</strong> Málaga, desde la noche después de la Pregunta (Interludio) hasta que la célula baja a la cripta. La base es el piso de @UUID[Actor.O2GuehcZV88rKsKt]{Elías}, en Huelin; el mapa de la ciudad es la escena <em>Málaga</em>. <strong>Qué se juega.</strong> De dos a cuatro sesiones de escenas sueltas que la mesa elige en el orden que quiera, con dos relojes corriendo: el Peligro de la Célula y el reloj de la Vigilia. Termina en el Plan.</p>\n<p><strong>Cómo arrancar.</strong> La primera escena de cada PJ es la presión de Somnia sobre su Piedra de Toque, en el escalón 1 (abajo). Después, preguntale a la mesa qué quiere hacer esa noche y dejala elegir entre lo que sabe: la foto de Salas en el corcho, el cuaderno de Mara, el convento de la calle Gaona, el garaje de la vieja célula, lo que cuente cada lugar de Málaga.</p>\n<p><strong>Una noche, una salida.</strong> Cada noche la célula hace una cosa grande (una infiltración, una visita, una vigilancia, una noche en el garaje), o se queda en el piso. Las salidas avanzan el reloj de la Vigilia; las noches en casa, no, pero suben la presión (abajo). De día se puede ir a lugares abiertos (el convento a las diez, el mercado, el archivo, el garaje cuando está Antonio) sin mover el reloj: de día manda el sol. Hasta que saquen el Seat del garaje, el coche es el utilitario viejo de Elías, que maneja él: los lleva y los espera a una cuadra, pero no entra a la torre ni a Somnia.</p>\n<p><strong>La escalera de la presión.</strong> Cada PJ tiene un escalón de presión sobre su Piedra de Toque, de 1 a 4. Todos arrancan en 1. Sube un escalón cuando la célula pasa una noche en casa (elegí sobre quién), cuando Marcos nombra a esa persona (abajo) o cuando el PJ se deja ver con su nombre real donde Somnia mira.</p>\n<ol>\n<li><strong>Mirar.</strong> Un sedán negro estacionado frente a su casa, una cara que se repite en la parada del bus. Nadie habla.</li>\n<li><strong>Tocar lo que tiene.</strong> Una tarjeta que no pasa, un despido sin motivo, un papel del banco o de la escuela que se pierde.</li>\n<li><strong>Hablarle.</strong> Un matón le habla a la Piedra de Toque en la calle, educado, y le deja un recado para el PJ. <strong>+1 Desesperación</strong> de la célula.</li>\n<li><strong>Llevársela.</strong> La Piedra de Toque no vuelve a casa una noche. A la mañana aparece en la puerta, sin recordar dónde estuvo, con una curita en el pliegue del brazo y un folleto de Somnia en el bolsillo. <strong>+1 Desesperación</strong> de la célula. Nunca llegues a este escalón sin haber mostrado el 3.</li>\n</ol>\n<p><strong>Bajar la presión</strong> es una decisión con costo: un PJ que pasa una noche protegiendo a su Piedra de Toque (sacarla de la ciudad, quedarse en su casa, enfrentar al sedán) la baja a 1, y esa noche cuenta como salida para el reloj de la Vigilia.</p>\n<p><strong>¿Y si la mesa hace otra cosa?</strong></p>\n<ul>\n<li><strong>¿Y si nadie sigue a Salas?</strong> El reloj de la Vigilia corre igual (abajo): la transferencia pasa y la mesa la descubre tarde, en la cripta.</li>\n<li><strong>¿Y si matan a un matón o a un ghoul?</strong> Somnia deja de fingir: <strong>+2 Peligro</strong>, la presión de todos sube un escalón y Gálvez (comisaría) empieza a buscar a la célula con nombre y foto.</li>\n<li><strong>¿Y si se quedan en el piso tres noches seguidas?</strong> La presión sube cada noche y, a la tercera, Elías los mira y les dice: «Así no se gana. Así se espera».</li>\n<li><strong>¿Y si van a la policía?</strong> La comisaría (G1–G16) tiene a Gálvez, que cobra de Somnia: denunciar con nombre real es +1 Peligro y una llamada a la clínica.</li>\n<li><strong>¿Y si Elías no quiere ir?</strong> No va a la torre ni a Somnia: los espera en el coche o en el piso. De día no sale, ni al convento: la visita de las diez es de la célula.</li>\n</ul>\n"
       },
       "sort": 0,
       "ownership": {
@@ -36,7 +36,7 @@
     {
       "_id": "LA8KyAYIlULm3MWH",
       "_key": "!journal.pages!atxipiOOyT31jeDV.LA8KyAYIlULm3MWH",
-      "name": "Seguir a Salas (La Infiltración)",
+      "name": "1. Seguir a Salas (la infiltración)",
       "type": "text",
       "title": {
         "show": true,
@@ -44,7 +44,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>La @UUID[Actor.kWQNBnBz3V9gvlnP]{doctora} visita un laboratorio satélite dos veces por semana. El Informático es clave aquí para anular las alarmas, mientras el Doctorando sabe exactamente qué buscar en los servidores.</p>\n<ul>\n<li><strong>Éxito (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.stealth\" data-dificultad=\"0\" data-label=\"Sigilo\"><i class=\"fa-solid fa-dice-d10\"></i> Sigilo</a>/<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"0\" data-label=\"Tecnología\"><i class=\"fa-solid fa-dice-d10\"></i> Tecnología</a>):</strong> Obtienen los cuadernos del Compuesto A y suman +1 Método <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Robar los cuadernos del Compuesto A\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Robar los cuadernos del Compuesto A</span></button>. Quien los estudie a fondo gana otro punto <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Estudiar a fondo los cuadernos\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Estudiar a fondo los cuadernos</span></button>.</li>\n<li><strong>Crítico:</strong> Descubren la agenda de cirugías clandestinas. La palabra &quot;@UUID[Actor.UpZ0DCdeSgMIlyXC]{Quimera}&quot; (los voluntarios de continuidad) entra en juego.</li>\n<li><strong>Fallo:</strong> Son detectados. Esa misma noche @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} visita el piso franco de @UUID[Actor.O2GuehcZV88rKsKt]{Elías}. Se improvisa una Custodia (rezos y sal). Solo un personaje que tire <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.occult\" data-dificultad=\"1\" data-label=\"Resolución + Convicción\"><i class=\"fa-solid fa-dice-d10\"></i> Resolución + Convicción</a> y logre un éxito hace que la sal resista un empujón antinatural.</li>\n</ul>\n"
+        "content": "<p>La @UUID[Actor.kWQNBnBz3V9gvlnP]{Dra. Salas} va al laboratorio satélite de la torre de Martiricos los martes y los viernes a las once, con un @UUID[Actor.9iZfEE32ZgK1g9mi]{matón} al volante, y baja hacia la una. La célula lo sabe por la foto del corcho (tiene escrito atrás, con la letra de Elías, «martes y viernes, 23 h») o siguiendo al auto negro desde Carretería. Si van una noche que no es martes ni viernes, la planta 6 está vacía: se puede entrar sin Salas, con menos riesgo y sin la agenda. La calle está en el sector <em>Martiricos · el laboratorio satélite</em>; la torre por dentro, en la escena <em>Martiricos — la torre y el laboratorio satélite</em> (F1–F12), con sus tiradas sala por sala. Cualquiera puede ir; un PJ que sepa de sistemas o de medicina va a encontrar más.</p>\n<ul>\n<li><strong>Qué se gana.</strong> Los cuadernos del Compuesto A (F11), con +1 Método: el botón de la baliza está en F11, donde se tira. Estudiarlos a fondo en el piso de Elías, con <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.science\" data-dificultad=\"2\" data-label=\"Inteligencia + Ciencia (dif. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Inteligencia + Ciencia (dif. 2)</a> y una noche en casa, da <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Estudiar a fondo los cuadernos\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Estudiar a fondo los cuadernos</span></button> y dice cómo se separa a un durmiente del relicario sin matarlo: cerrando la vía antes de sacar la aguja (en el Acto 3, desconectar a un durmiente no pide tirada). Con fallo, son series de números; se puede volver a intentar otra noche en casa. La agenda de Salas también está en F11 mientras ella trabaja: fotografiarla no pide tirada, y entenderla (Inteligencia + Investigación) hace aparecer la palabra «@UUID[Actor.UpZ0DCdeSgMIlyXC]{Quimera}» y el reloj de la Vigilia.</li>\n<li><strong>Qué cuesta.</strong> Si los detectan (el matón sube, Salas escapa, falla la tirada de F11, se llevan la notebook): <strong>+1 Peligro</strong> y esa noche @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} va al piso de Elías.</li>\n</ul>\n<p><strong>Marcos en el piso.</strong> No viene a matar: viene a mostrar que puede. Golpea la puerta tres veces, despacio, la seña de ellos. Abran o no, Elías traza la Custodia en el pasillo (C2): una línea de sal en el umbral. La sal no lastima a Marcos: lo frena, si alguien detrás cree. Cada PJ que rece en voz alta tira <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.occult\" data-dificultad=\"2\" data-label=\"Resolución + Ocultismo (dif. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Resolución + Ocultismo (dif. 2)</a>; los que no rezan no tiran. Con que uno saque un éxito, la sal aguanta.</p>\n<ul>\n<li><strong>Si la sal aguanta,</strong> Marcos se queda en el rellano y habla a través de la puerta. Nombra a la Piedra de Toque de uno de ellos, con nombre y dirección, y se va. La noche siguiente, la presión golpea a esa persona un escalón más fuerte.</li>\n<li><strong>Si la sal no aguanta,</strong> Marcos entra al pasillo. El fuego lo saca (el kit de molotovs está ahí mismo), pero antes llega al living y arranca el corcho de Elías de la pared: nueve años en el piso. Elías no dice nada en toda la noche.</li>\n</ul>\n"
       },
       "sort": 100000,
       "ownership": {
@@ -55,7 +55,7 @@
     {
       "_id": "fW6s8vqNpf4lolIq",
       "_key": "!journal.pages!atxipiOOyT31jeDV.fW6s8vqNpf4lolIq",
-      "name": "El Durmiente Dado de Alta",
+      "name": "2. El durmiente dado de alta",
       "type": "text",
       "title": {
         "show": true,
@@ -63,7 +63,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>El Guardia y el Limpiador, con su conocimiento de la calle, localizan a un @UUID[Actor.62xFjZPXiec7OFTE]{ex voluntario &quot;apagado&quot;}. Si un personaje decide cuidarlo o conseguirle ayuda humana sin pedir nada a cambio, gana +1 Fe <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"Cuidar al durmiente sin pedir nada\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">Cuidar al durmiente sin pedir nada</span></button>. Si el Doctorando o el Informático deciden tratarlo como sujeto de estudio y sacarle sangre, la célula gana +1 Método <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Tratar al durmiente como sujeto de estudio\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Tratar al durmiente como sujeto de estudio</span></button>, forzando una escena de dilema moral en la mesa.</p>\n"
+        "content": "<p>Somnia «da de alta» a algunos durmientes: vuelven a la calle apagados, con la pulsera puesta, y sueñan con una mujer que reza. Hay tres en la ciudad, tres personas distintas: el que duerme en un banco frente a la estación María Zambrano (sector <em>El Perchel · la estación y el hostal</em>), el que descarga cajas en la puerta trasera de Atarazanas y el del calabozo 1 de la comisaría (G14). Usá el que la mesa encuentre primero. Quien pregunte en la calle por «gente que salió rara de esa clínica» tira <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.streetwise\" data-dificultad=\"2\" data-label=\"Astucia + Callejeo (dif. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Astucia + Callejeo (dif. 2)</a>: con éxito, le dicen dónde están los de la estación y Atarazanas; con fallo, los encuentra igual, pero la pregunta llega a Somnia antes: +1 Peligro. El del calabozo no se encuentra preguntando en la calle: se lo cruza quien termine en la comisaría.</p>\n<p>Habla poco y en presente: «Ella reza. Me pide que vuelva». No sabe su nombre; lo dice la pulsera, en código.</p>\n<ul>\n<li><strong>Si lo cuidan</strong> o le consiguen ayuda sin pedirle nada a cambio: <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"Cuidar al durmiente sin pedir nada\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">Cuidar al durmiente sin pedir nada</span></button>. Cuesta: a las dos noches, la ambulancia sin luces de Somnia lo viene a buscar adonde esté. Esconderlo en otro lado (el hostal del Perchel, el garaje, el piso de alguien) es una salida más y le gana dos noches; si lo esconden en el piso de Elías, la ambulancia viene a la plaza de Huelin. Somnia lo encuentra por el código de la pulsera: si se la cortan, la ambulancia no viene, aunque Somnia sabe quién se lo llevó (+1 Peligro).</li>\n<li><strong>Si lo estudian</strong> y le sacan sangre: <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Tratar al durmiente como sujeto de estudio\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Tratar al durmiente como sujeto de estudio</span></button>. Con <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.medicine\" data-dificultad=\"2\" data-label=\"Inteligencia + Medicina (dif. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Inteligencia + Medicina (dif. 2)</a>, la sangre tiene la marca <em>CA-</em> y le falta algo que no tiene nombre: la prueba de que el Compuesto A sale de los durmientes. Con fallo, es sangre anémica y nada más. El durmiente no se queja; mira a quien lo pinchó hasta que se va.</li>\n<li><strong>Si lo dejan,</strong> no pasa nada esa noche. Lo que le pase después, la mesa no lo sabe.</li>\n</ul>\n<p>No le digas a la mesa qué opción es la correcta: es la escena en la que cada uno muestra qué clase de cazador va a ser.</p>\n"
       },
       "sort": 200000,
       "ownership": {
@@ -74,7 +74,7 @@
     {
       "_id": "CWzy9FH3TSUmmdE1",
       "_key": "!journal.pages!atxipiOOyT31jeDV.CWzy9FH3TSUmmdE1",
-      "name": "Los Viales de la Heladera",
+      "name": "3. Los viales de la heladera",
       "type": "text",
       "title": {
         "show": true,
@@ -82,7 +82,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>Los tres viales del Compuesto A robados hace nueve años por la célula de Elías descansan en el fondo de la nevera. No los ofrezcas; deja que la presión exterior haga su trabajo. Si el Guardia o el Limpiador (o quien esté más desesperado por proteger a su Piedra de Toque) se inyecta, gana +2 Carne <button type=\"button\" class=\"dvv-baliza carne\" data-dvv-baliza=\"carne\" data-delta=\"2\" data-motivo=\"Inyectarse el Compuesto A\"><span class=\"dvv-baliza-delta\">+2 Carne</span><span class=\"dvv-baliza-motivo\">Inyectarse el Compuesto A</span></button>. Esa noche sufrirá fiebre violenta, audición agudizada y sus moretones cerrarán en horas: la certeza de que el monstruo ahora vive en él.</p>\n"
+        "content": "<p>Los tres viales del Compuesto A siguen al fondo de la heladera de Elías (C4). No los ofrezcas: que la presión de Somnia haga su trabajo. Las reglas de inyectarse, la tirada de la fiebre y la baliza están en la cocina del piso (C4) y valen igual durante todo el acto. Si alguien se inyecta en una noche de salida, la fiebre le llega en plena escena: tiralo ahí.</p>\n"
       },
       "sort": 300000,
       "ownership": {
@@ -93,7 +93,7 @@
     {
       "_id": "4ttWqb3gX9QPNHF4",
       "_key": "!journal.pages!atxipiOOyT31jeDV.4ttWqb3gX9QPNHF4",
-      "name": "La Capilla, de Día",
+      "name": "4. La capilla, de día",
       "type": "text",
       "title": {
         "show": true,
@@ -101,7 +101,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>Una visita legal al convento desconsagrado. El Limpiador, que escuchó los rezos de @UUID[Actor.eBmvQ8uA5fSN65xZ]{Sor Anunciación}, puede sentir el peso del lugar. Quien se quede a solas en el altar y tire <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.resolve skills.occult\" data-dificultad=\"2\" data-label=\"Resolución + Convicción (Dificultad 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Resolución + Convicción (Dificultad 2)</a> gana +1 Fe con un éxito <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"Rezar a solas en el altar\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">Rezar a solas en el altar</span></button>. Con un crítico, verá encenderse por un segundo una vela apagada; un guiño de los Heraldos.</p>\n"
+        "content": "<p>El convento de la calle Gaona se visita legal: Julián, el conserje, abre a las diez (sector <em>Gaona · el convento desconsagrado</em>; el convento por dentro, D1–D13). Si un PJ le pide un rato para rezar, Julián lo deja solo cinco minutos y sale a barrer la puerta.</p>\n<ul>\n<li><strong>Rezar a solas en el altar:</strong> la tirada y la baliza (+1 Fe con éxito) están en la capilla (D1). Con un crítico, una vela apagada se enciende un segundo. Con fallo, nada: silencio, y la sensación de que alguien escucha desde abajo.</li>\n<li><strong>Para el Plan:</strong> la sacristía (D2) tiene la puerta de piedra que baja a la cripta: cerradura que se ganzúa y una barra que solo se levanta desde abajo. Mirarla de día es lo que necesita la mesa para decidir por dónde entra. Julián no pide documentos; la cámara del portón graba a todos, pero nadie mira esa grabación salvo que esa noche alguien toque el portón.</li>\n<li>El PJ que oía rezos en Somnia reconoce el olor a cera desde la calle, sin tirada.</li>\n</ul>\n"
       },
       "sort": 400000,
       "ownership": {
@@ -112,7 +112,7 @@
     {
       "_id": "itYzJMyBLunw9Kp0",
       "_key": "!journal.pages!atxipiOOyT31jeDV.itYzJMyBLunw9Kp0",
-      "name": "Momento de Encrucijada II — El Plan",
+      "name": "5. El reloj de la Vigilia",
       "type": "text",
       "title": {
         "show": true,
@@ -120,9 +120,47 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>Con la información y las balizas cargadas, la mesa debe decidir cómo bajar a la cripta para el Acto 3. Esta elección define mecánicamente en qué tipo de Cazadores se convertirán:</p>\n<ul>\n<li><strong>Fuego, Fe y Sacrificio:</strong> Si el plan confía en la protección divina y en poner el cuerpo por los demás, la aventura late hacia el Despertar de los Imbuidos.</li>\n<li><strong>Datos, Aparatos y Química:</strong> Si el plan se apoya en los cuadernos de Salas y los diagramas a medio terminar de Mara, la crónica late hacia el Método y la creación de Artefactos.</li>\n<li><strong>Nuestra Propia Arma:</strong> Si el plan se estructura alrededor del personaje que se inyectó el Compuesto A usándolo como punta de lanza, el camino se sella hacia la Carne y las Modificaciones.</li>\n</ul>\n<blockquote>\n<p><strong>Para el Narrador:</strong> sabiendo que esta decisión moldeará sus fichas definitivas, pensá cómo vas a manejar el terreno de la &quot;cripta&quot; debajo del convento para que el clímax ofrezca oportunidades tácticas distintas dependiendo del plan que elijan.</p>\n</blockquote>\n"
+        "content": "<p>Somnia no espera a que la célula esté lista. <strong>El reloj corre desde la primera noche del acto</strong>, lo sepa la mesa o no. En la agenda de la @UUID[Actor.kWQNBnBz3V9gvlnP]{Dra. Salas} (F11), en las impresiones de las oficinas de la planta nueva (A5) o en la libreta del consultorio 3 de la planta vieja (B6) aparece la próxima <strong>transferencia a continuidad</strong>: un @UUID[Actor.62xFjZPXiec7OFTE]{Durmiente} sale de la cripta hacia la mesa de operaciones de Salas y no vuelve.</p>\n<ul>\n<li>El reloj tiene <strong>4 noches</strong>. Marcá una por cada noche de la Vigilia en la que la célula sale a hacer algo (una infiltración, una visita, una vigilancia), desde la primera, aunque la mesa todavía no sepa que el reloj existe.</li>\n<li>Las noches de descanso no avanzan el reloj, pero cada una sube un escalón la presión sobre la Piedra de Toque de alguien (ver «La escalera de la presión»).</li>\n<li>Si el reloj llega a 4 antes de que bajen, la transferencia ocurre: en la cripta quedan <strong>cinco</strong> camillas ocupadas en vez de seis (ocultá un token de durmiente) y en Málaga aparece una nueva @UUID[Actor.UpZ0DCdeSgMIlyXC]{Quimera}. El reloj vuelve a empezar.</li>\n</ul>\n<p>Contale a la mesa que el reloj existe en cuanto descubran la transferencia, con las noches que ya pasaron marcadas: es la mejor razón para dejar de prepararse y bajar. Si nunca lo descubren, la transferencia ocurre igual.</p>\n"
       },
       "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "dMJWvNftoTZUPxex",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.dMJWvNftoTZUPxex",
+      "name": "6. El garaje de la célula",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>El garaje de la vieja célula está en un pasaje de cocheras de Huelin, junto a la Carretera de Cádiz (sector <em>Huelin · el garaje de la célula</em>). Elías tiene la dirección y no la llave: no lo abre desde la noche que volvió solo. Se puede ir de día, cuando Antonio está en el pasaje y vende la llave, o de noche, a fuerza de ganzúa (cuenta como salida). Adentro esperan el banco de trabajo de Mara, una @UUID[Compendium.del-velo-a-la-vigilia.arsenal.Item.Py5ozbh2UAqChiok]{ballesta} vieja y, bajo una lona, el @UUID[Actor.zidUsRA9JbyBVyY9]{Seat de la célula}, con el baúl lleno de molotovs y bengalas de carretera.</p>\n<ul>\n<li><strong>Sacar el Seat</strong> le da a la célula un coche para el resto del acto y para el Acto 3. Su matrícula termina en la lista de Gálvez (comisaría, G5) a la noche siguiente.</li>\n<li><strong>El banco de Mara</strong> sirve para terminar el aparato de su cuaderno: una noche de trabajo y una tirada de <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.craft\" data-dificultad=\"3\" data-label=\"Inteligencia + Artesanía (dif. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Inteligencia + Artesanía (dif. 3)</a>. La noche en el garaje cuenta como salida. Con éxito, el detector funciona: en el Acto 3, quien lo lleve oye venir a Marcos una ronda antes. Con fallo, le falta una pieza: se puede intentar otra noche.</li>\n</ul>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "0NPvXXXdQXpEcjGb",
+      "_key": "!journal.pages!atxipiOOyT31jeDV.0NPvXXXdQXpEcjGb",
+      "name": "7. Momento de Encrucijada II — El Plan",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Con lo que consiguieron, la célula decide cómo baja a la cripta para el Acto 3. El Plan no decide en qué cazadores se convierten (eso lo elige cada jugador en el Epílogo): decide cómo se juega la cripta.</p>\n<p><strong>Las tres preguntas de Elías.</strong> Elías no aprueba un plan que no las conteste. Hacelas en su voz, sobre la mesa del living:</p>\n<ol>\n<li><strong>¿Por dónde entran?</strong> Por la planta vieja de Somnia (el pasillo lateral), o por la sacristía del convento: la barra de la puerta de piedra solo se levanta desde abajo, así que hay que romperla (Fuerza + Atletismo, dif. 4, y los ghouls de abajo lo oyen) o mandar a alguien primero por la planta vieja a levantarla. Las dos llevan a la cripta; la huida al amanecer sale siempre por el pasillo lateral.</li>\n<li><strong>¿Qué llevan?</strong> Lo que consiguieron: molotovs y bengalas (el baúl del Seat, la cocina de Elías), sal, los cuadernos de Salas, el aparato de Mara si lo terminaron, el acceso al rack, el que se inyectó.</li>\n<li><strong>¿Cómo aguantan hasta el amanecer?</strong> A qué hora bajan, cuánto falta para que salga el sol, quién sostiene la puerta y quién carga. <strong>Si no hay una hora y un nombre para cada tarea, el sol tarda más: el reloj del amanecer del Acto 3 empieza en 8 rondas en vez de 6, dos rondas más a oscuras con Marcos.</strong></li>\n</ol>\n<p><strong>Los tres enfoques.</strong> Cada enfoque cuenta si la célula tiene lo que pide al lado de su nombre. Da una ventaja en el Acto 3, y pueden combinarse.</p>\n<ul>\n<li><strong>Fuego, Fe y Sacrificio</strong> (al menos tres molotovs o bengalas, sal, y alguien que diga en voz alta que se queda atrás): en la huida, la puerta de piedra aguanta un turno más sin tirada.</li>\n<li><strong>Datos, Aparatos y Química</strong> (los cuadernos estudiados o el aparato de Mara terminado, y alguien que vaya a aislar el rack de la planta vieja): las alarmas de Somnia no suenan y los @UUID[Actor.nSObabU1QRNcyMnw]{ghouls} llegan a la cripta dos rondas tarde, entren por la planta vieja o por la sacristía.</li>\n<li><strong>Nuestra Propia Arma</strong> (alguien con el Compuesto A en las venas): esa persona carga a un durmiente por la escalera sin tirada y aguanta a Marcos cuerpo a cuerpo sin retroceder.</li>\n</ul>\n<p>Si el Plan llega sin ningún enfoque preparado, el Acto 3 se juega igual: sin ventajas.</p>\n"
+      },
+      "sort": 700000,
       "ownership": {
         "default": -1
       },

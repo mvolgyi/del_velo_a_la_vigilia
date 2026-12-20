@@ -1,0 +1,39 @@
+{
+  "_id": "Dan3aycazVrOxWaH",
+  "_key": "!items!Dan3aycazVrOxWaH",
+  "name": "Load the Guilt",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "V5MBsMZ65ACU9A1P",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Pierce.</em></p><p>If the target killed a mortal in the last few days, the Imbued knows it upon winning the contest, and the target also suffers −1 die on all its pools against the Imbued for the scene. The weight of what it did settles on its shoulders.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-atravesar",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-imb-atravesar",
+      "camino": "imbuido",
+      "mejora": "cargar-la-culpa",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

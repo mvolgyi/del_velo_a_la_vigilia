@@ -1,0 +1,37 @@
+{
+  "_id": "64LEbmVnJfV2d1vT",
+  "_key": "!items!64LEbmVnJfV2d1vT",
+  "name": "Active Eyes of the Beast",
+  "type": "condition",
+  "img": "icons/svg/light.svg",
+  "folder": "6usSnsq06I0UhvAh",
+  "sort": 0,
+  "system": {
+    "description": "<p>For the scene: <strong>perfect vision in total darkness</strong>, with no penalties. Permanent downside: under any light aimed straight at them, their eyes shine like an animal's (flash photos, headlights, a cop's flashlight). With <em>Inner Eyelid</em>: hides the shine and +2 to resist flashes and gas (−1 to visual perception with the membrane lowered).</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "ojos-de-la-bestia-activos",
+      "camino": "gen2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

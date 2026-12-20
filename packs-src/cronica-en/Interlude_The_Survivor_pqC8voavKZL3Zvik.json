@@ -1,0 +1,156 @@
+{
+  "_id": "pqC8voavKZL3Zvik",
+  "_key": "!journal!pqC8voavKZL3Zvik",
+  "name": "Interlude — The Survivor",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 20,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/02-interludio.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "luskZNkWgvmSj5gU",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.luskZNkWgvmSj5gU",
+      "name": "Introduction",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where and when.</strong> @UUID[Actor.O2GuehcZV88rKsKt]{Elías Roca}&#39;s apartment, in Huelin (rooms C1–C6), and the square below. If the cell got into the car, it begins that same small hours, with their clothes still wet. If not, it begins the next day at eight at night, when they ring the doorbell with the slip of paper. <strong>What&#39;s at stake.</strong> A long, still scene: Elías&#39;s monologue, the night in the apartment, and the Question at dawn. Half a session, or a whole one if the table lingers.</p>\n<p>By the end, this has to be true: they found the only man who believes them, that man is broken, and what he offers them is not a way out but a trade. They can say no; Somnia won&#39;t let them go.</p>\n"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "f6ZVhFyOw3ZtUL5A",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.f6ZVhFyOw3ZtUL5A",
+      "name": "1. The Refuge",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>If they arrive with Elías,</strong> he hurries them up the stairs, quickly and in silence (C1): he doesn&#39;t want the neighbor to see their faces. <strong>If they arrive with the slip of paper,</strong> each on their own or all together, the doorbell rings and nothing happens. Count to ten out loud. Then you hear the peephole, three deadbolts, and a bolt, and Elías lets them in: “Next time, three knocks. Slowly.”</p>\n<p>In the hallway (C2) he asks for their phones in hand, SIM and battery out. If someone refuses, he doesn&#39;t throw them out: he sends them to the landing to turn it off and waits for them.</p>\n<p>Then, in the living room (C3), Elías puts the kettle on, and you read the handout <em>Elías&#39;s Monologue</em>. Let them interrupt: if someone asks something, Elías answers short and goes on. The monologue ends with Elías at the window; from there, the night belongs to the table.</p>\n<p><strong>The night in the apartment.</strong> Between the monologue and dawn, the PCs can walk around the apartment, talk to Elías alone in the kitchen (C4), wash up in the bathroom (C6), sleep on the sofa or the floor. Every room has something to touch. Don&#39;t overfill it: two or three short scenes, one per player who wants one, and move on to the Question when the table runs out of questions or someone yawns.</p>\n"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "PyecTMuFLXbA0MyD",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.PyecTMuFLXbA0MyD",
+      "name": "2. Elías's Rules",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Elías says them in the monologue and repeats them if asked, in the same words:</p>\n<ul>\n<li><strong>Fire and sun.</strong> It&#39;s the only thing that hurts them. Bullets don&#39;t.</li>\n<li><strong>No names on the phone.</strong> Phones off, no SIM; no messages, no social media. The police are no use: Somnia has friends there.</li>\n<li><strong>Never go down to the crypt without a plan for dawn.</strong> This rule cost him his cell.</li>\n</ul>\n<p><strong>What Elías knows</strong> (answer if asked; don&#39;t recite it):</p>\n<ul>\n<li><strong>He knows</strong> that Marcos is “the night man” at Somnia and that he doesn&#39;t run; that they don&#39;t breathe, that they can take three men at once, that they sleep by day; that ghouls are ordinary people hooked on their blood, and that Somnia&#39;s guardhouse has one. He knows the old plant and the convent on Calle Gaona are connected underground, and that there&#39;s a crypt below: he went down once.</li>\n<li><strong>He suspects</strong> that someone above Marcos gives the orders, because down there “they prayed.” He doesn&#39;t know who.</li>\n<li><strong>He doesn&#39;t know</strong> what Dr. Salas does: he has her face on the corkboard and a photo of her walking into a tower in Martiricos, nothing more. Nor does he know what exactly Compound A is, or where the “transferred” go.</li>\n</ul>\n"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "7Q0IrcItAxjd8aiM",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.7Q0IrcItAxjd8aiM",
+      "name": "3. The Three Doors",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>All three are in plain sight, unlabeled. Elías names the notebook and the vials once, in the monologue, like someone listing what&#39;s in the house, and never does it again. Don&#39;t offer them: wait for someone to touch one.</p>\n<ul>\n<li><strong>Mara&#39;s notebook</strong> (C3, the Workshop Door). Whoever studies it for a while with <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.intelligence skills.technology\" data-dificultad=\"2\" data-label=\"Intelligence + Technology (Diff. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Intelligence + Technology (Diff. 2)</a> understands these aren&#39;t scribbles: it&#39;s a half-built detector, with measurements taken in the crypt. <button type=\"button\" class=\"dvv-baliza metodo\" data-dvv-baliza=\"metodo\" data-delta=\"1\" data-motivo=\"Studying Mara's notebook\"><span class=\"dvv-baliza-delta\">+1 Método</span><span class=\"dvv-baliza-motivo\">Studying Mara&#39;s notebook</span></button> On a failure, they&#39;re drawings that don&#39;t add up; they can try again another night.</li>\n<li><strong>The Heralds</strong> (C3 and C5, the Door of the Awakened). In the monologue, Elías says it in two sentences and falls silent. If a PC asks him and listens without interrupting to the end, Elías tells them how it was: the night the voices spoke to him, the eyes that opened, the silence after. <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"Listening to Elías talk about the Heralds\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">Listening to Elías talk about the Heralds</span></button> If the table rushes him, Elías cuts it off: “Another day.”</li>\n<li><strong>The vials</strong> (C4, the Chimera Door). Three vials of Compound A at the back of the fridge. Three for four. The rules for injecting are in C4.</li>\n</ul>\n"
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "NTaSx5QOnfBMwfJR",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.NTaSx5QOnfBMwfJR",
+      "name": "4. The Question",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>It comes at dawn, when the light starts to creep through the blind. Elías sits across from the cell. Read:</p>\n<section class=\"dvv-leer\"><p>The blind lets in a gray stripe. Elías switches off the lamp and sits for a while looking at the table, the cold mate between his hands. Outside, in the square, an engine runs for a while and then shuts off again. Elías raises his eyes and looks at you, one by one.</p>\n<p>“Those people are still in there, asleep, until someone gets them out. You know where the door is. Would you go back in?”</p>\n</section><p>Then shut up. Let the silence last; if someone hesitates or dodges, that&#39;s material, and Elías doesn&#39;t correct it.</p>\n<ul>\n<li><strong>If they say yes,</strong> Elías gets up, takes Somnia&#39;s floor plan down from the corkboard, and lays it on the table: “Then first we learn.” Act 2 begins.</li>\n<li><strong>If they say no,</strong> Elías doesn&#39;t push. He repeats the rules, reminds them of the knock, and opens the door for them: “You knock on the door three times.” Somnia&#39;s pressure brings them back (see “Afterward”).</li>\n<li><strong>If the table splits,</strong> each player decides for their hunter. Whoever leaves, leaves; whoever stays, begins Act 2. The one who left can come back any night with three knocks, and Elías opens without asking.</li>\n<li><strong>If someone asks why he&#39;s helping them,</strong> Elías has no speech: “Because this time I got there in time.”</li>\n</ul>\n"
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "DPvBqZWrP65btsSN",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.DPvBqZWrP65btsSN",
+      "name": "5. Why Don't They Just Kill Them?",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The players will ask, out loud or through their choices. Have the answer ready in the fiction: four employees dead in the same week as the blackout would bring police and press to Somnia&#39;s door; @UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Salas} wants the ones she flagged as candidates alive for her experiments; and @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} enjoys the game more than the ending. Show it: the thugs watch and let themselves be seen, but they don&#39;t touch anyone; the threats arrive through banks, paperwork, and phone calls. The day Somnia decides they&#39;re a real risk, the game changes, and the Cell&#39;s Danger is the measure of how close that day is.</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "Cham0SMfnRy1uibJ",
+      "_key": "!journal.pages!pqC8voavKZL3Zvik.Cham0SMfnRy1uibJ",
+      "name": "6. Afterward",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>From the next morning, Somnia squeezes. It has the employee files on all four: it knows where each lives and who they love. Pick, for each PC, a pressure on their Touchstone and show it in their first scene of Act 2: a black sedan parked outside a relative&#39;s house, a credit card that gets declined, a @UUID[Actor.9iZfEE32ZgK1g9mi]{thug} who comes to “interview” a friend, a paper that goes missing or turns up where it shouldn&#39;t. Nobody gets hurt yet: the message is “we know where you are.”</p>\n<ul>\n<li><strong>Those who stayed in the apartment</strong> go out to the square (<em>Huelin</em> sector) and see the sedan double-parked in front of the door. It isn&#39;t hiding.</li>\n<li><strong>Those who left</strong> get the pressure first, that same afternoon. When they knock three times again, Act 2 begins for them.</li>\n<li><strong>The Touchstones</strong> are the ones the players wrote; if you don&#39;t have them loaded yet, use whatever the player tells you about their hunter at the table.</li>\n</ul>\n"
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

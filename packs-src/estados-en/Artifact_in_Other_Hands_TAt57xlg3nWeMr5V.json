@@ -1,0 +1,60 @@
+{
+  "_id": "TAt57xlg3nWeMr5V",
+  "_key": "!items!TAt57xlg3nWeMr5V",
+  "name": "Artifact in Other Hands",
+  "type": "condition",
+  "img": "icons/svg/item-bag.svg",
+  "folder": "Rpd9Fzl1M6xNxgEu",
+  "sort": 0,
+  "system": {
+    "description": "<p>A borrowed or stolen Artifact works, but badly: any user other than the one who built it rolls at <strong>−2 dice</strong>, and Catastrophic Failure happens on <em>any</em> 1 on the Desperation dice, not only on Despair.</p><p>Put it on the actor using someone else's Artifact.</p>",
+    "macroid": "",
+    "bonuses": [
+      {
+        "source": "Other hands",
+        "value": "-2",
+        "paths": [
+          "edges.dvv-ilu-lente-espectral",
+          "edges.dvv-ilu-municion-tratada",
+          "edges.dvv-ilu-emisor-de-perimetro",
+          "edges.dvv-ilu-designador",
+          "edges.dvv-ilu-difusor-de-calma",
+          "edges.dvv-ilu-kit-de-trauma",
+          "edges.dvv-ilu-inhibidor",
+          "edges.dvv-ilu-motor-predictivo",
+          "edges.dvv-ilu-rastreador-de-firma",
+          "edges.dvv-ilu-reconstructor"
+        ],
+        "displayWhenInactive": false,
+        "activeWhen": {
+          "check": "always",
+          "path": "",
+          "value": ""
+        }
+      }
+    ],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "manos-ajenas",
+      "camino": "iluminado"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

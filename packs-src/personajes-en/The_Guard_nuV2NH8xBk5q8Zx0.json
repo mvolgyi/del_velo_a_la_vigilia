@@ -1,0 +1,403 @@
+{
+  "_id": "nuV2NH8xBk5q8Zx0",
+  "_key": "!actors!nuV2NH8xBk5q8Zx0",
+  "name": "The Guard",
+  "type": "hunter",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "2cWtDPtMzAPnTSqk",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "The Guard",
+    "actorLink": true,
+    "disposition": 1,
+    "lockRotation": true,
+    "sight": {
+      "enabled": true,
+      "range": 3
+    },
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    }
+  },
+  "system": {
+    "headers": {
+      "concept": "Private security guard three weeks into the job at Somnia Biotech",
+      "chronicle": "From Veil to Vigil",
+      "ambition": "Land a permanent position that lets him get his sister and nephew out of the neighborhood.",
+      "desire": "Sleep through a whole night without getting up to check the lock.",
+      "touchstones": "<p>His sister Lucía, a single mother who lives two streets over. Somnia has his employee file with his emergency contact's address: company cars start circling that house the day after the blackout.</p>",
+      "creedfields": "Physical conflict during the Hunt (it doesn't have to be with the quarry or the supernatural)."
+    },
+    "attributes": {
+      "strength": {
+        "value": 3
+      },
+      "dexterity": {
+        "value": 3
+      },
+      "stamina": {
+        "value": 4
+      },
+      "charisma": {
+        "value": 2
+      },
+      "manipulation": {
+        "value": 1
+      },
+      "composure": {
+        "value": 3
+      },
+      "intelligence": {
+        "value": 2
+      },
+      "wits": {
+        "value": 2
+      },
+      "resolve": {
+        "value": 2
+      }
+    },
+    "skills": {
+      "firearms": {
+        "value": 3
+      },
+      "athletics": {
+        "value": 3
+      },
+      "brawl": {
+        "value": 3
+      },
+      "awareness": {
+        "value": 2
+      },
+      "melee": {
+        "value": 2
+      },
+      "intimidation": {
+        "value": 2
+      },
+      "drive": {
+        "value": 2
+      },
+      "streetwise": {
+        "value": 2
+      },
+      "stealth": {
+        "value": 1
+      },
+      "survival": {
+        "value": 1
+      },
+      "medicine": {
+        "value": 1
+      },
+      "investigation": {
+        "value": 1
+      },
+      "larceny": {
+        "value": 1
+      },
+      "technology": {
+        "value": 1
+      },
+      "insight": {
+        "value": 1
+      }
+    },
+    "health": {
+      "max": 7,
+      "value": 7,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 5,
+      "value": 5,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "bio": {
+      "history": "<p>He's been a night security guard at Somnia Biotech for three weeks. They gave him a badge, a uniform, a camera monitor, and no physical master key. He walks the rounds they assign him and doesn't ask why the old wing has its own security staff, or why that Marcos guy, the night supervisor, never shows up during the day.</p><p>The night of the partial blackout, the cameras go down and he has to pull a double shift to walk a round on foot through the lower level and check the doors. That's how he ends up in the glass corridor across from the clinical trials wing, watching Marcos feed on a sleeper. During the escape he learns that his card opens nothing without power, and that his training is useless against something that walks unhurried behind them.</p><p>He's the only one in the cell with tactical training: in Act 3 he takes point, clearing corners with his flashlight. He's the natural candidate to inject himself with Compound A if he feels it's the only way to protect his sister, and to stay behind holding the stone door during the escape.</p>"
+    },
+    "notes": "<p><strong>Specialties:</strong> Firearms (pistols)</p><p><strong>Suggested Advantages and Flaws:</strong></p><ul><li>Edge: Arsenal (through private security contacts)</li><li>Edge: Repel the Unnatural</li><li>Contacts ●●● (security guards, doormen, and a couple of beat cops)</li><li>Allies ●● (two shift coworkers who owe him favors)</li><li>Resources ●● (steady paycheck, overtime)</li><li>Flaw: Addiction ● (tobacco and energy drinks for double shifts)</li><li>Flaw: Dark Secret ● (fired from his last job for breaking a detainee's nose)</li></ul><p><strong>Arsenal set:</strong> Professional Set — no item: 3 magazines, vest (absorbs up to 2 Superficial damage per scene), zip ties, hood</p>"
+  },
+  "items": [
+    {
+      "name": "Martial",
+      "type": "creed",
+      "img": "systems/wod5e/assets/icons/items/item-default.svg",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "system": {
+        "description": "",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "",
+          "page": ""
+        },
+        "edges": "",
+        "drives": "",
+        "desperationFields": "Physical conflict during the Hunt (it doesn't have to be with the quarry or the supernatural)."
+      },
+      "_id": "CyBxOwrYVBUmGGSb",
+      "_key": "!actors.items!nuV2NH8xBk5q8Zx0.CyBxOwrYVBUmGGSb"
+    },
+    {
+      "name": "Atonement",
+      "type": "drive",
+      "img": "systems/wod5e/assets/icons/items/item-default.svg",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "system": {
+        "description": "",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "",
+          "page": ""
+        },
+        "redemption": "<p>he signed the contract and watched Somnia's doors while they bled people dry inside. He is redeemed when the cell protects someone from the quarry by putting itself in danger for that person.</p>"
+      },
+      "_id": "JQ89Z7zjNqasrXL0",
+      "_key": "!actors.items!nuV2NH8xBk5q8Zx0.JQ89Z7zjNqasrXL0"
+    },
+    {
+      "name": "Heavy Pistol (9mm, .45)",
+      "type": "weapon",
+      "img": "icons/weapons/guns/gun-pistol-brass.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "pistola-pesada"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Composure + Firearms</td></tr><tr><th>Damage</th><td>+3</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Jacket</td></tr><tr><th>Resources</th><td>2 (permit or contact)</td></tr></tbody></table><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "ranged",
+        "weaponvalue": 3,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.composure"
+          },
+          "d2": {
+            "path": "skills.firearms"
+          }
+        }
+      },
+      "_id": "QlagtTbrI5L2MEkX",
+      "_key": "!actors.items!nuV2NH8xBk5q8Zx0.QlagtTbrI5L2MEkX"
+    },
+    {
+      "name": "Shotgun (12g)",
+      "type": "weapon",
+      "img": "icons/weapons/guns/gun-pistol-brass.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "escopeta"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Composure + Firearms</td></tr><tr><th>Damage</th><td>+4</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Coat (sawed-off: Jacket, illegal)</td></tr><tr><th>Resources</th><td>2</td></tr></tbody></table><p>Point-blank or short range; −1 Damage at medium range</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "ranged",
+        "weaponvalue": 4,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.composure"
+          },
+          "d2": {
+            "path": "skills.firearms"
+          }
+        }
+      },
+      "_id": "9E2apBfjo3reZWjA",
+      "_key": "!actors.items!nuV2NH8xBk5q8Zx0.9E2apBfjo3reZWjA"
+    },
+    {
+      "name": "Knife, Pocketknife",
+      "type": "weapon",
+      "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "cuchillo"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Strength + Melee</td></tr><tr><th>Damage</th><td>+2</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Pocket</td></tr><tr><th>Resources</th><td>1</td></tr></tbody></table><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "melee",
+        "weaponvalue": 2,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.strength"
+          },
+          "d2": {
+            "path": "skills.melee"
+          }
+        }
+      },
+      "_id": "VOpTXMEozlg7d3NO",
+      "_key": "!actors.items!nuV2NH8xBk5q8Zx0.VOpTXMEozlg7d3NO"
+    },
+    {
+      "name": "Taser / Stun Baton",
+      "type": "weapon",
+      "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "taser"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Dexterity + Brawl (or Composure + Firearms)</td></tr><tr><th>Damage</th><td>+1</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Pocket</td></tr><tr><th>Resources</th><td>1</td></tr></tbody></table><p>On a margin of 2+: the mortal is incapacitated for 1 round. Against vampires: Superficial only, doesn't incapacitate</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "melee",
+        "weaponvalue": 1,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.dexterity"
+          },
+          "d2": {
+            "path": "skills.brawl"
+          }
+        }
+      },
+      "_id": "EF6ucVYYBAeZeEVZ",
+      "_key": "!actors.items!nuV2NH8xBk5q8Zx0.EF6ucVYYBAeZeEVZ"
+    },
+    {
+      "name": "Incendiary Ammunition",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "municion-incendiaria"
+        }
+      },
+      "system": {
+        "description": "<p>Illegal; total failure: jams the weapon. One magazine, for the weapon that fires it</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "b4OtNG7cnZJQ0OhN",
+      "_key": "!actors.items!nuV2NH8xBk5q8Zx0.b4OtNG7cnZJQ0OhN"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pj",
+      "pj": "guardia",
+      "caminoProbable": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

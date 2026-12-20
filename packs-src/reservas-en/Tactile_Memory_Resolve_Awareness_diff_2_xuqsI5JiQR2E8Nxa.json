@@ -1,0 +1,46 @@
+{
+  "_id": "xuqsI5JiQR2E8Nxa",
+  "_key": "!items!xuqsI5JiQR2E8Nxa",
+  "name": "Tactile Memory — Resolve + Awareness (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 900,
+  "system": {
+    "description": "<p><em>≈ Delve</em></p>\n<p>Nerve endings grafted into the fingertips that read the residue violent events leave in matter. The Modified touches, and the past climbs up their arm.</p>\n<p><strong>System.</strong></p><p>Physical contact with the object or the scene and Resolve + Awareness (Diff. 2) while demanding the flesh. If the place or object holds a violent event, attempting the reading costs 1 Willpower from the somatic impact, whether it succeeds or not. Success: a flash of the most emotionally charged event linked to it (seconds of sensation: pressure, temperature, a sound, a smell). Critical: the nearly complete sequence, with faces. Failure: only the blow, with no image. The impressions are true but arrive without context and through the body: the Modified feels the blow the victim took, without taking damage.</p>\n<p><em>Activation — Demand the Flesh: add the Cell's Desperation dice to the roll.</em></p><p><em>If the place holds a violent event, attempting the reading costs 1 Willpower, success or not.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-memoria-tactil",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.awareness"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-memoria-tactil",
+      "camino": "modificado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

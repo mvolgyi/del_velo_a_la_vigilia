@@ -1,0 +1,361 @@
+{
+  "_fuente": {
+    "punos": "d321362bd6e8d6a7",
+    "manopla": "9ade25f4c705756b",
+    "improvisada-liviana": "a9400928c9aee762",
+    "bate": "8c55221bc5a5bd1e",
+    "cuchillo": "37f0353ef3782148",
+    "machete": "4143085934540347",
+    "hacha-bombero": "12bb3610acdfe66d",
+    "maza-dos-manos": "2a44018d56a22e79",
+    "estaca": "195bb7ff6cf86039",
+    "motosierra": "61305d4d1ce206a7",
+    "pistola-liviana": "1f4d480086f668e2",
+    "pistola-pesada": "1b4864800fca2669",
+    "revolver-caza": "29fb3b1f26a65c51",
+    "escopeta": "fca08f9bfcc45afc",
+    "rifle-caza": "ea830685a210d566",
+    "rifle-tactico": "a04bf5df423eb500",
+    "subfusil": "efa670edee391625",
+    "ballesta": "24f8d227c4b78dad",
+    "taser": "aa1a964193e281eb",
+    "antorcha": "45a5264389a17c8e",
+    "molotov": "964c3aa4f049b4a5",
+    "bengala": "a527400d0aab8fb2",
+    "lanzallamas": "04e1e3cdd1abecac",
+    "agua-bendita": "28629fd612699f74",
+    "sal": "bd906b2ba57e24ec",
+    "municion-plata": "cf19dd9d1a7eb5da",
+    "municion-incendiaria": "019b078c1b51a10c",
+    "municion-tratada": "8807c07c11c4c727",
+    "estaca-martillo": "3e11c06114ef7747",
+    "espejo-camara-grabadora": "8e378ed628e574c4",
+    "martir-de-barrio": "38431362cb91c448",
+    "peregrino": "37806e05470e60df",
+    "profesional": "cf29097edf83f9cb",
+    "investigador": "357c927d53d9d23a",
+    "financista": "a75949da6d7cb10b",
+    "taller": "6be90c1415f72b06",
+    "el-cuerpo": "1a79ee3cd8a253d6",
+    "distancias": "7c8554438d27f6a6",
+    "reglasRapidas": "10e5a7150d0f79fc",
+    "notasCronista": "aef44152a82395cb",
+    "comoLeer": "6aa2b2aac57830e1"
+  },
+  "armas": {
+    "punos": {
+      "nombre": "Fists / Kicks",
+      "dificultad": "—",
+      "ocultamiento": "—",
+      "recursos": "—"
+    },
+    "manopla": {
+      "nombre": "Brass Knuckles",
+      "dificultad": "—",
+      "ocultamiento": "Pocket",
+      "recursos": "1"
+    },
+    "improvisada-liviana": {
+      "nombre": "Light Improvised (Bottle, Short Pipe)",
+      "dificultad": "—",
+      "ocultamiento": "Depends",
+      "recursos": "—",
+      "notas": "Breaks on a total failure"
+    },
+    "bate": {
+      "nombre": "Bat, Club, Tire Iron",
+      "dificultad": "—",
+      "ocultamiento": "Jacket/Bag",
+      "recursos": "1"
+    },
+    "cuchillo": {
+      "nombre": "Knife, Pocketknife",
+      "dificultad": "—",
+      "ocultamiento": "Pocket",
+      "recursos": "1"
+    },
+    "machete": {
+      "nombre": "Machete, Hatchet",
+      "dificultad": "—",
+      "ocultamiento": "Coat/Bag",
+      "recursos": "1"
+    },
+    "hacha-bombero": {
+      "nombre": "Fire Axe, Sword",
+      "dificultad": "—",
+      "ocultamiento": "No",
+      "recursos": "2"
+    },
+    "maza-dos-manos": {
+      "nombre": "Two-Handed Maul/Hammer",
+      "dificultad": "—",
+      "ocultamiento": "No",
+      "recursos": "2",
+      "notas": "−1 to initiative; impossible in tight spaces"
+    },
+    "estaca": {
+      "nombre": "Wooden Stake",
+      "dificultad": "—",
+      "ocultamiento": "Jacket",
+      "recursos": "—",
+      "notas": "See Staking (§5)"
+    },
+    "motosierra": {
+      "nombre": "Chainsaw",
+      "dificultad": "—",
+      "ocultamiento": "No",
+      "recursos": "2",
+      "notas": "Starting it takes the first action; total failure = 1 damage to self"
+    },
+    "pistola-liviana": {
+      "nombre": "Light Pistol (.22, .380)",
+      "dificultad": "—",
+      "ocultamiento": "Pocket",
+      "recursos": "2"
+    },
+    "pistola-pesada": {
+      "nombre": "Heavy Pistol (9mm, .45)",
+      "dificultad": "—",
+      "ocultamiento": "Jacket",
+      "recursos": "2 (permit or contact)"
+    },
+    "revolver-caza": {
+      "nombre": "Hunting Revolver (.357)",
+      "dificultad": "—",
+      "ocultamiento": "Jacket",
+      "recursos": "2"
+    },
+    "escopeta": {
+      "nombre": "Shotgun (12g)",
+      "dificultad": "—",
+      "ocultamiento": "Coat (sawed-off: Jacket, illegal)",
+      "recursos": "2",
+      "notas": "Point-blank or short range; −1 Damage at medium range"
+    },
+    "rifle-caza": {
+      "nombre": "Hunting Rifle",
+      "dificultad": "—",
+      "ocultamiento": "No",
+      "recursos": "2",
+      "notas": "+1 die aiming 1 round with a rest"
+    },
+    "rifle-tactico": {
+      "nombre": "Tactical / Semi-Auto Rifle",
+      "dificultad": "—",
+      "ocultamiento": "No",
+      "recursos": "3 (illegal almost everywhere)",
+      "notas": "Short burst: +1 die, −1 Damage, uses 1 magazine"
+    },
+    "subfusil": {
+      "nombre": "Submachine Gun",
+      "dificultad": "—",
+      "ocultamiento": "Bag",
+      "recursos": "3 (illegal)",
+      "notas": "Burst: +2 dice at short range, uses 2 magazines"
+    },
+    "ballesta": {
+      "nombre": "Crossbow",
+      "dificultad": "—",
+      "ocultamiento": "Bag",
+      "recursos": "2",
+      "notas": "1 round to reload; silent; accepts special bolts (§4)"
+    },
+    "taser": {
+      "nombre": "Taser / Stun Baton",
+      "dificultad": "—",
+      "ocultamiento": "Pocket",
+      "recursos": "1",
+      "notas": "On a margin of 2+: the mortal is incapacitated for 1 round. Against vampires: Superficial only, doesn't incapacitate"
+    },
+    "antorcha": {
+      "nombre": "Torch / Spray + Lighter",
+      "dificultad": "—",
+      "recursos": "—",
+      "notas": "Damage: +1 Aggravated to those vulnerable to fire. Total failure: 1 Superficial to self. It burns the whole scene. What it does to a vampire: Flame in hand (§5)"
+    },
+    "molotov": {
+      "nombre": "Molotov",
+      "dificultad": "2 at short range, 3 at medium",
+      "recursos": "1 (gasoline and a rag)",
+      "notas": "Damage: 2 Aggravated, fixed, to whoever is at the point of impact; no margin is added. Whoever stays in the fire takes 1 Aggravated per round; the fire lasts 3 rounds or until put out (one action). Distance raises the Difficulty; it does not subtract dice. On a failure it lands wide of the target and burns anyway; on a total failure, at the thrower's feet"
+    },
+    "bengala": {
+      "nombre": "Flare / Flare Gun",
+      "dificultad": "—",
+      "recursos": "1",
+      "notas": "Fired, short range only. Lit in the hand it burns 3 rounds and lights up the whole scene: −2 dice to Stealth for everyone while it burns"
+    },
+    "lanzallamas": {
+      "nombre": "Homemade Flamethrower (Blowtorch + Aerosol)",
+      "dificultad": "2",
+      "recursos": "1 (workshop)",
+      "notas": "Damage: 3 Aggravated, fixed, to the target and 1 to whoever stands next to them; no margin is added. Short range only. On a failure, it doesn't catch; on a total failure, it explodes: 2 Aggravated to whoever holds it"
+    }
+  },
+  "equipo": {
+    "agua-bendita": {
+      "nombre": "Holy Water",
+      "uso": "Resolve + Occult",
+      "dano": "—",
+      "regla": "Diff. 2. Short range. It doesn't burn: thrown in the face, the vampire hesitates and loses their next action, but only if the thrower believes (they say so out loud and the Storyteller accepts it). On a failure, the vial is wasted. One vial, once",
+      "recursos": "— (a parish and a friendly face)"
+    },
+    "sal": {
+      "nombre": "Salt / Cold Iron",
+      "uso": "—",
+      "dano": "—",
+      "regla": "It doesn't hurt. A line of salt across a threshold stops a vampire as long as someone behind it believes. It breaks if it is swept away or stepped on, or if that person doubts",
+      "recursos": "—"
+    },
+    "municion-plata": {
+      "nombre": "Silver Bolt/Bullet",
+      "uso": "The weapon that fires it",
+      "dano": "Weapon damage, Aggravated against werewolves",
+      "regla": "−1 die to the pool: silver warps and the shot flies crooked. Against anything that isn't a werewolf, it is an ordinary bullet",
+      "recursos": "2 (home casting or contact)"
+    },
+    "municion-incendiaria": {
+      "nombre": "Incendiary Ammunition",
+      "uso": "The weapon that fires it",
+      "dano": "Weapon damage, +1 and Aggravated to those vulnerable to fire",
+      "regla": "Illegal; total failure: jams the weapon. One magazine, for the weapon that fires it",
+      "recursos": "3 (contact)"
+    },
+    "municion-tratada": {
+      "nombre": "Treated Ammunition / Osteograft / Cleave",
+      "uso": "Per the corresponding document",
+      "dano": "Aggravated against anything supernatural",
+      "regla": "Requires the corresponding path (Enlightened, Modified, or Imbued)",
+      "recursos": "—"
+    },
+    "estaca-martillo": {
+      "nombre": "Stake + Hammer",
+      "uso": "Strength + Melee",
+      "dano": "+0",
+      "regla": "See Staking (§5). The hammer adds +1 die to the attack on the heart",
+      "recursos": "—"
+    },
+    "espejo-camara-grabadora": {
+      "nombre": "Mirror, Camera, Recorder",
+      "uso": "—",
+      "dano": "—",
+      "regla": "Identification tools: odd reflections, no coherent thermal image, voices that weren't there. +1 die to related Investigation",
+      "recursos": "1"
+    }
+  },
+  "sets": {
+    "martir-de-barrio": {
+      "nombre": "Neighborhood Martyr Set",
+      "credoNombre": "Underground",
+      "lema": "For the one who protects their own with whatever's at hand.",
+      "estilo": "<p><strong>How they fight:</strong> ambushes, home turf, fire, and retreat. Everything comes out of the cell's garage or a neighborhood hardware store: nothing the police couldn't find in any house.</p>",
+      "lineas": [
+        "<li>Bat or tire iron (+2), pocketknife (+2), brass knuckles (+1)</li>",
+        "<li>2 Molotovs ready, salt, heavy flashlight (improvised +1)</li>",
+        "<li>Basic first-aid kit, cheap radios or burner phones</li>",
+        "<li>How they fight: ambushes, home turf, fire, and retreat. Everything comes out of the cell's garage or a neighborhood hardware store: nothing the police couldn't find in any house.</li>"
+      ],
+      "equipoLibre": [
+        "heavy flashlight (improvised +1)",
+        "Basic first-aid kit",
+        "cheap radios or burner phones"
+      ]
+    },
+    "peregrino": {
+      "nombre": "Pilgrim Set",
+      "credoNombre": "Faithful",
+      "lema": "For the one who fights with faith and with whatever faith lets them carry.",
+      "estilo": "<p><strong>How they fight:</strong> ritual preparation, barriers, the right weapon for the right creature. Weak if caught without time to prepare.</p>",
+      "lineas": [
+        "<li>Stake + hammer, knife (+2), torch or spray + lighter</li>",
+        "<li>Holy water ×3, salt, holy symbol, pocket mirror</li>",
+        "<li>Crossbow (+2) with hardened-wood bolts</li>",
+        "<li>How they fight: ritual preparation, barriers, the right weapon for the right creature. Weak if caught without time to prepare.</li>"
+      ],
+      "equipoLibre": [
+        "holy symbol",
+        "hardened-wood bolts"
+      ]
+    },
+    "profesional": {
+      "nombre": "Professional Set",
+      "credoNombre": "Martial",
+      "lema": "For the one who came from the forces, or from the other side of the forces.",
+      "estilo": "<p><strong>How they fight:</strong> fast, planned violence, capturing more than killing. The set that generates the most Danger if something goes wrong in public.</p>",
+      "lineas": [
+        "<li>Heavy pistol (+3) with 3 magazines, shotgun (+4) in the car</li>",
+        "<li>Tactical knife (+2), Taser (+1), vest (absorbs up to 2 Superficial damage per scene)</li>",
+        "<li>Incendiary ammunition (1 magazine, for the heavy pistol; for emergencies), zip ties, hood</li>",
+        "<li>How they fight: fast, planned violence, capturing more than killing. The set that generates the most Danger if something goes wrong in public.</li>"
+      ],
+      "equipoLibre": [
+        "3 magazines",
+        "vest (absorbs up to 2 Superficial damage per scene)",
+        "zip ties",
+        "hood"
+      ]
+    },
+    "investigador": {
+      "nombre": "Investigator Set",
+      "credoNombre": "Inquisitive",
+      "lema": "For the one who understands first and pulls the trigger later.",
+      "estilo": "<p><strong>How they fight:</strong> identify the creature before contact and pick the matching weapon from §4. Their real weapon is knowing what they're hunting.</p>",
+      "lineas": [
+        "<li>Light pistol (+2), Taser (+1), folding knife (+2)</li>",
+        "<li>Thermal camera, recorder, amateur forensics kit, lockpicks</li>",
+        "<li>1 Molotov “just in case” in the trunk</li>",
+        "<li>How they fight: identify the creature before contact and pick the matching weapon from §4. Their real weapon is knowing what they're hunting.</li>"
+      ],
+      "equipoLibre": [
+        "amateur forensics kit",
+        "lockpicks"
+      ]
+    },
+    "financista": {
+      "nombre": "Financier Set",
+      "credoNombre": "Entrepreneurial",
+      "lema": "For the one who solves problems with their wallet and their contacts.",
+      "estilo": "<p><strong>How they fight:</strong> logistics, escape, lawyers. Not the one holding the weapon; the one who makes everyone else hold theirs better.</p>",
+      "lineas": [
+        "<li>Heavy pistol (+3), legal and registered to a lawyer, reliable car, paid-up insurance</li>",
+        "<li>Access: a contact who gets incendiary ammunition with 24–48 hours' notice, no roll</li>",
+        "<li>Once per scene, one ally adds +1 die to a roll made with Arsenal gear, if declared before rolling: the Financier made sure it was at hand. It doesn't stack with the Epilogue's reroll</li>",
+        "<li>How they fight: logistics, escape, lawyers. Not the one holding the weapon; the one who makes everyone else hold theirs better.</li>"
+      ],
+      "equipoLibre": [
+        "reliable car",
+        "paid-up insurance",
+        "Access: a contact who gets incendiary ammunition with 24–48 hours' notice, no roll",
+        "Once per scene, one ally adds +1 die to a roll made with Arsenal gear, if declared before rolling"
+      ]
+    },
+    "taller": {
+      "nombre": "Workshop Set",
+      "credoNombre": "Enlightened",
+      "estilo": "<p><strong>Table rule:</strong> their consumables are prepared in workshop scenes, not bought. Without a workshop between missions, they make do with the common table like everyone else.</p>",
+      "lineas": [
+        "<li>1 batch of Treated Ammunition per mission, portable tools, amateur forensics kit, lockpicks and, if they already have it, the Perimeter Emitter from their document. Beyond that, the common table.</li>",
+        "<li>Table rule: their consumables are prepared in workshop scenes, not bought. Without a workshop between missions, they make do with the common table like everyone else.</li>"
+      ],
+      "equipoLibre": [
+        "portable tools",
+        "amateur forensics kit",
+        "lockpicks",
+        "Perimeter Emitter (if they already have it)"
+      ]
+    },
+    "el-cuerpo": {
+      "nombre": "The Body",
+      "credoNombre": "Modified",
+      "estilo": "<p><strong>Table rule:</strong> a Modified with an Osteograft passes any weapons pat-down. That's worth more than any row in these tables: make them pay for it in other people's paranoia.</p>",
+      "lineas": [
+        "<li>The weapon's already built in. If they want to carry anything else, they take it from the tables like anyone.</li>",
+        "<li>Table rule: a Modified with an Osteograft passes any weapons pat-down. That's worth more than any row in these tables: make them pay for it in other people's paranoia.</li>"
+      ]
+    }
+  },
+  "distancias": "<p><strong>Ranges:</strong> short (same room), no modifier; medium (across the street), −2 dice except rifles; long, rifles only, −4 dice. Point-blank is one step away.</p>",
+  "reglasRapidas": "<ul><li><strong>Sun:</strong> in direct light, 3 Aggravated per round to a vampire; in indirect daylight (overcast, behind glass), 1 Aggravated per round; in shade or indoors, nothing.</li><li><strong>Fire:</strong> Aggravated damage for vampires and most undead. A bonfire or a blaze does 1 Aggravated per round to whoever stays in it.</li><li><strong>Flame in hand:</strong> within one step of a flame (flare, torch), a vampire does not attack whoever holds it or whoever stands next to them, as long as the bearer does not attack the vampire; if the bearer attacks or advances on it, that round doesn't count. The flare burns 3 rounds; the torch, the scene. Pushing it toward the face counts as advancing: that round the protection doesn't hold, but the vampire falls back and loses their next action. No roll: it is what stops them best, and it holds for any vampire in the chronicle.</li><li><strong>Firearms against vampires:</strong> Superficial and halved (rounded down, minimum 1). A full magazine annoys; it doesn't kill. Guns are good for slowing, blinding, knocking down, and covering the retreat. Against werewolves in war form: similar, except silver (Aggravated).</li><li><strong>Ghouls, Chimeras, and mortals:</strong> weapons do the damage in the table, undivided; fire is Aggravated to everyone. For the rest, whatever their sheet says.</li><li><strong>Staking:</strong> an attack aimed at the heart, at −2 dice (no penalty if the target is immobilized, surprised, or incapacitated). On a margin of 1 or 2, it does the stake's damage and nothing more. On a margin of 3 or 4, the stake paralyzes the vampire until someone pulls it out. On a margin of 5+, it destroys a young vampire (a few decades old); an ancient one is only paralyzed, whatever the margin. With the vampire pinned, deciding what to do with them is a role-play scene, not a roll.</li><li><strong>Decapitate / destroy:</strong> against an incapacitated supernatural, you don't roll: you describe. The question at the table is never whether the axe cuts; it's who in the cell does it and how they sleep afterward.</li><li><strong>Mortals in the way:</strong> everything in these tables kills an ordinary person in two rounds. A Molotov in a packed downtown bar, a burst on the street at ten at night: someone films it and the Local Police arrive in five minutes. Danger goes up +1 for shooting in the street and +2 for a Molotov, a flamethrower, or a burst (at most +2 per scene for the noise); a body in plain sight adds +1 separately.</li></ul>",
+  "notasCronista": "<ul><li><strong>Weapons don't scale; knowledge does.</strong> A rifle is +4 today and +4 in chronicle 20. What grows is knowing when to use silver, when to use fire, and when to run. Reward with information and access, not bigger weapons.</li><li><strong>Resources and legality are playable friction.</strong> Getting the hardware is a scene: the Perchel gunsmith asks for a license and keeps a record; the hardware store on Avenida de Velázquez sells stakes, salt, and torches without asking, but remembers the face. Getting it through a police checkpoint is another scene, and in Spain a civilian with a submachine gun is a plot in itself.</li><li><strong>Compatibility with the three paths.</strong> These tables are the mortal baseline. The Edges, Artifacts, and Modifications documents sit on top without changing anything here: special Aggravated damage always comes from those systems or from §4, never for free.</li></ul>",
+  "comoLeer": "<ul><li><strong>Pool:</strong> the dice rolled to attack, along with the usual Desperation dice. In combat against someone who defends, the roll is a contest (usually against Dexterity + Athletics). Final damage is the margin of successes + the weapon's Damage value. Example: Composure + Firearms against the runner's Dexterity + Athletics; with a margin of 2 and a heavy pistol (+3), that is 5 damage.</li><li><strong>Damage:</strong> the weapon's modifier. Hunter 5th Edition's golden rule: ordinary weapons inflict Superficial damage on vampires and other resilient creatures, and they halve it (rounded down, minimum 1). To inflict Aggravated damage you need fire, sunlight, or the special equipment in §4.</li><li><strong>Diff.:</strong> only when the roll is not a contest and goes against a number. “—” means the normal contest. With “Diff. N” there is no margin to add: area fire does its fixed damage and the roll only decides whether it lands where you aimed.</li><li><strong>Notes:</strong> the weapon's or piece's own rule.</li><li><strong>Total failure:</strong> a roll with no successes at all. It is not the total Desperation of the paths.</li><li><strong>Conc.:</strong> where the weapon is hidden. Pocket / Jacket / Coat / Bag / No. Matters for pat-downs, getting into places, and not drawing the police.</li><li><strong>Res.:</strong> the Resources level needed to buy or replace the piece during the chronicle. It is not spent or rolled. In parentheses, if a contact or something illegal is also needed.</li><li><strong>Ammunition:</strong> counted in magazines, only when it matters. Pistols and the revolver carry 2; shotgun, rifles, and submachine gun, 3; the crossbow, 10 bolts; a set may say otherwise. A total failure with a firearm empties the magazine (reloading is an action) or jams the weapon (clearing it is another): the Storyteller picks according to the scene.</li></ul>"
+}

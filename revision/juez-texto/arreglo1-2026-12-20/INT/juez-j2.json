@@ -1,0 +1,170 @@
+{
+  "unidad": "INT",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {
+      "nota": 4,
+      "motivo": "La página del Interludio se corre bien: situación al abrir, orden claro (refugio, reglas, noche, Pregunta, después), «Sabe / Sospecha / No sabe» de Elías, tiradas con dificultad y grados, cada sala con Qué hay / Qué pasa / Para el Narrador. Le quedan cosas para improvisar que la página debería decir: qué hace Elías con su salida de las seis en la primera mañana, cómo se resuelve que un PJ quiera avisar a su Piedra de Toque esa misma noche, quiénes son los tres amigos muertos, qué hace el espejo del baño y qué cuenta Elías de los Heraldos. Los datos mecánicos de los viales (C4) están enterrados en un párrafo denso."
+    },
+    "agencia": {
+      "nota": 4,
+      "motivo": "Hay decisiones reales y bien diseñadas: las Tres Puertas se tocan y no se ofrecen, las tres tienen costo o riesgo (fiebre, escuchar sin interrumpir, revolver el dormitorio), la Pregunta tiene cuatro salidas (sí, no, mesa dividida, por qué ayudo) y la presión sobre las Piedras de Toque es por jugador. Falta el «¿Y si…?» de la desviación más probable de la noche: querer salir a avisar a la familia, llamar por teléfono o encarar al sedán con los molotov a mano. Los oficios de los cuatro casi no se usan: el cuaderno es del Informático y los viales del Doctorando, pero el Guardia y el Limpiador (que reconoce el rezo y oía a los Heraldos) no tienen gancho propio."
+    },
+    "voz": {
+      "nota": 4,
+      "motivo": "Voseo directo y constante para el Narrador («Contá hasta diez en voz alta», «Después, callate»), PNJ con voz propia y constante (Elías: «Tomen, carajo», «Porque esta vez llegué a tiempo»; Pepa y la gente de la plaza en castellano de España). Las cajas son plurales, presentes, sensoriales y no deciden por la mesa. Desmerecen: dos cajas que se leen seguidas repiten imágenes (C2 y C3 contra el monólogo), varias cajas de sala terminan en descripción y no en algo que invite a actuar (C1, C3, C4), y algunos bloques «Qué hay» son párrafos largos que mezclan inventario, mecánica y consejo."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "Íntimo, cansado y doméstico, construido con detalles propios: fotos que el sol dejó azules, el crucifijo de lata cabeza abajo, la estampita quemada, los somníferos vencidos que Elías no toma para no dormir profundo, el pelo pegado con saliva, Manolo el del perro, el barrendero Rubén, Doña Remedios en el cuarto piso, Paco que no dice nada. La amenaza queda afuera y no entra. Lo que baja la nota: el costo humano central (los tres amigos muertos de Elías) queda sin nombres («los nombres de los otros tres los elegís vos»), en contra de la guía; hay un par de lugares comunes («zumba como un animal dormido») y «Elías es paranoico y lo demuestra» dice en vez de mostrar."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "El arco está bien pensado (llegada, monólogo, noche libre, Pregunta al amanecer, presión al salir) y la Pregunta tiene el peso justo. Pero la noche es pasiva: el Narrador recibe seis salas con cosas que tocar y ningún evento que suba la tensión (el sedán se mueve, alguien llama al timbre, Elías tiene una pesadilla, un vecino sube). Con una mesa que no toque nada, el tramo entre el monólogo y el amanecer se arrastra. El monólogo, además, es un único bloque de unas 550 palabras con indicaciones de escena, y la página pide a la vez leerlo entero y dejar que lo interrumpan, sin marcar dónde se puede cortar."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "Casi todo cierra con el canon: la célula de cinco, el crucifijo, la sal que sólo frena si alguien cree, la bengala y las dos que quedan, los tres viales para cuatro, el papel con la dirección, la salida de Elías a las seis. Hay inconsistencias menores que el Narrador puede salvar pero que se notan: la foto reciente de la Dra. Salas entrando al laboratorio satélite contra «no sabe nada de la Dra. Salas más allá de su cara en el corcho»; el motor que arranca y se va en la caja de la Pregunta contra «ven el sedán en doble fila» al salir; bidón de nafta en C2 contra bidón de gasoil en el Acto 1; edificio «de los sesenta» contra bloques «de los setenta»; la salida de las seis de Elías sin resolver en la primera mañana."
+    }
+  },
+  "nota_global": 7,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [11, 24],
+      "descripcion": "Se les dice a los PJ que están en la lista de Somnia y que Somnia sabe dónde vive cada uno («Tiene las fichas de empleado de los cuatro»), pero la página no prevé la reacción más probable de la mesa esa misma noche: querer salir a avisar a la Piedra de Toque, llamar a casa o ir a buscar a alguien. Elías les prohíbe el teléfono y la página no dice qué hace él, qué pasa si un PJ sale y qué da la plaza (el sedán, los matones).",
+      "arreglo": "Agregar un «¿Y si…?» en «La noche en el piso»: si un PJ quiere ir a ver a su familia, Elías no lo retiene pero le dice qué va a encontrar; si sale, el sedán lo sigue y cuenta como +1 Peligro (o la presión de «Después» llega antes y a él); si quiere avisar de otra forma, Elías le ofrece ir con él a la hora en que baja al bar. Que la salida tenga consecuencia y no sea un no."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [39, 39],
+      "descripcion": "Con un crítico en el corcho encuentran «una foto reciente de la Dra. Salas entrando a su laboratorio satélite», pero el Interludio dice que Elías «No sabe nada de la Dra. Salas más allá de su cara en el corcho». Nueve años de vigilancia y una foto reciente de ella entrando a un laboratorio es saber algo. También sobra que Elías no sepa si lo tiene a la vista.",
+      "arreglo": "Elegir una. O el Interludio dice que Elías la fotografió una vez entrando al laboratorio sin saber qué había adentro («sabe adónde va, no qué hace»), o la foto del corcho es una foto de la Dra. Salas saliendo de Somnia en coche, sin dirección, y la semilla de «Seguir a Salas» es la matrícula."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [51, 71],
+      "descripcion": "La caja de la Pregunta dice «Afuera arranca un motor y se va» al amanecer; «Después» manda a los que se quedaron a salir a la plaza y ver «el sedán en doble fila frente al portal. No se esconde». Además la ficha de la plaza dice que los matones están de noche y que de día sólo hay jubilados y Paco.",
+      "arreglo": "Unificar. Si el motor que se va es el sedán, «Después» tiene que decir que lo que ven es otro (una camioneta de reparto, un coche gris con una cara conocida) o que el sedán vuelve a media mañana. O sacar el motor de la caja y dejar que el sedán esté cuando salgan."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [23, 36],
+      "descripcion": "Las cajas de C2 y C3 y la del monólogo, que el Narrador lee una tras otra, repiten las mismas imágenes: «Tres cerrojos… un pasador oxidado» (C2) y «Elías traba la puerta con tres cerrojos, corre un pasador oxidado» (monólogo); «corcho reventado de fotos, recortes de diarios, planos manchados de café y kilómetros de hilo rojo» (C3) y «Una pared entera es un corcho: fotos, recortes de diarios de Málaga, planos con manchas de café, hilo rojo» (monólogo); tabaco negro, humedad y tazas cachadas en las dos.",
+      "arreglo": "Dejar que la caja de C3 describa el living y que el monólogo arranque en acción («Elías va hasta la cocina…») sin volver a presentar el corcho, los cerrojos ni el olor. Si el corcho necesita su toque propio, que sea sólo el dato nuevo: las fotos azules por el sol."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [21, 21],
+      "descripcion": "La página dice «leé el handout El monólogo de Elías. Dejá que lo interrumpan: si alguien pregunta, Elías contesta corto y sigue». El handout es un solo bloque de unas 550 palabras con indicaciones de escena («Levanta un dedo», «Señala con la pera hacia la cocina», «Se levanta despacio») pensadas para leerse de corrido. El Narrador no sabe dónde cortar ni cómo retomar.",
+      "arreglo": "Partir el monólogo en tres o cuatro tramos (las tres reglas, el cuaderno y los viales, los Heraldos, la ventana) con una línea de Narrador entre ellos («Si hablan, contestá corto y retomá en…»). O decidir que se lee entero y quitar «Dejá que lo interrumpan»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [65, 65],
+      "descripcion": "«Elías nombra a sus cuatro amigos uno por uno, Mara la última, y cuenta cómo murió cada uno en la cripta. Los nombres de los otros tres los elegís vos.» Es la escena con más peso del piso y el Narrador tiene que inventar tres nombres y cuatro muertes en vivo; además la guía pide que el costo humano tenga nombre y aquí lo deja en blanco.",
+      "arreglo": "Fijar en el canon los tres nombres (de Málaga, como pide la página) y una línea de cómo murió cada uno ligada a la regla del amanecer (el que se quedó atrás para cerrar la puerta y no vio el sol; el que corrió hacia la calle equivocada, etc.). Que Mara muera de una manera ligada al cuaderno. Anotarlo en canon.md antes de cargarlo."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [75, 75],
+      "descripcion": "«La toalla que tapa el espejo esconde una costumbre: Elías revisa con él, cada noche, si hay «algo» detrás de él en la habitación (@item{espejo-camara-grabadora|espejo}).» La frase tiene dos «él» que no se distinguen y el enlace a un objeto del Arsenal (espejo-cámara-grabadora) no se explica: no se sabe si el espejo es una herramienta, si muestra algo, si un PJ puede llevárselo ni qué pasa si lo destapan. Y el Narrador no sabe qué ve la mesa.",
+      "arreglo": "Decir qué hace: por ejemplo, «Elías mira por el espejo los rincones del cuarto antes de dormir, porque cree que las voces volvieron a veces por ahí; el espejo es una cámara/grabadora de mano que él pegó al revés» o lo que corresponda a la ficha. Partir la frase en dos y decir si hay tirada o consecuencia al sacar la toalla."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [63, 65],
+      "descripcion": "En el estante del ropero hay dos bengalas «de la misma tanda» que le quemó la cara a Marcos, un recurso decisivo para el Acto 3, y la página no dice si Elías las da, las presta o si tomarlas a escondidas cuenta como el «revolver» que lo vuelve violento. La tirada de Latrocinio sólo cubre encontrar la caja de zapatos sin desordenar, no el estante alto; el fallo «algo queda fuera de lugar y Elías lo va a notar» no dice cuándo ni qué cambia.",
+      "arreglo": "Agregar: Elías se las da si se las piden con la Pregunta contestada («Para el que baje»); si las toman sin avisar y fallan el Latrocinio, la violencia de Elías es la consecuencia y +1 Peligro o la pérdida de confianza no es necesaria. Dar la tirada del estante y decir cuándo lo nota (al amanecer, cuando cuenta las cajas)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [43, 43],
+      "descripcion": "La Puerta de los Despertados (Fe) depende de que el Narrador cuente cómo fue la noche de los Heraldos, y la página sólo da una frase: «la noche en que las voces le hablaron, los ojos que se le abrieron, el silencio después». Es la única de las tres puertas sin contenido propio: el cuaderno tiene tirada y resultado, los viales tienen reglas, ésta tiene que improvisarse. El Narrador no sabe qué decían las voces, ni qué sintió, ni qué pasó con el silencio.",
+      "arreglo": "Escribir tres o cuatro líneas de lo que Elías cuenta, en su voz (qué le dijeron, el momento en que mató a su célula sin darse cuenta de que lo estaban preparando, cuántos días pasaron hasta que se callaron) y una frase para el Narrador que diga qué no cuenta (el número de Heraldos, quién es el que los envía)."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [23, 23],
+      "descripcion": "«La noche en el piso» es una lista de cosas para tocar y ningún acontecimiento: nada sube la tensión entre el monólogo y el amanecer. Con una mesa tímida o cansada, el tramo se arrastra y la Pregunta llega sin carga. La amenaza existe (el sedán), pero no se mueve.",
+      "arreglo": "Agregar uno o dos eventos que el Narrador pueda sacar si la mesa se calma: el sedán apaga las luces y alguien baja y mira la ventana; un vecino sube a golpear («¿quién anda ahí?»); la vecina Pepa toca el timbre a las cuatro; Elías se despierta gritando. Que sea opcional y marque el reloj de la noche."
+    },
+    {
+      "categoria": "COHERENCIA",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [26, 26],
+      "descripcion": "C2 guarda «un bidón de nafta»; en el Acto 1 Elías usa un bidón de gasoil. Es un detalle, pero el combustible es lo que le da fuego a la línea en el muelle, y el kit de molotov con nafta es lo que se usa contra Marcos.",
+      "arreglo": "Unificar: gasoil en el bidón y nafta en las botellas, o decir que hay dos bidones. El Narrador debería poder decir qué es cada cosa."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [14, 14],
+      "descripcion": "C1 describe «El descanso compartido de un edificio de los sesenta» y la ficha de la plaza dice «Bloques obreros de los setenta». Es el mismo edificio.",
+      "arreglo": "Elegir una década (setenta, que va con los bloques obreros) y corregir las dos."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/huelin-plaza.md",
+      "lineas": [16, 18],
+      "descripcion": "La ficha dice que Elías baja a las seis al bar de Paco antes de que aclare, y el canon también; pero el Interludio no dice qué hace él esa primera mañana con cuatro huidos en el piso y un sedán en la plaza. Tampoco dice si la salida de las seis ocurre antes de la Pregunta (al amanecer) o después. Y la regla del +1 Peligro «la primera vez que un PJ entra o sale del portal a la vista del sedán» no aclara si la llegada de esa madrugada ya cuenta.",
+      "arreglo": "Una línea en el Interludio: la primera mañana Elías sale como siempre y vuelve con el diario (pan, leche y un diario para cuatro), o se queda por primera vez en nueve años (señal para la mesa). Y en la plaza: la llegada con Elías no cuenta; cuenta la primera salida."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [39, 39],
+      "descripcion": "El Interludio dice que Elías sabe que «la planta vieja y el convento de la calle Gaona están unidos por debajo» y lo contesta si le preguntan; C3 pone una tirada de Inteligencia + Investigación (dif. 2) en el corcho para descubrir lo mismo. La tirada no abre nada que la mesa no obtenga preguntando y el fallo («una pared de caras que no dicen nada todavía») no tiene consecuencia ni dice si se puede reintentar.",
+      "arreglo": "Quitar de la tirada el dato que Elías da gratis y dejarla para lo que el corcho tiene y Elías no cuenta (la foto de Salas, una fecha, una matrícula), o decir que el corcho confirma lo que él dice y la tirada sólo da el crítico."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/piso-de-elias.md",
+      "lineas": [53, 53],
+      "descripcion": "El párrafo «Qué pasa» de C4 mezcla en cinco oraciones el consejo al Narrador («No ofrezcas los viales»), la regla de balizas (+2 Carne), la tirada de la fiebre con sus dos resultados, el efecto permanente (+1 dado a oído, heridas dobles) y un «cuenta como noche de descanso» sin definir. Es lo que el Narrador más va a necesitar buscar en vivo (alguien dice «me inyecto»).",
+      "arreglo": "Poner las reglas de inyectarse en una lista corta: quién, baliza, tirada, éxito, fallo, efecto permanente. Dejar la prosa para el consejo («no los ofrezcas»). Definir qué es «noche de descanso» o quitarlo."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [17, 19],
+      "descripcion": "Se pide el celular «con el chip y la batería afuera» (y el monólogo repite «sin chip, sin batería»). Los celulares de hoy casi no tienen batería extraíble: el Narrador, o un jugador, lo va a notar. La regla es buena pero la forma no sirve.",
+      "arreglo": "Cambiar a «apagados y en la bolsa de tela, o con el chip afuera» y que Elías tenga una lata o un horno de microondas vacío para guardarlos. Es también un detalle de tono doméstico."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "C",
+      "archivo": "content/cronica/02-interludio.md",
+      "lineas": [38, 44],
+      "descripcion": "Cuaderno, viales y Heraldos están repartidos como puertas «para cada uno» pero ninguna se ata a los oficios (el Guardia, el Informático, el Doctorando, el Limpiador). Es decir, nadie tiene una razón propia para ir hacia una puerta: el Limpiador oyó los rezos y es el candidato natural a la de los Heraldos; el Informático al cuaderno; el Doctorando a los viales; el Guardia queda sin gancho.",
+      "arreglo": "Una línea por oficio en «Las Tres Puertas»: qué puerta le queda cerca y por qué, y un gancho para el Guardia (por ejemplo, Elías le pide que se quede en la ventana toda la noche, que vigile el sedán)."
+    }
+  ],
+  "lo_mejor": "El tono doméstico del piso de Elías y la Pregunta al amanecer. El corcho de fotos azules por el sol, el crucifijo de lata cabeza abajo, la estampita quemada, los somníferos vencidos que no toma «porque no quiere dormir profundo», la plaza con nombres (Manolo, Rubén, Doña Remedios, Paco) y la línea «Porque esta vez llegué a tiempo» construyen un hombre roto sin adjetivos. El diseño de las Tres Puertas (se tocan, no se ofrecen, y cada una cuesta algo) y la lista «Sabe / Sospecha / No sabe» son lo más útil para el Narrador."
+}

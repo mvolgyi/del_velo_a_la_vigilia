@@ -1,0 +1,534 @@
+{
+  "_id": "S2Hzt1ZenYeh64is",
+  "_key": "!actors!S2Hzt1ZenYeh64is",
+  "name": "The Cleaner",
+  "type": "hunter",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "2cWtDPtMzAPnTSqk",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "The Cleaner",
+    "actorLink": true,
+    "disposition": 1,
+    "lockRotation": true,
+    "sight": {
+      "enabled": true,
+      "range": 3
+    },
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    }
+  },
+  "system": {
+    "headers": {
+      "concept": "Night-shift cleaner who heard prayers behind a stone door",
+      "chronicle": "From Veil to Vigil",
+      "ambition": "Bring his daughter to live with him in Málaga.",
+      "desire": "Finish a shift without passing the old wing door.",
+      "touchstones": "<p>His daughter Abril, nine years old, who lives with her mother. Somnia has his hiring papers and knows his immigration status: it can find Abril's school or get him deported with a single report.</p>",
+      "creedfields": "Any direct conflict (physical, social or mental) with the supernatural during the Hunt."
+    },
+    "attributes": {
+      "strength": {
+        "value": 2
+      },
+      "dexterity": {
+        "value": 2
+      },
+      "stamina": {
+        "value": 3
+      },
+      "charisma": {
+        "value": 2
+      },
+      "manipulation": {
+        "value": 1
+      },
+      "composure": {
+        "value": 3
+      },
+      "intelligence": {
+        "value": 2
+      },
+      "wits": {
+        "value": 3
+      },
+      "resolve": {
+        "value": 4
+      }
+    },
+    "skills": {
+      "stealth": {
+        "value": 3
+      },
+      "awareness": {
+        "value": 3
+      },
+      "athletics": {
+        "value": 3
+      },
+      "occult": {
+        "value": 2
+      },
+      "insight": {
+        "value": 2
+      },
+      "streetwise": {
+        "value": 2
+      },
+      "larceny": {
+        "value": 2
+      },
+      "craft": {
+        "value": 2
+      },
+      "brawl": {
+        "value": 1
+      },
+      "melee": {
+        "value": 1
+      },
+      "drive": {
+        "value": 1
+      },
+      "medicine": {
+        "value": 1
+      },
+      "etiquette": {
+        "value": 1
+      },
+      "survival": {
+        "value": 1
+      },
+      "animalken": {
+        "value": 1
+      }
+    },
+    "health": {
+      "max": 6,
+      "value": 6,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 7,
+      "value": 7,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "bio": {
+      "history": "<p>He's been cleaning Somnia Biotech at night for two years. He knows every tile that creaks, every maintenance corridor without cameras, and every door he's forbidden to open, above all the heavy door to the old wing. More than once, mopping nearby, he heard a woman's voice through the stone, praying in Latin. He prayed along with her and never said a word to anyone.</p><p>The night of the blackout, the magnetic locks fail, and passing near the boundary between buildings, he finds the old wing door standing wide open. He goes in just far enough to end up in the glass corridor with the other three. During the escape he finds every one of his usual escape routes shut.</p><p>In Act 2 he feels the weight of the convent chapel; in Act 3 he leads the march on foot to the exact stone door the prayers came from, and carries a sleeper up the stairs by sheer strength. His fear is real, and it's precisely that fear, when he puts his body on the line with no hope of winning, that calls the Heralds.</p>"
+    },
+    "notes": "<p><strong>Specialties:</strong> Stealth (service corridors), Craft (building maintenance)</p><p><strong>Suggested Advantages and Flaws:</strong></p><ul><li>Edge: Sense the Unnatural</li><li>Edge: Repel the Unnatural</li><li>Contacts ●● (cleaning staff, doormen, and building supers)</li><li>Allies ●● (the neighborhood parish)</li><li>Linguistics ● (Guaraní)</li><li>Resources ● (cleaner's wages)</li><li>Status ● (respected in the parish)</li><li>Flaw: Dark Secret ● (undocumented immigration status)</li><li>Flaw: Shunned ● (at work they take him for a strange churchy type, and nobody believes him)</li></ul><p><strong>Arsenal set:</strong> Pilgrim Set — no item: holy symbol, hardened-wood bolts</p>"
+  },
+  "items": [
+    {
+      "name": "Faithful",
+      "type": "creed",
+      "img": "systems/wod5e/assets/icons/items/item-default.svg",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "system": {
+        "description": "",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "",
+          "page": ""
+        },
+        "edges": "",
+        "drives": "",
+        "desperationFields": "Any direct conflict (physical, social or mental) with the supernatural during the Hunt."
+      },
+      "_id": "tQQi1aNAlcnMhsmJ",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.tQQi1aNAlcnMhsmJ"
+    },
+    {
+      "name": "Oath",
+      "type": "drive",
+      "img": "systems/wod5e/assets/icons/items/item-default.svg",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "system": {
+        "description": "",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "",
+          "page": ""
+        },
+        "redemption": "<p>he promised his Virgin he would get the people who prayed with him, unknowing, out from down there. He is redeemed when the cell actively helps him fulfill his oath.</p>"
+      },
+      "_id": "tVm3RbOeUg7gLpxy",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.tVm3RbOeUg7gLpxy"
+    },
+    {
+      "name": "Stake + Hammer",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "estaca-martillo"
+        }
+      },
+      "system": {
+        "description": "<p>See Staking (§5). The hammer adds +1 die to the attack on the heart</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "4bRXGYpIyv0klP1Y",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.4bRXGYpIyv0klP1Y"
+    },
+    {
+      "name": "Knife, Pocketknife",
+      "type": "weapon",
+      "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "cuchillo"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Strength + Melee</td></tr><tr><th>Damage</th><td>+2</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Pocket</td></tr><tr><th>Resources</th><td>1</td></tr></tbody></table><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "melee",
+        "weaponvalue": 2,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.strength"
+          },
+          "d2": {
+            "path": "skills.melee"
+          }
+        }
+      },
+      "_id": "ZkCyuge5QzS9I6s4",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.ZkCyuge5QzS9I6s4"
+    },
+    {
+      "name": "Torch / Spray + Lighter",
+      "type": "weapon",
+      "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "antorcha"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Strength + Melee</td></tr><tr><th>Damage</th><td>+1 aggravated</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>—</td></tr><tr><th>Resources</th><td>—</td></tr></tbody></table><p>Damage: +1 Aggravated to those vulnerable to fire. Total failure: 1 Superficial to self. It burns the whole scene. What it does to a vampire: Flame in hand (§5)</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "melee",
+        "weaponvalue": 1,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.strength"
+          },
+          "d2": {
+            "path": "skills.melee"
+          }
+        }
+      },
+      "_id": "9NMLfXpeIqq7kIB4",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.9NMLfXpeIqq7kIB4"
+    },
+    {
+      "name": "Holy Water",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "agua-bendita"
+        }
+      },
+      "system": {
+        "description": "<p>Diff. 2. Short range. It doesn't burn: thrown in the face, the vampire hesitates and loses their next action, but only if the thrower believes (they say so out loud and the Storyteller accepts it). On a failure, the vial is wasted. One vial, once</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "SiUKyE2tteIXfnn7",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.SiUKyE2tteIXfnn7"
+    },
+    {
+      "name": "Holy Water",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "agua-bendita"
+        }
+      },
+      "system": {
+        "description": "<p>Diff. 2. Short range. It doesn't burn: thrown in the face, the vampire hesitates and loses their next action, but only if the thrower believes (they say so out loud and the Storyteller accepts it). On a failure, the vial is wasted. One vial, once</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "YvOVjmSgdvzACntJ",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.YvOVjmSgdvzACntJ"
+    },
+    {
+      "name": "Holy Water",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "agua-bendita"
+        }
+      },
+      "system": {
+        "description": "<p>Diff. 2. Short range. It doesn't burn: thrown in the face, the vampire hesitates and loses their next action, but only if the thrower believes (they say so out loud and the Storyteller accepts it). On a failure, the vial is wasted. One vial, once</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "WFKghSxIAfeDq1gF",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.WFKghSxIAfeDq1gF"
+    },
+    {
+      "name": "Salt / Cold Iron",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "sal"
+        }
+      },
+      "system": {
+        "description": "<p>It doesn't hurt. A line of salt across a threshold stops a vampire as long as someone behind it believes. It breaks if it is swept away or stepped on, or if that person doubts</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "lI3iAjN3kfed6X9C",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.lI3iAjN3kfed6X9C"
+    },
+    {
+      "name": "Mirror, Camera, Recorder",
+      "type": "gear",
+      "img": "icons/containers/bags/pack-leather-black-brown.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "equipo",
+          "equipo": "espejo-camara-grabadora"
+        }
+      },
+      "system": {
+        "description": "<p>Identification tools: odd reflections, no coherent thermal image, voices that weren't there. +1 die to related Investigation</p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {}
+      },
+      "_id": "2eXxxtDzQ740fLCW",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.2eXxxtDzQ740fLCW"
+    },
+    {
+      "name": "Crossbow",
+      "type": "weapon",
+      "img": "icons/weapons/guns/gun-pistol-brass.webp",
+      "sort": 0,
+      "effects": [],
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "arma",
+          "arma": "ballesta"
+        }
+      },
+      "system": {
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Pool</th><td>Composure + Firearms</td></tr><tr><th>Damage</th><td>+2</td></tr><tr><th>Diff. / rule</th><td>—</td></tr><tr><th>Concealment</th><td>Bag</td></tr><tr><th>Resources</th><td>2</td></tr></tbody></table><p>1 round to reload; silent; accepts special bolts (§4)</p><p><em>Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.</em></p>",
+        "macroid": "",
+        "bonuses": [],
+        "dataItemId": "",
+        "source": {
+          "book": "From Veil to Vigil",
+          "page": "The Vigil's Arsenal"
+        },
+        "weaponType": "ranged",
+        "weaponvalue": 2,
+        "uses": {
+          "current": 0,
+          "max": 0,
+          "enabled": false
+        },
+        "quantity": 1,
+        "dicepool": {
+          "d1": {
+            "path": "attributes.composure"
+          },
+          "d2": {
+            "path": "skills.firearms"
+          }
+        }
+      },
+      "_id": "lnFUT61pt4KEApk9",
+      "_key": "!actors.items!S2Hzt1ZenYeh64is.lnFUT61pt4KEApk9"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pj",
+      "pj": "limpiador",
+      "caminoProbable": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

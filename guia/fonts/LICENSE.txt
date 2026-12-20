@@ -1,4 +1,4 @@
 Fuentes (SIL Open Font License 1.1):
-- Anton © The Anton Project Authors
-- Oswald © The Oswald Project Authors
+- Fraunces © The Fraunces Project Authors (github.com/undercasetype/Fraunces)
 - IBM Plex Sans © IBM Corp.
+- IBM Plex Mono © IBM Corp.

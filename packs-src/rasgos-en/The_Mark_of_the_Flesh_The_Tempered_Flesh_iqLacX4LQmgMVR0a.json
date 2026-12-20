@@ -1,0 +1,41 @@
+{
+  "_id": "iqLacX4LQmgMVR0a",
+  "_key": "!items!iqLacX4LQmgMVR0a",
+  "name": "The Mark of the Flesh (The Tempered Flesh)",
+  "type": "feature",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": null,
+  "sort": 0,
+  "system": {
+    "description": "<p>With the Operation the character gains a 1-point Flaw, <em>The Mark of the Flesh</em>: each Modification (including the Vestigial Sense) leaves a permanent physical mark that a medical exam would detect instantly and that looks noticeably odd to the naked eye (scars that never fully close, a dark vein, a faint hospital smell). The player chooses the trait (can't take their shirt off in public, dogs bark at them, medical checkups are a problem) with the Storyteller's approval, and the Storyteller makes it weigh once per session like any Flaw. There is a single Flaw no matter how many Modifications you have; each new Modification adds a visible mark the Storyteller describes, with no mechanical effect of its own.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "uses": {
+      "current": 0,
+      "max": 0,
+      "enabled": false
+    },
+    "points": 1,
+    "featuretype": "flaw"
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "rasgo",
+      "camino": "modificado"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

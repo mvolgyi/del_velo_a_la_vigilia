@@ -1,0 +1,1346 @@
+{
+  "_id": "n2z0loJi3vcGR6r7",
+  "_key": "!scenes!n2z0loJi3vcGR6r7",
+  "name": "Málaga",
+  "folder": "jO7QZOk0HboPNns0",
+  "navigation": true,
+  "navOrder": 0,
+  "width": 4016,
+  "height": 2783,
+  "padding": 0,
+  "grid": {
+    "type": 0,
+    "size": 50,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 100,
+    "units": "m"
+  },
+  "tokenVision": false,
+  "fog": {
+    "exploration": false
+  },
+  "environment": {
+    "darknessLevel": 0.15,
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "levels": [
+    {
+      "_id": "9Q7czZBZvv6ItXnR",
+      "name": "City",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/del-velo-a-la-vigilia/assets/mapas/malaga.webp",
+        "color": "#0b0d10"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!n2z0loJi3vcGR6r7.9Q7czZBZvv6ItXnR"
+    }
+  ],
+  "walls": [],
+  "lights": [],
+  "regions": [
+    {
+      "_id": "LZKrOlNQxfYAJDEX",
+      "name": "Carretería · The Somnia Facade",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2860,
+          "y": 825,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "somnia-carreteria"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "fURwVckuedfGJjhV",
+          "name": "Enter Carretería · The Somnia Facade",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.7tUfy5A2ebpJ94dq.Region.h3tZ7m3yntsGh82p"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.LZKrOlNQxfYAJDEX.fURwVckuedfGJjhV"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.LZKrOlNQxfYAJDEX"
+    },
+    {
+      "_id": "dtv9ekFUPTbd6FY6",
+      "name": "Gaona · The Deconsecrated Convent",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2940,
+          "y": 870,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "convento-gaona"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "2SqCGBLUedoyD7qt",
+          "name": "Enter Gaona · The Deconsecrated Convent",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.SuFeWW9kccoRyaZq.Region.brlnXuR8P2tOPzYC"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.dtv9ekFUPTbd6FY6.2SqCGBLUedoyD7qt"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.dtv9ekFUPTbd6FY6"
+    },
+    {
+      "_id": "LHXFj8E8u5Jr9zYN",
+      "name": "Huelin · The Square and Elías's Doorway",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2063,
+          "y": 2039,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "huelin-plaza"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "t6GmeXwcHfkQn9aX",
+          "name": "Enter Huelin · The Square and Elías's Doorway",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.zvdT27QJkgXIptFe.Region.nDtC0VBzGr5EVDSV"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.LHXFj8E8u5Jr9zYN.t6GmeXwcHfkQn9aX"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.LHXFj8E8u5Jr9zYN"
+    },
+    {
+      "_id": "n8LerdNSW9XAuu9o",
+      "name": "Huelin · The Cell's Garage",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1878,
+          "y": 2128,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "huelin-garaje"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "gsv07MIB0Mc0jrgB",
+          "name": "Enter Huelin · The Cell's Garage",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.jzdWlT40m38No0XF.Region.u1aNNQxxE0FtJVTr"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.n8LerdNSW9XAuu9o.gsv07MIB0Mc0jrgB"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.n8LerdNSW9XAuu9o"
+    },
+    {
+      "_id": "tvfA78g97VoL5b8n",
+      "name": "Martiricos · The Satellite Lab",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2792,
+          "y": 481,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "martiricos-laboratorio"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "cEscazSrhBv1nThH",
+          "name": "Enter Martiricos · The Satellite Lab",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.ZoRbtqbkuxXAjK1C.Region.ECyU0kJV59himIq7"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.tvfA78g97VoL5b8n.cEscazSrhBv1nThH"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.tvfA78g97VoL5b8n"
+    },
+    {
+      "_id": "yzZ87THND7tehChW",
+      "name": "El Perchel · The Station and the Hostel",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2590,
+          "y": 1524,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "perchel-estacion"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "c3cym7vtMFGcyYGv",
+          "name": "Enter El Perchel · The Station and the Hostel",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.4ve7vqoz3rxUR2ia.Region.REMkoL7tPMSvL2q8"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.yzZ87THND7tehChW.c3cym7vtMFGcyYGv"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.yzZ87THND7tehChW"
+    },
+    {
+      "_id": "vdglIQK24os9BiTL",
+      "name": "La Alameda · The All-Night Pharmacy",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3029,
+          "y": 1180,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "alameda-farmacia"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "jaeXtEHY4zFTkqwT",
+          "name": "Enter La Alameda · The All-Night Pharmacy",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.bJw96ING0RTnEnNQ.Region.zkwCEgWNFrWSm9dE"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.vdglIQK24os9BiTL.jaeXtEHY4zFTkqwT"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.vdglIQK24os9BiTL"
+    },
+    {
+      "_id": "9lvK6VtprFpxaQVg",
+      "name": "Provincial Police Headquarters",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1809,
+          "y": 1381,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "comisaria"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "Pjl9rsRvxdJXp3kz",
+          "name": "Enter Provincial Police Headquarters",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.k6Pw1WQrh6R8nY8k.Region.XsZD1yJt8BmRb6bA"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.9lvK6VtprFpxaQVg.Pjl9rsRvxdJXp3kz"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.9lvK6VtprFpxaQVg"
+    },
+    {
+      "_id": "tBEnwahyzWoS85eH",
+      "name": "The Port · Muelle Uno",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3388,
+          "y": 1248,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "muelle-uno"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "51M6jH3ZocwDVCAG",
+          "name": "Enter The Port · Muelle Uno",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.90o7kMg3EvgstYzO.Region.e3vFGEdRmlAJF9RN"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.tBEnwahyzWoS85eH.51M6jH3ZocwDVCAG"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.tBEnwahyzWoS85eH"
+    },
+    {
+      "_id": "arR9XwkbZtPyLGiH",
+      "name": "La Malagueta by Night",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3692,
+          "y": 1111,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "malagueta"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "XZklLuSS2RSOH9SX",
+          "name": "Enter La Malagueta by Night",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.jp0NVVq8htpFKq6a.Region.RmMFRCyayrh7P97h"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.arR9XwkbZtPyLGiH.XZklLuSS2RSOH9SX"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.arR9XwkbZtPyLGiH"
+    },
+    {
+      "_id": "vhrX4y4oY18JSIj8",
+      "name": "The English Cemetery",
+      "color": "#5c1f1f",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3681,
+          "y": 1003,
+          "width": 64,
+          "height": 64,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "cementerio-ingles"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "OfjcCX7Jlj8DCgHQ",
+          "name": "Enter The English Cemetery",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.cugE1TsLpRiHF5b4.Region.u62TjxHKVuklklqs"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!n2z0loJi3vcGR6r7.vhrX4y4oY18JSIj8.OfjcCX7Jlj8DCgHQ"
+        }
+      ],
+      "_key": "!scenes.regions!n2z0loJi3vcGR6r7.vhrX4y4oY18JSIj8"
+    }
+  ],
+  "tokens": [],
+  "notes": [
+    {
+      "_id": "yELyDy3cxslT6dQQ",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "tYEoGwG4ged58nEq",
+      "x": 2892,
+      "y": 857,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/hazard.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Somnia Biotech",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "somnia-biotech",
+          "tipo": "cronica"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.yELyDy3cxslT6dQQ"
+    },
+    {
+      "_id": "YZvueZL9OJjjt5EQ",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "taGqdILqin3gVyNO",
+      "x": 2098,
+      "y": 2074,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/house.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Elías's Apartment",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "piso-elias",
+          "tipo": "refugio"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.YZvueZL9OJjjt5EQ"
+    },
+    {
+      "_id": "b9Pv1ZjEH98tDZbI",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "Jtm28xDJqABX0pBZ",
+      "x": 1910,
+      "y": 2160,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/padlock.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "The Huelin Garage",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "garaje-huelin",
+          "tipo": "cronica"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.b9Pv1ZjEH98tDZbI"
+    },
+    {
+      "_id": "1sfJwOcpmuywygM7",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "CldMbiTko4XwkSQC",
+      "x": 2092,
+      "y": 2065,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/coins.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Bar Casa Paco",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "bar-huelin",
+          "tipo": "servicios"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.1sfJwOcpmuywygM7"
+    },
+    {
+      "_id": "qQ33BjCyDR7w7bhE",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "J09ygli2UDFEFeLv",
+      "x": 2972,
+      "y": 902,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/angel.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "The Deconsecrated Convent",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "convento-desconsagrado",
+          "tipo": "cronica"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.qQ33BjCyDR7w7bhE"
+    },
+    {
+      "_id": "rIiIzA30YlBt3h4F",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "5pgA3PZAb8wsp59B",
+      "x": 2835,
+      "y": 515,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/city.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Salas's Satellite Lab",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "laboratorio-salas",
+          "tipo": "cronica"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.rIiIzA30YlBt3h4F"
+    },
+    {
+      "_id": "0p52e3u9V0s207Np",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "kPq5bFF40KlDLyjO",
+      "x": 424,
+      "y": 1197,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/blood.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Hospital Clínico Universitario",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "hospital-clinico",
+          "tipo": "servicios"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.0p52e3u9V0s207Np"
+    },
+    {
+      "_id": "BU7tYdDfU8U1KxtU",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "10x4h3vmAfug0Ufl",
+      "x": 1834,
+      "y": 1421,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/padlock.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Provincial Police Headquarters (Policía Nacional)",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "comisaria-provincial",
+          "tipo": "peligro"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.BU7tYdDfU8U1KxtU"
+    },
+    {
+      "_id": "CSDSxBxERj9CeQoK",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "kIBXorGN2R2oW4My",
+      "x": 2668,
+      "y": 1319,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/item-bag.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Perchel Gun Shop",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "armeria-perchel",
+          "tipo": "compras"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.CSDSxBxERj9CeQoK"
+    },
+    {
+      "_id": "OFvZHZFSWvK32MeF",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "jypJJmv0RQHRaXIS",
+      "x": 1651,
+      "y": 2199,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/item-bag.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Velázquez Industrial Hardware",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "ferreteria-velazquez",
+          "tipo": "compras"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.OFvZHZFSWvK32MeF"
+    },
+    {
+      "_id": "l4Zx2GUpRT6p3tok",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "6To8Yw00K4z0Y2ac",
+      "x": 3057,
+      "y": 1214,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/light.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Alameda All-Night Pharmacy",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "farmacia-guardia",
+          "tipo": "servicios"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.l4Zx2GUpRT6p3tok"
+    },
+    {
+      "_id": "QqVWQPXDDA7IMHzu",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "oRyUrlX9QmHYqC76",
+      "x": 3713,
+      "y": 1035,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/oak.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "English Cemetery",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "cementerio-ingles",
+          "tipo": "religion"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.QqVWQPXDDA7IMHzu"
+    },
+    {
+      "_id": "v9huTpZFJ7U5jthu",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "ZBftBSLCqtzf3fsf",
+      "x": 3525,
+      "y": 946,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/castle.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Gibralfaro Castle",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "gibralfaro",
+          "tipo": "investigacion"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.v9huTpZFJ7U5jthu"
+    },
+    {
+      "_id": "8QsPH6Ty7LgEridv",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "J6wP2jmHGVC6LMvH",
+      "x": 3190,
+      "y": 980,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/holy-shield.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Church of Santiago",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "iglesia-santiago",
+          "tipo": "religion"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.8QsPH6Ty7LgEridv"
+    },
+    {
+      "_id": "3tlhELFyGQ0FKc3u",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "biInG8ACyTapiOBN",
+      "x": 2923,
+      "y": 1186,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/item-bag.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Atarazanas Market",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "atarazanas",
+          "tipo": "compras"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.3tlhELFyGQ0FKc3u"
+    },
+    {
+      "_id": "zrAU98LS9RnI2QK2",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "paaJdEG9XB9z5X2N",
+      "x": 2945,
+      "y": 1247,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Municipal Archive",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "archivo-municipal",
+          "tipo": "investigacion"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.zrAU98LS9RnI2QK2"
+    },
+    {
+      "_id": "S9t7qMU6yuXT72fZ",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "5DECGf999anMY4HG",
+      "x": 3420,
+      "y": 1280,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/anchor.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Muelle Uno and the Port",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "muelle-uno",
+          "tipo": "compras"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.S9t7qMU6yuXT72fZ"
+    },
+    {
+      "_id": "HUB9rJC558UJVrtf",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "rO9TxQCGNXGO5MqJ",
+      "x": 3726,
+      "y": 1158,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/light.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "La Malagueta Beach",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "malagueta",
+          "tipo": "peligro"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.HUB9rJC558UJVrtf"
+    },
+    {
+      "_id": "Nnr7yYskJesUEjVT",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "pv4EdjdoMhyMhbPi",
+      "x": 2628,
+      "y": 1556,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/door-exit.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Hostal Andalucía and Call Shop",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "hostal-perchel",
+          "tipo": "refugio"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.Nnr7yYskJesUEjVT"
+    },
+    {
+      "_id": "9Doz3NaFgLSQ4A5f",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "PmYmKo8M1WM3kLps",
+      "x": 1071,
+      "y": 2366,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/item-bag.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ff8a80",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Hermanos Ruiz Scrapyard",
+      "fontFamily": "Signika",
+      "fontSize": 26,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "poi": "desguace-cadiz",
+          "tipo": "compras"
+        }
+      },
+      "_key": "!scenes.notes!n2z0loJi3vcGR6r7.9Doz3NaFgLSQ4A5f"
+    }
+  ],
+  "sounds": [],
+  "tiles": [],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "malaga",
+      "nota": "City map (OpenStreetMap, © OpenStreetMap contributors (ODbL)). The pins open the Málaga journal."
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

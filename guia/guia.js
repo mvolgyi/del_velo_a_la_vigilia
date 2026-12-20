@@ -1,7 +1,29 @@
 /* Guía del Narrador — seguimiento de la partida.
-   Todo vive en localStorage ("dvv-guia"); se exporta e importa como JSON. */
+   Todo vive en localStorage ("dvv-guia"); se exporta e importa como JSON.
+   Lo comparten las dos páginas (index.html y narrator-guide.html): las claves
+   de las casillas salen del castellano, así la partida es la misma en los dos
+   idiomas. Los textos salen de TEXTOS según <html lang>. */
 (() => {
   const CLAVE = "dvv-guia";
+  const TEXTOS = {
+    es: {
+      escenas: (n, t) => `${n} de ${t} escenas`,
+      todo: (n, t, pc) => `${n} de ${t} escenas y salas marcadas (${pc} %)`,
+      archivo: "del-velo-a-la-vigilia-partida",
+      importar: "Importar reemplaza el seguimiento guardado en este navegador. ¿Seguir?",
+      importarMal: "Ese archivo no es una partida exportada desde esta guía. Exportá una desde La mesa y volvé a intentarlo.",
+      reiniciar: "¿Borrar el seguimiento (escenas hechas, contadores y notas)?"
+    },
+    en: {
+      escenas: (n, t) => `${n} of ${t} scenes`,
+      todo: (n, t, pc) => `${n} of ${t} scenes and rooms checked (${pc}%)`,
+      archivo: "from-veil-to-vigil-game",
+      importar: "Importing replaces the tracking saved in this browser. Continue?",
+      importarMal: "That file is not a game exported from this guide. Export one from The table and try again.",
+      reiniciar: "Erase the tracking (scenes done, counters and notes)?"
+    }
+  };
+  const TX = TEXTOS[document.documentElement.lang] ?? TEXTOS.es;
   const LIMITES = { desesperacion: 5, peligro: 5 };
   let estado = { hecho: {}, contadores: {}, notas: {}, tab: null };
   try { estado = { ...estado, ...JSON.parse(localStorage.getItem(CLAVE) || "{}") }; } catch { /* sin almacenamiento: la página funciona igual */ }
@@ -22,8 +44,8 @@
     const cron = casillas.filter(c => c.closest("#cronica"));
     const cronHechas = cron.filter(c => c.checked).length;
     for (const p of document.querySelectorAll("[data-progreso]")) {
-      if (p.dataset.progreso === "cronica") p.textContent = `${cronHechas} de ${cron.length} escenas`;
-      else p.textContent = `${hechas} de ${total} escenas y salas marcadas (${total ? Math.round(hechas / total * 100) : 0} %)`;
+      if (p.dataset.progreso === "cronica") p.textContent = TX.escenas(cronHechas, cron.length);
+      else p.textContent = TX.todo(hechas, total, total ? Math.round(hechas / total * 100) : 0);
     }
   }
   progreso();
@@ -46,14 +68,16 @@
 
   /* ---- pestañas de la crónica ---- */
   const tabs = [...document.querySelectorAll(".tab")], paneles = [...document.querySelectorAll(".panel")];
-  const activar = id => {
+  // Sólo el clic en una pestaña escribe su ancla en la dirección; restaurar la guardada no
+  // (si no, la dirección apunta a la mitad de la página aunque se esté leyendo arriba).
+  const activar = (id, anclar = true) => {
     for (const t of tabs) t.classList.toggle("activa", t.dataset.tab === id);
     for (const p of paneles) p.classList.toggle("activa", p.dataset.panel === id);
     estado.tab = id; guardar();
-    if (location.hash.slice(1) !== id && paneles.some(p => p.dataset.panel === id)) history.replaceState(null, "", `#${id}`);
+    if (anclar && location.hash.slice(1) !== id && paneles.some(p => p.dataset.panel === id)) history.replaceState(null, "", `#${id}`);
   };
   for (const t of tabs) t.addEventListener("click", () => activar(t.dataset.tab));
-  if (estado.tab && tabs.some(t => t.dataset.tab === estado.tab)) activar(estado.tab);
+  if (estado.tab && tabs.some(t => t.dataset.tab === estado.tab)) activar(estado.tab, false);
   // Un enlace a una escena dentro de un acto no activo abre su pestaña.
   const abrirDestino = () => {
     const el = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
@@ -64,6 +88,11 @@
   };
   window.addEventListener("hashchange", abrirDestino);
   abrirDestino();
+  // Al llegar con un ancla (p. ej. tras cambiar de idioma: el contenido se cambió después del salto
+  // del navegador), ir a ella cuando ya está todo maquetado.
+  if (location.hash.length > 1) window.addEventListener("load", () => {
+    document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: "instant" });
+  }, { once: true });
 
   /* ---- la mesa ---- */
   const mesa = document.getElementById("mesa");
@@ -75,23 +104,46 @@
 
   document.querySelector("[data-exportar]")?.addEventListener("click", () => {
     const blob = new Blob([JSON.stringify({ ...estado, exportado: new Date().toISOString() }, null, 2)], { type: "application/json" });
-    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `del-velo-a-la-vigilia-partida-${new Date().toISOString().slice(0, 10)}.json` });
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `${TX.archivo}-${new Date().toISOString().slice(0, 10)}.json` });
     document.body.append(a); a.click(); a.remove();
   });
   document.querySelector("[data-importar]")?.addEventListener("change", async e => {
     const f = e.target.files?.[0]; if (!f) return;
-    if (!confirm("Importar reemplaza el seguimiento guardado en este navegador. ¿Seguir?")) { e.target.value = ""; return; }
+    if (!confirm(TX.importar)) { e.target.value = ""; return; }
     try {
       const d = JSON.parse(await f.text());
       if (!d || typeof d !== "object") throw new Error();
       estado = { hecho: d.hecho ?? {}, contadores: d.contadores ?? {}, notas: d.notas ?? {}, tab: d.tab ?? null };
       guardar(); location.reload();
-    } catch { alert("Ese archivo no es una partida exportada desde esta guía. Exportá una desde La mesa y volvé a intentarlo."); }
+    } catch { alert(TX.importarMal); }
   });
   document.querySelector("[data-reiniciar]")?.addEventListener("click", () => {
-    if (!confirm("¿Borrar el seguimiento (escenas hechas, contadores y notas)?")) return;
+    if (!confirm(TX.reiniciar)) return;
     estado = { hecho: {}, contadores: {}, notas: {}, tab: null }; guardar(); location.reload();
   });
+
+  /* ---- cambio de idioma, en el mismo punto (las anclas son las mismas) ----
+     Cada archivo lleva los dos idiomas (data-bilingue): se recarga el mismo archivo con
+     ?idioma=, así funciona aunque la guía se abra suelta (un navegador aislado, como
+     Chrome en Flatpak, sólo ve el archivo abierto, no la otra página). Sin eso, va a la otra página. */
+  const bilingue = document.documentElement.hasAttribute("data-bilingue");
+  // El punto que se está leyendo: la última ancla visible que ya pasó bajo la barra. Arriba de todo, ninguno.
+  const puntoActual = () => {
+    if (scrollY < 200) return "";
+    let id = "";
+    for (const el of document.querySelectorAll("main [id], footer[id]")) {
+      if (!el.getClientRects().length) continue;
+      if (el.getBoundingClientRect().top <= 120) id = el.id;
+    }
+    return id ? `#${encodeURIComponent(id)}` : "";
+  };
+  for (const a of document.querySelectorAll("a[data-idioma]")) {
+    a.addEventListener("click", e => {
+      if (!bilingue) { a.href = a.getAttribute("href").split("#")[0] + puntoActual(); return; }
+      e.preventDefault();
+      const u = new URL(location.href); u.searchParams.set("idioma", a.hreflang); u.hash = puntoActual(); location.href = u.href;
+    });
+  }
 
   /* ---- barra fija: aparece al dejar atrás la portada ---- */
   const barra = document.querySelector("[data-barra]"), arriba = document.querySelector("[data-arriba]"), portada = document.getElementById("inicio");

@@ -1,0 +1,39 @@
+{
+  "_id": "PqK2ANXUeujkAgoB",
+  "_key": "!items!PqK2ANXUeujkAgoB",
+  "name": "Anchors",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Synthetic Myofibers.</em></p><p>Reinforced tendons in the same surgery: removes the self-inflicted damage from rolls with no successes.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-miofibras-sinteticas",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-miofibras-sinteticas",
+      "camino": "gen2",
+      "mejora": "anclajes",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

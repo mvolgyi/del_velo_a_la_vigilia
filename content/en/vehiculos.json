@@ -1,0 +1,54 @@
+{
+  "_fuente": {
+    "utilitario-elias": "4af82b0d58a5f932",
+    "seat-celula": "bd8ecae4511859ff",
+    "sedan-somnia-1": "6fdc22816f6d08fe",
+    "sedan-somnia-2": "cf9400cd394f22a4",
+    "ambulancia-somnia": "16de09a7525a679d",
+    "furgoneta-ghoul": "04cfda1bf8c87d0e",
+    "taxi-malaga": "82dae9b075e3aa85",
+    "patrulla-policia": "455db0c63116a1c4"
+  },
+  "vehiculos": {
+    "utilitario-elias": {
+      "nombre": "Elías's Beater",
+      "descripcion": "<p>A dirty-white hatchback fifteen years old, with a dent in the rear door and rags in the trunk that still smell of gasoline. Five seats, an engine that coughs when cold, and a windshield wiper that keeps its own rhythm. It's slow and it never lets him down: Elías knows every one of its noises.</p><p><strong>Glove compartment:</strong> a pack of tissues, a flashlight that works, and a plastic rosary tangled in the keys.</p>",
+      "notas": "<p>The cell uses it in Act 1 and in Act 2 until they get the @vehiculo{seat-celula|Seat} out of the garage. Elías drives it: he takes them and waits a block away, but he doesn't go into the tower or into Somnia.</p><p>It's slow: against a Somnia sedan it can't win a chase on a straight, but in the downtown alleys it does as well as anything.</p>"
+    },
+    "seat-celula": {
+      "nombre": "Elías's Seat",
+      "descripcion": "<p>A lead-gray 2008 Seat León, the paint on the hood eaten away by the sun and a faded Málaga CF sticker on the rear window. It was the old cell's car: five hunters squeezed in and nobody complained. It has spent nine years under a tarp in the Huelin garage, dust caked onto the seats and the smell of diesel still soaked into the upholstery.</p><p><strong>Glove compartment:</strong> a paper map of Málaga with three crosses in ballpoint pen (Carretería, Gaona, the English Cemetery), a flashlight with no batteries, and the insurance card in a dead man's name.</p><p><strong>Trunk:</strong> a beer crate holding four @item{molotov|Molotovs}, already made up (the wicks dried out), a half-full jerrycan of diesel, and two @item{bengala|emergency road flares}.</p>",
+      "notas": "<p><strong>Keys:</strong> hanging from a nail above Mara's workbench, on a Virgen de la Victoria keychain. Elías won't offer them: they have to be asked for or found.</p><p><strong>Starting it:</strong> the battery is dead and the tires are low. With jumper cables and someone else's battery, or @tirada{attributes.intelligence+skills.craft|2|Intelligence + Craft} with what's on the workbench, it starts in ten minutes. Without that, it isn't going anywhere tonight.</p><p><strong>Paper trail:</strong> the plates are registered to a dead member of the old cell, and the ITV inspection expired seven years ago. Any traffic stop will pull it over. Somnia knows the car: if they see it driving near the clinic, +1 Danger, and someone will go take a look at the garage.</p><p>The Molotovs are nine years old: on a total failure when thrown, the wick doesn't catch.</p>"
+    },
+    "sedan-somnia-1": {
+      "nombre": "Black Somnia Sedan (Huelin)",
+      "descripcion": "<p>A black fleet Škoda Superb, tinted windows, rims without a scratch, and one short antenna too many on the roof. It's parked in front of Elías's building, on the plaza in Huelin, not hiding: they want it to be seen. Inside, two @npc{maton-somnia|thugs} with gas-station coffee and the engine running for the heat.</p><p><strong>Glove compartment:</strong> a @item{taser|Taser}, a folder of printed photos of the cell taken in Act 1, and a notebook logging the comings and goings at the building's front door.</p><p><strong>Trunk:</strong> plastic zip ties, two black cloth hoods, duct tape, and a company first-aid kit.</p>",
+      "notas": "<p><strong>Keys:</strong> a proximity key in the pocket of the thug who drives. Without it, hot-wiring it is hard (see “Stealing a Car”).</p><p><strong>Armor 1:</strong> reinforced door panels and laminated glass, the kind you order from an executive-protection firm.</p><p><strong>Fleet GPS:</strong> a tracker wired under the dashboard reports its position every minute to Somnia's guardhouse. If it's stolen and the tracker isn't ripped out (@tirada{attributes.wits+skills.technology|2|Wits + Technology}), another sedan is on its tail within twenty minutes. It's also a clue: the GPS route history shows the front doors of every Touchstone they're watching.</p><p>If the thugs spot the cell, one makes a call and the other follows on foot or in the car. They don't shoot in the plaza: they intimidate.</p>"
+    },
+    "sedan-somnia-2": {
+      "nombre": "Black Somnia Sedan (Carretería)",
+      "descripcion": "<p>Twin to the Huelin one: black Škoda Superb, tinted windows, sequential plates. It's double-parked on the street in front of Somnia Biotech, the driver's door facing the guardhouse. At night they use it to bring in @npc{dra-salas|Dr. Salas} or to go after anyone who gets too close.</p><p><strong>Glove compartment:</strong> a @item{pistola-pesada|heavy pistol} with a spare magazine, a remote for the clinic's garage gate, and a parking ticket from the Clínico.</p><p><strong>Trunk:</strong> zip ties, a hood, a blanket, and a roll of construction plastic.</p>",
+      "notas": "<p>Same fleet GPS as the Huelin sedan. The gate remote opens the clinic's vehicle entrance: it's an alternate way in for Act 3, but the cameras record the plates.</p><p>If there's a chase out of Somnia, this car goes out with two @npc{maton-somnia|thugs}; if things get ugly, a @npc{ghoul-somnia|ghoul} rides shotgun.</p>"
+    },
+    "ambulancia-somnia": {
+      "nombre": "The Ambulance Without Lights",
+      "descripcion": "<p>A white Mercedes Sprinter marked “Somnia Medical Transport,” its emergency lights disconnected and its rear windows frosted. It leaves the loading dock at 3 a.m. with a sleeper strapped to the gurney. Up front, the driver and a companion; in back, the gurney and two folding seats.</p><p><strong>Patient compartment:</strong> a gurney with restraint straps, an oxygen tank, unlabeled sedative vials in a locked drawer, and a full emergency kit (heals 1 Superficial damage to whoever uses it with @tirada{attributes.intelligence+skills.medicine|2|Intelligence + Medicine}, once per scene).</p><p><strong>Glove compartment:</strong> a route sheet with addresses downtown, among them a back door next to the Atarazanas Market.</p>",
+      "notas": "<p><strong>Hidden</strong> until the cell watches the loading dock at night or asks about the early-morning departures. Reveal it when it leaves at three.</p><p>It's driven by a @npc{ghoul-somnia|ghoul} in an EMT uniform. The keys stay in the ignition while they load; the rear door only opens from outside.</p><p>Tailing it unnoticed: a contest of @tirada{attributes.wits+skills.drive|0|Wits + Drive} against the driver's Wits + Awareness. It takes the “discharged” sleepers to a back door downtown, near the Atarazanas Market (see that location). Intercepting it and getting the sleeper out alive is a good opportunity to gain +1 Faith.</p><p>It's heavy: it deals +3 when ramming another car, but in the downtown alleys it takes an additional −2.</p>"
+    },
+    "furgoneta-ghoul": {
+      "nombre": "Port Delivery Van",
+      "descripcion": "<p>A white Renault Trafic with a half-peeled “Logística Costa del Sol” decal. A Somnia @npc{ghoul-somnia|ghoul} uses it to pick up crates at the port that the clinic doesn't want going through normal customs. Three seats up front; in back, a windowless cargo area.</p><p><strong>Cargo:</strong> crates of reagents with labels in German, a portable cooler with bags of plasma, and, badly hidden under a tarp, a crate with @item{pistola-pesada|two heavy pistols} that Joaquín threw in “for the same price.”</p><p><strong>Glove compartment:</strong> forged delivery notes and a port security pass.</p>",
+      "notas": "<p>The ghoul leaves it at the loading docks with the keys in the ignition while he argues with Joaquín. Stealing it is easy; getting it out of the port compound isn't: port security asks for the pass (@tirada{attributes.manipulation+skills.subterfuge|2|Manipulation + Subterfuge}).</p><p>No GPS: Somnia doesn't track it, but the ghoul will notice it's missing within an hour and warn Marcos. The delivery notes are a clue to what the clinic is receiving (Method).</p>"
+    },
+    "taxi-malaga": {
+      "nombre": "Station Taxi",
+      "descripcion": "<p>A white Toyota Prius hybrid with the City Council crest on the door and the green light on the roof, first in line at the María Zambrano station taxi stand. It's driven by Paco, sixty-something, Radio Marca on, and an opinion about everything.</p><p>Inside: a rosary hanging from the rearview mirror, a card reader that “doesn't work,” and mint candies on the console.</p>",
+      "notas": "<p>The cheap, anonymous way to get around at night: from the station to Huelin, about 12 €; downtown, 8 €. Paco doesn't ask questions if you pay cash, but he remembers faces.</p><p>“Follow that car” works once with a good tip: Paco drives with Drive 2 and stops dead if he sees a weapon. If the cell takes his taxi, the co-op's dispatch radio puts out the alert within five minutes and the police have the plate: +1 Danger.</p>"
+    },
+    "patrulla-policia": {
+      "nombre": "Policía Nacional Patrol Car",
+      "descripcion": "<p>A white-and-blue Policía Nacional patrol car double-parked in front of the police station on Plaza de Manuel Azaña, next to the vans. Radio, onboard computer, and a partition between the front and back seats; the back doors only open from outside.</p><p><strong>Trunk:</strong> cones, reflective vests, a fire extinguisher, and a first-aid kit.</p>",
+      "notas": "<p>For the Storyteller, this car is a threat more than a resource. It shows up when a chase makes too much noise: after six rounds of pursuit without resolution, a patrol car enters the scene.</p><p>The officers drive with 5 dice and have the radio: if the cell gets away, in the next scene there are checkpoints at the exits from the neighborhood. Stealing this patrol car is the worst idea of the night: +2 Danger, police GPS, and an APB.</p><p>Back seat: anyone detained in the back can't open the doors or act against those up front.</p>"
+    }
+  }
+}

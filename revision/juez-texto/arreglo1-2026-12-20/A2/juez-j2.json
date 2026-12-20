@@ -1,0 +1,120 @@
+{
+  "unidad": "A2",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {"nota": 3, "motivo": "Se puede correr, y las escenas centrales (Salas, durmiente, Plan) traen tirada, baliza y costo. Pero el Narrador tiene que improvisar cosas que la página debería decir: la «presión sobre la Piedra de Toque» y su «escalón» se invocan cuatro veces y nunca se definen; la escena inicial de cada PJ no tiene tirada ni resolución; varias tiradas sin fallo (Sigilo dif. 3 de la puerta del río, distraer al matón, Latrocinio del garaje, Callejeo del durmiente); no se dice desde cuándo cuenta el reloj de la Vigilia ni si el garaje o el banco de Mara cuentan como salida."},
+    "agencia": {"nota": 4, "motivo": "Es sandbox de verdad: la mesa elige orden, hay tres durmientes, tres maneras de entrar y tres enfoques combinables, y cada elección cuesta algo visible (la ambulancia a las dos noches, el corcho arrancado, el Seat en la lista de Gálvez). «No le digas a la mesa qué opción es la correcta» es la línea correcta. Falta el «¿y si…?» de la salida probable (la mesa se queda en casa, ignora a Marcos, no encuentra el reloj) y el Plan no dice qué pasa si la mesa baja sin haber respondido las tres preguntas más allá del reloj de 8 rondas."},
+    "voz": {"nota": 4, "motivo": "Voseo constante y directo para el Narrador («Usá», «Marcá», «Contale», «Hacelas en su voz»), oraciones cortas, el durmiente con una frase propia. Las cuatro cajas de los sectores son cortas, en plural y presente, y no deciden. Pero el Acto 2 no trae ninguna caja y la visita de Marcos, el mejor momento de miedo del acto, no tiene lectura ni una sola frase en su voz («pibes»); la intro de Málaga es prosa de color para el Narrador."},
+    "tono": {"nota": 4, "motivo": "Muy buenos detalles propios: «Elías no dice nada en toda la noche», la seña de los tres golpes despacio, el durmiente que mira a quien lo pinchó hasta que se va, el vigilante de crucigramas, la rampa «iluminada como un quirófano», el sedán que pasa «cada noche». La amenaza es empresa y policía, como pide la guía. Costo humano con nombre sólo en los durmientes anónimos; Julián, Antonio y Fali dan cotidianidad."},
+    "ritmo": {"nota": 3, "motivo": "Hay variedad (infiltración, moral, devoción, taller) y un buen cierre en el Plan, pero casi todo es tensión baja salvo la visita de Marcos, y no hay una escalada que se note si la mesa se demora: los dos relojes y la «presión» no dicen qué pasa a mitad de camino. Viales (3) es un párrafo de remisión; la escena de las Piedras de Toque, que es el arranque, es la más corta."},
+    "coherencia": {"nota": 3, "motivo": "Con el canon cierra casi todo (martes y viernes a las once, 4 noches, cinco camillas, 8 rondas, ambulancia a las dos noches, matrícula a Gálvez). Inconsistencias que el Narrador salva: el reloj «arranca» con el crítico en F11 pero se marca por cada salida desde el principio; Acto 2 dice que Elías no tiene la llave del garaje y el sector, que la guarda Antonio; el texto del Acto 2 da por hecho que no tienen coche aunque en el canon Elías tiene el utilitario del Acto 1; el durmiente del calabozo 1 figura entre las opciones pero no hay forma de encontrarlo con la tirada de calle."}
+  },
+  "nota_global": 6.6,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [13, 15],
+      "descripcion": "La presión de Somnia sobre las Piedras de Toque es el motor del acto (el brief y la crónica lo piden) y no tiene mecánica. L13: «La primera escena de cada PJ es la presión de Somnia sobre su Piedra de Toque… un sedán frente a la casa de su madre, una tarjeta que no pasa, un matón que «entrevista»…» sin tirada, sin qué hace la mesa, sin consecuencia. L15 remite a «El reloj de la Vigilia» para el costo de las noches en casa y ahí (L57) sólo dice «sube un escalón la presión»; L25 repite «un escalón más fuerte». Nunca se define la escalera de escalones ni qué pasa en cada uno (¿pierden Fuerza de Voluntad?, ¿sube Desesperación?, ¿le pasa algo a la persona con nombre?).",
+      "arreglo": "Agregar una mini-escala de 3 a 4 escalones en «El reloj de la Vigilia»: 1 el sedán, 2 la llamada o el banco, 3 un matón «conversa» con la Piedra de Toque, 4 la Piedra de Toque se va o la lastiman; con qué costo mecánico para el PJ en cada paso. Y una tirada y una salida por cada escena de apertura (por ejemplo, Compostura + Subterfugio dif. 2 para avisarle sin delatarse: éxito, la Piedra de Toque se cuida; fallo, el escalón sube igual)."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [22, 58],
+      "descripcion": "No queda claro desde cuándo cuenta el reloj. L22: con un crítico en F11 «aparece la palabra Quimera y arranca el reloj de la Vigilia». L16 y L56 dicen que cada salida lo avanza y L60 pide contarlo cuando lo descubran. Si arranca recién con el descubrimiento, la mesa que nunca va a F11 no tiene reloj; si corre desde el principio, «arranca» está mal. El brief y el canon quieren un tiempo que se acaba aunque nadie lo diga.",
+      "arreglo": "Decir: «El reloj cuenta desde la primera salida del acto, lo sepan o no. La agenda, las impresiones o la libreta sólo se lo muestran.» Cambiar L22 por «aparece… y con eso la mesa ve el reloj»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [24, 26],
+      "descripcion": "La visita de Marcos depende de una tirada que no se conecta con el resultado. «cada PJ que rece tira Resolución + Ocultismo (dif. 2)», pero después «Si la sal aguanta… Si la sal no aguanta…» sin decir cuántos éxitos hacen falta (¿uno, la mayoría?). L24 «Si abren o no, se traza la Custodia» no dice quién la traza ni cuánto se tarda con Marcos golpeando. Falta una caja de lectura de los tres golpes y dos frases de Marcos en su voz para que no suene a cualquier ghoul.",
+      "arreglo": "«Si al menos un PJ saca éxito, la sal aguanta; con un crítico, Marcos se va solo. Si todos fallan, no aguanta.» Aclarar que la Custodia está trazada desde el Interludio (o cuánto lleva). Sumar una caja de 50–70 palabras (golpes, la luz bajo la puerta, el olor) y 2–3 líneas de Marcos con «pibes»."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [30, 35],
+      "descripcion": "La tirada de Callejeo para encontrar al durmiente no dice qué pasa con el éxito (¿cuál de los tres aparece?) ni con el fallo más allá de +1 Peligro (¿lo encuentran igual?). El tercero está en el calabozo 1 de la comisaría (G14), que no se puede encontrar preguntando en la calle. La tirada de Medicina para el durmiente da una marca *CA-* sin fallo previsto, y la baliza de Método se da por «sacarle sangre» sin mirar el resultado.",
+      "arreglo": "«Éxito: el del banco o el de Atarazanas, lo que prefieras. Fallo: no lo encuentran esa noche y +1 Peligro. El del calabozo sólo se encuentra por la comisaría (Gálvez) y esa noche se lo llevan.» Definir el fallo de Medicina (se asusta, pierde la noche, o no sacan nada útil) y que la baliza dependa de tratarlo como sujeto, no de la tirada."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [78, 84],
+      "descripcion": "El garaje no dice si cuenta como salida de la noche (L16) ni si se puede ir de día, que es cuando está Antonio con la llave. «El banco de Mara… una noche de trabajo» no aclara si esa noche en el garaje avanza el reloj. Tampoco hay fallo para la tirada de Artesanía dif. 3, ni se menciona que Elías sí tiene una llave que da Antonio (L81 «Elías tiene la dirección y no la llave»; el sector, L13 y L15, dice que Antonio la guarda por cincuenta euros).",
+      "arreglo": "Agregar: «Ir al garaje es una salida; trabajar la noche entera en el banco, también.» Decir cómo entran (Antonio de día, o la cerradura de noche) y el fallo del aparato («queda a medias: sólo oye venir a Marcos con una tirada de Consciencia dif. 3»)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/sectores/martiricos-laboratorio.md",
+      "lineas": [14, 18],
+      "descripcion": "Varias tiradas no dicen qué pasa si fallan. «Colarse por la puerta del río: Destreza + Sigilo (dif. 3)» y «Distraer al matón del garaje: Manipulación + Subterfugio (dif. 2)» sólo traen el éxito. No dice cómo entra la célula por el vestíbulo (tornos con tarjeta, Rafa) ni qué pasa si la alarma de contacto de la puerta del río salta. Tampoco queda claro si el seguimiento fallido (el matón los ve en el espejo) cuenta como «los detectan» y dispara +1 Peligro y la visita de Marcos.",
+      "arreglo": "Agregar un fallo por tirada: puerta del río, suena la alarma de contacto y Rafa baja (o el matón sube) y cuenta como detectados; distraer, el matón sube pegado a la doctora. Y una línea: «Seguimiento fallido: Salas no sube; no es detección, pero el sedán los fichó (+1 Peligro)» o lo contrario, pero explícito."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/malaga/00-malaga.md",
+      "lineas": [41, 41],
+      "descripcion": "La «Regla rápida de Peligro» dice que cada visita a un punto marcado como peligro, cada compra en negro y cada uso del DNI «el Narrador puede sumar +1 Peligro». Es opcional y sin disparador: en una página que es el mapa de la Vigilia la mesa nunca sabe qué le costó. Además el texto remite a una sección «Riesgo» de cada lugar, y lo que cuenta de las páginas de este acto (los tres sectores) usa «Qué pasa».",
+      "arreglo": "Cambiar «puede sumar» por una regla: «+1 Peligro la primera vez que visitan cada punto de peligro, y +1 la primera compra en negro de la noche». Remitir a «Qué pasa» y «Riesgo» según la página."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [66, 76],
+      "descripcion": "El Plan no dice qué cuenta como «piezas que consiguió de verdad» para cada enfoque (¿un molotov?, ¿los cuadernos estudiados o robados?, ¿el aparato terminado?), y no aclara que el enfoque Datos obliga a entrar por la planta vieja mientras la pregunta 1 deja elegir la sacristía. L68 dice «Elías no aprueba un plan que no las conteste» pero L69 prevé que no haya respuesta: ¿Elías se niega, los deja ir solos o se pone en contra? Las «8 rondas» no explica si es mejor o peor que 6, y «turno» (L72) no es el término del reloj, que usa rondas.",
+      "arreglo": "Una línea por enfoque con el mínimo exacto (por ejemplo: «Fuego: sal + 2 molotovs + alguien que se quede»). Decidir qué hace Elías sin respuesta (baja igual, de mala gana, y el reloj del amanecer empieza en 8 rondas: dos de pelea de más). Cambiar «turno» por «ronda»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/malaga/00-malaga.md",
+      "lineas": [18, 18],
+      "descripcion": "Para el Acto 2 la página de transporte dice «el Seat de la vieja célula… o el de algún PJ, que Somnia ya tiene fichado». El canon da en el Acto 1 el utilitario de Elías y el Seat sigue bajo la lona; la primera infiltración (seguir el auto de Salas a las once, tirada de Conducir) cae antes de sacar el Seat. El Narrador tiene que decidir en vivo qué auto usan y si el de un PJ los delata.",
+      "arreglo": "Agregar «el utilitario de Elías (el del Acto 1)» como coche inicial, con su costo («cada vez que sale, +1 al peligro de que el sedán los siga») y la tirada de Conducir de Martiricos que lo tenga en cuenta."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/sectores/huelin-garaje.md",
+      "lineas": [15, 17],
+      "descripcion": "La tirada de Latrocinio (dif. 2) no tiene fallo. «Hacerlo en silencio pide Fuerza + Artesanía… con aceite y paciencia» mezcla una tirada de fuerza con un trabajo de paciencia. Y el detalle de Elías («forzó el candado hace años y lo volvió a cerrar… no lo va a contar») es un gancho sin pago: no dice qué le saca la mesa si pregunta ni qué baliza o información da.",
+      "arreglo": "Fallo del Latrocinio: ruido, +1 Peligro si el taller o el camionero lo oyen. Cambiar a Destreza + Artesanía o a Latrocinio con aceite. Dar una línea de Elías si lo apuran («Volví solo. Eso es todo lo que hay.») y qué cambia si lo dicen."
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "C",
+      "archivo": "content/sectores/huelin-garaje.md",
+      "lineas": [10, 10],
+      "descripcion": "La caja termina en «Una de las persianas tiene el óxido de nueve años sin moverse». Los PJ no saben que son nueve años (lo sabe el Narrador por el canon), y la caja no termina en algo que pida actuar, sólo en un dato. Las otras tres cajas sí invitan: el vigilante, la rampa, la tapia.",
+      "arreglo": "«Una de las persianas tiene un óxido distinto, de años sin moverse.» y cerrar con un sonido o un movimiento (el camión que pasa, una luz en el taller)."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/sectores/convento-gaona.md",
+      "lineas": [14, 16],
+      "descripcion": "La «cámara de la fundación» y el «chaleco de la fundación» nombran una entidad que ninguna otra página de la unidad define (¿es Somnia? ¿la orden?). La puerta tapiada, que es el acceso de la planta vieja, no dice cómo se vence ni si la mesa puede usarla para el Plan (la pregunta 1 del Plan habla del pasillo lateral de la planta vieja, no de esta puerta).",
+      "arreglo": "Cambiar «fundación» por «Somnia» o explicar en una frase que es la fachada del convento. Aclarar que la puerta tapiada no sirve de entrada (los ghouls la abren desde adentro) o cómo se forzaría."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "C",
+      "archivo": "content/cronica/04-acto-2.md",
+      "lineas": [41, 43],
+      "descripcion": "«3. Los viales de la heladera» es un párrafo de remisión a la cocina (C4) y, en un acto que debería mover la Carne, es la sección más corta. El acto no dice qué pasa si la mesa pasa una noche en casa sin hacer nada más allá de «sube un escalón»: no hay escena de relleno ni un empujón (una llamada de la Piedra de Toque, una visita de Elías) que haga que quedarse duela.",
+      "arreglo": "Una línea con el gancho de la noche en casa: «Cada noche en casa sin salir, una escena corta de presión (llamada, sedán) a elegir por el Narrador.» Y recordar el costo de los viales (fiebre, daño) para que el Narrador no tenga que ir a C4."
+    }
+  ],
+  "lo_mejor": "La escena del durmiente dado de alta (L28–L39): tres personas distintas, una frase propia, tres respuestas posibles de la mesa con sus costos (la ambulancia sin luces a las dos noches, la sangre *CA-*, «no pasa nada esa noche»), una baliza por opción y la línea «No le digas a la mesa qué opción es la correcta». También la visita de Marcos, con el corcho arrancado y el «Elías no dice nada en toda la noche», y las cajas de los sectores, cortas, en plural y con un detalle cotidiano cada una (el vigilante que lee con la cabeza apoyada en la mano, la persiana que chirría como una uña en una pizarra)."
+}

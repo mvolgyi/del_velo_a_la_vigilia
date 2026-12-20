@@ -1,0 +1,154 @@
+{
+  "unidad": "A1",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {
+      "nota": 4,
+      "motivo": "La página del acto es un motor jugable: cuatro aperturas con gancho, caja del Velo, tirada con tres grados, contador de ventaja con reglas de suma y resta, tres finales de la persecución, «¿Y si…?» para el vidrio, la planta vieja y la policía, y un «Después» con tres ramas. Casi toda tirada trae dificultad y resultado. Lo que el Narrador todavía improvisa: qué pasa si falla el robo de la llave (l. 64), cómo se combinan en un turno un esconderse con éxito y una tirada fallada, qué hace el jugador que quedó solo en la calle (l. 84-85), y el desenlace de huir por la planta vieja, que se resuelve con «describí dos turnos de oscuridad» (l. 82). Las salas del clímax (A11, A13) remiten a la página del acto para la caja y las tiradas, así que en el momento más caliente hay que saltar de página."
+    },
+    "agencia": {
+      "nota": 4,
+      "motivo": "Dentro de un prólogo con salida fija hay decisiones reales y con costo: esconderse, forzar el control de acceso, armar fuego a costa de un turno, sacar el disco, llamar al 112 (+1 Peligro), romper el vidrio y separarse, no subir al coche, atrincherarse. Los fracasos mueven la historia (Peligro, la Dra. Salas anota un nombre, el rehén hacia el muelle) en vez de frenarla. Lo que le resta: la rama más interesante, huir a la planta vieja, se despacha en dos líneas y Elías lo rescata igual; el PJ que sale solo por el vidrio queda de espectador sin nada que hacer."
+    },
+    "voz": {
+      "nota": 4,
+      "motivo": "Voseo directo y corto para el Narrador («Arrancá», «Cortala», «No lo expliques en la mesa: mostralo»), cajas en plural y presente, sin decidir por los PJ ni sentir por ellos, sin mecánica adentro. El Velo es el modelo: 100 palabras, termina con los dedos en el vidrio. Pierde un punto porque varias cajas cierran en una imagen estática en vez de un gancho (A1, A4, A6, A14), y porque A11 afirma qué perciben («Ven todo. No oyen nada») en vez de describirlo. Algunos párrafos de «Qué pasa» (A2, A12) son bloques largos que mezclan tres cosas."
+    },
+    "tono": {
+      "nota": 4,
+      "motivo": "Lo cotidiano antes que lo extraño y la empresa como amenaza: el pulsador de emergencia arrancado, las cerraduras configuradas para quedarse trabadas, el cartel «Entregas planta vieja: solo Marcos firma», los folletos de «estudios remunerados», las tres camisas idénticas con el puño manchado, los tres nombres con entrada y sin salida. No hay adjetivos vacíos de miedo. El costo humano tiene nombres (Carmen Fajardo Gil y los otros dos). Se queda en 4 porque algunas salas (A12, A11) caen en olores genéricos (hierro, desinfectante, aire tibio) y porque el paciente del que se alimenta Marcos, el centro del acto, no tiene ni un detalle propio."
+    },
+    "ritmo": {
+      "nota": 4,
+      "motivo": "Buena forma general: cuatro aperturas breves, un shock quieto (el Velo), una persecución con reglas, un clímax corto con fuego y un respiro con Elías. Cada sala aporta una pista distinta y el fuego escala. Resta que A3 a A10 repiten la receta («una tirada de Inteligencia + algo a dif. 2 revela un dato, la única salida es el pasillo central») y que el contador acaba cada turno en el mismo gesto de bajar 1. La sala A12, de 280 palabras, es un lugar al que nadie entra esta noche."
+    },
+    "coherencia": {
+      "nota": 4,
+      "motivo": "Cierra bien con el canon del 2026-12-20: llave en el cinturón de Marcos, lector de PV-07, la bengala como único daño, +1 Peligro y sin daño al ser agarrado, patrullero, ambulancia que no sale, sedán que sigue dos calles. Quedan fisuras menores: A6 dice que Marcos «se sienta en el pasillo a esperar» y el acto que a los tres turnos «se aleja silbando»; A8 dice que el Limpiador empuja el carro «al inicio del acto» cuando el acto ya lo pone en el muelle; A12 afirma que las tres camillas vacías son las de los «transferidos», y el canon deja abierto dónde están; la caja de A12 se escribe «para quien vuelve al vidrio» y a la vez «esta noche nadie entra»."
+    }
+  },
+  "nota_global": 7.8,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [82, 82],
+      "descripcion": "«¿Y si huyen por la planta vieja? Marcos los sigue sin apuro. Describí dos turnos de oscuridad: el terrazo, el olor a cera, el rezo que se corta de golpe. Elías cruza el muelle con la bengala y los saca por donde entraron.» Es la desviación más probable y más interesante (el rezo, la puerta abierta), y el Narrador no tiene ni tirada, ni qué ven, ni cómo se entera Elías de dónde están. Además, es un rescate que ocurre pase lo que pase.",
+      "arreglo": "Dar tres o cuatro líneas: qué hay en los primeros metros (la luz de PV-07 al fondo, el rezo, una tirada de Consciencia o de Sigilo), qué cuesta (+1 Peligro por cada turno adentro) y cómo llega Elías (la bengala se ve por la puerta, grita desde el muelle). Si hay un horror propio de la planta vieja que siembre el Acto 3, ponerlo acá."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [84, 85],
+      "descripcion": "El PJ que sale solo por el vidrio queda «en la calle, mojado y solo; los matones lo miran desde el auto sin bajar». Pasan varios minutos de mesa sin que ese jugador tenga nada que hacer más que esperar. No hay qué pasa si grita, si golpea la puerta, si le pide ayuda a un transeúnte, si se acerca a la garita o al sedán, ni si intenta volver a entrar.",
+      "arreglo": "Agregar un bloque «¿Y si el que está afuera…?» con dos o tres salidas y su consecuencia: pedir ayuda (nadie sale, una persiana que baja, +1 Peligro), acercarse a los matones (el que baja la ventanilla le dice que espere), mirar el edificio a oscuras desde la acera (ve la luz roja del ala y una silueta que lo saluda). Que el jugador tenga voz en la escena mientras se resuelve el muelle."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [64, 64],
+      "descripcion": "Quien está en la mano de Marcos «puede intentar sacarle la llave» con Destreza + Latrocinio (dif. 3). Se dice qué da el éxito (abre el cilindro), pero no el fallo, ni si esa tirada cuenta como «tirada fallada» (ventaja −1, ya reiniciada a 2), ni a qué distancia está Marcos después. En el momento de mayor tensión del acto el Narrador improvisa.",
+      "arreglo": "Añadir: «Con fallo, Marcos lo nota, se ríe y le dice que no se la va a dar fácil: sigue sin llave y la ventaja baja 1 más.» Decir además si la llave queda en el cinturón después del intento."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [54, 62],
+      "descripcion": "El contador es claro en lo básico, pero deja dos huecos: la posición de Marcos sólo se describe para «3» y «1» (¿y con 2 o 4?) y no hay regla para combinar en un mismo turno un efecto que suma («Si en el turno alguien se escondió con éxito… el turno suma 1 en vez de restar») con una tirada fallada de otro jugador («la ventaja baja 1 más»). Con cuatro jugadores tirando es el caso normal. Además, A11 (l. 138) manda aplicar «Si la ventaja llega a 0» cuando alguien le pasa por al lado a Marcos, que está en 3: no está claro si se salta el contador.",
+      "arreglo": "Una línea de resolución: «Sumá todo lo que pasó en el turno y aplicá el total, de a 1; la ventaja no pasa de 4.» Completar la tabla de posición (4: en la puerta del ala; 2: a mitad del pasillo). En A11, «si alguien intenta pasarle por al lado, lo agarra: aplicá la captura de la página del acto y la ventaja arranca en 2»."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [26, 28],
+      "descripcion": "A2 es el cuello de botella de la persecución (no hay otra ruta) y su regla clave está enterrada: la llave de Marcos va al final del párrafo «Qué hay» y las dos formas de forzar el control de acceso (dif. 3 Fuerza + Atletismo o Destreza + Latrocinio) llegan en la mitad de «Qué pasa», después del libro de visitas, que es un detalle de color. Con la tensión de la persecución, el Narrador tiene que leer el bloque entero para ver cómo se pasa.",
+      "arreglo": "Reordenar: abrir «Qué pasa» con «Para pasar el control de acceso: la llave de Marcos (sin tirada), forzarlo o abrir la cerradura (dif. 3, un turno)». Mover el libro de visitas al final como «Si alguien se detiene a mirar»."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [164, 164],
+      "descripcion": "La sala del clímax (A13) no tiene ni una tirada ni un resultado: «La cadena, la entrada de Elías con el bidón y la bengala, y qué pasa si alguien la rompe antes están en el Acto 1, «El muelle y el fuego»». Al abrir el pin de A13 en Foundry el Narrador no tiene la dificultad de la cadena (Fuerza + Atletismo dif. 4), ni qué pasa con quien la rompe, y hay que cambiar de página justo en el momento más rápido. A11 hace lo mismo con el Velo, pero ahí hay una razón (una sola tirada, una sola caja).",
+      "arreglo": "Repetir en A13 en tres líneas la cadena (dif. 4, un turno por intento), qué pasa si la rompen y qué pasa si no, con un puntero al acto sólo para el texto de Elías."
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [11, 11],
+      "descripcion": "Varias cajas cierran con una imagen estática en vez de un gancho que invite a actuar: A1 («Un paraguas olvidado gotea sobre el piso»), A4 (los lectores con luz roja), A6 («Huele a polvo caliente y a ozono»), A14 («Muy lejos, un zumbido de máquinas»). A11 incluye «Ven todo. No oyen nada.», que dice qué perciben en vez de describir.",
+      "arreglo": "Cerrar cada caja con algo que se mueva o se oiga y pida respuesta (un lector que pita solo, una puerta que se mueve, una sombra en el vidrio de la calle). En A11, «El vidrio no deja pasar ningún sonido» y sacar la frase de los sentidos."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [78, 78],
+      "descripcion": "A6: si alguien se encierra en servidores, «Marcos se sienta en el pasillo a esperar». El acto (l. 71) dice que a los tres turnos de atrincheramiento «se aleja silbando hacia el muelle» y que Elías ya lo quemó al volver. Son dos desenlaces para el mismo escondite.",
+      "arreglo": "Unificar: «Marcos se sienta a esperar tres turnos; después se cansa y se va silbando al muelle (acto, «El tope»)»."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [102, 102],
+      "descripcion": "A8 dice que «Desde aquí el Limpiador empuja el carro hacia el muelle al inicio del acto». El acto (l. 22) dice que el Limpiador ya «empujó el carro hasta el muelle antes del corte», y A14 que «trapea cerca de la frontera». Tres ubicaciones de partida para el mismo PJ.",
+      "arreglo": "Decir en A8: «El Limpiador pasó por aquí antes del corte a buscar el carro; ahora está en el muelle (A13 y A14)»."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [98, 100],
+      "descripcion": "Armar un aerosol con encendedor o un molotov es Inteligencia + Artesanía dif. 2, pero no hay tirada ni regla para usarlos (¿se tira para acertar?, ¿cuántos se arman con lo que hay?, ¿se gasta?). La suma de +2 a la ventaja parece automática y repetible. Lo mismo ocurre con el hachazo del depósito: «el arma es real» pero no dice qué hace.",
+      "arreglo": "Aclarar: «Con lo que hay sale un aerosol o dos molotov. Usarlos contra Marcos es Destreza + Armas de Fuego o Atletismo dif. 2; con éxito, +2; con fallo, se pierde y la ventaja baja 1.» Si el hacha no hace nada, decirlo: «No lo daña; mirá «Si lo golpean»»."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [14, 14],
+      "descripcion": "Romper el vidrio del hall «hace un estruendo que se oye en todo el edificio», pero no dice qué cuesta (¿ventaja −1? ¿Marcos se acerca?) ni qué da el fallo. Igual en A10 con el gabinete del hacha («hace ruido»).",
+      "arreglo": "«Con éxito, el vidrio se hace trizas y el estruendo baja la ventaja 1. Con fallo, el golpe retumba y baja 1 igual, y el vidrio sigue.» Lo mismo para el gabinete."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [40, 124],
+      "descripcion": "A3, A5, A6, A10 y la mitad de A2 comparten la misma forma: una tirada de Inteligencia + (Tecnología, Medicina, Investigación) a dif. 2 que revela un dato, «la única salida es el pasillo central». Durante una persecución, cada parada cuesta ventaja, y a nivel mesa se vuelve «tiro Inteligencia y me dan una pista».",
+      "arreglo": "Variar al menos dos: que una pista se consiga con una acción física (arrancar el cartel de A9, llevarse un lote de A10) y no con una tirada, y que otra tenga un precio visible (A5: llevarse las impresiones cuesta un turno entero)."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [149, 151],
+      "descripcion": "A12 afirma «Las tres camillas vacías son las de los «transferidos a continuidad»» y que las bolsas del gabinete están «rotuladas con nombres», pero el canon deja abierto para el Acto 3 dónde están los tres voluntarios (el ala, la cripta o «transferidos») y dice que en las pulseras hay un código, no un nombre.",
+      "arreglo": "Decir «Tres camillas están vacías, con las sábanas recién cambiadas; el Narrador decide en el Acto 3 si eran las de los tres del libro» y que las bolsas llevan códigos, no nombres."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/salas/somnia-planta-nueva.md",
+      "lineas": [147, 151],
+      "descripcion": "La nota de A12 dice que la caja es «para quien vuelve al vidrio después de la persecución», y «Qué pasa» que «Esta noche nadie entra» y que la puerta se traba. Pero la persecución acaba en el muelle con Elías, y de ahí se sale a la calle: no hay momento en que alguien vuelva.",
+      "arreglo": "Decir que la caja es para el Acto 3 o para el Acto 2 si la célula vuelve a la clínica, y sacar «después de la persecución»."
+    },
+    {
+      "categoria": "RIEL",
+      "severidad": "C",
+      "archivo": "content/cronica/01-acto-1.md",
+      "lineas": [21, 21],
+      "descripcion": "La apertura del Doctorando dice «Sale al pasillo buscando a alguien», y A4 repite que los tres «cruzan por acá camino al pasillo de cristal». Es el texto el que mueve a los PJ, no la situación.",
+      "arreglo": "Cambiar por una razón que el jugador pueda aceptar o no («Hay una luz roja que parpadea al fondo del pasillo, y no hay nadie en el escritorio de al lado»). El párrafo de «¿Y si alguno no quiere ir?» ya cubre el rechazo."
+    }
+  ],
+  "lo_mejor": "La Escena del Velo (l. 33-36 y 42-48): una caja de 100 palabras que termina con los dedos de Marcos sobre el vidrio, una tirada con tres grados útiles (el fallo deja elegir cómo reacciona el jugador) y las consecuencias a largo plazo (Salas anota un nombre). También el contador de ventaja con Marcos que camina, que convierte «no puedo hacerle daño» en un sistema de decisiones concretas (esconderse, fuego, extintor, atrincherarse), y detalles como las tres camisas idénticas con el puño manchado o el pulsador de emergencia desconectado, que construyen el horror corporativo sin un adjetivo."
+}

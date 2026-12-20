@@ -1,0 +1,39 @@
+{
+  "_id": "ahbiG2sY0ccf0dLQ",
+  "_key": "!items!ahbiG2sY0ccf0dLQ",
+  "name": "The Last Door",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "V5MBsMZ65ACU9A1P",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Becalm.</em></p><p>If the Imbued won the contest, they can ask a single question, which the creature answers truthfully from whatever humanity it has left. What the creature does with that moment of lucidity afterward is its own business.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-sosegar",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-imb-sosegar",
+      "camino": "imbuido",
+      "mejora": "la-ultima-puerta",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

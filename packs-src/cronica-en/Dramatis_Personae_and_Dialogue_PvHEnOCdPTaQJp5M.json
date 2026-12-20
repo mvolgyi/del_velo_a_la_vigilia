@@ -1,0 +1,80 @@
+{
+  "_id": "PvHEnOCdPTaQJp5M",
+  "_key": "!journal!PvHEnOCdPTaQJp5M",
+  "name": "Dramatis Personae and Dialogue",
+  "folder": "wLhwD4CLZ873vynb",
+  "sort": 60,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "journal",
+      "archivo": "content/cronica/07-dramatis-personae.md"
+    }
+  },
+  "pages": [
+    {
+      "_id": "0NZde7olypeE6ri9",
+      "_key": "!journal.pages!PvHEnOCdPTaQJp5M.0NZde7olypeE6ri9",
+      "name": "Marcos (Somnia Security, Young and Arrogant Vampire)",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Sheet: @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos}</p>\n<h3>In the Hallway, Through the Glass (Act 1)</h3>\n<p>Freshly fed, he doesn&#39;t need to shout; his voice is barely a murmur that drives itself into their heads.</p>\n<section class=\"dvv-leer\"><p>“Look closely. Take the picture with you. Who are you gonna cry to tomorrow? The police? You&#39;re food, kids. Food that walks. And now I&#39;ve got dessert.”</p>\n</section><h3>Cornering Them at the Loading Dock (Act 1)</h3>\n<p>Walking slowly, kicking a useless access card along.</p>\n<section class=\"dvv-leer\"><p>“Out of breath already? Such a shame having to chase you down, I swear. You ruin my suit, you sweat, you make noise. I&#39;m gonna rip your throat out first, see if that shuts the rest of you up a little...”</p>\n</section><h3>Bursting into the Crypt (Act 3)</h3>\n<p>Enraged and territorial, his skin still marked by @UUID[Actor.O2GuehcZV88rKsKt]{Elías}&#39;s flare.</p>\n<section class=\"dvv-leer\"><p>“You are some seriously stupid fucks. You actually came back down? You burned my face, you pieces of shit. I&#39;m not gonna kill you fast. I&#39;m gonna take you apart nice and slow so you can watch your bodies shut down.”</p>\n</section>"
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "fMA0KGTprQD5vW5q",
+      "_key": "!journal.pages!PvHEnOCdPTaQJp5M.fMA0KGTprQD5vW5q",
+      "name": "Sister Anunciación (Prioress, Ancient Vampire, Force of Nature)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Sheet: @UUID[Actor.eBmvQ8uA5fSN65xZ]{Sister Anunciación}</p>\n<h3>Upon Waking in the Reliquary (Act 3)</h3>\n<p>She sits up slowly, straightening her habit; her voice is dry, ancient, and crushing. She doesn&#39;t shout; she doesn&#39;t need to.</p>\n<section class=\"dvv-leer\"><p>“So much noise. Such urgency to breathe a few decades more. I have prayed in this crypt for four hundred years, waiting for God to answer me, and the only sound that reaches me is the weeping of lambs in the slaughterhouse.”</p>\n</section><h3>The Monstrous Bargain (Act 3)</h3>\n<p>Watching them from the gloom, absolute and invincible.</p>\n<section class=\"dvv-leer\"><p>“Put that away, children. You have nothing that can harm me. You will take the ones you unbound, because eternity has taught me patience, and you will climb those stairs this very moment. No one else comes to ‘donate’ this year. But if you force me to take a single step from this bed, there won&#39;t be blood enough left in your veins to stain the stone.”</p>\n</section><h3>Brushing Elías Roca Aside (Act 3)</h3>\n<p>With glacial contempt, just before she snaps his neck or hurls him against the wall.</p>\n<section class=\"dvv-leer\"><p>“Your faith is noise. Silence.”</p>\n</section>"
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "X6bHpf8ZfaKyyp1e",
+      "_key": "!journal.pages!PvHEnOCdPTaQJp5M.X6bHpf8ZfaKyyp1e",
+      "name": "Dr. Irene Salas (Medical Director, Ghoul, Fugitive Surgeon)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Sheet: @UUID[Actor.kWQNBnBz3V9gvlnP]{Dr. Irene Salas}</p>\n<h3>The Underground Meeting (Epilogue — The Chimera)</h3>\n<p>Opening her surgical bag in a filthy place, her coat stained and her eyes bloodshot from lack of sleep.</p>\n<section class=\"dvv-leer\"><p>“Don&#39;t move or you&#39;ll bleed out, kid. The stitches they gave you in the ER are shit. Hold still.”</p>\n</section><h3>The Rationalization</h3>\n<p>Preparing the vials and the cold instruments.</p>\n<section class=\"dvv-leer\"><p>“What you saw down there isn&#39;t hell, it&#39;s biology. Predatory biology, ancient, but malleable. Somnia was a meat grinder, yes, but the science we did was real. And you&#39;re on my list of candidates.”</p>\n</section><h3>The Cruel Offer</h3>\n<p>Looking him in the eye, syringe in hand.</p>\n<section class=\"dvv-leer\"><p>“You&#39;re broken. That thing tore you to pieces and your human body can&#39;t take any more; the street&#39;s no use to you anymore. Let me fix some of what I broke. I&#39;m going to open you up, put Compound A straight into your system, and turn you into the weapon you need to be to kill them. It&#39;s going to hurt like a motherfucker. Can you take it, or do I leave you here to die?”</p>\n</section>"
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    }
+  ],
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

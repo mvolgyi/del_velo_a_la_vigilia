@@ -24,22 +24,42 @@
  *   @item{molotov|Molotov}                                                      → @UUID al ítem del Arsenal
  *   :::leer ... :::                                                             → recuadro de leer en voz alta
  *
- * Uso: node tools/construir-contenido.mjs [--verbose]
+ * Dos idiomas (TRADUCCION.md): primero el castellano (packs-src/<pack>), después
+ * el inglés (packs-src/<pack>-en, data/en/) en un proceso aparte con
+ * DVV_IDIOMA=en: los constructores leen content/ al importarse
+ * (tools/idioma.mjs). Los _id son los mismos en los dos idiomas.
+ *
+ * Uso: node tools/construir-contenido.mjs [--verbose] [--idioma es|en]
  */
 
 import fs from "node:fs";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import { marked } from "marked";
 import {
-  RAIZ, MODULO, STATS, idEstable, slug, enlace, uuid,
-  limpiarGenerados, escribirDoc, Carpetas, leerJson, archivosMd, separarFrontmatter
+  RAIZ, MODULO, STATS, idEstable, slug, enlace, uuid, packDe,
+  limpiarGenerados, escribirDoc, Carpetas, archivosMd
 } from "./util.mjs";
-import { cargarPlanos } from "./construir-planos.mjs";
+import { EN, T, leerContenido, leerMd, leerMdValidado, nombreCarpeta, resumenFaltantes } from "./idioma.mjs";
 import { derivarMuros, derivarRegiones, mueblesMoviles, GRID_PX, PX_POR_PIE } from "./planos.mjs";
 import { lucesDePlano } from "./iluminacion.mjs";
 
-const verbose = process.argv.includes("--verbose");
+const args = process.argv.slice(2);
+const verbose = args.includes("--verbose");
+const soloIdioma = args.includes("--idioma") ? args[args.indexOf("--idioma") + 1] : null;
+if (soloIdioma && !["es", "en"].includes(soloIdioma)) {
+  console.error("Uso: node tools/construir-contenido.mjs [--verbose] [--idioma es|en]");
+  process.exit(1);
+}
+// `--idioma en` sin DVV_IDIOMA: se relanza con la variable (idioma.mjs la lee al importarse).
+if (soloIdioma === "en" && !EN) {
+  const r = spawnSync(process.execPath, [import.meta.filename, ...args], { stdio: "inherit", env: { ...process.env, DVV_IDIOMA: "en" } });
+  process.exit(r.status ?? 1);
+}
+if (EN) console.log("— inglés (packs-src/<pack>-en) —");
+Carpetas.nombreVisible = nombreCarpeta;
+/** content/<rel>.json, con el inglés fundido encima en la pasada en inglés. */
+const leerJson = leerContenido;
 const avisos = [];
 const log = (...a) => verbose && console.log(...a);
 
@@ -48,7 +68,9 @@ const md2html = md => marked.parse(md, { async: false });
 
 const existe = rel => fs.existsSync(path.join(RAIZ, rel));
 const PACKS = ["reservas", "mejoras", "estados", "rasgos", "arsenal", "reglas", "cronica", "personajes", "escenas", "macros", "playlists", "aventura"];
-for (const p of PACKS) limpiarGenerados(path.join(RAIZ, "packs-src", p));
+for (const p of PACKS) limpiarGenerados(path.join(RAIZ, "packs-src", packDe(p)));
+const LIBRO = T("Del Velo a la Vigilia", "From Veil to Vigil");
+const ARSENAL_NOMBRE = T("El Arsenal de la Vigilia", "The Vigil's Arsenal");
 
 const ICONO_ITEM = "systems/wod5e/assets/icons/items/item-default.svg";
 const flags = (origen, extra = {}) => ({ [MODULO]: { origen, ...extra } });
@@ -58,6 +80,14 @@ const flags = (origen, extra = {}) => ({ [MODULO]: { origen, ...extra } });
 /* ========================================================================== */
 
 const CAMINOS = leerJson("content/caminos.json").caminos;
+/**
+ * Nombre CASTELLANO de cada camino: es la clave de su carpeta en los compendios
+ * (de ahí sale el _id, igual en los dos idiomas); el nombre visible en inglés
+ * lo pone Carpetas.nombreVisible desde content/en/carpetas.json.
+ */
+const CARPETA_CAMINO = Object.fromEntries(
+  JSON.parse(fs.readFileSync(path.join(RAIZ, "content/caminos.json"), "utf8")).caminos.map(c => [c.id, c.nombre])
+);
 const edgeId = (camino, poder) => `dvv-${camino.prefijo}-${poder.id}`;
 const poderesDe = camino => [camino.pasiva, ...camino.poderes].filter(Boolean);
 
@@ -66,7 +96,9 @@ const edgesDeCamino = Object.fromEntries(
   CAMINOS.map(c => [`dvv-${c.prefijo}`, poderesDe(c).map(p => `edges.${edgeId(c, p)}`)])
 );
 
-const ETIQUETA_CAMINO = { imbuido: "Imbuido", iluminado: "Iluminado", modificado: "Modificado", gen2: "Gen II" };
+const ETIQUETA_CAMINO = EN
+  ? { imbuido: "Imbued", iluminado: "Enlightened", modificado: "Modified", gen2: "Gen II" }
+  : { imbuido: "Imbuido", iluminado: "Iluminado", modificado: "Modificado", gen2: "Gen II" };
 
 /** Ids estables de cada documento generado, para enlazar desde los journals. */
 const ID = {
@@ -86,17 +118,19 @@ const ID = {
 function descripcionPoder(camino, poder) {
   const partes = [];
   if (poder.nombreOriginal || poder.emula) {
-    partes.push(`<p><em>${poder.nombreOriginal || ""}${poder.emula ? ` · emula ${poder.emula}` : ""}</em></p>`);
+    partes.push(`<p><em>${poder.nombreOriginal || ""}${poder.emula ? ` · ${T("emula", "emulates")} ${poder.emula}` : ""}</em></p>`);
   }
   partes.push(poder.intro || "");
-  partes.push(`<p><strong>Sistema.</strong></p>${poder.sistema || ""}`);
-  if (poder.precioPropio) partes.push(`<p><strong>El precio propio.</strong></p>${poder.precioPropio}`);
-  if (poder.marca) partes.push(`<p><strong>La marca:</strong> ${poder.marca}</p>`);
+  partes.push(`<p><strong>${T("Sistema.", "System.")}</strong></p>${poder.sistema || ""}`);
+  if (poder.precioPropio) partes.push(`<p><strong>${T("El precio propio.", "Its own price.")}</strong></p>${poder.precioPropio}`);
+  if (poder.marca) partes.push(`<p><strong>${T("La marca:", "The mark:")}</strong> ${poder.marca}</p>`);
   if (camino.activacion && !poder.gratis) {
-    partes.push(`<p><em>Activación — ${camino.activacion.nombre}: incluí los dados de Desesperación de la Célula en la tirada.</em></p>`);
+    partes.push(T(`<p><em>Activación — ${camino.activacion.nombre}: incluí los dados de Desesperación de la Célula en la tirada.</em></p>`,
+      `<p><em>Activation — ${camino.activacion.nombre}: add the Cell's Desperation dice to the roll.</em></p>`));
   }
   if (camino.id === "gen2") {
-    partes.push("<p><em>Activación — exigir la carne: incluí los dados de Desesperación. Ocupa 2 Modificaciones contra el límite de Resistencia.</em></p>");
+    partes.push(T("<p><em>Activación — exigir la carne: incluí los dados de Desesperación. Ocupa 2 Modificaciones contra el límite de Resistencia.</em></p>",
+      "<p><em>Activation — pushing the flesh: add the Desperation dice. It takes up 2 Modifications against the Stamina limit.</em></p>"));
   }
   return partes.join("\n");
 }
@@ -115,11 +149,12 @@ function construirCaminos() {
       const eid = edgeId(camino, poder);
       customEdges.push({ id: eid, label: `DVV.Edges.${eid}` });
       langEs[eid] = `[${etiqueta}] ${poder.nombre}`;
-      langEn[eid] = `[${etiqueta}] ${poder.nombre}${poder.nombreOriginal && !poder.nombreOriginal.startsWith("≈") ? ` (${poder.nombreOriginal})` : ""}`;
+      // En la pasada en inglés, `poder.nombre` ya es el traducido.
+      langEn[eid] = `[${etiqueta}] ${poder.nombre}${poder.nombreOriginal && !poder.nombreOriginal.startsWith("≈") && poder.nombreOriginal !== poder.nombre ? ` (${poder.nombreOriginal})` : ""}`;
 
       // Reservas: una por tirada del poder.
       poder.reservas.forEach((reserva, i) => {
-        const dif = reserva.dificultad > 0 ? ` (dif. ${reserva.dificultad})` : "";
+        const dif = reserva.dificultad > 0 ? ` (${T("dif.", "diff.")} ${reserva.dificultad})` : "";
         const dicepool = Object.fromEntries(reserva.dados.map((p, j) => [`d${j + 1}`, { path: p }]));
         const nota = reserva.nota ? `<p><em>${reserva.nota}.</em></p>` : "";
         escribirDoc("reservas", {
@@ -128,14 +163,14 @@ function construirCaminos() {
           name: `${poder.nombre} — ${reserva.nombre}${dif}`,
           type: "edgepool",
           img: ICONO_ITEM,
-          folder: carpReservas.id(camino.nombre),
+          folder: carpReservas.id(CARPETA_CAMINO[camino.id]),
           sort: (camino.poderes.indexOf(poder) + 1) * 100 + i,
           system: {
             description: descripcionPoder(camino, poder) + nota,
             macroid: "",
             bonuses: [],
             dataItemId: "",
-            source: { book: "Del Velo a la Vigilia", page: camino.nombre },
+            source: { book: LIBRO, page: camino.nombre },
             edge: eid,
             dicepool
           },
@@ -157,14 +192,14 @@ function construirCaminos() {
           name: `${mejora.nombre}${sufijo}`,
           type: "perk",
           img: ICONO_ITEM,
-          folder: carpMejoras.id(camino.nombre),
+          folder: carpMejoras.id(CARPETA_CAMINO[camino.id]),
           sort: 0,
           system: {
-            description: `<p><em>Mejora de ${poder.nombre}.</em></p>${mejora.texto}${mejora.gasto ? `<p><em>${camino.gasto?.nombre ?? "Gasto"}: además de incluir los dados de Desesperación, bajá la Desesperación de la Célula en 1.</em></p>` : ""}`,
+            description: `<p><em>${T("Mejora de", "Perk of")} ${poder.nombre}.</em></p>${mejora.texto}${mejora.gasto ? `<p><em>${camino.gasto?.nombre ?? T("Gasto", "Cost")}: ${T("además de incluir los dados de Desesperación, bajá la Desesperación de la Célula en 1.", "besides adding the Desperation dice, lower the Cell's Desperation by 1.")}</em></p>` : ""}`,
             macroid: "",
             bonuses: [],
             dataItemId: "",
-            source: { book: "Del Velo a la Vigilia", page: camino.nombre },
+            source: { book: LIBRO, page: camino.nombre },
             edge: eid,
             selected: false
           },
@@ -193,7 +228,7 @@ function construirCaminos() {
           macroid: "",
           bonuses: [],
           dataItemId: "",
-          source: { book: "Del Velo a la Vigilia", page: camino.nombre },
+          source: { book: LIBRO, page: camino.nombre },
           uses: { current: 0, max: 0, enabled: false },
           points: 1,
           featuretype: "flaw"
@@ -209,15 +244,19 @@ function construirCaminos() {
   carpReservas.escribir();
   carpMejoras.escribir();
 
-  // customEdges en module.json y etiquetas en lang/.
-  const manifestPath = path.join(RAIZ, "module.json");
-  const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
-  manifest.flags ??= {};
-  manifest.flags.wod5e ??= {};
-  manifest.flags.wod5e.customEdges = customEdges;
-  fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
-  fs.writeFileSync(path.join(RAIZ, "lang/caminos-es.json"), JSON.stringify({ DVV: { Edges: langEs } }, null, 2) + "\n");
-  fs.writeFileSync(path.join(RAIZ, "lang/caminos-en.json"), JSON.stringify({ DVV: { Edges: langEn } }, null, 2) + "\n");
+  // customEdges en module.json y etiquetas en lang/: el castellano escribe el
+  // manifiesto y caminos-es; el inglés, caminos-en con los nombres traducidos.
+  if (!EN) {
+    const manifestPath = path.join(RAIZ, "module.json");
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+    manifest.flags ??= {};
+    manifest.flags.wod5e ??= {};
+    manifest.flags.wod5e.customEdges = customEdges;
+    fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
+    fs.writeFileSync(path.join(RAIZ, "lang/caminos-es.json"), JSON.stringify({ DVV: { Edges: langEs } }, null, 2) + "\n");
+  } else {
+    fs.writeFileSync(path.join(RAIZ, "lang/caminos-en.json"), JSON.stringify({ DVV: { Edges: langEn } }, null, 2) + "\n");
+  }
 
   console.log(`caminos: ${customEdges.length} facultades, ${nReservas} reservas, ${nMejoras} mejoras`);
 }
@@ -244,14 +283,14 @@ function construirEstados() {
       name: e.nombre,
       type: "condition",
       img: e.icono ?? ICONO_ITEM,
-      folder: carpetas.id(nombreCamino[e.camino] ?? "Otros"),
+      folder: carpetas.id(CARPETA_CAMINO[e.camino] ?? "Otros"),
       sort: 0,
       system: {
         description: e.descripcion,
         macroid: "",
         bonuses,
         dataItemId: "",
-        source: { book: "Del Velo a la Vigilia", page: nombreCamino[e.camino] ?? "" },
+        source: { book: LIBRO, page: nombreCamino[e.camino] ?? "" },
         suppressed: false,
         effects: {}
       },
@@ -284,18 +323,57 @@ const NOMBRE_DADO = {
   "skills.medicine": "Medicina", "skills.occult": "Ocultismo", "skills.politics": "Política",
   "skills.science": "Ciencias", "skills.technology": "Tecnología"
 };
-const nombrarDados = dados => dados.map(d => NOMBRE_DADO[d] ?? d).join(" + ");
+const NOMBRE_DADO_EN = {
+  "attributes.strength": "Strength", "attributes.dexterity": "Dexterity", "attributes.stamina": "Stamina",
+  "attributes.charisma": "Charisma", "attributes.manipulation": "Manipulation", "attributes.composure": "Composure",
+  "attributes.intelligence": "Intelligence", "attributes.wits": "Wits", "attributes.resolve": "Resolve",
+  "skills.athletics": "Athletics", "skills.brawl": "Brawl", "skills.craft": "Craft", "skills.drive": "Drive",
+  "skills.firearms": "Firearms", "skills.larceny": "Larceny", "skills.melee": "Melee",
+  "skills.stealth": "Stealth", "skills.survival": "Survival", "skills.animalken": "Animal Ken",
+  "skills.etiquette": "Etiquette", "skills.insight": "Insight", "skills.intimidation": "Intimidation",
+  "skills.leadership": "Leadership", "skills.performance": "Performance", "skills.persuasion": "Persuasion",
+  "skills.streetwise": "Streetwise", "skills.subterfuge": "Subterfuge", "skills.academics": "Academics",
+  "skills.awareness": "Awareness", "skills.finance": "Finance", "skills.investigation": "Investigation",
+  "skills.medicine": "Medicine", "skills.occult": "Occult", "skills.politics": "Politics",
+  "skills.science": "Science", "skills.technology": "Technology"
+};
+/** Valores clave del contenido que se muestran: en inglés se traducen acá (en castellano, tal cual). */
+const CLAVES_EN = {
+  camino: { fe: "Faith (Imbued)", metodo: "Method (Enlightened)", carne: "Flesh (Modified)", mortal: "Mortal" },
+  velocidad: { lenta: "slow", normal: "normal", rapida: "fast" },
+  tipoPoi: { compras: "Shopping", cronica: "Chronicle", investigacion: "Investigation", peligro: "Danger", refugio: "Safehouse", religion: "Religion", servicios: "Services" }
+};
+const clave = (grupo, valor) => (EN ? CLAVES_EN[grupo][valor] ?? valor : valor);
+
+/** Nombres de región que genera tools/sectores.mjs en content/sectores/geo/ (no se traducen con content/en/). */
+const REGIONES_EN = [
+  [/^Volver a la ciudad \((norte|sur|este|oeste)\)$/, (_, d) => `Back to the city (${{ norte: "north", sur: "south", este: "east", oeste: "west" }[d]})`],
+  [/^Llegada desde la ciudad$/, () => "Arrival from the city"],
+  [/^Portal de Elías/, m => m.replace("Portal de Elías", "Elías's doorway")],
+  [/^Entrada principal/, m => m.replace("Entrada principal", "Main entrance")],
+  [/^Muelle de carga/, m => m.replace("Muelle de carga", "Loading dock")],
+  [/^Portón del convento/, m => m.replace("Portón del convento", "Convent gate")],
+  [/^Vestíbulo de la torre/, m => m.replace("Vestíbulo de la torre", "Tower lobby")],
+  [/^Puerta de emergencia \(al río\)/, m => m.replace("Puerta de emergencia (al río)", "Emergency exit (to the river)")]
+];
+const nombreRegionSector = nombre => {
+  if (!EN || !nombre) return nombre;
+  for (const [re, fn] of REGIONES_EN) if (re.test(nombre)) return nombre.replace(re, fn);
+  return nombre;
+};
+
+const nombrarDados = dados => dados.map(d => (EN ? NOMBRE_DADO_EN : NOMBRE_DADO)[d] ?? d).join(" + ");
 
 function descripcionArma(a) {
   const filas = [
-    ["Reserva", nombrarDados(a.dados) + (a.dadosAlternativos?.length ? ` (o ${nombrarDados(a.dadosAlternativos)})` : "")],
-    ["Daño", `+${a.dano}${a.agravado ? " agravado" : ""}`],
-    ["Dif. / regla", a.dificultad || "—"],
-    ["Ocultamiento", a.ocultamiento || "—"],
-    ["Recursos", a.recursos || "—"]
+    [T("Reserva", "Pool"), nombrarDados(a.dados) + (a.dadosAlternativos?.length ? ` (${T("o", "or")} ${nombrarDados(a.dadosAlternativos)})` : "")],
+    [T("Daño", "Damage"), `+${a.dano}${a.agravado ? T(" agravado", " aggravated") : ""}`],
+    [T("Dif. / regla", "Diff. / rule"), a.dificultad || "—"],
+    [T("Ocultamiento", "Concealment"), a.ocultamiento || "—"],
+    [T("Recursos", "Resources"), a.recursos || "—"]
   ];
   const tabla = `<table class="dvv-ficha"><tbody>${filas.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join("")}</tbody></table>`;
-  return `${tabla}${a.notas ? `<p>${a.notas}</p>` : ""}<p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>`;
+  return `${tabla}${a.notas ? `<p>${a.notas}</p>` : ""}<p><em>${T("Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.", "Ordinary weapons deal Superficial damage to vampires and resilient creatures (halved). Aggravated damage takes fire, sunlight or special equipment.")}</em></p>`;
 }
 
 function construirArsenal() {
@@ -318,7 +396,7 @@ function construirArsenal() {
         macroid: "",
         bonuses: [],
         dataItemId: "",
-        source: { book: "Del Velo a la Vigilia", page: "El Arsenal de la Vigilia" },
+        source: { book: LIBRO, page: ARSENAL_NOMBRE },
         weaponType: a.tipo,
         weaponvalue: a.dano,
         uses: { current: 0, max: 0, enabled: false },
@@ -334,7 +412,7 @@ function construirArsenal() {
 
   for (const e of ARSENAL.equipo) {
     const id = ID.equipo(e.id);
-    const filas = [["Uso", e.uso], ["Daño", e.dano], ["Regla", e.regla], ["Recursos", e.recursos]].filter(([, v]) => v);
+    const filas = [[T("Uso", "Use"), e.uso], [T("Daño", "Damage"), e.dano], [T("Regla", "Rule"), e.regla], [T("Recursos", "Resources"), e.recursos]].filter(([, v]) => v);
     escribirDoc("arsenal", {
       _id: id,
       _key: `!items!${id}`,
@@ -348,7 +426,7 @@ function construirArsenal() {
         macroid: "",
         bonuses: [],
         dataItemId: "",
-        source: { book: "Del Velo a la Vigilia", page: "El Arsenal de la Vigilia" },
+        source: { book: LIBRO, page: ARSENAL_NOMBRE },
         uses: { current: 0, max: 0, enabled: false },
         quantity: 1,
         dicepool: {}
@@ -457,9 +535,19 @@ function paginarMarkdown(cuerpo, nombreJournal) {
       let md = p.lineas.join("\n");
       // La introducción arranca con el H1 del documento: lo sacamos, el journal ya tiene nombre.
       md = md.replace(/^# .+\n?/m, "").trim();
-      return { nombre: p.nombre ?? "Introducción", md };
+      return { nombre: p.nombre ?? T("Introducción", "Introduction"), intro: p.nombre === null, md };
     })
-    .filter(p => p.md.length > 0 || p.nombre !== "Introducción");
+    .filter(p => p.md.length > 0 || !p.intro);
+}
+
+/** Cantidad de páginas `## ` (fuera de bloques de código) de un cuerpo Markdown. */
+function cuentaPaginas(cuerpo) {
+  let enCodigo = false, n = 0;
+  for (const linea of cuerpo.split("\n")) {
+    if (/^```/.test(linea)) enCodigo = !enCodigo;
+    else if (!enCodigo && /^## /.test(linea)) n++;
+  }
+  return n;
 }
 
 /** Enlaces a reservas y mejoras debajo del encabezado de cada poder en los journals de reglas. */
@@ -480,8 +568,8 @@ function enlazarPoderes(html, caminoId) {
     const reservas = poder.reservas.map((r, i) => enlace("reservas", "Item", ID.reserva(eid, i), r.nombre));
     const mejoras = (poder.mejoras ?? []).map(mj => enlace("mejoras", "Item", ID.mejora(eid, mj.id), mj.nombre));
     const partes = [];
-    if (reservas.length) partes.push(`<strong>Reserva:</strong> ${reservas.join(" · ")}`);
-    if (mejoras.length) partes.push(`<strong>Mejoras:</strong> ${mejoras.join(" · ")}`);
+    if (reservas.length) partes.push(`<strong>${T("Reserva:", "Pool:")}</strong> ${reservas.join(" · ")}`);
+    if (mejoras.length) partes.push(`<strong>${T("Mejoras:", "Perks:")}</strong> ${mejoras.join(" · ")}`);
     return `${m}\n<p class="dvv-enlaces">${partes.join("<br>")}</p>`;
   });
 }
@@ -495,7 +583,8 @@ function construirJournals(pack, carpetaRaiz) {
 
   for (const archivo of archivos) {
     const rel = path.relative(RAIZ, archivo);
-    const { meta, cuerpo } = separarFrontmatter(fs.readFileSync(archivo, "utf8"));
+    // Las páginas se emparejan por posición: sin la misma cantidad, va en castellano.
+    const { meta, cuerpo } = leerMdValidado(archivo, (en, es) => cuentaPaginas(en) === cuentaPaginas(es));
     const id = meta.id ?? slug(path.basename(archivo, ".md"));
     const nombre = meta.nombre ?? id;
     const jid = ID.journal(id);
@@ -539,7 +628,13 @@ function construirJournals(pack, carpetaRaiz) {
 /*  Personajes                                                                */
 /* ========================================================================== */
 
-const CAMPOS_CREDO = {
+const CAMPOS_CREDO = EN ? {
+  underground: ["Underground", "Stealth and subterfuge in service of the Hunt."],
+  entrepreneurial: ["Entrepreneurial", "Building, inventing, augmenting or repairing during the Hunt."],
+  faithful: ["Faithful", "Any direct conflict (physical, social or mental) with the supernatural during the Hunt."],
+  inquisitive: ["Inquisitive", "Gaining information during the Hunt: research, breaking and entering, and interrogation."],
+  martial: ["Martial", "Physical conflict during the Hunt (it doesn't have to be with the quarry or the supernatural)."]
+} : {
   underground: ["Clandestinos", "Sigilo y subterfugio en servicio de la Caza."],
   entrepreneurial: ["Emprendedores", "Construir, inventar, aumentar o reparar durante la Caza."],
   faithful: ["Fieles", "Cualquier conflicto directo (físico, social o mental) con lo sobrenatural durante la Caza."],
@@ -591,7 +686,7 @@ function construirPersonajes() {
         power: { value: p.poder ?? 0 },
         generaldifficulty: { normal: p.dificultadGeneral?.normal ?? 0, strongest: p.dificultadGeneral?.fuerte ?? 0 },
         description: p.descripcion ?? "",
-        biography: [p.poderes ? `<h3>Poderes</h3>${p.poderes}` : "", p.debilidades ? `<h3>Debilidades</h3>${p.debilidades}` : ""].join(""),
+        biography: [p.poderes ? `<h3>${T("Poderes", "Powers")}</h3>${p.poderes}` : "", p.debilidades ? `<h3>${T("Debilidades", "Weaknesses")}</h3>${p.debilidades}` : ""].join(""),
         privatenotes: p.notas ?? "",
         settings: { enableDisciplines: p.spcType === "vampire" || p.spcType === "ghoul" }
       },
@@ -637,7 +732,7 @@ function construirPersonajes() {
           sort: 0, effects: [], ownership: { default: 0 }, flags: flags("arma", { arma: a.id }),
           system: {
             description: descripcionArma(a), macroid: "", bonuses: [], dataItemId: "",
-            source: { book: "Del Velo a la Vigilia", page: "El Arsenal de la Vigilia" },
+            source: { book: LIBRO, page: ARSENAL_NOMBRE },
             weaponType: a.tipo, weaponvalue: a.dano, uses: { current: 0, max: 0, enabled: false }, quantity: 1,
             dicepool: Object.fromEntries(a.dados.map((p, j) => [`d${j + 1}`, { path: p }]))
           }
@@ -648,7 +743,7 @@ function construirPersonajes() {
           sort: 0, effects: [], ownership: { default: 0 }, flags: flags("equipo", { equipo: e.id }),
           system: {
             description: `<p>${e.regla ?? ""}</p>`, macroid: "", bonuses: [], dataItemId: "",
-            source: { book: "Del Velo a la Vigilia", page: "El Arsenal de la Vigilia" },
+            source: { book: LIBRO, page: ARSENAL_NOMBRE },
             uses: { current: 0, max: 0, enabled: false }, quantity: 1, dicepool: {}
           }
         }));
@@ -668,7 +763,7 @@ function construirPersonajes() {
       system: {
         headers: {
           concept: pj.concepto ?? "",
-          chronicle: "Del Velo a la Vigilia",
+          chronicle: LIBRO,
           ambition: pj.ambicion ?? "",
           desire: pj.deseo ?? "",
           touchstones: pj.piedraDeToque ? `<p>${pj.piedraDeToque}</p>` : "",
@@ -680,10 +775,10 @@ function construirPersonajes() {
         willpower: { max: pj.voluntad ?? 5, value: pj.voluntad ?? 5, aggravated: 0, superficial: 0 },
         bio: { history: pj.historia ?? "" },
         notes: [
-          pj.especialidades?.length ? `<p><strong>Especialidades:</strong> ${pj.especialidades.join(", ")}</p>` : "",
-          pj.ventajas?.length ? `<p><strong>Ventajas y Defectos sugeridos:</strong></p><ul>${pj.ventajas.map(v => `<li>${v}</li>`).join("")}</ul>` : "",
-          set ? `<p><strong>Set del Arsenal:</strong> ${set.nombre}${set.equipoLibre?.length ? ` — sin ficha: ${set.equipoLibre.join(", ")}` : ""}</p>` : "",
-          pj.caminoProbable ? `<p><strong>Camino probable según la crónica:</strong> ${pj.caminoProbable}</p>` : ""
+          pj.especialidades?.length ? `<p><strong>${T("Especialidades:", "Specialties:")}</strong> ${pj.especialidades.join(", ")}</p>` : "",
+          pj.ventajas?.length ? `<p><strong>${T("Ventajas y Defectos sugeridos:", "Suggested Advantages and Flaws:")}</strong></p><ul>${pj.ventajas.map(v => `<li>${v}</li>`).join("")}</ul>` : "",
+          set ? `<p><strong>${T("Set del Arsenal:", "Arsenal set:")}</strong> ${set.nombre}${set.equipoLibre?.length ? ` — ${T("sin ficha:", "no item:")} ${set.equipoLibre.join(", ")}` : ""}</p>` : "",
+          pj.caminoProbable ? `<p><strong>${T("Camino probable según la crónica:", "Likely path in the chronicle:")}</strong> ${clave("camino", pj.caminoProbable)}</p>` : ""
         ].join("")
       },
       items,
@@ -705,13 +800,13 @@ function construirPersonajes() {
       folder: carpetas.id("Vehículos"), sort: 0,
       prototypeToken: { name: v.nombre, actorLink: false, disposition: 0, width: 2, height: 4, texture: { src: textura, fit: "contain" }, displayName: 30, lockRotation: false },
       system: {
-        spcType: "mortal", headers: { concept: `Vehículo · ${v.plazas} plazas` },
+        spcType: "mortal", headers: { concept: T(`Vehículo · ${v.plazas} plazas`, `Vehicle · ${v.plazas} seats`) },
         standarddicepools: { physical: { value: 0 }, social: { value: 0 }, mental: { value: 0 } },
         exceptionaldicepools: {},
         health: { max: v.estructura ?? 6, value: v.estructura ?? 6, aggravated: 0, superficial: 0 },
         willpower: { max: 0, value: 0, aggravated: 0, superficial: 0 },
         power: { value: 0 }, generaldifficulty: { normal: 0, strongest: 0 },
-        description: `${md2html(expandirMarcadores(v.descripcion ?? "", "content/vehiculos.json"))}<table class="dvv-ficha"><tbody><tr><th>Plazas</th><td>${v.plazas}</td></tr><tr><th>Estructura</th><td>${v.estructura}</td></tr><tr><th>Maniobra</th><td>${v.maniobra >= 0 ? "+" : ""}${v.maniobra ?? 0}</td></tr><tr><th>Blindaje</th><td>${v.blindaje ?? 0}</td></tr><tr><th>Velocidad</th><td>${v.velocidad ?? "normal"}</td></tr></tbody></table>`,
+        description: `${md2html(expandirMarcadores(v.descripcion ?? "", "content/vehiculos.json"))}<table class="dvv-ficha"><tbody><tr><th>${T("Plazas", "Seats")}</th><td>${v.plazas}</td></tr><tr><th>${T("Estructura", "Structure")}</th><td>${v.estructura}</td></tr><tr><th>${T("Maniobra", "Handling")}</th><td>${v.maniobra >= 0 ? "+" : ""}${v.maniobra ?? 0}</td></tr><tr><th>${T("Blindaje", "Armor")}</th><td>${v.blindaje ?? 0}</td></tr><tr><th>${T("Velocidad", "Speed")}</th><td>${clave("velocidad", v.velocidad ?? "normal")}</td></tr></tbody></table>`,
         privatenotes: md2html(expandirMarcadores(v.notas ?? "", "content/vehiculos.json")), settings: { enableDisciplines: false }
       },
       items: [], effects: [], ownership: { default: 0 },
@@ -728,7 +823,38 @@ function construirPersonajes() {
 /*  Escenas                                                                   */
 /* ========================================================================== */
 
+/**
+ * Ancho y alto de una imagen leyendo su cabecera (WebP, PNG, JPEG), sin herramientas externas. Antes se pedía a
+ * ImageMagick o a Pillow; en una máquina sin ninguno de los dos el build se cortaba a mitad, después de haber
+ * vaciado packs-src/ (2026-11-30 y 2026-12-20). Si el formato no se reconoce, devuelve null.
+ */
+function dimensionesCabecera(rutaAbs) {
+  const fd = fs.openSync(rutaAbs, "r");
+  try {
+    const b = Buffer.alloc(65536);
+    const n = fs.readSync(fd, b, 0, b.length, 0);
+    if (b.toString("latin1", 0, 4) === "RIFF" && b.toString("latin1", 8, 12) === "WEBP") {
+      const tipo = b.toString("latin1", 12, 16);
+      if (tipo === "VP8X") return { w: 1 + b.readUIntLE(24, 3), h: 1 + b.readUIntLE(27, 3) };
+      if (tipo === "VP8 ") return { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff };
+      if (tipo === "VP8L") { const v = b.readUInt32LE(21); return { w: (v & 0x3fff) + 1, h: ((v >> 14) & 0x3fff) + 1 }; }
+    }
+    if (b.readUInt32BE(0) === 0x89504e47) return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+    if (b[0] === 0xff && b[1] === 0xd8) {
+      for (let i = 2; i + 9 < n;) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const m = b[i + 1];
+        if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return { w: b.readUInt16BE(i + 7), h: b.readUInt16BE(i + 5) };
+        i += 2 + b.readUInt16BE(i + 2);
+      }
+    }
+    return null;
+  } finally { fs.closeSync(fd); }
+}
+
 function dimensiones(rutaAbs) {
+  const propia = dimensionesCabecera(rutaAbs);
+  if (propia) return propia;
   try {
     const salida = execFileSync("magick", ["identify", "-format", "%w %h", rutaAbs], { encoding: "utf8" });
     const [w, h] = salida.trim().split(/\s+/).map(Number);
@@ -797,7 +923,7 @@ function docEscena({ id, nombre, carpeta, orden, w, h, grid, gridAlpha, oscurida
     // En v14 el fondo vive en un Level embebido, no en la escena.
     levels: [{
       _id: idEstable(`nivel:${id}`),
-      name: "Suelo",
+      name: T("Suelo", "Ground"),
       elevation: { bottom: 0, top: 20 },
       background: { src: `modules/${MODULO}/${fondo}`, color: "#000000" },
       sort: 0
@@ -824,12 +950,17 @@ function docEscena({ id, nombre, carpeta, orden, w, h, grid, gridAlpha, oscurida
 const DISPOSICION = { vampire: -1, ghoul: -1 };
 const HOSTILES = /maton|quimera|ghoul/;
 
+/** Lo que no puede cambiar entre idiomas en un archivo de salas: código, {sala: …} y tokens de cada sección. */
+const estructuraSalas = cuerpo => cuerpo.split(/^(?=# )/m).filter(p => p.trim()).map(p =>
+  `${(/^# ([^.\s]+)/.exec(p)?.[1] ?? "?")}|${/\{sala:\s*([^}]+)\}/.exec(p)?.[1]?.trim() ?? ""}|${/^tokens:\s*(.+)$/m.exec(p)?.[1]?.trim() ?? ""}`).join("\n");
+
 function cargarSalas() {
   const dir = path.join(RAIZ, "content/salas");
   const salasPorEscena = {};
   for (const archivo of archivosMd(dir)) {
     const rel = path.relative(RAIZ, archivo);
-    const { meta, cuerpo } = separarFrontmatter(fs.readFileSync(archivo, "utf8"));
+    // Secciones, códigos, {sala: …} y líneas de tokens tienen que coincidir con el castellano.
+    const { meta, cuerpo } = leerMdValidado(archivo, (en, es) => estructuraSalas(en) === estructuraSalas(es));
     const escena = meta.escena ?? slug(path.basename(archivo, ".md"));
     const prefijo = meta.prefijo ?? "A";
     const jid = ID.journal(`salas:${escena}`);
@@ -988,12 +1119,12 @@ function construirSalas() {
   let n = 0;
   for (const [escena, def] of Object.entries(SALAS)) {
     const paginas = [];
-    const intro = `${def.intro ? `<p>${def.intro}</p>` : ""}<p>Cada pin numerado del mapa abre la página de su sala. Los tokens de PNJ ya están colocados; los ocultos se revelan desde la capa de tokens.</p><ul>${def.salas.map(s => `<li>@UUID[JournalEntry.${def.jid}.JournalEntryPage.${s.pageId}]{${s.titulo}}</li>`).join("")}</ul>`;
+    const intro = `${def.intro ? `<p>${def.intro}</p>` : ""}<p>${T("Cada pin numerado del mapa abre la página de su sala. Los tokens de PNJ ya están colocados; los ocultos se revelan desde la capa de tokens.", "Each numbered pin on the map opens its room's page. The NPC tokens are already placed; hidden ones are revealed from the token layer.")}</p><ul>${def.salas.map(s => `<li>@UUID[JournalEntry.${def.jid}.JournalEntryPage.${s.pageId}]{${s.titulo}}</li>`).join("")}</ul>`;
     const pid0 = ID.pagina(def.jid, 0);
-    paginas.push({ _id: pid0, _key: `!journal.pages!${def.jid}.${pid0}`, name: "Salas", type: "text", title: { show: false, level: 1 }, text: { format: 1, content: intro }, sort: 0, ownership: { default: -1 }, flags: {} });
+    paginas.push({ _id: pid0, _key: `!journal.pages!${def.jid}.${pid0}`, name: T("Salas", "Rooms"), type: "text", title: { show: false, level: 1 }, text: { format: 1, content: intro }, sort: 0, ownership: { default: -1 }, flags: {} });
     def.salas.forEach((s, i) => {
       const html = md2html(expandirMarcadores(s.md, def.rel));
-      const tokensTxt = s.tokens.length ? `<p class="dvv-tokens"><strong>Tokens en la sala:</strong> ${s.tokens.map(t => `@UUID[Actor.${ID.actor(t.pnj)}]{${nombrePnj[t.pnj]}}${t.n > 1 ? ` ×${t.n}` : ""}${t.oculto ? " (oculto)" : ""}`).join(" · ")}</p>` : "";
+      const tokensTxt = s.tokens.length ? `<p class="dvv-tokens"><strong>${T("Tokens en la sala:", "Tokens in the room:")}</strong> ${s.tokens.map(t => `@UUID[Actor.${ID.actor(t.pnj)}]{${nombrePnj[t.pnj]}}${t.n > 1 ? ` ×${t.n}` : ""}${t.oculto ? T(" (oculto)", " (hidden)") : ""}`).join(" · ")}</p>` : "";
       paginas.push({
         _id: s.pageId, _key: `!journal.pages!${def.jid}.${s.pageId}`, name: s.titulo, type: "text",
         title: { show: true, level: 1 }, text: { format: 1, content: html + tokensTxt },
@@ -1001,7 +1132,7 @@ function construirSalas() {
       });
     });
     escribirDoc("cronica", {
-      _id: def.jid, _key: `!journal!${def.jid}`, name: `Salas · ${def.nombre}`,
+      _id: def.jid, _key: `!journal!${def.jid}`, name: `${T("Salas", "Rooms")} · ${def.nombre}`,
       folder: carpetas.id("Salas", "Crónica"), sort: 500 + n, ownership: { default: 0 },
       flags: flags("journal", { archivo: def.rel, escena }), pages: paginas, _stats: STATS
     });
@@ -1062,6 +1193,14 @@ function tilesDe(plano) {
   return { tiles, sinTile };
 }
 
+/** content/planos/*.json, con el inglés fundido encima en la pasada en inglés. */
+function cargarPlanos() {
+  const dir = path.join(RAIZ, "content/planos");
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter(f => f.endsWith(".json")).sort()
+    .flatMap(f => leerJson(`content/planos/${f}`).planos ?? []);
+}
+
 function escenasDePlanos(carpetas) {
   const planos = cargarPlanos();
   const ids = new Set(planos.map(p => p.id));
@@ -1107,8 +1246,9 @@ function escenasDePlanos(carpetas) {
     const lights = lucesDePlano(plano, idEstable);
     const { tiles, sinTile: moviles } = tilesDe(plano);
     const nota = [plano.nota ?? "",
-      tiles.length ? `Los muebles móviles (${tiles.length}) son tiles desbloqueados: se pueden mover, tirar o usar de barricada.` : "",
-      moviles.length ? `Muebles móviles NO pintados y sin tile (colocarlos a mano): ${Object.entries(
+      tiles.length ? T(`Los muebles móviles (${tiles.length}) son tiles desbloqueados: se pueden mover, tirar o usar de barricada.`,
+        `The movable furniture (${tiles.length}) are unlocked tiles: they can be moved, knocked over or used as barricades.`) : "",
+      moviles.length ? `${T("Muebles móviles NO pintados y sin tile (colocarlos a mano)", "Movable furniture NOT painted and without a tile (place it by hand)")}: ${Object.entries(
         moviles.reduce((acc, m) => ({ ...acc, [m.tipo]: (acc[m.tipo] ?? 0) + 1 }), {})
       ).map(([t, n]) => (n > 1 ? `${t} ×${n}` : t)).join(", ")}.` : ""
     ].filter(Boolean).join(" ");
@@ -1187,16 +1327,17 @@ function construirEscenas() {
 
 function construirMacros() {
   const api = `game.modules.get("${MODULO}").api`;
+  // Los nombres en inglés siguen lang/en.json y el glosario (tools/traduccion/glosario.json).
   const macros = [
-    { id: "importar", nombre: "Somnia Biotech — Importar la crónica al mundo", icono: "icons/svg/down.svg", comando: `${api}.importarCronica();` },
-    { id: "panel", nombre: "Somnia Biotech — Panel del Narrador", icono: "icons/svg/book.svg", comando: `${api}.abrirPanel();` },
-    { id: "otorgar", nombre: "Las Tres Puertas — Otorgar camino", icono: "icons/svg/door-exit.svg", comando: `${api}.otorgarCamino();` },
-    { id: "comprar", nombre: "Comprar poder (Borde / Artefacto / Modificación)", icono: "icons/svg/upgrade.svg", comando: `${api}.comprarPoder();` },
-    { id: "mejora", nombre: "Comprar mejora", icono: "icons/svg/aura.svg", comando: `${api}.comprarMejora();` },
-    { id: "quemar", nombre: "Quemar la Chispa / Sobrecarga / Desgarro", icono: "icons/svg/fire.svg", comando: `${api}.quemar();` },
-    { id: "peligro", nombre: "Registrar +1 Peligro", icono: "icons/svg/hazard.svg", comando: `${api}.registrarPeligro();` },
-    { id: "balizas", nombre: "Balizas Fe / Método / Carne", icono: "icons/svg/light.svg", comando: `${api}.ajustarBalizas();` },
-    { id: "equipar", nombre: "Equipar set del Credo", icono: "icons/svg/item-bag.svg", comando: `${api}.equiparSet();` }
+    { id: "importar", nombre: T("Somnia Biotech — Importar la crónica al mundo", "Somnia Biotech — Import the chronicle into the world"), icono: "icons/svg/down.svg", comando: `${api}.importarCronica();` },
+    { id: "panel", nombre: T("Somnia Biotech — Panel del Narrador", "Somnia Biotech — Storyteller Panel"), icono: "icons/svg/book.svg", comando: `${api}.abrirPanel();` },
+    { id: "otorgar", nombre: T("Las Tres Puertas — Otorgar camino", "The Three Doors — Grant a path"), icono: "icons/svg/door-exit.svg", comando: `${api}.otorgarCamino();` },
+    { id: "comprar", nombre: T("Comprar poder (Borde / Artefacto / Modificación)", "Buy a power (Edge / Artifact / Modification)"), icono: "icons/svg/upgrade.svg", comando: `${api}.comprarPoder();` },
+    { id: "mejora", nombre: T("Comprar mejora", "Buy a Perk"), icono: "icons/svg/aura.svg", comando: `${api}.comprarMejora();` },
+    { id: "quemar", nombre: T("Quemar la Chispa / Sobrecarga / Desgarro", "Burn the Spark / Overload / Tearing"), icono: "icons/svg/fire.svg", comando: `${api}.quemar();` },
+    { id: "peligro", nombre: T("Registrar +1 Peligro", "Log +1 Danger"), icono: "icons/svg/hazard.svg", comando: `${api}.registrarPeligro();` },
+    { id: "balizas", nombre: T("Balizas Fe / Método / Carne", "Beacons Faith / Method / Flesh"), icono: "icons/svg/light.svg", comando: `${api}.ajustarBalizas();` },
+    { id: "equipar", nombre: T("Equipar set del Credo", "Equip the Creed set"), icono: "icons/svg/item-bag.svg", comando: `${api}.equiparSet();` }
   ];
   for (const m of macros) {
     const id = ID.macro(m.id);
@@ -1230,6 +1371,13 @@ construirEscenas();
 construirMacros();
 
 const cerrar = () => {
+  const f = resumenFaltantes();
+  if (f) {
+    const n = f.md.length + f.json.length + f.entidades.length + f.estructura.length;
+    if (n) avisos.push(`inglés: ${f.md.length} de ${f.totales.md} .md y ${f.json.length} de ${f.totales.json} .json sin traducir, ` +
+      `${f.entidades.length} entidades y carpetas en castellano${f.estructura.length ? `; estructura: ${f.estructura.join("; ")}` : ""} (npm run traducir)`);
+    if (verbose) for (const x of [...f.md, ...f.json, ...f.entidades]) console.log(`  sin traducir: ${x}`);
+  }
   for (const a of avisos) console.warn(`aviso: ${a}`);
   console.log(avisos.length ? `✓ contenido construido con ${avisos.length} aviso(s)` : "✓ contenido construido");
 };
@@ -1261,13 +1409,13 @@ function construirMalaga() {
   // Journal: presentación + una página por POI, en el orden del md (orden) o del json.
   const jid = ID.journal("malaga");
   const paginasMd = archivosMd(path.join(RAIZ, "content/malaga")).map(f => {
-    const { meta, cuerpo } = separarFrontmatter(fs.readFileSync(f, "utf8"));
+    const { meta, cuerpo } = leerMd(f);
     return { id: meta.id ?? slug(path.basename(f, ".md")), nombre: meta.nombre ?? meta.id, orden: Number(meta.orden ?? 100), cuerpo, rel: path.relative(RAIZ, f) };
   }).sort((a, c) => a.orden - c.orden);
   const pageIdDe = id => ID.pagina(jid, id);
   const pages = paginasMd.map((p, i) => {
     const poi = pois.find(x => x.id === p.id);
-    const cab = poi ? `<p class="dvv-ficha-poi"><strong>${poi.tipo}</strong>${poi.direccion ? ` · ${poi.direccion}` : ""}${poi.ficticio ? " · <em>lugar ficticio de la crónica</em>" : ""}</p>` : "";
+    const cab = poi ? `<p class="dvv-ficha-poi"><strong>${clave("tipoPoi", poi.tipo)}</strong>${poi.direccion ? ` · ${poi.direccion}` : ""}${poi.ficticio ? ` · <em>${T("lugar ficticio de la crónica", "fictional location of the chronicle")}</em>` : ""}</p>` : "";
     return {
       _id: pageIdDe(p.id), _key: `!journal.pages!${jid}.${pageIdDe(p.id)}`,
       name: p.nombre, type: "text", title: { show: i > 0, level: 1 },
@@ -1278,7 +1426,7 @@ function construirMalaga() {
   for (const poi of pois) if (!paginasMd.some(p => p.id === poi.id)) avisos.push(`malaga: el POI ${poi.id} no tiene content/malaga/${poi.id}.md`);
   const carpetas = new Carpetas("cronica", "JournalEntry");
   escribirDoc("cronica", {
-    _id: jid, _key: `!journal!${jid}`, name: "Málaga — Puntos de interés",
+    _id: jid, _key: `!journal!${jid}`, name: T("Málaga — Puntos de interés", "Málaga — Points of Interest"),
     folder: carpetas.id("Crónica"), sort: 900, ownership: { default: 0 },
     flags: flags("journal", { archivo: "content/malaga" }), pages, _stats: STATS
   });
@@ -1306,9 +1454,10 @@ function construirMalaga() {
     grid: { type: 0, size: tam, style: "solidLines", thickness: 1, color: "#000000", alpha: 0, distance: 100, units: "m" },
     tokenVision: false, fog: { exploration: false },
     environment: { darknessLevel: 0.15, globalLight: { enabled: true } },
-    levels: [{ _id: idEstable("nivel:malaga"), name: "Ciudad", elevation: { bottom: 0, top: 20 }, background: { src: `modules/${MODULO}/assets/mapas/malaga.webp`, color: "#0b0d10" }, sort: 0 }],
+    levels: [{ _id: idEstable("nivel:malaga"), name: T("Ciudad", "City"), elevation: { bottom: 0, top: 20 }, background: { src: `modules/${MODULO}/assets/mapas/malaga.webp`, color: "#0b0d10" }, sort: 0 }],
     walls: [], lights: [], regions: regionesCiudad(aPx), tokens: [], notes, sounds: [], tiles: [], drawings: [],
-    flags: flags("escena", { escena: "malaga", nota: `Mapa de ciudad (OpenStreetMap, ${geo.atribucion ?? "© OpenStreetMap contributors"}). Los pines abren el journal de Málaga.` }),
+    flags: flags("escena", { escena: "malaga", nota: T(`Mapa de ciudad (OpenStreetMap, ${geo.atribucion ?? "© OpenStreetMap contributors"}). Los pines abren el journal de Málaga.`,
+      `City map (OpenStreetMap, ${geo.atribucion ?? "© OpenStreetMap contributors"}). The pins open the Málaga journal.`) }),
     _stats: STATS
   }));
   escenasCarp.escribir();
@@ -1335,7 +1484,8 @@ function cargarSectoresMd() {
   const out = {};
   for (const archivo of archivosMd(path.join(RAIZ, "content/sectores"))) {
     const rel = path.relative(RAIZ, archivo);
-    const { meta, cuerpo } = separarFrontmatter(fs.readFileSync(archivo, "utf8"));
+    const tokensDe = c => /^tokens:\s*(.+)$/m.exec(c)?.[1]?.trim() ?? "";
+    const { meta, cuerpo } = leerMdValidado(archivo, (en, es) => tokensDe(en) === tokensDe(es) && /^# La calle\s*$/m.test(en) === /^# La calle\s*$/m.test(es));
     const id = meta.sector ?? slug(path.basename(archivo, ".md"));
     const tokens = [];
     const md = cuerpo.replace(/^# La calle\s*$/m, "").replace(/^tokens:\s*(.+)$/m, (_, lista) => {
@@ -1367,7 +1517,7 @@ function regionesCiudad(aPx) {
       shapes: [{ type: "rectangle", x, y, width: w, height: h, rotation: 0, hole: false }],
       elevation: { bottom: null, top: null }, visibility: 0, locked: false, flags: flags("region", { sector: sec.id }),
       behaviors: llegada ? [{
-        _id: idEstable(`regionB:malaga:${sec.id}`), name: `Entrar a ${sec.nombre}`, type: "teleportToken", disabled: false, flags: {},
+        _id: idEstable(`regionB:malaga:${sec.id}`), name: `${T("Entrar a", "Enter")} ${sec.nombre}`, type: "teleportToken", disabled: false, flags: {},
         system: { destinations: [`Scene.${ID.sector(sec.id)}.Region.${ID.regionSector(sec.id, "llegada")}`], placement: "center", snap: true, choice: false }
       }] : []
     });
@@ -1412,10 +1562,10 @@ function construirSectores() {
       if (r.destino?.escena === "malaga") destino = `Scene.${ID.escena("malaga")}.Region.${ID.regionCiudad(sec.id)}`;
       else if (r.destino?.escena && r.destino?.region) destino = `Scene.${ID.escena(r.destino.escena)}.Region.${idEstable(`region:${r.destino.escena}:${r.destino.region}`)}`;
       return {
-        _id: ID.regionSector(sec.id, r.id), name: r.nombre ?? r.id, color: destino ? "#8c2f5c" : "#2f7f8c",
+        _id: ID.regionSector(sec.id, r.id), name: nombreRegionSector(r.nombre) ?? r.id, color: destino ? "#8c2f5c" : "#2f7f8c",
         shapes: [{ type: "rectangle", x: Math.round(r.x), y: Math.round(r.y), width: Math.round(r.w), height: Math.round(r.h), rotation: 0, hole: false }],
         elevation: { bottom: null, top: null }, visibility: 0, locked: false, flags: flags("region", { sector: sec.id, region: r.id }),
-        behaviors: destino && !r.llegada ? [{ _id: idEstable(`regionB:sector:${sec.id}:${r.id}`), name: r.nombre ?? r.id, type: "teleportToken", disabled: false, flags: {}, system: { destinations: [destino], placement: "center", snap: true, choice: false } }] : []
+        behaviors: destino && !r.llegada ? [{ _id: idEstable(`regionB:sector:${sec.id}:${r.id}`), name: nombreRegionSector(r.nombre) ?? r.id, type: "teleportToken", disabled: false, flags: {}, system: { destinations: [destino], placement: "center", snap: true, choice: false } }] : []
       };
     });
 
@@ -1482,15 +1632,15 @@ function construirSectores() {
       grid: { type: 1, size: px, style: "solidLines", thickness: 1, color: "#000000", alpha: 0, distance: 1, units: "m" },
       tokenVision: true, fog: { exploration: true },
       environment: { darknessLevel: sec.oscuridad ?? 0.8, globalLight: { enabled: false } },
-      levels: [{ _id: idEstable(`nivel:sector:${sec.id}`), name: "Calle", elevation: { bottom: 0, top: 20 }, background: { src: `modules/${MODULO}/${fondo}`, color: "#0b0d10" }, sort: 0 }],
+      levels: [{ _id: idEstable(`nivel:sector:${sec.id}`), name: T("Calle", "Street"), elevation: { bottom: 0, top: 20 }, background: { src: `modules/${MODULO}/${fondo}`, color: "#0b0d10" }, sort: 0 }],
       walls, lights, regions, tokens, notes, sounds: [], tiles: [], drawings: [],
-      flags: flags("escena", { escena: `sector:${sec.id}`, sector: sec.id, nota: `${sec.nota ?? ""} Datos de OpenStreetMap (© OpenStreetMap contributors, ODbL).`, provisional: fondo === esquema }),
+      flags: flags("escena", { escena: `sector:${sec.id}`, sector: sec.id, nota: `${sec.nota ?? ""} ${T("Datos de OpenStreetMap", "OpenStreetMap data")} (© OpenStreetMap contributors, ODbL).`, provisional: fondo === esquema }),
       _stats: STATS
     }));
 
     if (doc) {
       const html = md2html(expandirMarcadores(doc.md, doc.rel));
-      const cab = `<p class="dvv-ficha-poi"><strong>Sector</strong> · ${(sec.pois ?? []).map(p => enlace("cronica", "JournalEntry", ID.journal("malaga"), p)).join(" · ")}</p>`;
+      const cab = `<p class="dvv-ficha-poi"><strong>${T("Sector", "Block")}</strong> · ${(sec.pois ?? []).map(p => enlace("cronica", "JournalEntry", ID.journal("malaga"), p)).join(" · ")}</p>`;
       paginas.push({ _id: doc.pageId, _key: `!journal.pages!${JID_SECTORES}.${doc.pageId}`, name: sec.nombre, type: "text", title: { show: true, level: 1 },
         text: { format: 1, content: (doc.intro ? `<p><em>${doc.intro}</em></p>` : "") + html }, sort: (sec.orden ?? 0) * 1000, ownership: { default: -1 }, flags: flags("sector", { sector: sec.id }) });
     } else avisos.push(`sector ${sec.id}: sin content/sectores/${sec.id}.md`);
@@ -1500,12 +1650,12 @@ function construirSectores() {
 
   if (paginas.length) {
     const pid0 = ID.pagina(JID_SECTORES, 0);
-    const intro = `<p>Manzanas de Málaga a escala de calle (1 m por casilla). Desde el mapa de la ciudad, un token que entra en la zona de un sector aparece en su calle; pisar el borde del sector lo devuelve a la ciudad, y la puerta de cada lugar lleva a su interior.</p><ul>${SECTORES.sectores.filter(s => md[s.id] && geoSector(s.id)).map(s => `<li>@UUID[Scene.${ID.sector(s.id)}]{${s.nombre}} — @UUID[JournalEntry.${JID_SECTORES}.JournalEntryPage.${md[s.id].pageId}]{página}</li>`).join("")}</ul>`;
+    const intro = `<p>${T("Manzanas de Málaga a escala de calle (1 m por casilla). Desde el mapa de la ciudad, un token que entra en la zona de un sector aparece en su calle; pisar el borde del sector lo devuelve a la ciudad, y la puerta de cada lugar lleva a su interior.", "Málaga blocks at street scale (1 m per square). From the city map, a token that enters a block's area appears in its street; stepping on the block's edge takes it back to the city, and each location's door leads inside.")}</p><ul>${SECTORES.sectores.filter(s => md[s.id] && geoSector(s.id)).map(s => `<li>@UUID[Scene.${ID.sector(s.id)}]{${s.nombre}} — @UUID[JournalEntry.${JID_SECTORES}.JournalEntryPage.${md[s.id].pageId}]{${T("página", "page")}}</li>`).join("")}</ul>`;
     const carpJ = new Carpetas("cronica", "JournalEntry");
     escribirDoc("cronica", {
-      _id: JID_SECTORES, _key: `!journal!${JID_SECTORES}`, name: "Málaga — Sectores a pie",
+      _id: JID_SECTORES, _key: `!journal!${JID_SECTORES}`, name: T("Málaga — Sectores a pie", "Málaga — Blocks on Foot"),
       folder: carpJ.id("Crónica"), sort: 910, ownership: { default: 0 }, flags: flags("journal", { archivo: "content/sectores" }),
-      pages: [{ _id: pid0, _key: `!journal.pages!${JID_SECTORES}.${pid0}`, name: "Sectores", type: "text", title: { show: false, level: 1 }, text: { format: 1, content: intro }, sort: 0, ownership: { default: -1 }, flags: {} }, ...paginas],
+      pages: [{ _id: pid0, _key: `!journal.pages!${JID_SECTORES}.${pid0}`, name: T("Sectores", "Blocks"), type: "text", title: { show: false, level: 1 }, text: { format: 1, content: intro }, sort: 0, ownership: { default: -1 }, flags: {} }, ...paginas],
       _stats: STATS
     });
     carpJ.escribir();
@@ -1546,7 +1696,7 @@ function construirPlaylists() {
         _id: sid,
         _key: `!playlists.sounds!${pid}.${sid}`,
         name: pista.nombre,
-        description: pista.escena ? `Ambiente de la escena ${pista.escena}` : "",
+        description: pista.escena ? `${T("Ambiente de la escena", "Ambience for scene")} ${pista.escena}` : "",
         path: `modules/${MODULO}/assets/music/${archivo}`,
         channel: "",
         playing: false,
@@ -1592,10 +1742,23 @@ function construirPlaylists() {
  * Los ítems (reservas, mejoras, estados, arsenal) quedan en sus compendios:
  * se usan desde ahí.
  */
+/**
+ * Aviso del Dark Pack con su logo (lo exige el acuerdo; procedencia en
+ * assets/legal/LEEME.md). La descripción de la Aventura la muestra también el
+ * diálogo de importación. El texto en inglés va siempre, literal.
+ */
+const AVISO_DARK_PACK =
+  `<p><img class="dvv-logo-dark-pack" src="modules/${MODULO}/assets/legal/dark-pack-logo.webp" alt="Dark Pack" width="96" height="97"></p>` +
+  T("<p>Material fan y no oficial de World of Darkness, publicado bajo el Dark Pack. Partes de estos materiales son copyright y marcas " +
+    "registradas de Paradox Interactive AB, y se usan con permiso. Todos los derechos reservados. Más información en worldofdarkness.com.</p>", "") +
+  "<p>Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are used with permission. " +
+  "All rights reserved. For more information please visit worldofdarkness.com.</p>" +
+  "<p>This is not official World of Darkness material.</p>";
+
 function construirAventura() {
   const AVENTURA_ID = idEstable("aventura:somnia-biotech");
   const leerPack = pack => {
-    const dir = path.join(RAIZ, "packs-src", pack);
+    const dir = path.join(RAIZ, "packs-src", packDe(pack));
     if (!fs.existsSync(dir)) return [];
     return fs.readdirSync(dir).filter(f => f.endsWith(".json"))
       .map(f => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
@@ -1612,7 +1775,7 @@ function construirAventura() {
   const raices = {};
   const raiz = tipo => {
     raices[tipo] ??= {
-      _id: idEstable(`aventura:raiz:${tipo}`), name: "Del Velo a la Vigilia", type: tipo, folder: null,
+      _id: idEstable(`aventura:raiz:${tipo}`), name: LIBRO, type: tipo, folder: null,
       sorting: "m", sort: 0, color: null, flags: flags("carpeta"), _stats: STATS
     };
     return raices[tipo];
@@ -1639,10 +1802,13 @@ function construirAventura() {
   escribirDoc("aventura", {
     _id: AVENTURA_ID,
     _key: `!adventures!${AVENTURA_ID}`,
-    name: "Somnia Biotech — Del Velo a la Vigilia",
+    name: `Somnia Biotech — ${LIBRO}`,
     img: portada,
-    caption: "<p>La crónica completa, lista para dirigir.</p>",
-    description: `<p>Importa al mundo <strong>${scenes.length} escenas</strong>, <strong>${actors.length} actores</strong> (PNJs y plantillas de cazador), <strong>${journal.length} journals</strong> (crónica y reglas caseras), <strong>${macros.length} macros</strong> y ${playlists.length} lista(s) de música y ambientes, con sus carpetas.</p><p>Los poderes de los tres caminos, los estados y el Arsenal quedan en sus compendios: se usan desde ahí (o desde el panel del Narrador).</p><p>Reimportar actualiza los documentos existentes sin duplicarlos.</p>`,
+    caption: T("<p>La crónica completa, lista para dirigir.</p>", "<p>The whole chronicle, ready to run.</p>"),
+    description: T(
+      `<p>Importa al mundo <strong>${scenes.length} escenas</strong>, <strong>${actors.length} actores</strong> (PNJs y plantillas de cazador), <strong>${journal.length} journals</strong> (crónica y reglas caseras), <strong>${macros.length} macros</strong> y ${playlists.length} lista(s) de música y ambientes, con sus carpetas.</p><p>Los poderes de los tres caminos, los estados y el Arsenal quedan en sus compendios: se usan desde ahí (o desde el panel del Narrador).</p><p>Reimportar actualiza los documentos existentes sin duplicarlos.</p>`,
+      `<p>Imports into the world <strong>${scenes.length} scenes</strong>, <strong>${actors.length} actors</strong> (NPCs and hunter templates), <strong>${journal.length} journals</strong> (chronicle and house rules), <strong>${macros.length} macros</strong> and ${playlists.length} music and ambience playlist(s), with their folders.</p><p>The powers of the three paths, the conditions and the Arsenal stay in their compendiums: use them from there (or from the Storyteller Panel).</p><p>Re-importing updates the existing documents without duplicating them.</p>`
+    ) + AVISO_DARK_PACK,
     actors, journal, scenes, macros, playlists, folders,
     items: [], tables: [], cards: [], combats: [],
     folder: null, sort: 0,
@@ -1650,10 +1816,10 @@ function construirAventura() {
     _stats: STATS
   });
 
-  // El quickstart del manifest apunta a este id.
+  // El quickstart del manifest apunta a este id (el de la aventura en castellano).
   const manifestPath = path.join(RAIZ, "module.json");
   const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
-  if (manifest.quickstart?.adventures) {
+  if (!EN && manifest.quickstart?.adventures) {
     for (const a of Object.values(manifest.quickstart.adventures)) {
       a.uuid = `Compendium.${MODULO}.aventura.Adventure.${AVENTURA_ID}`;
     }
@@ -1662,9 +1828,29 @@ function construirAventura() {
   console.log(`aventura: ${scenes.length} escenas, ${actors.length} actores, ${journal.length} journals, ${macros.length} macros, ${folders.length} carpetas`);
 }
 
+/**
+ * Datos que el módulo lee en vivo (src/module/caminos.mjs, arsenal.mjs): en
+ * castellano, content/*.json tal cual; en inglés, fundidos en data/en/.
+ */
+function escribirDatosModulo() {
+  if (!EN) return;
+  const dir = path.join(RAIZ, "data/en");
+  fs.mkdirSync(dir, { recursive: true });
+  for (const f of ["caminos.json", "arsenal.json"]) {
+    fs.writeFileSync(path.join(dir, f), JSON.stringify(leerJson(`content/${f}`), null, 2) + "\n");
+  }
+}
+
 construirSalas();
 construirSectores();
 construirMalaga();
 construirPlaylists();
 construirAventura();
+escribirDatosModulo();
 cerrar();
+
+// Después del castellano, el inglés (salvo `--idioma es`).
+if (!EN && soloIdioma !== "es") {
+  const r = spawnSync(process.execPath, [import.meta.filename, ...args], { stdio: "inherit", env: { ...process.env, DVV_IDIOMA: "en" } });
+  if (r.status) process.exit(r.status);
+}

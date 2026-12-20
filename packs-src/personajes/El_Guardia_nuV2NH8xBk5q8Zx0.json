@@ -119,7 +119,7 @@
     "bio": {
       "history": "<p>Lleva tres semanas como vigilador nocturno en Somnia Biotech. Le dieron una credencial, un uniforme, un monitor de cámaras y ninguna llave maestra física. Hace las rondas que le marcan y no pregunta por qué la planta vieja tiene su propio personal de seguridad, ni por qué ese tal Marcos, el jefe de noche, nunca aparece de día.</p><p>La noche del apagón parcial las cámaras se caen y tiene que doblar turno para hacer una ronda a pie por el nivel inferior y verificar las puertas. Así termina en el pasillo de cristal frente al ala de ensayos, viendo a Marcos alimentarse de un durmiente. En la huida descubre que su tarjeta no abre nada sin energía y que su entrenamiento no sirve contra algo que camina sin apuro detrás de ellos.</p><p>Es el único con entrenamiento táctico de la célula: en el Acto 3 va en punta, revisando esquinas con la linterna. Es el candidato natural para inyectarse el Compuesto A si siente que es la única forma de proteger a su hermana, y para quedarse atrás sosteniendo la puerta de piedra en la huida.</p>"
     },
-    "notes": "<p><strong>Especialidades:</strong> Armas de fuego (pistolas)</p><p><strong>Ventajas y Defectos sugeridos:</strong></p><ul><li>Facultad: Arsenal (vía contactos de la seguridad privada)</li><li>Facultad: Repeler lo Antinatural</li><li>Contactos ●●● (vigiladores, porteros y un par de policías de barrio)</li><li>Aliados ●● (dos compañeros de turno que le deben favores)</li><li>Recursos ●● (sueldo fijo, horas extra)</li><li>Defecto: Adicción ● (tabaco y bebidas energéticas para los turnos dobles)</li><li>Defecto: Secreto Oscuro ● (lo echaron del trabajo anterior por romperle la nariz a un detenido)</li></ul><p><strong>Set del Arsenal:</strong> Set del Profesional — sin ficha: 3 cargadores, chaleco (convierte 2 superficial por escena, cronista mediante), bridas, capucha</p><p><strong>Camino probable según la crónica:</strong> carne</p>"
+    "notes": "<p><strong>Especialidades:</strong> Armas de fuego (pistolas)</p><p><strong>Ventajas y Defectos sugeridos:</strong></p><ul><li>Facultad: Arsenal (vía contactos de la seguridad privada)</li><li>Facultad: Repeler lo Antinatural</li><li>Contactos ●●● (vigiladores, porteros y un par de policías de barrio)</li><li>Aliados ●● (dos compañeros de turno que le deben favores)</li><li>Recursos ●● (sueldo fijo, horas extra)</li><li>Defecto: Adicción ● (tabaco y bebidas energéticas para los turnos dobles)</li><li>Defecto: Secreto Oscuro ● (lo echaron del trabajo anterior por romperle la nariz a un detenido)</li></ul><p><strong>Set del Arsenal:</strong> Set del Profesional — sin ficha: 3 cargadores, chaleco (absorbe hasta 2 de daño superficial por escena), bridas, capucha</p>"
   },
   "items": [
     {
@@ -232,7 +232,7 @@
         }
       },
       "system": {
-        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Fuerza + Armas de fuego</td></tr><tr><th>Daño</th><td>+4</td></tr><tr><th>Dif. / regla</th><td>A quemarropa/corta; −1 Daño a media distancia</td></tr><tr><th>Ocultamiento</th><td>Abrigo (recortada: Campera, ilegal)</td></tr><tr><th>Recursos</th><td>2</td></tr></tbody></table><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Compostura + Armas de fuego</td></tr><tr><th>Daño</th><td>+4</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>Abrigo (recortada: Campera, ilegal)</td></tr><tr><th>Recursos</th><td>2</td></tr></tbody></table><p>A quemarropa o a corta; −1 Daño a media distancia</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
         "macroid": "",
         "bonuses": [],
         "dataItemId": "",
@@ -250,7 +250,7 @@
         "quantity": 1,
         "dicepool": {
           "d1": {
-            "path": "attributes.strength"
+            "path": "attributes.composure"
           },
           "d2": {
             "path": "skills.firearms"
@@ -320,7 +320,7 @@
         }
       },
       "system": {
-        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Pelea (o Destreza + Armas de fuego)</td></tr><tr><th>Daño</th><td>+1</td></tr><tr><th>Dif. / regla</th><td>Con margen 2+: el mortal queda incapacitado 1 turno. A vampiros: solo superficial, no incapacita</td></tr><tr><th>Ocultamiento</th><td>Bolsillo</td></tr><tr><th>Recursos</th><td>1</td></tr></tbody></table><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+        "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Destreza + Pelea (o Compostura + Armas de fuego)</td></tr><tr><th>Daño</th><td>+1</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>Bolsillo</td></tr><tr><th>Recursos</th><td>1</td></tr></tbody></table><p>Con margen 2+: el mortal queda incapacitado 1 ronda. A vampiros: solo superficial, no incapacita</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
         "macroid": "",
         "bonuses": [],
         "dataItemId": "",
@@ -364,7 +364,7 @@
         }
       },
       "system": {
-        "description": "<p>Ilegal; fallo total: encasquilla el arma</p>",
+        "description": "<p>Ilegal; fallo total: encasquilla el arma. Un cargador, para el arma que lo dispare</p>",
         "macroid": "",
         "bonuses": [],
         "dataItemId": "",
@@ -392,7 +392,7 @@
     "del-velo-a-la-vigilia": {
       "origen": "pj",
       "pj": "guardia",
-      "caminoProbable": "carne"
+      "caminoProbable": ""
     }
   },
   "_stats": {

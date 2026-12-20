@@ -8,9 +8,15 @@ import { cazadorActual, documentosDelPack, publicar } from "./actores.mjs";
  */
 export class Arsenal {
   static #datos = null;
+  static #idioma = null;
 
+  /** Carga los datos en el idioma de la crónica (se recargan si cambia). */
   static async cargar() {
-    this.#datos ??= await foundry.utils.fetchJsonWithTimeout(DVV.ruta("content/arsenal.json"));
+    const idioma = DVV.idioma();
+    if (!this.#datos || this.#idioma !== idioma) {
+      this.#datos = await foundry.utils.fetchJsonWithTimeout(DVV.rutaDatos("arsenal.json", idioma));
+      this.#idioma = idioma;
+    }
     return this.#datos;
   }
 
@@ -26,7 +32,7 @@ export class Arsenal {
 
     let set = setId ? this.sets.find(s => s.id === setId) : null;
     if (!set) {
-      const opciones = this.sets.map(s => `<option value="${s.id}">${s.nombre}${s.credoNombre ? ` (${s.credoNombre})` : ""} — Rec. ${s.recursos}</option>`).join("");
+      const opciones = this.sets.map(s => `<option value="${s.id}">${s.nombre}${s.credoNombre ? ` (${s.credoNombre})` : ""}</option>`).join("");
       const r = await foundry.applications.api.DialogV2.input({
         window: { title: game.i18n.localize("DVV.arsenal.titulo") },
         classes: ["dvv-dialogo"],

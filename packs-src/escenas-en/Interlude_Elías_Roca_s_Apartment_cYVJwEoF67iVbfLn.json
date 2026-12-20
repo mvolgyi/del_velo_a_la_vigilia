@@ -1,0 +1,1013 @@
+{
+  "playlist": "RREVIAminsF37jT3",
+  "playlistSound": "B0Qh1Trm7NqJ67C7",
+  "_id": "cYVJwEoF67iVbfLn",
+  "_key": "!scenes!cYVJwEoF67iVbfLn",
+  "name": "Interlude · Elías Roca's Apartment",
+  "folder": "jO7QZOk0HboPNns0",
+  "navigation": true,
+  "navOrder": 20,
+  "width": 1350,
+  "height": 900,
+  "padding": 0,
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.8,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "levels": [
+    {
+      "_id": "rERHoLsMyvcPRVT1",
+      "name": "Ground",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/del-velo-a-la-vigilia/assets/mapas/piso-de-elias.webp",
+        "color": "#000000"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!cYVJwEoF67iVbfLn.rERHoLsMyvcPRVT1"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "2plJV75eLJH0HVPf",
+      "c": [
+        150,
+        150,
+        1200,
+        150
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.2plJV75eLJH0HVPf"
+    },
+    {
+      "_id": "5IXVrYXAsc0QNjLd",
+      "c": [
+        150,
+        600,
+        600,
+        600
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.5IXVrYXAsc0QNjLd"
+    },
+    {
+      "_id": "3NXL7B3FCcpMSqpl",
+      "c": [
+        750,
+        600,
+        1200,
+        600
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.3NXL7B3FCcpMSqpl"
+    },
+    {
+      "_id": "vCq9bxutfLPIX795",
+      "c": [
+        150,
+        150,
+        150,
+        750
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.vCq9bxutfLPIX795"
+    },
+    {
+      "_id": "2im3pGkpSHTyOO9r",
+      "c": [
+        450,
+        150,
+        450,
+        480
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.2im3pGkpSHTyOO9r"
+    },
+    {
+      "_id": "ylWhCSybcEPSpPEg",
+      "c": [
+        450,
+        570,
+        450,
+        630
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.ylWhCSybcEPSpPEg"
+    },
+    {
+      "_id": "qYov52oL4yAdCJF5",
+      "c": [
+        450,
+        720,
+        450,
+        750
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.qYov52oL4yAdCJF5"
+    },
+    {
+      "_id": "G2wZon7tghxKuLhw",
+      "c": [
+        900,
+        150,
+        900,
+        300
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.G2wZon7tghxKuLhw"
+    },
+    {
+      "_id": "ReNQVFYidTzvyrHV",
+      "c": [
+        900,
+        450,
+        900,
+        600
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.ReNQVFYidTzvyrHV"
+    },
+    {
+      "_id": "lapezQygyPlKKlz8",
+      "c": [
+        1200,
+        150,
+        1200,
+        615
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.lapezQygyPlKKlz8"
+    },
+    {
+      "_id": "oYSq2F873rlD1VB2",
+      "c": [
+        1200,
+        735,
+        1200,
+        900
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.oYSq2F873rlD1VB2"
+    },
+    {
+      "_id": "D45VniX9u3vd6DwT",
+      "c": [
+        150,
+        750,
+        1200,
+        750
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.D45VniX9u3vd6DwT"
+    },
+    {
+      "_id": "xKolu7Ro9FsDriY3",
+      "c": [
+        1200,
+        450,
+        1350,
+        450
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.xKolu7Ro9FsDriY3"
+    },
+    {
+      "_id": "FZl5vpZOxCa7qB8D",
+      "c": [
+        1200,
+        900,
+        1350,
+        900
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.FZl5vpZOxCa7qB8D"
+    },
+    {
+      "_id": "GkGx4U1qQrMIxfl5",
+      "c": [
+        1350,
+        450,
+        1350,
+        900
+      ],
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.GkGx4U1qQrMIxfl5"
+    },
+    {
+      "_id": "JPUYkAO81oJ8j6X5",
+      "c": [
+        1200,
+        615,
+        1200,
+        735
+      ],
+      "door": 1,
+      "ds": 2,
+      "doorSound": "woodHeavy",
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.JPUYkAO81oJ8j6X5"
+    },
+    {
+      "_id": "DWyf3T1Ywoc2Inbn",
+      "c": [
+        450,
+        480,
+        450,
+        570
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodBasic",
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.DWyf3T1Ywoc2Inbn"
+    },
+    {
+      "_id": "vo7Lw0CblN1pVBww",
+      "c": [
+        450,
+        630,
+        450,
+        720
+      ],
+      "door": 1,
+      "ds": 0,
+      "doorSound": "woodBasic",
+      "_key": "!scenes.walls!cYVJwEoF67iVbfLn.vo7Lw0CblN1pVBww"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "cGiiDdz2a6mboVB9",
+      "name": "Arrival from the street (Huelin · the square and Elías's building entrance)",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1200,
+          "y": 563,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!cYVJwEoF67iVbfLn.cGiiDdz2a6mboVB9"
+    },
+    {
+      "_id": "qiLYlbVdsdS1BSLB",
+      "name": "Exit to the street (Huelin · the square and Elías's building entrance)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1200,
+          "y": 743,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "behaviors": [
+        {
+          "_id": "0Eh5NT2JmoWqAkEi",
+          "name": "Exit to the street (Huelin · the square and Elías's building entrance)",
+          "type": "teleportToken",
+          "system": {
+            "destinations": [
+              "Scene.zvdT27QJkgXIptFe.Region.urUoAxBpWTBGEpTJ"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!cYVJwEoF67iVbfLn.qiLYlbVdsdS1BSLB.0Eh5NT2JmoWqAkEi"
+        }
+      ],
+      "visibility": 2,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!cYVJwEoF67iVbfLn.qiLYlbVdsdS1BSLB"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "Szu0CKYPH3y0vKHo",
+      "name": "Kitchen fluorescent tube (flickering)",
+      "x": 1050,
+      "y": 360,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.25,
+        "angle": 360,
+        "bright": 0.61,
+        "dim": 3.66,
+        "color": "#cfe3ee",
+        "coloration": 1,
+        "attenuation": 0.8,
+        "luminosity": 0.25,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 8,
+          "intensity": 4,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!cYVJwEoF67iVbfLn.Szu0CKYPH3y0vKHo"
+    },
+    {
+      "_id": "WU0UtpfNS8630MGR",
+      "name": "Street neon through the bedroom window",
+      "x": 162,
+      "y": 465,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.55,
+        "angle": 360,
+        "bright": 0.3,
+        "dim": 2.74,
+        "color": "#e0283a",
+        "coloration": 1,
+        "attenuation": 0.9,
+        "luminosity": 0.2,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "pulse",
+          "speed": 1,
+          "intensity": 2,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!cYVJwEoF67iVbfLn.WU0UtpfNS8630MGR"
+    },
+    {
+      "_id": "iPPuzacCQGGdWqsR",
+      "name": "Street neon through the kitchen window",
+      "x": 1188,
+      "y": 375,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.55,
+        "angle": 360,
+        "bright": 0.3,
+        "dim": 2.74,
+        "color": "#e0283a",
+        "coloration": 1,
+        "attenuation": 0.9,
+        "luminosity": 0.2,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "pulse",
+          "speed": 1,
+          "intensity": 2,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!cYVJwEoF67iVbfLn.iPPuzacCQGGdWqsR"
+    },
+    {
+      "_id": "gbw8EVApVOwlyPzx",
+      "x": 870,
+      "y": 564,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.4,
+        "angle": 360,
+        "bright": 0.91,
+        "dim": 3.35,
+        "color": "#ffb35c",
+        "coloration": 1,
+        "attenuation": 0.85,
+        "luminosity": 0.3,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "torch",
+          "speed": 1,
+          "intensity": 1,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!cYVJwEoF67iVbfLn.gbw8EVApVOwlyPzx"
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "OVJDTIZztRsXAlIZ",
+      "name": "Elías Roca",
+      "displayName": 30,
+      "actorId": "O2GuehcZV88rKsKt",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/elias-roca.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 600,
+      "y": 200,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "rERHoLsMyvcPRVT1",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "escena": "piso-de-elias",
+          "sala": "Living",
+          "pnj": "elias-roca"
+        }
+      },
+      "_key": "!scenes.tokens!cYVJwEoF67iVbfLn.OVJDTIZztRsXAlIZ"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "bnIeUXoKua8KSovz",
+      "entryId": "VhdEkVoa11J6FLVE",
+      "pageId": "Z3x7fsgvg16WCHRk",
+      "x": 1275,
+      "y": 675,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "C1",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "piso-de-elias",
+          "sala": "Rellano"
+        }
+      },
+      "_key": "!scenes.notes!cYVJwEoF67iVbfLn.bnIeUXoKua8KSovz"
+    },
+    {
+      "_id": "I5JCy17vmffyKs1n",
+      "entryId": "VhdEkVoa11J6FLVE",
+      "pageId": "c3I1uZMAcVLY8Bvx",
+      "x": 825,
+      "y": 675,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "C2",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "piso-de-elias",
+          "sala": "Pasillo de entrada"
+        }
+      },
+      "_key": "!scenes.notes!cYVJwEoF67iVbfLn.I5JCy17vmffyKs1n"
+    },
+    {
+      "_id": "zAEj026O66GXCv5w",
+      "entryId": "VhdEkVoa11J6FLVE",
+      "pageId": "REgD04xlV3qPgFLq",
+      "x": 753,
+      "y": 438,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "C3",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "piso-de-elias",
+          "sala": "Living"
+        }
+      },
+      "_key": "!scenes.notes!cYVJwEoF67iVbfLn.zAEj026O66GXCv5w"
+    },
+    {
+      "_id": "tnpBzdqruUWSDkPn",
+      "entryId": "VhdEkVoa11J6FLVE",
+      "pageId": "HvMxjwdD28DwvU3C",
+      "x": 1050,
+      "y": 375,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "C4",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "piso-de-elias",
+          "sala": "Cocina"
+        }
+      },
+      "_key": "!scenes.notes!cYVJwEoF67iVbfLn.tnpBzdqruUWSDkPn"
+    },
+    {
+      "_id": "tTaJfaTB5JjDtBM8",
+      "entryId": "VhdEkVoa11J6FLVE",
+      "pageId": "HLSf3HBRoG2PpcXg",
+      "x": 303,
+      "y": 438,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "C5",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "piso-de-elias",
+          "sala": "Dormitorio"
+        }
+      },
+      "_key": "!scenes.notes!cYVJwEoF67iVbfLn.tTaJfaTB5JjDtBM8"
+    },
+    {
+      "_id": "6YOoKV5YwOBqUy26",
+      "entryId": "VhdEkVoa11J6FLVE",
+      "pageId": "mTXxs3zYbvFo9CJu",
+      "x": 300,
+      "y": 675,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 44,
+      "text": "C6",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "escena": "piso-de-elias",
+          "sala": "Baño"
+        }
+      },
+      "_key": "!scenes.notes!cYVJwEoF67iVbfLn.6YOoKV5YwOBqUy26"
+    }
+  ],
+  "sounds": [],
+  "tiles": [
+    {
+      "_id": "t54q42QuKovHY3Db",
+      "name": "mesa trabajo",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-mesa-trabajo.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 630,
+      "y": 366,
+      "width": 150,
+      "height": 90,
+      "elevation": 0,
+      "levels": [
+        "rERHoLsMyvcPRVT1"
+      ],
+      "sort": 0,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "piso-de-elias",
+          "tipo": "mesa"
+        }
+      },
+      "_key": "!scenes.tiles!cYVJwEoF67iVbfLn.t54q42QuKovHY3Db"
+    },
+    {
+      "_id": "q2x02T8j6XAliu0J",
+      "name": "silla madera",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-silla-madera.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 744,
+      "y": 366,
+      "width": 48,
+      "height": 48,
+      "elevation": 0,
+      "levels": [
+        "rERHoLsMyvcPRVT1"
+      ],
+      "sort": 1,
+      "rotation": 90,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "piso-de-elias",
+          "tipo": "silla"
+        }
+      },
+      "_key": "!scenes.tiles!cYVJwEoF67iVbfLn.q2x02T8j6XAliu0J"
+    },
+    {
+      "_id": "CHHxo7c8DE0O7MCt",
+      "name": "sofa gastado",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-sofa-gastado.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 573,
+      "y": 489,
+      "width": 198,
+      "height": 78,
+      "elevation": 0,
+      "levels": [
+        "rERHoLsMyvcPRVT1"
+      ],
+      "sort": 2,
+      "rotation": 180,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "piso-de-elias",
+          "tipo": "sofa"
+        }
+      },
+      "_key": "!scenes.tiles!cYVJwEoF67iVbfLn.CHHxo7c8DE0O7MCt"
+    },
+    {
+      "_id": "CRu9X2ojPbbkOWBZ",
+      "name": "lampara pie",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-lampara-pie.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 870,
+      "y": 564,
+      "width": 36,
+      "height": 36,
+      "elevation": 0,
+      "levels": [
+        "rERHoLsMyvcPRVT1"
+      ],
+      "sort": 3,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "piso-de-elias",
+          "tipo": "lampara"
+        }
+      },
+      "_key": "!scenes.tiles!cYVJwEoF67iVbfLn.CRu9X2ojPbbkOWBZ"
+    },
+    {
+      "_id": "hfUJgI7z2CPyRn06",
+      "name": "mesa cocina",
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tiles/tile-mesa-cocina.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1050,
+      "y": 519,
+      "width": 90,
+      "height": 90,
+      "elevation": 0,
+      "levels": [
+        "rERHoLsMyvcPRVT1"
+      ],
+      "sort": 4,
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": false,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "tile",
+          "escena": "piso-de-elias",
+          "tipo": "mesa"
+        }
+      },
+      "_key": "!scenes.tiles!cYVJwEoF67iVbfLn.hfUJgI7z2CPyRn06"
+    }
+  ],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "piso-de-elias",
+      "nota": "Elías locks the door with three deadbolts and slides home a rusted bolt (locked door); he lowers the blinds. It smells of black tobacco and damp. The corkboard, bursting with photos, covers the north wall of the living room, facing the couch. Mara's notebook is on the table (Workshop Door). The three vials of Compound A are at the back of the fridge (Chimera Door). If the hunters are spotted in Act 2, Marcos comes here that night: the salt Ward is drawn across the threshold of the front door. The movable furniture (5) are unlocked tiles: they can be moved, knocked over or used as barricades.",
+      "plano": "piso-de-elias",
+      "provisional": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

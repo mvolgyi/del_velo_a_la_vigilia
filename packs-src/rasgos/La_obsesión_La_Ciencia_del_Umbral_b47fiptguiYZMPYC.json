@@ -7,7 +7,7 @@
   "folder": null,
   "sort": 0,
   "system": {
-    "description": "<p>Todo Iluminado gana un Defecto de 1 punto que refleja lo que el método le hizo: no puede dejar un problema sin resolver, habla solo, desconfía de todo lo que no midió él mismo, duerme en el taller. El espejo de la cicatriz del Imbuido.</p>",
+    "description": "<p>Todo Iluminado recibe un Defecto de 1 punto que refleja lo que el método le hizo. El jugador elige un rasgo al recibir el camino: no puede dejar un problema sin resolver, habla solo, desconfía de todo lo que no midió él mismo, o duerme en el taller. El Narrador lo hace pesar una vez por sesión, como cualquier Defecto (por ejemplo, el Iluminado no abandona la escena hasta cerrar el problema que lo atrapó, o −1 dado en una tirada Social por desconfiar). Es el espejo de la cicatriz del Imbuido.</p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

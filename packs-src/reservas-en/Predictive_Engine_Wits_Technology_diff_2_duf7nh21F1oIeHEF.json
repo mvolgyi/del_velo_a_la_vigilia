@@ -1,0 +1,46 @@
+{
+  "_id": "duf7nh21F1oIeHEF",
+  "_key": "!items!duf7nh21F1oIeHEF",
+  "name": "Predictive Engine — Wits + Technology (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "INScTYsqQGcEdcCX",
+  "sort": 700,
+  "system": {
+    "description": "<p><em>≈ Foresee</em></p>\n<p>An algorithm trained on everything the Cell has recorded, running on a ruggedized phone, whispering probabilities into an earpiece.</p>\n<p><strong>System.</strong></p><p>The prototype is pushed at the start of the scene with Wits + Technology (Diff. 2). On a failure, the Engine doesn't lock onto the pattern that scene. On a success, for the scene the Enlightened can't be ambushed or surprised (the Engine sees the pattern before it happens), and once per scene they can force a reroll of a just-resolved roll, their own, an ally's, or an enemy's, keeping the second result.</p>\n<p><em>Activation — Push the Prototype: add the Cell's Desperation dice to the roll.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-motor-predictivo",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.wits"
+      },
+      "d2": {
+        "path": "skills.technology"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-ilu-motor-predictivo",
+      "camino": "iluminado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

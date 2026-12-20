@@ -1,0 +1,19 @@
+{
+  "_fuente": {
+    "landing": "c2832b61878ee4f7"
+  },
+  "escenas": {
+    "landing": {
+      "nombre": "From Veil to Vigil",
+      "nota": "Chronicle cover. The corkboard pin opens the overview.",
+      "pines": [
+        {
+          "texto": "The chronicle"
+        },
+        {
+          "texto": "Storyteller Screen"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "_fuente": {
+    "guardia": "d9f55bf4225f5a6f",
+    "informatico": "6a711072b2ca0faa",
+    "doctorando": "95006be7cb304989",
+    "limpiador": "32f68876bf1f5e94"
+  },
+  "pjs": {
+    "guardia": {
+      "nombre": "The Guard",
+      "concepto": "Private security guard three weeks into the job at Somnia Biotech",
+      "credoNombre": "Martial",
+      "determinacion": "Atonement: he signed the contract and watched Somnia's doors while they bled people dry inside. He is redeemed when the cell protects someone from the quarry by putting itself in danger for that person.",
+      "ambicion": "Land a permanent position that lets him get his sister and nephew out of the neighborhood.",
+      "deseo": "Sleep through a whole night without getting up to check the lock.",
+      "piedraDeToque": "His sister Lucía, a single mother who lives two streets over. Somnia has his employee file with his emergency contact's address: company cars start circling that house the day after the blackout.",
+      "especialidades": [
+        "Firearms (pistols)"
+      ],
+      "ventajas": [
+        "Edge: Arsenal (through private security contacts)",
+        "Edge: Repel the Unnatural",
+        "Contacts ●●● (security guards, doormen, and a couple of beat cops)",
+        "Allies ●● (two shift coworkers who owe him favors)",
+        "Resources ●● (steady paycheck, overtime)",
+        "Flaw: Addiction ● (tobacco and energy drinks for double shifts)",
+        "Flaw: Dark Secret ● (fired from his last job for breaking a detainee's nose)"
+      ],
+      "historia": "<p>He's been a night security guard at Somnia Biotech for three weeks. They gave him a badge, a uniform, a camera monitor, and no physical master key. He walks the rounds they assign him and doesn't ask why the old wing has its own security staff, or why that Marcos guy, the night supervisor, never shows up during the day.</p><p>The night of the partial blackout, the cameras go down and he has to pull a double shift to walk a round on foot through the lower level and check the doors. That's how he ends up in the glass corridor across from the clinical trials wing, watching Marcos feed on a sleeper. During the escape he learns that his card opens nothing without power, and that his training is useless against something that walks unhurried behind them.</p><p>He's the only one in the cell with tactical training: in Act 3 he takes point, clearing corners with his flashlight. He's the natural candidate to inject himself with Compound A if he feels it's the only way to protect his sister, and to stay behind holding the stone door during the escape.</p>"
+    },
+    "informatico": {
+      "nombre": "The IT Guy",
+      "concepto": "IT intern who saw the forbidden rack drawing power when everything else was dark",
+      "credoNombre": "Underground",
+      "determinacion": "Pride: the world belongs to humans, and he's not about to let a bunch of bloodsuckers with a corporate budget beat him. He is redeemed when he outdoes the quarry in some challenge, directly or indirectly.",
+      "ambicion": "Start his own cybersecurity consultancy and never work for anyone again.",
+      "deseo": "For nobody to know where he is tonight.",
+      "piedraDeToque": "His partner, Carla, who shares the rent and the debts with him. Somnia cuts off his credit lines and cards: if he goes down, she loses the home along with him.",
+      "especialidades": [
+        "Technology (networks and servers)",
+        "Craft (electronics)",
+        "Science (electricity)"
+      ],
+      "ventajas": [
+        "Edge: Improvised Gear",
+        "Edge: Thwart the Unnatural",
+        "Contacts ●●● (forums, interns, and technicians at other companies)",
+        "Allies ●● (a sysadmin friend)",
+        "Resources ● (intern's pay)",
+        "Linguistics ● (fluent technical English)",
+        "Flaw: Suspect ● (Somnia's logs show he touched the forbidden rack the night of the blackout)",
+        "Flaw: Addiction ● (caffeine and modafinil)"
+      ],
+      "historia": "<p>IT intern at Somnia Biotech: he resets passwords, changes toner, and has been forbidden to touch the old wing's rack, which has its own circuit and its own technicians. He always thought it was strange, and that's all he ever wanted to know.</p><p>The night of the blackout, he's called in urgently to bring the critical servers back up. On his way down, he notices that while the main network is dead, the forbidden rack's power draw is still maxed out. Following that power draw, he reaches the glass corridor. During the escape he learns the hardest lesson of his trade: you can't hack a door that has no power.</p><p>In Act 2 he's the key to disabling the alarms in Salas's lab; in Act 3 he isolates the old wing's rack and manipulates the cameras so the cell can go down unseen. He's the most evasive when Elías asks his question, and the most likely to end up as a purely mortal hunter: no voices, no injections, just incendiary ammunition, signal jammers, and tactical paranoia.</p>"
+    },
+    "doctorando": {
+      "nombre": "The PhD Student",
+      "concepto": "Research fellow consumed by a dataset that shouldn't exist",
+      "credoNombre": "Inquisitive",
+      "determinacion": "Curiosity: he needs to understand what he saw through the glass and why his data had that shape. He is redeemed when the cell uncovers new information about its quarry.",
+      "ambicion": "Defend his dissertation and land a postdoc far from Málaga.",
+      "deseo": "Open the forbidden dataset one more time.",
+      "piedraDeToque": "His former thesis advisor at the university, Professor Inés Montero. Somnia sends thugs to “interview” his former professors: if she gets hurt, it's because of the data he copied.",
+      "especialidades": [
+        "Medicine (clinical lab analysis)",
+        "Academics (biostatistics)",
+        "Science (hematology)"
+      ],
+      "ventajas": [
+        "Edge: Global Access",
+        "Edge: Library",
+        "Contacts ●● (researchers and lab technicians)",
+        "Allies ●● (two colleagues from his research group)",
+        "Status ● (university research fellow)",
+        "Linguistics ● (academic English and German)",
+        "Resources ● (fellowship stipend)",
+        "Flaw: Dark Secret ● (copied Somnia's patient dataset without authorization)",
+        "Flaw: Addiction ● (amphetamines for studying)"
+      ],
+      "historia": "<p>Research fellow under an agreement between the university and Somnia Biotech. They gave him access to anonymized data from the sleep trials, and he found something that didn't add up: patients with impossible blood counts, anemia curves repeating in cycles, volunteers who “left the study” without ever being discharged. He copied the full dataset without authorization, and he hasn't thought about anything else since.</p><p>The night of the blackout he was working late, consumed by those numbers. When his monitor goes dark, he steps into the hallway looking for maintenance staff or the guard, and ends up at the glass of the clinical trials wing, watching the explanation for his charts: Marcos drinking from a sleeper.</p><p>In Act 2 he knows exactly what to look for on the servers in Salas's lab; in Act 3 he's the translator of the horror, the one who understands the biological atrocity of the Crypt. If he saves the hard drive during the escape and receives Mara's notebook in the epilogue, he becomes the Heir of the Workshop.</p>"
+    },
+    "limpiador": {
+      "nombre": "The Cleaner",
+      "concepto": "Night-shift cleaner who heard prayers behind a stone door",
+      "credoNombre": "Faithful",
+      "determinacion": "Oath: he promised his Virgin he would get the people who prayed with him, unknowing, out from down there. He is redeemed when the cell actively helps him fulfill his oath.",
+      "ambicion": "Bring his daughter to live with him in Málaga.",
+      "deseo": "Finish a shift without passing the old wing door.",
+      "piedraDeToque": "His daughter Abril, nine years old, who lives with her mother. Somnia has his hiring papers and knows his immigration status: it can find Abril's school or get him deported with a single report.",
+      "especialidades": [
+        "Stealth (service corridors)",
+        "Craft (building maintenance)"
+      ],
+      "ventajas": [
+        "Edge: Sense the Unnatural",
+        "Edge: Repel the Unnatural",
+        "Contacts ●● (cleaning staff, doormen, and building supers)",
+        "Allies ●● (the neighborhood parish)",
+        "Linguistics ● (Guaraní)",
+        "Resources ● (cleaner's wages)",
+        "Status ● (respected in the parish)",
+        "Flaw: Dark Secret ● (undocumented immigration status)",
+        "Flaw: Shunned ● (at work they take him for a strange churchy type, and nobody believes him)"
+      ],
+      "historia": "<p>He's been cleaning Somnia Biotech at night for two years. He knows every tile that creaks, every maintenance corridor without cameras, and every door he's forbidden to open, above all the heavy door to the old wing. More than once, mopping nearby, he heard a woman's voice through the stone, praying in Latin. He prayed along with her and never said a word to anyone.</p><p>The night of the blackout, the magnetic locks fail, and passing near the boundary between buildings, he finds the old wing door standing wide open. He goes in just far enough to end up in the glass corridor with the other three. During the escape he finds every one of his usual escape routes shut.</p><p>In Act 2 he feels the weight of the convent chapel; in Act 3 he leads the march on foot to the exact stone door the prayers came from, and carries a sleeper up the stairs by sheer strength. His fear is real, and it's precisely that fear, when he puts his body on the line with no hope of winning, that calls the Heralds.</p>"
+    }
+  }
+}

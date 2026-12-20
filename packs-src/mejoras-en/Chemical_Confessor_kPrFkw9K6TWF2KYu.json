@@ -1,0 +1,39 @@
+{
+  "_id": "kPrFkw9K6TWF2KYu",
+  "_key": "!items!kPrFkw9K6TWF2KYu",
+  "name": "Chemical Confessor",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "H5pPGrjjNT6cYCsV",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Suppressing Touch.</em></p><p>If the Touch took effect, lucidity comes with lowered defenses: the Modified can ask a single question that the creature answers truthfully. What the creature does with that moment afterward is its own business.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-toque-supresor",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-mod-toque-supresor",
+      "camino": "modificado",
+      "mejora": "confesor-quimico",
+      "gasto": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

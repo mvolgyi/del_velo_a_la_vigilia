@@ -1,0 +1,126 @@
+{
+  "_fuente": {
+    "silencio-de-los-heraldos": "4277a719f5cd8684",
+    "artefacto-quemado": "9f62b152f75d4f42",
+    "sin-mantenimiento": "af05a9fadb77524f",
+    "manos-ajenas": "c58ccc2b2d5a0c53",
+    "lente-no-equipada": "7664342f63b19215",
+    "crisis-de-rechazo": "93cc897eaf693a38",
+    "sin-regimen": "c0e68584fd1143d9",
+    "ojo-compuesto-activo": "430f831d64400c36",
+    "malla-subdermica-activa": "910f951c239cd8bc",
+    "sobremarcha-activa": "03779599a8f00eb6",
+    "bajon-de-sobremarcha": "fb9475bf72e51ce3",
+    "miofibras-activas": "934935bcdc49915a",
+    "ojos-de-la-bestia-activos": "c88342ac17540f34",
+    "mimetismo-activo": "f0ea4ef2deb33bdd",
+    "rostro-maleable-activo": "21101668e7ec4005"
+  },
+  "estados": {
+    "silencio-de-los-heraldos": {
+      "nombre": "Silence of the Heralds",
+      "descripcion": "<p>An Edge roll ended in Despair. The character falls into Despair and the Heralds fall silent: <strong>they can't use any Imbued Edge</strong> until they leave Despair under the normal rules (the Redemption of their Drive).</p><p>Second Sight keeps working: it's passive.</p>"
+    },
+    "artefacto-quemado": {
+      "nombre": "Burnt Artifact",
+      "descripcion": "<p>An Artifact roll ended in Despair and the prototype burned out. <strong>Note in the condition's name which Artifact it is.</strong> It stays useless until a full workshop scene and an Intelligence + Technology or Craft roll (Diff. 3). If the failure happened in the Enlightened's hands, the Storyteller can add 1 Superficial damage.</p>"
+    },
+    "sin-mantenimiento": {
+      "nombre": "Unmaintained Artifacts",
+      "descripcion": "<p>Between stories, each Artifact demands a brief workshop scene. Without it, <strong>all Artifacts operate at −1 die</strong> until they get one.</p>",
+      "bonuses": [
+        {
+          "source": "No maintenance"
+        }
+      ]
+    },
+    "manos-ajenas": {
+      "nombre": "Artifact in Other Hands",
+      "descripcion": "<p>A borrowed or stolen Artifact works, but badly: any user other than the one who built it rolls at <strong>−2 dice</strong>, and Catastrophic Failure happens on <em>any</em> 1 on the Desperation dice, not only on Despair.</p><p>Put it on the actor using someone else's Artifact.</p>",
+      "bonuses": [
+        {
+          "source": "Other hands"
+        }
+      ]
+    },
+    "lente-no-equipada": {
+      "nombre": "Without the Spectral Lens",
+      "descripcion": "<p>The Enlightened doesn't have the device on them (it was taken, it broke, they left it in the workshop). <strong>They're blind to the hidden</strong>: the Spectral Lens doesn't work until they get it back. That's the price of not carrying the gift inside.</p>"
+    },
+    "crisis-de-rechazo": {
+      "nombre": "Rejection Crisis",
+      "descripcion": "<p>A Modification roll ended in Despair and the body rebelled: the Modified takes <strong>1 Aggravated damage</strong> (fever, local necrosis, the suture that splits open) and <strong>that Modification goes inert</strong> until it gets a care scene (Intelligence + Medicine, Diff. 3, their own or someone else's). Note in the condition's name which Modification it is.</p>"
+    },
+    "sin-regimen": {
+      "nombre": "Off the Regimen",
+      "descripcion": "<p>The Modified didn't get or didn't prepare their immunosuppressants between stories. <strong>All Modifications and Grafts operate at −1 die</strong>, and the Storyteller can call for Stamina + Athletics checks against symptoms of rejection.</p>",
+      "bonuses": [
+        {
+          "source": "No regimen"
+        }
+      ]
+    },
+    "ojo-compuesto-activo": {
+      "nombre": "Active Compound Eye",
+      "descripcion": "<p>For the scene: <strong>+2 dice to perception</strong> (reads lips, hears through thin walls, recognizes perfumes). Its own price: <strong>−2 dice to resist sensory attacks</strong>; a flash, a siren, or a nearby scream stuns for one turn (Composure + Athletics, Diff. 2). With the <em>Filter</em> perk, the penalty goes away.</p>",
+      "bonuses": [
+        {
+          "source": "Compound Eye"
+        }
+      ]
+    },
+    "malla-subdermica-activa": {
+      "nombre": "Active Subdermal Mesh",
+      "descripcion": "<p>For the scene: <strong>Armor 2</strong>. Each turn, it converts up to 2 points of incoming damage from Aggravated to Superficial, or from Superficial to nothing. It stacks with a vest (Storyteller permitting). Its own price: dulled pain, <strong>−1 die to fine touch and to Medicine on themselves</strong>; if the mesh converted 4+ points in the scene, 1 Superficial damage when it ends (unless they have <em>Deadened Tissue</em>).</p>",
+      "bonuses": [
+        {
+          "source": "Subdermal Mesh"
+        }
+      ]
+    },
+    "sobremarcha-activa": {
+      "nombre": "Active Overdrive",
+      "descripcion": "<p>For the scene: <strong>acts first every turn</strong> (ties with real Celerity: compare Dexterity) and <strong>+2 dice to Dexterity-based pools</strong>. When the scene ends, apply <em>Overdrive Crash</em> (unless they have <em>Soft Landing</em>).</p>",
+      "bonuses": [
+        {
+          "source": "Overdrive"
+        }
+      ]
+    },
+    "bajon-de-sobremarcha": {
+      "nombre": "Overdrive Crash",
+      "descripcion": "<p>The body burns what it doesn't have. <strong>−1 die to all physical pools</strong> until they rest at least an hour and eat something.</p>",
+      "bonuses": [
+        {
+          "source": "Overdrive Crash"
+        }
+      ]
+    },
+    "miofibras-activas": {
+      "nombre": "Active Myofibers",
+      "descripcion": "<p>For the scene: <strong>+2 dice to all Strength-based pools</strong>, and feats without a roll that a trained human can't pull off (jumping and grabbing onto a balcony, kicking a door off its hinges, carrying a wounded adult at a steady jog). Its own price: each total failure on a Strength roll is 1 Superficial damage to themselves (unless they have <em>Anchors</em>).</p>",
+      "bonuses": [
+        {
+          "source": "Myofibers"
+        }
+      ]
+    },
+    "ojos-de-la-bestia-activos": {
+      "nombre": "Active Eyes of the Beast",
+      "descripcion": "<p>For the scene: <strong>perfect vision in total darkness</strong>, with no penalties. Permanent downside: under any light aimed straight at them, their eyes shine like an animal's (flash photos, headlights, a cop's flashlight). With <em>Inner Eyelid</em>: hides the shine and +2 to resist flashes and gas (−1 to visual perception with the membrane lowered).</p>"
+    },
+    "mimetismo-activo": {
+      "nombre": "Active Dermal Mimicry",
+      "descripcion": "<p>For the scene: <strong>+3 dice to Stealth</strong> while they stay still or move slowly, with skin exposed. Running breaks the effect that turn.</p>",
+      "bonuses": [
+        {
+          "source": "Dermal Mimicry"
+        }
+      ]
+    },
+    "rostro-maleable-activo": {
+      "nombre": "Active Malleable Face",
+      "descripcion": "<p>The features have changed enough to fool witnesses, security cameras, photo comparison, and casual recognition. It doesn't change height, build, voice, or hands. It lasts until reverted (another 10 minutes) or until the next deep sleep. Note in the condition's name which face they're wearing.</p>"
+    }
+  }
+}

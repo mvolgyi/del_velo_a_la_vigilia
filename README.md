@@ -1,15 +1,37 @@
-# Del Velo a la Vigilia
+<p><a href="https://www.paradoxinteractive.com/games/world-of-darkness/community/dark-pack-agreement"><img src="assets/legal/dark-pack-logo.webp" alt="Dark Pack" width="120"></a></p>
 
-Módulo de **Foundry VTT** para **Hunter: The Reckoning 5e** (Cazador: La Venganza) sobre el
-sistema **wod5e**. Empaqueta las reglas caseras de los *tres caminos*, *El Arsenal de la Vigilia*
-y la crónica *Somnia Biotech*, lista para dirigir.
+# Del Velo a la Vigilia · *From Veil to Vigil* (fan, no oficial)
+
+Módulo fan y **no oficial** de **Foundry VTT** para **Hunter: The Reckoning 5e** (Cazador: La
+Venganza) sobre el sistema **wod5e**, publicado bajo el Dark Pack. Empaqueta las reglas caseras de
+los *tres caminos*, *El Arsenal de la Vigilia* y la crónica *Somnia Biotech*, lista para dirigir,
+**en castellano y en inglés**.
+
+> This is not official World of Darkness material.
 
 | | |
 |---|---|
 | Sistema | wod5e ≥ 5.3.0 |
 | Foundry | v14 (verificado en 14.365) |
-| Idioma | español (etiquetas de Facultades también en inglés) |
-| Estado | 0.1.0 — contenido completo (caminos, arsenal, crónica, PNJs, PJs, cinco escenas con mapa) |
+| Idiomas | castellano e inglés: el Narrador elige el de la crónica al importarla |
+| Precio | gratis (ver [Licencias](#licencias)) |
+
+## In English
+
+*From Veil to Vigil* is a free, fan-made, **unofficial** Foundry VTT module for *Hunter: The
+Reckoning 5e* (wod5e system): three house-rule paths for hunters (Imbued Edges, Enlightened
+Artifacts, Modified flesh and Second Generation grafts), *The Vigil's Arsenal* with weapon sets per
+Creed, and the chronicle *Somnia Biotech*, set in Málaga, ready to run: scenes with maps, NPCs,
+hunter templates, room-by-room notes, roll buttons and a Storyteller Panel. Install it with the
+manifest URL below; the first time the Storyteller enters a world, the module offers to import the
+chronicle and asks for its language (English or Spanish). The Storyteller's Guide comes as
+`guia/narrator-guide.html`. To play without Foundry, each release also carries the whole chronicle
+as a printable PDF book, `from-veil-to-vigil.pdf`.
+
+*Portions of the materials are the copyrights and trademarks of Paradox Interactive AB, and are
+used with permission. All rights reserved. For more information please visit
+[worldofdarkness.com](https://www.worldofdarkness.com). This is not official World of Darkness
+material.* It's free and will stay free: donations, if any, buy nothing exclusive or early.
 
 ## Qué trae
 
@@ -28,20 +50,43 @@ y la crónica *Somnia Biotech*, lista para dirigir.
 - **Somnia Biotech.** La crónica completa en journals con botones de tirada y de balizas
   (Fe / Método / Carne), los PNJs como actores, cuatro plantillas de cazador, la Pantalla del
   Narrador y un panel con todo lo que la cronista tiene que llevar.
+- **El libro PDF, para jugar sin Foundry.** Toda la crónica como un libro tamaño carta, en
+  castellano (`del-velo-a-la-vigilia.pdf`) y en inglés (`from-veil-to-vigil.pdf`): se baja aparte,
+  desde cada release.
 
 ## Instalación
 
-Desde Foundry → *Add-on Modules* → *Install Module* → pegar la URL del manifest:
+El módulo **no está en el listado oficial de foundryvtt.com**. La
+[política de IA de Foundry](https://foundryvtt.com/article/ai-policy) pide que el contenido
+preparado de los paquetes del listado y del marketplace oficiales (texto, imágenes, audio) sea
+obra humana, y el arte y la música de este módulo están generados con IA (ver
+[Licencias](#licencias)). La misma política deja publicar por fuera de esos canales, así que se
+instala a mano, pegando la URL del manifiesto:
 
-```
-https://github.com/mvolgyi/del_velo_a_la_vigilia/releases/latest/download/module.json
-```
+1. En la pantalla de configuración de Foundry, pestaña de módulos (*Add-on Modules*), tocá
+   **Instalar módulo** (*Install Module*).
+2. Abajo, en el campo de la URL del manifiesto (*Manifest URL*), pegá
+   `https://github.com/mvolgyi/del_velo_a_la_vigilia/releases/latest/download/module.json`
+   y tocá **Instalar**.
+3. Activalo en un mundo de *wod5e*. La primera vez que entra el Narrador, el módulo ofrece
+   **importar la crónica entera** (escenas, actores, journals, macros y música, con carpetas) y
+   pregunta en qué idioma.
 
-Activar el módulo en el mundo. Al entrar como Narrador, el módulo ofrece **importar la crónica
-entera** (escenas, actores, journals y macros, con carpetas) en un click; también se puede hacer
-después desde el compendio *Somnia Biotech — Importar la crónica* o con la macro del mismo nombre.
-Reimportar actualiza sin duplicar. Los poderes, estados y el Arsenal quedan en sus compendios.
-Después, abrí la macro **Somnia Biotech — Panel del Narrador**.
+Las actualizaciones llegan solas por el mismo manifiesto. También se puede importar después desde el
+compendio *Somnia Biotech — Importar la crónica* (o *Import the chronicle*, en inglés) o con la
+macro del mismo nombre. Reimportar actualiza sin duplicar. Los poderes, estados y el Arsenal quedan
+en sus compendios. Después, abrí la macro **Somnia Biotech — Panel del Narrador**.
+
+### Idiomas
+
+- **Un solo módulo, dos idiomas.** Cada compendio está dos veces: el castellano (`reservas`,
+  `cronica`…) y el inglés (`reservas-en`, `cronica-en`…), en la carpeta de compendios
+  *From Veil to Vigil*.
+- El idioma de la crónica es un ajuste del mundo (*Idioma de la crónica*). Por defecto, el de
+  Foundry de quien la importa. Cambiarlo ofrece reimportar la crónica en el otro idioma: los `_id`
+  son los mismos, así que se actualiza en el lugar, sin duplicar.
+- Botones, menús y mensajes del chat siguen el idioma de Foundry de cada usuario, aparte del de la
+  crónica.
 
 ## Estructura del repositorio
 
@@ -53,7 +98,11 @@ templates/               plantillas Handlebars
 lang/                    es.json (primario), en.json; caminos-*.json se generan
 content/                 FUENTE ÚNICA: caminos.json, estados.json, arsenal.json, pnjs.json,
                          pjs.json, reglas/*.md, cronica/*.md, planos/*.json
-packs-src/               fuente versionable de los compendios (JSON generado, con _key)
+content/en/              la traducción al inglés (overlays con huella; tools/traducir.mjs)
+data/en/                 caminos y arsenal en inglés que el módulo lee en vivo (se generan)
+packs-src/               fuente versionable de los compendios (JSON generado, con _key);
+                         <pack>-en: los mismos en inglés
+assets/legal/            logo del Dark Pack (único logo oficial; procedencia en LEEME.md)
 packs/                   compendios compilados (LevelDB) — GITIGNORED
 assets/mapas/            mapas de las escenas
 tools/                   build: content/ → packs-src/, verificación, planos, release
@@ -65,9 +114,10 @@ docs/                    material fuente (el PDF del libro básico está ignorad
 
 ```bash
 npm install
-npm run contenido     # content/ → packs-src/ (+ module.json customEdges + lang/caminos-*.json)
+npm run contenido     # content/ (+ content/en/) → packs-src/<pack> y packs-src/<pack>-en
 npm run verificar     # _key, _id, assets
-npm run pack          # todo lo anterior + compila los diez packs
+npm run pack          # todo lo anterior + compila los 24 packs (12 por idioma)
+npm run traducir      # content/ → content/en/ con la API de Claude (ver TRADUCCION.md)
 ```
 
 Cambiar `module.json` exige reiniciar el servidor de Foundry; cambiar JS/CSS/plantillas, F5.
@@ -144,7 +194,7 @@ npm run contenido                      # las fichas toman retrato y token si exi
 
 Una página local con toda la crónica: visión general, los cuatro cazadores, los PNJs con sus
 diálogos, los actos escena por escena, las escenas sala por sala, Málaga con sus manzanas y
-lugares, la pantalla y las reglas caseras. Se abre con doble clic en `guia/index.html`, sin
+lugares, la pantalla y las reglas caseras. Se abre con doble clic en `guia/index.html` (en inglés, `guia/narrator-guide.html`; cada una enlaza a la otra), sin
 internet y sin nada al lado: es un solo archivo con el CSS, el JS, las fuentes y las imágenes
 embebidas (un navegador Flatpak abre el archivo por el portal y no ve la carpeta), y guarda el
 seguimiento de la partida (escenas hechas, Desesperación, Peligro, balizas, notas) en el
@@ -152,14 +202,55 @@ navegador, con exportación a un archivo. Va dentro del zip de la release.
 
 ```bash
 node tools/generar-arte.mjs --estilo credo   # fotos de los cinco Credos → assets/credos-crudo/
-npm run duotono                              # retratos, mapas y Credos en naranja → assets/guia/
-npm run guia                                 # content/ → guia/index.html
+npm run duotono                              # retratos, mapas y Credos en cian clínico → assets/guia/
+npm run guia                                 # content/ (+ content/en/) → guia/index.html y guia/narrator-guide.html
 ```
 
-Toda la guía sigue el patrón de la web de World of Darkness: fondo negro y bandas de mitad texto y
-mitad foto tratada en naranja y negro (`npm run duotono`: retratos, mapas, portada y Credos) con el
-nombre encima en mayúsculas gigantes. Cada Credo lleva el arquetipo de la crónica que lo encarna;
-cada PNJ, cada acto y cada escena abren con su banda.
+La guía tiene estilo propio, el expediente de Somnia Biotech y el corcho de Elías: fotos en tintas
+frías con el rojo vivo conservado y grano, como una cámara de seguridad, con la misma paleta que
+*El Expediente Ward* (`npm run duotono`: retratos, mapas, portada y Credos), bandas asimétricas con el texto en una ficha clavada sobre la foto y unida por un hilo rojo,
+el nombre como etiqueta de expediente, títulos en Fraunces y etiquetas en IBM Plex Mono. Está
+pensado para no parecerse al naranja, la tipografía condensada y las bandas mitad y mitad de
+*Cazador 5ª* y de la web de World of Darkness: ese estilo es de Paradox. Cada Credo lleva el
+arquetipo de la crónica que lo encarna; cada PNJ, cada acto y cada escena abren con su banda.
+
+### El libro PDF (`libro/`)
+
+Toda la crónica como un libro para jugarla en la mesa, sin Foundry (hacen falta el básico de
+*Cazador: La Venganza*, dados y la hoja de seguimiento del apéndice): tamaño carta, en castellano
+(`libro/del-velo-a-la-vigilia.pdf`) y en inglés (`libro/from-veil-to-vigil.pdf`). Es hermano del
+libro de *El Expediente Ward*: la misma maqueta y la misma paleta, para que los dos se vean de la
+misma serie. Introducción; los cazadores (los cinco Credos y los cuatro arquetipos, cada uno con
+su hoja jugable y su expediente a la vuelta); la crónica acto por acto; dramatis personae; las
+siete escenas sala por sala, con el mapa y un pin por sala con el mismo código que en Foundry
+(A1, B7…); Málaga manzana por manzana, los lugares y los vehículos; las reglas caseras; y el
+apéndice con la pantalla del Narrador y la hoja de seguimiento (Desesperación, Peligro, balizas y
+escenas) para imprimir. Cada capítulo abre con una página oscura a sangre y sigue a dos columnas
+con cabecera y folio; Source Serif 4 en el texto, Amiri en los títulos, IBM Plex en las etiquetas
+(`libro/fonts/`, OFL).
+
+`tools/construir-libro.mjs` lee lo mismo que la guía (content/ y content/en/), arma un HTML con
+`libro/libro.css` y lo imprime con Chromium en dos pasadas: la primera averigua la página de cada
+entrada del índice y la segunda escribe los números y saca el PDF con marcadores y enlaces. Lo que
+en el módulo sólo sirve en Foundry (tokens, el HUD, las secciones «Implementación en Foundry» de
+las reglas) se ajusta al armar el libro, sin tocar `content/` (lista `MESA` en el constructor; el
+build avisa si un reemplazo ya no encuentra su texto o si queda texto que habla de Foundry).
+
+El arte del libro se genera en local con ComfyUI, como el del libro de *El Expediente Ward*: la
+portada, las aperturas y las láminas en vertical (Z-Image Turbo y SeedVR2, Apache 2.0), y una
+lámina pintada y simbólica por cada uno de los 34 poderes de las reglas caseras (Bordes, Artefactos,
+Modificaciones e Injertos; Z-Image Turbo), que el libro pone bajo el título de cada poder, con los prompts y las semillas
+elegidas en `tools/arte.libro.json` y la procedencia en `assets/PROCEDENCIA.json`. Lo crudo queda
+en `assets/libro-crudo/` y `npm run duotono` lo pasa a la paleta de la guía en `assets/libro/`.
+Ninguna de las dos carpetas va en el zip del módulo, y los PDF no se commitean: la release los
+arma y los sube aparte.
+
+```bash
+node tools/arte-libro.mjs --candidatas   # tres candidatas por imagen → cache/libro-candidatas/, para elegir
+node tools/arte-libro.mjs                # la semilla elegida, escalada → assets/libro-crudo/, y el duotono
+npm run libro                            # libro/del-velo-a-la-vigilia.pdf y libro/from-veil-to-vigil.pdf
+node tools/construir-libro.mjs --idioma en --html   # sólo el HTML (cache/libro/), para depurar
+```
 
 ### Visión, linterna y Lente Espectral
 
@@ -233,7 +324,37 @@ persecución en el journal *Vehículos y persecuciones*.
 - El **+1 de Peligro** por usar un poder ante testigos queda anotado para el fin de sesión; una
   setting lo sube a la Célula automáticamente si se prefiere.
 
-## Licencia
+## Licencias
 
-El código y el material propio van bajo la licencia del repositorio. *Hunter: The Reckoning* y
-*World of Darkness* son marcas de Paradox Interactive; el libro básico no se incluye.
+- **Contenido de World of Darkness.** Material fan y no oficial de World of Darkness, publicado
+  bajo el [Dark Pack](https://www.paradoxinteractive.com/games/world-of-darkness/community/dark-pack-agreement).
+
+  > Portions of the materials are the copyrights and trademarks of Paradox Interactive AB,
+  > and are used with permission. All rights reserved. For more information please visit
+  > [worldofdarkness.com](https://www.worldofdarkness.com).
+  >
+  > This is not official World of Darkness material.
+
+- **Gratis, con donaciones aparte.** No se vende. Si se aceptan donaciones (Patreon u otro
+  servicio), son por el tiempo y el trabajo: no compran nada exclusivo ni adelantado, y todo el
+  contenido es el mismo para todos. El logo del Dark Pack y el aviso van también en la página de
+  donaciones.
+- **Reglas.** Las reglas de los tres caminos, el Arsenal y la crónica son material propio. El libro
+  básico de *Cazador: La Venganza* (edición en castellano de Nosolorol) no se incluye ni se
+  reproduce: hace falta para jugar. `docs/*.pdf` está fuera del repositorio.
+- **Arte y música generados con IA.** Todo el arte (mapas, retratos, tokens, tiles, fotos de los
+  Credos, portada) es original y está **generado con IA** con el modelo de imágenes de Gemini
+  (`tools/arte.config.json`), salvo la portada, las aperturas y las láminas del libro PDF, que se
+  generan en local con Z-Image Turbo y SeedVR2 (Apache 2.0; `tools/arte.libro.json`), igual que las
+imágenes de los poderes de las reglas caseras; la música y los ambientes, con Lyria 3 (`tools/generar-musica.mjs`; las dos pistas propias,
+  «The Weight of Grace» y «Sitis Sacra», las hizo el autor con Lyria en Google Flow).
+  No contiene arte oficial de Paradox ni de White Wolf.
+- **Logo del Dark Pack.** El único logo oficial es el del Dark Pack
+  (`assets/legal/dark-pack-logo.webp`), que se muestra como lo pide el acuerdo; procedencia en
+  `assets/legal/LEEME.md`.
+- **Mapas de calle.** Málaga y sus manzanas usan datos de
+  [OpenStreetMap](https://www.openstreetmap.org/copyright) (© colaboradores de OpenStreetMap,
+  ODbL).
+- **Traducción al inglés.** Hecha con la API de Claude a partir del castellano, que es la fuente
+  (ver `TRADUCCION.md`).
+- **Código.** MIT (`LICENSE`): `src/`, `tools/`, `templates/`.

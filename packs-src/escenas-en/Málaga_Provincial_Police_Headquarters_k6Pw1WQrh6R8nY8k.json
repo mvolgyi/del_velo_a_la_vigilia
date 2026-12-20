@@ -1,0 +1,1272 @@
+{
+  "_id": "k6Pw1WQrh6R8nY8k",
+  "_key": "!scenes!k6Pw1WQrh6R8nY8k",
+  "name": "Málaga · Provincial Police Headquarters",
+  "folder": "3juiA14H0J18xQ4h",
+  "navigation": false,
+  "navOrder": 280,
+  "width": 4000,
+  "height": 3000,
+  "padding": 0,
+  "playlist": "snnFlU2hqHvbR946",
+  "playlistSound": "GeY9WCAZLLoqZjD0",
+  "grid": {
+    "type": 1,
+    "size": 50,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.8,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "levels": [
+    {
+      "_id": "9BSUPpQY7U4bPr9l",
+      "name": "Street",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/del-velo-a-la-vigilia/assets/mapas/sectores/comisaria.webp",
+        "color": "#0b0d10"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!k6Pw1WQrh6R8nY8k.9BSUPpQY7U4bPr9l"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "bvSoota972iG2DcT",
+      "c": [
+        52,
+        3000,
+        0,
+        2743
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.bvSoota972iG2DcT"
+    },
+    {
+      "_id": "ZtfdVfecEmu9DAB6",
+      "c": [
+        0,
+        1481,
+        225,
+        1434
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.ZtfdVfecEmu9DAB6"
+    },
+    {
+      "_id": "Vi7BKWkuXyEhPbDk",
+      "c": [
+        225,
+        1434,
+        323,
+        1414
+      ],
+      "door": 1,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.Vi7BKWkuXyEhPbDk"
+    },
+    {
+      "_id": "sBV18rxHItqMAvXv",
+      "c": [
+        323,
+        1414,
+        506,
+        1376
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.sBV18rxHItqMAvXv"
+    },
+    {
+      "_id": "p3aJAaZxfUITb1DT",
+      "c": [
+        506,
+        1376,
+        684,
+        2246
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.p3aJAaZxfUITb1DT"
+    },
+    {
+      "_id": "jEDfhkhlabdyhN8T",
+      "c": [
+        684,
+        2246,
+        806,
+        2219
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.jEDfhkhlabdyhN8T"
+    },
+    {
+      "_id": "f84oHegxekp3uJJY",
+      "c": [
+        806,
+        2219,
+        723,
+        1755
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.f84oHegxekp3uJJY"
+    },
+    {
+      "_id": "GfdekFoHzxUB8zu1",
+      "c": [
+        723,
+        1755,
+        1745,
+        2419
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.GfdekFoHzxUB8zu1"
+    },
+    {
+      "_id": "lqVYoeCepivRFKDi",
+      "c": [
+        1745,
+        2419,
+        1799,
+        2717
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.lqVYoeCepivRFKDi"
+    },
+    {
+      "_id": "4O06rPyIA4lDZbzi",
+      "c": [
+        1799,
+        2717,
+        1883,
+        2774
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.4O06rPyIA4lDZbzi"
+    },
+    {
+      "_id": "Udk5a3jF10yks0jO",
+      "c": [
+        1883,
+        2774,
+        1910,
+        2752
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.Udk5a3jF10yks0jO"
+    },
+    {
+      "_id": "afz0Xfwi1cECoyrr",
+      "c": [
+        1910,
+        2752,
+        1942,
+        2738
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.afz0Xfwi1cECoyrr"
+    },
+    {
+      "_id": "nQeU9dx8AGA2ykj1",
+      "c": [
+        1942,
+        2738,
+        1977,
+        2734
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.nQeU9dx8AGA2ykj1"
+    },
+    {
+      "_id": "A4gJtOnwwxSfxGam",
+      "c": [
+        1977,
+        2734,
+        2011,
+        2740
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.A4gJtOnwwxSfxGam"
+    },
+    {
+      "_id": "P2ffLNeklYGhZZCe",
+      "c": [
+        2011,
+        2740,
+        2046,
+        2758
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.P2ffLNeklYGhZZCe"
+    },
+    {
+      "_id": "dDdU4cVDHXW6O2Z6",
+      "c": [
+        2046,
+        2758,
+        2068,
+        2779
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.dDdU4cVDHXW6O2Z6"
+    },
+    {
+      "_id": "K3QCZwNXYPZASQxH",
+      "c": [
+        2068,
+        2779,
+        2086,
+        2810
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.K3QCZwNXYPZASQxH"
+    },
+    {
+      "_id": "WGv95aYJ84OVWioo",
+      "c": [
+        2086,
+        2810,
+        2095,
+        2844
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.WGv95aYJ84OVWioo"
+    },
+    {
+      "_id": "5hE0t7KMMv6Wwxy9",
+      "c": [
+        2095,
+        2844,
+        2094,
+        2879
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.5hE0t7KMMv6Wwxy9"
+    },
+    {
+      "_id": "ohJfxx7tSeTviZ6n",
+      "c": [
+        2094,
+        2879,
+        2088,
+        2899
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.ohJfxx7tSeTviZ6n"
+    },
+    {
+      "_id": "ld6VpiSRM7eofOVF",
+      "c": [
+        2088,
+        2899,
+        2186,
+        2974
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.ld6VpiSRM7eofOVF"
+    },
+    {
+      "_id": "aZDUdpWRKceAXMLb",
+      "c": [
+        2186,
+        2974,
+        2465,
+        2909
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.aZDUdpWRKceAXMLb"
+    },
+    {
+      "_id": "wvgNlkSDthZkw5UP",
+      "c": [
+        2465,
+        2909,
+        2600,
+        3000
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.wvgNlkSDthZkw5UP"
+    },
+    {
+      "_id": "PSMY5Yo7cXw78kCx",
+      "c": [
+        1158,
+        3000,
+        932,
+        2851
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.PSMY5Yo7cXw78kCx"
+    },
+    {
+      "_id": "qHSRblrFErn7CL5T",
+      "c": [
+        932,
+        2851,
+        816,
+        2874
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.qHSRblrFErn7CL5T"
+    },
+    {
+      "_id": "DS94WC3FjhD9lL9N",
+      "c": [
+        816,
+        2874,
+        841,
+        3000
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.DS94WC3FjhD9lL9N"
+    },
+    {
+      "_id": "DQR38I9J7qUr0cE9",
+      "c": [
+        180,
+        2093,
+        356,
+        2047
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.DQR38I9J7qUr0cE9"
+    },
+    {
+      "_id": "wZOwt2EeXPcunOYk",
+      "c": [
+        356,
+        2047,
+        322,
+        1884
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.wZOwt2EeXPcunOYk"
+    },
+    {
+      "_id": "hAUQSFUlE2V31yOb",
+      "c": [
+        322,
+        1884,
+        145,
+        1922
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.hAUQSFUlE2V31yOb"
+    },
+    {
+      "_id": "ZystYWf6DirKNWQ8",
+      "c": [
+        145,
+        1922,
+        180,
+        2093
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!k6Pw1WQrh6R8nY8k.ZystYWf6DirKNWQ8"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "99AwqjmkI6BvUsrX",
+      "x": 1286,
+      "y": 1890,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!k6Pw1WQrh6R8nY8k.99AwqjmkI6BvUsrX"
+    },
+    {
+      "_id": "tCVdA6SufTQixzXs",
+      "x": 394,
+      "y": -170,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!k6Pw1WQrh6R8nY8k.tCVdA6SufTQixzXs"
+    },
+    {
+      "_id": "4GOkIUILbV0zIyuA",
+      "x": 3294,
+      "y": 610,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!k6Pw1WQrh6R8nY8k.4GOkIUILbV0zIyuA"
+    },
+    {
+      "_id": "dT9ugUk85fGpcbeL",
+      "x": -2060,
+      "y": 1166,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!k6Pw1WQrh6R8nY8k.dT9ugUk85fGpcbeL"
+    },
+    {
+      "_id": "PQHFTykrORdVoxHu",
+      "x": 3963,
+      "y": 2724,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!k6Pw1WQrh6R8nY8k.PQHFTykrORdVoxHu"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "aY2bJelu6AYU7cIm",
+      "name": "Back to the city (north)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "comisaria",
+          "region": "borde-n"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "SL99PwEBQwlK9vag",
+          "name": "Back to the city (north)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.9lvK6VtprFpxaQVg"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!k6Pw1WQrh6R8nY8k.aY2bJelu6AYU7cIm.SL99PwEBQwlK9vag"
+        }
+      ],
+      "_key": "!scenes.regions!k6Pw1WQrh6R8nY8k.aY2bJelu6AYU7cIm"
+    },
+    {
+      "_id": "PMaYYhB2mK0VM90c",
+      "name": "Back to the city (south)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 2850,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "comisaria",
+          "region": "borde-s"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "HqUF32K2oYxK4vR9",
+          "name": "Back to the city (south)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.9lvK6VtprFpxaQVg"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!k6Pw1WQrh6R8nY8k.PMaYYhB2mK0VM90c.HqUF32K2oYxK4vR9"
+        }
+      ],
+      "_key": "!scenes.regions!k6Pw1WQrh6R8nY8k.PMaYYhB2mK0VM90c"
+    },
+    {
+      "_id": "0NoSeurZ7fLVhvcC",
+      "name": "Back to the city (west)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "comisaria",
+          "region": "borde-o"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "0RlBJHmxFjmKBtNT",
+          "name": "Back to the city (west)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.9lvK6VtprFpxaQVg"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!k6Pw1WQrh6R8nY8k.0NoSeurZ7fLVhvcC.0RlBJHmxFjmKBtNT"
+        }
+      ],
+      "_key": "!scenes.regions!k6Pw1WQrh6R8nY8k.0NoSeurZ7fLVhvcC"
+    },
+    {
+      "_id": "0t2xd5DzvTmNpID1",
+      "name": "Back to the city (east)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3850,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "comisaria",
+          "region": "borde-e"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "G6GZOkhVqLXiJRZ5",
+          "name": "Back to the city (east)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.9lvK6VtprFpxaQVg"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!k6Pw1WQrh6R8nY8k.0t2xd5DzvTmNpID1.G6GZOkhVqLXiJRZ5"
+        }
+      ],
+      "_key": "!scenes.regions!k6Pw1WQrh6R8nY8k.0t2xd5DzvTmNpID1"
+    },
+    {
+      "_id": "XsZD1yJt8BmRb6bA",
+      "name": "Arrival from the city",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1448,
+          "y": 175,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "comisaria",
+          "region": "llegada"
+        }
+      },
+      "behaviors": [],
+      "_key": "!scenes.regions!k6Pw1WQrh6R8nY8k.XsZD1yJt8BmRb6bA"
+    },
+    {
+      "_id": "Vo1EQbtV4xZ7a1ID",
+      "name": "Main entrance → comisaria-interior",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 211,
+          "y": 1310,
+          "width": 100,
+          "height": 100,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "comisaria",
+          "region": "entrada-1"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "M6gay4oNQXxyt53b",
+          "name": "Main entrance → comisaria-interior",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.ccaOm1J8qOHv41s8.Region.n0vkx10I5gi4Iak6"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!k6Pw1WQrh6R8nY8k.Vo1EQbtV4xZ7a1ID.M6gay4oNQXxyt53b"
+        }
+      ],
+      "_key": "!scenes.regions!k6Pw1WQrh6R8nY8k.Vo1EQbtV4xZ7a1ID"
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "eqlMhgHc8diDclrJ",
+      "name": "Policía Nacional Officer",
+      "displayName": 30,
+      "actorId": "5jOJByFngAr8czI6",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/agente-policia.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 150,
+      "y": 1550,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "9BSUPpQY7U4bPr9l",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "comisaria",
+          "pnj": "agente-policia"
+        }
+      },
+      "_key": "!scenes.tokens!k6Pw1WQrh6R8nY8k.eqlMhgHc8diDclrJ"
+    },
+    {
+      "_id": "hd0bSWTYmVPvqgRR",
+      "name": "Sub-Inspector Gálvez",
+      "displayName": 30,
+      "actorId": "McivGNzuW5ztXdJP",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/galvez.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 250,
+      "y": 1550,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "9BSUPpQY7U4bPr9l",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": true,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "comisaria",
+          "pnj": "galvez"
+        }
+      },
+      "_key": "!scenes.tokens!k6Pw1WQrh6R8nY8k.hd0bSWTYmVPvqgRR"
+    },
+    {
+      "_id": "9TeyjYps65yUZTkY",
+      "name": "Policía Nacional Patrol Car",
+      "displayName": 30,
+      "actorId": "KaOECUY6OQaHijZX",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/patrulla-policia.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1682,
+      "y": 176,
+      "width": 2,
+      "height": 4,
+      "elevation": 0,
+      "level": "9BSUPpQY7U4bPr9l",
+      "rotation": 256,
+      "alpha": 1,
+      "lockRotation": false,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "comisaria",
+          "vehiculo": "patrulla-policia",
+          "nombreBase": "Policía Nacional Patrol Car",
+          "pasajeros": []
+        }
+      },
+      "_key": "!scenes.tokens!k6Pw1WQrh6R8nY8k.9TeyjYps65yUZTkY"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "DA8TPEcNEQPq3bBG",
+      "entryId": "hoj1rJUeaTvA06gq",
+      "pageId": "oQvR6sxtYiC9FxMT",
+      "x": 2000,
+      "y": 120,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Provincial Police Headquarters",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "comisaria"
+        }
+      },
+      "_key": "!scenes.notes!k6Pw1WQrh6R8nY8k.DA8TPEcNEQPq3bBG"
+    },
+    {
+      "_id": "VVMLWETaR3kZORQB",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "10x4h3vmAfug0Ufl",
+      "x": 274,
+      "y": 1424,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/padlock.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Provincial Police Headquarters (Policía Nacional)",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "comisaria",
+          "poi": "comisaria-provincial"
+        }
+      },
+      "_key": "!scenes.notes!k6Pw1WQrh6R8nY8k.VVMLWETaR3kZORQB"
+    }
+  ],
+  "sounds": [],
+  "tiles": [],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "sector:comisaria",
+      "sector": "comisaria",
+      "nota": "The Plaza de Manuel Azaña: the police station's facade behind its garden of fanned-out paths, and the traffic circle. The main door leads inside (lobby, holding cells, interrogation rooms). OpenStreetMap data (© OpenStreetMap contributors, ODbL).",
+      "provisional": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

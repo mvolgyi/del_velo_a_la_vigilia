@@ -1,0 +1,261 @@
+{
+  "_id": "snnFlU2hqHvbR946",
+  "_key": "!playlists!snnFlU2hqHvbR946",
+  "name": "Málaga — The Blocks",
+  "description": "",
+  "sounds": [
+    {
+      "_id": "Cd7odUKh0ToAi6JV",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.Cd7odUKh0ToAi6JV",
+      "name": "Málaga · Carretería, Somnia's Facade",
+      "description": "Ambience for scene sector:somnia-carreteria",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-somnia-carreteria.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 0,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-somnia-carreteria",
+          "escena": "sector:somnia-carreteria"
+        }
+      }
+    },
+    {
+      "_id": "jz6as9nXzCw6eRCh",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.jz6as9nXzCw6eRCh",
+      "name": "Málaga · Gaona, the Deconsecrated Convent",
+      "description": "Ambience for scene sector:convento-gaona",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-convento-gaona.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 1000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-convento-gaona",
+          "escena": "sector:convento-gaona"
+        }
+      }
+    },
+    {
+      "_id": "kUnoWvn2x4YQNevp",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.kUnoWvn2x4YQNevp",
+      "name": "Málaga · Huelin, the Plaza and Elías's Doorway",
+      "description": "Ambience for scene sector:huelin-plaza",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-huelin-plaza.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 2000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-huelin-plaza",
+          "escena": "sector:huelin-plaza"
+        }
+      }
+    },
+    {
+      "_id": "6zsvJhthX6POqrYl",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.6zsvJhthX6POqrYl",
+      "name": "Málaga · Huelin, the Cell's Garage",
+      "description": "Ambience for scene sector:huelin-garaje",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-huelin-garaje.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 3000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-huelin-garaje",
+          "escena": "sector:huelin-garaje"
+        }
+      }
+    },
+    {
+      "_id": "SabfcP7Y04b8Lzcr",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.SabfcP7Y04b8Lzcr",
+      "name": "Málaga · Martiricos, the Satellite Lab",
+      "description": "Ambience for scene sector:martiricos-laboratorio",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-martiricos-laboratorio.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 4000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-martiricos-laboratorio",
+          "escena": "sector:martiricos-laboratorio"
+        }
+      }
+    },
+    {
+      "_id": "FF022xF8wznFgSm4",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.FF022xF8wznFgSm4",
+      "name": "Málaga · El Perchel, the Station and the Hostal",
+      "description": "Ambience for scene sector:perchel-estacion",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-perchel-estacion.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 5000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-perchel-estacion",
+          "escena": "sector:perchel-estacion"
+        }
+      }
+    },
+    {
+      "_id": "EPFOsEqgJv50zHw9",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.EPFOsEqgJv50zHw9",
+      "name": "Málaga · La Alameda, the All-Night Pharmacy",
+      "description": "Ambience for scene sector:alameda-farmacia",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-alameda-farmacia.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 6000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-alameda-farmacia",
+          "escena": "sector:alameda-farmacia"
+        }
+      }
+    },
+    {
+      "_id": "GeY9WCAZLLoqZjD0",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.GeY9WCAZLLoqZjD0",
+      "name": "Málaga · Provincial Police Headquarters",
+      "description": "Ambience for scene sector:comisaria",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-comisaria.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 7000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-comisaria",
+          "escena": "sector:comisaria"
+        }
+      }
+    },
+    {
+      "_id": "wiFB4kionQIzkwpX",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.wiFB4kionQIzkwpX",
+      "name": "Málaga · The Port, Muelle Uno",
+      "description": "Ambience for scene sector:muelle-uno",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-muelle-uno.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 8000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-muelle-uno",
+          "escena": "sector:muelle-uno"
+        }
+      }
+    },
+    {
+      "_id": "SsCrreUVJhcsrJyT",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.SsCrreUVJhcsrJyT",
+      "name": "Málaga · La Malagueta at Night",
+      "description": "Ambience for scene sector:malagueta",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-malagueta.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 9000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-malagueta",
+          "escena": "sector:malagueta"
+        }
+      }
+    },
+    {
+      "_id": "MGtpmRZ5ynHU1FOu",
+      "_key": "!playlists.sounds!snnFlU2hqHvbR946.MGtpmRZ5ynHU1FOu",
+      "name": "Málaga · The English Cemetery",
+      "description": "Ambience for scene sector:cementerio-ingles",
+      "path": "modules/del-velo-a-la-vigilia/assets/music/manzana-cementerio-ingles.mp3",
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "repeat": true,
+      "volume": 0.35,
+      "fade": 2000,
+      "sort": 10000,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pista",
+          "pista": "manzana-cementerio-ingles",
+          "escena": "sector:cementerio-ingles"
+        }
+      }
+    }
+  ],
+  "channel": "music",
+  "mode": -1,
+  "playing": false,
+  "fade": 2000,
+  "folder": null,
+  "sorting": "m",
+  "seed": 0,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "playlist",
+      "lista": "manzanas"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

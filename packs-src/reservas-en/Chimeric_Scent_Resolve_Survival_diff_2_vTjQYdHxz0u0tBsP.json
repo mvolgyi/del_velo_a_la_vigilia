@@ -1,0 +1,46 @@
+{
+  "_id": "vTjQYdHxz0u0tBsP",
+  "_key": "!items!vTjQYdHxz0u0tBsP",
+  "name": "Chimeric Scent — Resolve + Survival (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 800,
+  "system": {
+    "description": "<p><em>≈ Pinpoint</em></p>\n<p>An olfactory epithelium rebuilt with tissue from a nocturnal tracker. The whole world is a map of smells, and supernatural creatures reek of what they are.</p>\n<p><strong>System.</strong></p><p>Requires having smelled the creature before or having a sample of it (blood, tissue, saturated clothing). Resolve + Survival (Diff. 2) while demanding the flesh. Success: general direction and a sense of distance. Critical: the specific trail, street by street, for as long as it's followed. Failure: the scent is lost among others and can't be tried again until the next scene. The trail degrades at dawn, or sooner if the creature crosses running water, leaves the city, or dies.</p>\n<p><em>Activation — Demand the Flesh: add the Cell's Desperation dice to the roll.</em></p><p><em>On a failure it can't be retried until the next scene.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-olfato-quimerico",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.survival"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-olfato-quimerico",
+      "camino": "modificado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "_id": "5jOJByFngAr8czI6",
+  "_key": "!actors!5jOJByFngAr8czI6",
+  "name": "Policía Nacional Officer",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/retratos/agente-policia.webp",
+  "folder": "cQiS68CRfa7a3enP",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Policía Nacional Officer",
+    "actorLink": false,
+    "disposition": 0,
+    "lockRotation": true,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/agente-policia.webp"
+    }
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Uniformed officer from the Provincial Police Headquarters"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 4
+      },
+      "social": {
+        "value": 3
+      },
+      "mental": {
+        "value": 3
+      }
+    },
+    "exceptionaldicepools": {
+      "firearms": {
+        "value": 5,
+        "active": true
+      },
+      "brawl": {
+        "value": 5,
+        "active": true
+      },
+      "awareness": {
+        "value": 5,
+        "active": true
+      },
+      "athletics": {
+        "value": 4,
+        "active": true
+      },
+      "intimidation": {
+        "value": 4,
+        "active": true
+      }
+    },
+    "health": {
+      "max": 5,
+      "value": 5,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 4,
+      "value": 4,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 2,
+      "strongest": 3
+    },
+    "description": "<p>Night-shift cop: access control, front desk, booking detainees, or the duty room. Does the job and knows nothing about Somnia.</p>",
+    "biography": "<h3>Weaknesses</h3><ul><li>Mortal.</li><li>Not an enemy: fighting them turns the cell into fugitives (+1 Danger and a warrant out).</li></ul>",
+    "privatenotes": "<p>Use them for any officer at the police station or in a patrol car. Armed with a service pistol, a baton, and handcuffs.</p><p><em>Numbers:</em> suggested, trained mortals.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "pnj",
+      "pnj": "agente-policia"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

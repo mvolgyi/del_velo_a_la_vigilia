@@ -1,0 +1,37 @@
+{
+  "_id": "w64F8vKYsPxqcZiH",
+  "_key": "!items!w64F8vKYsPxqcZiH",
+  "name": "Silence of the Heralds",
+  "type": "condition",
+  "img": "icons/svg/silenced.svg",
+  "folder": "TIhnWbTQT97A8kPt",
+  "sort": 0,
+  "system": {
+    "description": "<p>An Edge roll ended in Despair. The character falls into Despair and the Heralds fall silent: <strong>they can't use any Imbued Edge</strong> until they leave Despair under the normal rules (the Redemption of their Drive).</p><p>Second Sight keeps working: it's passive.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "silencio-de-los-heraldos",
+      "camino": "imbuido"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

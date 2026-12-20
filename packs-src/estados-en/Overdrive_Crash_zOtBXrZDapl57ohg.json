@@ -1,0 +1,51 @@
+{
+  "_id": "zOtBXrZDapl57ohg",
+  "_key": "!items!zOtBXrZDapl57ohg",
+  "name": "Overdrive Crash",
+  "type": "condition",
+  "img": "icons/svg/falling.svg",
+  "folder": "6usSnsq06I0UhvAh",
+  "sort": 0,
+  "system": {
+    "description": "<p>The body burns what it doesn't have. <strong>−1 die to all physical pools</strong> until they rest at least an hour and eat something.</p>",
+    "macroid": "",
+    "bonuses": [
+      {
+        "source": "Overdrive Crash",
+        "value": "-1",
+        "paths": [
+          "physical"
+        ],
+        "displayWhenInactive": false,
+        "activeWhen": {
+          "check": "always",
+          "path": "",
+          "value": ""
+        }
+      }
+    ],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "bajon-de-sobremarcha",
+      "camino": "gen2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

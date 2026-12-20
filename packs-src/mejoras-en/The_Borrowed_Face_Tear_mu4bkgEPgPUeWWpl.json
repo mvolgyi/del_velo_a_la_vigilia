@@ -1,0 +1,39 @@
+{
+  "_id": "mu4bkgEPgPUeWWpl",
+  "_key": "!items!mu4bkgEPgPUeWWpl",
+  "name": "The Borrowed Face (Tear)",
+  "type": "perk",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "Gnr35UcteA2NXjXj",
+  "sort": 0,
+  "system": {
+    "description": "<p><em>Perk of Malleable Face.</em></p><p>By Tearing, they can copy a specific face they've observed up close for at least one scene. It fools the original's casual acquaintances (the doorman, a coworker); never family, partners, or close associates, and the voice is still their own.</p><p><em>Tear: besides adding the Desperation dice, lower the Cell's Desperation by 1.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-rostro-maleable",
+    "selected": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "mejora",
+      "poder": "dvv-gen2-rostro-maleable",
+      "camino": "gen2",
+      "mejora": "el-rostro-prestado",
+      "gasto": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

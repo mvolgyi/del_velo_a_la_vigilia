@@ -1,0 +1,37 @@
+{
+  "_id": "gXhkegEw7RPmzzCV",
+  "_key": "!items!gXhkegEw7RPmzzCV",
+  "name": "Burnt Artifact",
+  "type": "condition",
+  "img": "icons/svg/explosion.svg",
+  "folder": "Rpd9Fzl1M6xNxgEu",
+  "sort": 0,
+  "system": {
+    "description": "<p>An Artifact roll ended in Despair and the prototype burned out. <strong>Note in the condition's name which Artifact it is.</strong> It stays useless until a full workshop scene and an Intelligence + Technology or Craft roll (Diff. 3). If the failure happened in the Enlightened's hands, the Storyteller can add 1 Superficial damage.</p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "artefacto-quemado",
+      "camino": "iluminado"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

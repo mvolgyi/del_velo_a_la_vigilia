@@ -1,0 +1,75 @@
+{
+  "veredicto": "B mejor",
+  "fuerza_total": 6,
+  "sesgo_izquierda": 0.5,
+  "votos": [
+    {
+      "orden": "orden-1",
+      "juez": "par-j1.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Un DM llevaría Y: reglas centralizadas, horario en tabla, más salidas y consecuencias por sala, mejor detalle de horror, y un clímax opcional. Sus riesgos (datos nuevos de Encarna, intro largo) son menores frente al ganancia de jugabilidad.",
+      "criterios": {
+        "mesa": [
+          "B",
+          3
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "B",
+          1
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          2
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    },
+    {
+      "orden": "orden-2",
+      "juez": "par-j2.json",
+      "gana": "B",
+      "fuerza": 3,
+      "motivo": "Y es una versión recortada: más ágil de leer pero borra contenido que el brief pide (tocar las Tres Puertas por lo que elige la mesa, reloj de la Vigilia con la noche de la transferencia, salidas previstas ante Salas atrapada, Rafa reducido, horario en tabla). Un DM llevaría X a la mesa; Y sería un buen esqueleto de referencia rápida pero deja demasiado para improvisar.",
+      "criterios": {
+        "mesa": [
+          "B",
+          2
+        ],
+        "agencia": [
+          "B",
+          3
+        ],
+        "voz": [
+          "igual",
+          0
+        ],
+        "tono": [
+          "B",
+          2
+        ],
+        "ritmo": [
+          "B",
+          2
+        ],
+        "coherencia": [
+          "B",
+          2
+        ]
+      }
+    }
+  ],
+  "A": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo1-2026-12-20/LAB",
+  "B": "/var/home/mvolgyi/Git/WoD/del_velo_a_la_vigilia/revision/juez-texto/arreglo2-2026-12-20/LAB"
+}

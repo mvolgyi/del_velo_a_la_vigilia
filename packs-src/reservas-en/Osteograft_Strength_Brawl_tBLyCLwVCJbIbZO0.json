@@ -1,0 +1,46 @@
+{
+  "_id": "tBLyCLwVCJbIbZO0",
+  "_key": "!items!tBLyCLwVCJbIbZO0",
+  "name": "Osteograft — Strength + Brawl",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 100,
+  "system": {
+    "description": "<p><em>≈ Cleave</em></p>\n<p>Spurs of dense bone and biological ceramic under the forearms, treated with the same compounds as the Enlightened's Treated Ammunition, but alive.</p>\n<p><strong>System.</strong></p><p>The Osteograft has no roll of its own: it activates with the attack, like Cleave. The flesh is demanded on the first attack of the scene (Strength + Brawl, with no difficulty of its own, like any attack). If that attack fails, the spurs don't activate and the next attack demands the flesh again. Once active, for the scene the spurs attack with Strength + Brawl and add +2 damage (margin of successes + 2). Against supernatural creatures the damage is Aggravated, and they cannot apply supernatural healing to those wounds until the end of the scene. The spurs can't be disarmed. Against mortals the damage is Superficial and leaves wounds that are very hard to explain at a police station.</p>\n<p><em>Activation — Demand the Flesh: add the Cell's Desperation dice to the roll.</em></p><p><em>This is the attack roll, with no difficulty of its own; if the first attack fails, it doesn't activate and the next one demands the flesh again; damage margin + 2.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-osteoinjerto",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.strength"
+      },
+      "d2": {
+        "path": "skills.brawl"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-osteoinjerto",
+      "camino": "modificado",
+      "dificultad": 0,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

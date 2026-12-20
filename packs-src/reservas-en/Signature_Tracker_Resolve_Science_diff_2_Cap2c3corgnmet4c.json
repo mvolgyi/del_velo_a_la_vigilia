@@ -1,0 +1,46 @@
+{
+  "_id": "Cap2c3corgnmet4c",
+  "_key": "!items!Cap2c3corgnmet4c",
+  "name": "Signature Tracker — Resolve + Science (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "INScTYsqQGcEdcCX",
+  "sort": 800,
+  "system": {
+    "description": "<p><em>≈ Pinpoint</em></p>\n<p>A sample in a capillary tube, a sensor that measures nothing science has a name for, and a needle that points.</p>\n<p><strong>System.</strong></p><p>Requires a sample from the creature (blood, tissue, an impregnated object). Resolve + Science (Diff. 2), pushing the prototype. Failure: the needle spins without a heading. Success: general direction and a sense of distance. Critical: the Tracker triangulates and gives an approximate location on the map. The signature degrades at dawn, or sooner if the creature crosses running water, leaves the city, or dies.</p>\n<p><em>Activation — Push the Prototype: add the Cell's Desperation dice to the roll.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-rastreador-de-firma",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.science"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-ilu-rastreador-de-firma",
+      "camino": "iluminado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

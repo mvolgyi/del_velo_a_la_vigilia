@@ -1,0 +1,215 @@
+# Canon de Somnia Biotech
+
+Los hechos fijos de la crónica y las decisiones del Narrador que pisan al texto original. Si una página de
+`content/` contradice este archivo, manda este archivo (y se corrige la página). Si este archivo está mal, se
+corrige primero acá. Las decisiones con fecha vienen de la memoria de campaña (`~/Documents/WoD/memoria/`).
+
+## La premisa
+
+- **Somnia Biotech** es una clínica de ensayos del sueño en la calle Carretería, Málaga, con fachada del XIX y
+  cristal ahumado. Tiene una **planta nueva** (oficinas, servidores, ala de ensayos clínicos) y una **planta
+  vieja** construida sobre el antiguo hospital de la orden del convento.
+- La clínica alimenta a **Sor Anunciación** con el plasma de sus pacientes, los **durmientes**, y destila la
+  sangre en el **Compuesto A**. Somnia tiene financistas corporativos que nadie de la célula conoce.
+- La noche de un **apagón parcial**, cuatro empleados ven a Marcos alimentarse de un durmiente a través del
+  vidrio del ala de ensayos. Desde esa noche, la clínica los caza a ellos y a sus Piedras de Toque.
+
+## Los personajes jugadores
+
+- Cuatro empleados de Somnia: **el Guardia** (tres semanas en el puesto, sin llaves maestras), **el
+  Informático** (pasante de IT), **el Doctorando** (becario con un dataset que no debería existir) y **el
+  Limpiador** (limpia de noche y oía rezos detrás de una puerta de piedra).
+- Jugadores (2026-11-30): Ari → el Guardia, Godzalo → el Informático, Gon Gon → el Doctorando, Javo → el
+  Limpiador. TheWatcher es la cuenta de la pantalla que se graba; no juega.
+- **Los trasfondos y las Piedras de Toque los reescribieron los jugadores** (2026-11-30) y los carga el
+  Narrador en Foundry. Los de `content/pjs.json` son los de las plantillas: no son canon de esta mesa.
+- Los oficios (guardia, informático, becario, limpiador) sí son canon: la crónica los usa para repartir
+  papeles en el Acto 1 y en el Descenso.
+
+## Los PNJ
+
+- **Marcos.** Jefe de seguridad nocturna de Somnia, vampiro joven, arrogante y sádico. No corre: camina. Le
+  teme al fuego. La bengala de Elías le quema la cara en el Acto 1. **Se lo puede destruir** en el Acto 3 con
+  fuego, sol o una estaca (margen 5+) si el plan de la célula fue bueno (2026-11-30). Habla rioplatense
+  («pibes»).
+- **Sor Anunciación.** La priora del convento desconsagrado; la orden la dio por muerta en 1631 y nunca se fue.
+  Lleva cuatrocientos años en la cripta, en letargo dentro de un relicario conectado a los durmientes. **No es
+  un combate**: no se la vence; ofrece un trato.
+- **Dra. Irene Salas.** Directora médica, ghoul, ex científica de Orpheus. Diseñó el Compuesto A. Antes del
+  incendio ya había injertado a **tres voluntarios de continuidad** (las Quimeras). Va al laboratorio satélite
+  de la torre de Martiricos **los martes y los viernes a las once**, con un matón al volante. No pelea: negocia
+  y huye.
+- **Elías Roca.** Superviviente de la célula del garaje de Huelin, ex Imbuido en Desesperanza crónica:
+  conserva la Segunda Vista, sus Bordes callaron. Hace nueve años su célula bajó a la cripta sin plan para el
+  amanecer y él fue el único que salió; esa noche robaron tres viales del Compuesto A. Argentino, toma mate.
+  Rengo, Salud 5.
+- **Mara.** La técnica de la célula de Huelin, muerta en la cripta. Su cuaderno de aparatos a medio terminar
+  está en el piso de Elías; su mochila con un aparato, en el osario.
+- **Los durmientes.** Seis conectados al relicario (cinco si se cumple el reloj de la Vigilia). Los dados de
+  alta vuelven «apagados» y sueñan con la mujer que reza.
+
+## Los lugares
+
+- **El piso de Elías:** Huelin, edificio viejo, la base de la célula durante el Acto 2. El corcho con nueve
+  años de fotos. Tres viales del Compuesto A al fondo de la heladera.
+- **El convento desconsagrado:** calle Gaona. De día se visita (el conserje Julián abre a las diez). La
+  sacristía tiene una puerta de piedra que baja a la cripta.
+- **La cripta:** bajo el convento. **Dos entradas:** desde la sacristía del convento y por el pasillo lateral
+  que sube a la planta vieja de Somnia. La huida al amanecer sale siempre por el pasillo lateral.
+- **El laboratorio satélite:** planta 6 de una torre de oficinas en Martiricos, junto al Guadalmedina.
+
+## Hechos fijados al reescribir los interiores (2026-12-20)
+
+Inventados al completar la comisaría y el laboratorio satélite (`content/salas/comisaria-interior.md`,
+`content/salas/laboratorio-satelite.md`); otras páginas no los contradicen.
+
+- **Salas en Martiricos:** sube a las once por el vestíbulo, con su tarjeta, y baja hacia la una; cada media
+  hora deja el despacho diez minutos. Una vez al mes sube un domingo a las 04:10 (una cirugía). Las cámaras de
+  la planta 6 son de Somnia y se ven en la sala de servidores; las del vestíbulo son de la administración.
+- **La agenda de Salas** (despacho, F11) lista a las tres Quimeras y, en la última fila, la próxima
+  transferencia a continuidad: es donde la célula descubre el reloj de la Vigilia. La notebook de Salas está
+  cifrada.
+- **Gálvez** sabe que Somnia busca a cuatro empleados que «se llevaron datos». Su lista de matrículas incluye el
+  Seat de Elías. Si lo acorralan, quema la lista y llama al número de «Seguridad corporativa» de Somnia.
+- **Los calabozos:** un sedán de Somnia entra al garaje de detenidos a las 04:30 para llevarse gente sin
+  papeles («traslado hospitalario»). El durmiente del calabozo 1 lo recogió la Policía Local descalzo en la
+  Alameda; si nadie lo saca, se lo llevan esa noche a Somnia.
+- **Elías y la policía:** hace nueve años, cuando cayó su célula, pasó una noche en el calabozo 2 y le tomaron
+  declaración; el expediente (cuatro desapariciones de Huelin) quedó archivado por orden de arriba. Desde
+  entonces no volvió a hablar con la policía.
+- **Gálvez es de Policía Judicial**, no de Homicidios (corregido en el lugar de Málaga).
+
+## La noche del apagón (Acto 1, fijado el 2026-12-20)
+
+Decidido por el Narrador al arreglar el Acto 1 después de la capa 2 (los jueces marcaron que el texto no lo
+resolvía). Las páginas del acto, la planta nueva y la calle siguen esto.
+
+- **Hora.** El apagón empieza poco después de las dos de la madrugada. Las farolas de Carretería siguen
+  encendidas: el corte es sólo del edificio, menos la línea *PV-07* de la planta vieja.
+- **Celulares y radio.** Dentro de la planta nueva no hay cobertura. En el hall, pegado al vidrio, aparece una
+  barra que va y viene: el 112 atiende y la llamada se corta a las dos frases. Si alguien llegó a dar la
+  dirección, pasa un patrullero de la Policía Local, habla con el ghoul de la garita («un apagón, empleados
+  nerviosos») y se va; Somnia anota quién llamó (+1 Peligro). La radio del Guardia sólo da estática y, una vez,
+  la voz de Marcos diciendo su nombre.
+- **Marcos esa noche juega, no mata.** Si alcanza a alguien, lo agarra, le dice algo al oído y lo suelta: sin
+  daño, +1 Peligro. Un golpe lo enfurece pero no lo frena; una llama en la cara lo hace retroceder unos pasos.
+  Lo que lo quema de verdad es la bengala de Elías.
+- **La llave de la consola de recepción** (desbloqueo mecánico del control de acceso) la lleva Marcos colgada
+  del cinturón.
+- **Las puertas.** La puerta sur del pasillo de cristal es una puerta de emergencia, sin lector, que baja al
+  muelle: por ahí sube el Limpiador y por ahí baja Marcos, que sale del ala justo delante. La pesada puerta de
+  la planta vieja no se soltó por el apagón: su lector sigue en verde, alimentado por *PV-07*, y alguien la
+  abrió desde el otro lado. El Informático tiene la llave de cilindro de la sala de servidores; el Limpiador,
+  la del cuarto de limpieza.
+- **La calle.** El ghoul de la garita y los dos matones ven salir a la célula y no intervienen: órdenes de
+  Marcos (el juego es suyo) y Somnia quiere que los vean. Si suben al coche de Elías, un sedán los sigue dos
+  calles; si se van a pie, un matón camina detrás de ellos hasta la esquina.
+- **Por qué Elías está ahí.** Hace nueve años que mira esa puerta. Esa noche vio el edificio a oscuras con la
+  planta vieja encendida y supo qué significaba.
+- **El coche de Elías** esa noche es un utilitario viejo, no el Seat de la célula, que sigue bajo la lona en
+  el garaje de Huelin.
+- **La ambulancia de las tres** (la que sale de madrugada sin luces) no sale esa noche: el edificio sigue a
+  oscuras.
+- **Si no suben al coche.** Elías no insiste: le da a cada uno un papel con una dirección de Huelin y se va. Es
+  el hilo que los junta en el Interludio.
+
+- **Segunda pasada (2026-12-20).**
+  - El desbloqueo mecánico del control de acceso es un cilindro en el marco de esa puerta, con cerradura de los
+    dos lados. La llave no está en su gancho de la consola: la lleva Marcos.
+  - El lector del ala de ensayos (en *PV-07*) sólo abre con la tarjeta de Marcos y la de la Dra. Salas; la del
+    médico de las oficinas pita en rojo. La consola de la sala de servidores muestra la red, no la manda: el
+    tablero está del otro lado de *PV-07*, en la planta vieja.
+  - Los monitores de las camillas no tienen batería: los durmientes siguen sedados y vivos. El paciente del que
+    se alimentó Marcos sobrevive; a la mañana figura con «anemia, transfusión».
+  - Elías usa el bidón: tira un chorro de gasoil entre Marcos y la célula y le acerca la bengala. Una línea de
+    fuego baja cubre la salida.
+  - Si los cuatro salen por el vidrio del hall, Marcos sale detrás a la acera y ahí lo recibe la bengala de
+    Elías: la quemadura ocurre igual.
+  - El Limpiador reconoce el rezo sin tirada (lo oía hace semanas).
+  - **Los voluntarios con nombre.** En el libro de visitas, tres nombres tienen entrada y no salida: Carmen
+    Fajardo Gil (su credencial de visitante está en el vestuario), Antonio Ruiz Medina e Iván Sotelo Ramos. En
+    el libro tienen nombre; en las pulseras de Somnia, un código. Dónde están (el ala, la cripta o «transferidos
+    a continuidad») queda abierto para el Acto 3.
+
+## El Interludio (fijado el 2026-12-20)
+
+Decidido por el Narrador al arreglar el Interludio después de la capa 2.
+
+- **Cuándo.** Si suben al coche, el Interludio empieza esa misma madrugada en el piso de Elías. Si no, al día
+  siguiente a las ocho de la noche, con el papel. Elías les abre después de mirar por la mirilla y les enseña la
+  seña: tres golpes, despacio.
+- **La Pregunta llega al amanecer**, no al final del monólogo. Si dicen que sí, Elías descuelga del corcho el
+  plano de Somnia: empieza el Acto 2. Si dicen que no, no insiste: les da las reglas igual, la seña de la puerta
+  y los deja ir; la presión de Somnia los trae de vuelta. Si la mesa se divide, cada uno decide por su cazador y
+  el que se va puede volver.
+- **Las Tres Puertas se tocan, no se ofrecen.** Elías nombra el cuaderno y los viales una vez, como hechos, y no
+  vuelve a hacerlo. Estudiar el cuaderno de Mara da +1 Método; escuchar a Elías hablar de los Heraldos hasta que
+  se calla da +1 Fe; inyectarse el Compuesto A da +2 Carne.
+- **El Compuesto A.** Son tres viales para cuatro cazadores. Quien se inyecta pasa la noche con fiebre (tirada de
+  Resistencia + Resolución, dif. 3; con fallo, 2 de daño superficial y al día siguiente no hace nada). Desde esa
+  noche oye de más (+1 dado a las tiradas que dependen del oído) y sus heridas superficiales cierran el doble de
+  rápido, hasta el Epílogo.
+- **La sal** no lastima a nada: frena a Marcos en el umbral si alguien detrás cree. Lo que lastima es el fuego y
+  el sol. El crucifijo del pasillo está clavado cabeza abajo.
+- **La célula de Huelin eran cinco** con Elías: él, Mara y tres más. Los «cuatro amigos» que perdió incluyen a
+  Mara. En la foto de la caja de zapatos están los cinco.
+- **Elías sale de madrugada**, a las seis, antes del amanecer, al bar de Paco cuando abre. De día no sale.
+- **La bengala del Acto 1** es una bengala de carretera; en el ropero quedan dos de la misma caja.
+
+## El Acto 2 (fijado el 2026-12-20)
+
+Decidido por el Narrador al arreglar el Acto 2 después de la capa 2.
+
+- **Cuándo y dónde.** Empieza la noche después de la Pregunta y dura de dos a cuatro sesiones. La base es el piso
+  de Elías. Cada PJ abre el acto con la presión de Somnia sobre su Piedra de Toque.
+- **Detectados en el laboratorio** (el matón sube, Salas escapa o extraña la notebook, falla la tirada de F11):
+  +1 Peligro y esa noche Marcos va al piso de Elías. No viene a matar: viene a mostrar que puede. Si la sal
+  aguanta, habla desde el rellano, nombra la Piedra de Toque de uno de ellos y se va; la noche siguiente la
+  presión golpea a esa persona. Si la sal no aguanta, entra al pasillo; el fuego lo saca, pero antes arranca el
+  corcho de Elías de la pared.
+- **Los durmientes dados de alta** son tres personas distintas: el del banco de la estación María Zambrano, el
+  que descarga cajas en Atarazanas y el del calabozo 1 de la comisaría. Hablan poco, sueñan con una mujer que
+  reza. Si la célula se queda con uno, a las dos noches la ambulancia sin luces de Somnia lo viene a buscar. Su
+  sangre tiene la marca *CA-*.
+- **El Plan** responde las tres preguntas de Elías: por dónde entran, qué llevan y cómo aguantan hasta el
+  amanecer. Cada enfoque preparado con piezas conseguidas da una ventaja en el Acto 3: *Fuego, Fe y
+  Sacrificio*, la puerta de piedra aguanta un turno más sin tirada; *Datos, Aparatos y Química*, las alarmas no
+  suenan y los ghouls llegan dos rondas tarde, entren por donde entren; *Nuestra Propia Arma*, quien se inyectó carga a
+  un durmiente sin tirada. Sin plan para el amanecer (una hora y un nombre para cada tarea), el sol tarda más: el reloj del amanecer empieza en 8 rondas en vez de 6.
+- **La escalera de la presión** (segunda pasada): cada PJ tiene un escalón de 1 a 4 sobre su Piedra de Toque
+  (mirar, tocar lo que tiene, hablarle, llevársela una noche). El 3 da +1 Desesperación; el 4 (la Piedra de
+  Toque vuelve a la mañana sin recordar, con una curita en el brazo) también. Sube con cada noche en casa, cuando
+  Marcos la nombra o cuando el PJ se deja ver con su nombre real. Una noche protegiéndola la baja a 1 y cuenta
+  como salida.
+- **El reloj de la Vigilia corre desde la primera noche del Acto 2**, lo sepa la mesa o no.
+- **Matar a un matón o a un ghoul:** +2 Peligro, la presión de todos sube un escalón y Gálvez busca a la célula.
+- **Los cuadernos de Salas estudiados** enseñan a desconectar a un durmiente sin shock: en la cripta, sin tirada.
+- **La Custodia** aguanta si al menos un PJ que reza en voz alta saca un éxito.
+- **Hasta sacar el Seat**, el coche es el utilitario de Elías, que maneja él: los lleva y espera, pero no entra a la torre ni a Somnia. De día Elías no sale, tampoco al convento.
+- **El aparato de Mara** (el detector del cuaderno) se puede terminar en el banco del garaje: una noche y una
+  tirada de Inteligencia + Artesanía (dif. 3). Funciona: en el Acto 3, quien lo lleva oye venir a Marcos una
+  ronda antes. Es otro aparato que el de la mochila del osario.
+- **El Seat de la célula** sigue bajo la lona en el garaje de Huelin, con molotovs y bengalas en el baúl.
+  Sacarlo da a la célula un coche para el Acto 3, y su matrícula termina en la lista de Gálvez.
+
+## Las reglas de la crónica
+
+- **La regla de sangre de Elías:** nunca se baja a la cripta sin un plan para el amanecer.
+- **Balizas (Fe, Método, Carne):** ocultas. Registran qué puertas tocó cada cazador. **No deciden el final**
+  (2026-11-30).
+- **El Epílogo:** cada jugador elige el camino de su cazador (Marca de los Heraldos, Ciencia del Umbral, Carne
+  Templada o cazador mortal con el Arsenal) y ese es. Ningún personaje tiene un final asignado; varios pueden
+  elegir el mismo (2026-11-30).
+- **El reloj de la Vigilia:** 4 noches de acción hasta la próxima transferencia a continuidad. Si se cumple,
+  quedan cinco durmientes y aparece una Quimera nueva; vuelve a empezar (2026-11-30).
+- **El reloj del amanecer:** 6 rondas desde el primer durmiente desconectado. En 0, quien está en la calle está
+  a salvo (2026-11-30).
+- **Por qué Somnia no los mata:** cuatro muertos traen policía y prensa; Salas los quiere como candidatos;
+  Marcos disfruta el juego. La presión llega por bancos, papeles y autos estacionados (2026-11-30).
+- **Aislar el rack de la planta vieja** da +1 Método (2026-11-30).
+- **Adaptación de reglas:** Convicción se tira como Resolución + Ocultismo; Aguante, como Atletismo (`README.md`).
+
+## Puntos abiertos
+
+- Hay dos Pacos: el del bar Casa Paco (Huelin) y el detenido borracho del calabozo 3. Decidir si es el mismo
+  o renombrar a uno.

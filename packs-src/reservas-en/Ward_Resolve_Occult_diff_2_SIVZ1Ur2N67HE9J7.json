@@ -1,0 +1,46 @@
+{
+  "_id": "SIVZ1Ur2N67HE9J7",
+  "_key": "!items!SIVZ1Ur2N67HE9J7",
+  "name": "Ward — Resolve + Occult (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "DWIGCWPWQ5ZCDDV3",
+  "sort": 200,
+  "system": {
+    "description": "<p><em>Ward</em></p>\n<p>The Imbued draws a threshold (with salt, with chalk, with their own body planted in the doorway) and the supernatural hesitates to cross it.</p>\n<p><strong>System.</strong></p><p>One turn to draw the boundary of a room or vehicle, and Resolve + Occult (Diff. 2) kindling the Spark. The successes stay as a pool. On a failure, there is no threshold. Each supernatural creature trying to cross must beat those successes with a Resolve + Stamina roll (or the pool the Storyteller judges); if it fails, it can't cross this turn and knows that something repelled it. The Ward lasts the scene or until the Imbued crosses the threshold outward.</p>\n<p><em>Activation — Kindle the Spark: add the Cell's Desperation dice to the roll.</em></p><p><em>The successes remain as a pool the supernatural creature must beat.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Mark of the Heralds"
+    },
+    "edge": "dvv-imb-custodia",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.occult"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-imb-custodia",
+      "camino": "imbuido",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

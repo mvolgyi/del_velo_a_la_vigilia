@@ -17,7 +17,7 @@ Ficha: @npc{marcos}
 Tras alimentarse, no necesita gritar; su voz apenas es un murmullo que se les clava en la cabeza.
 
 :::leer
-"Miren bien. Llévense la imagen. ¿A quién le van a llorar mañana? ¿A la policía? Son comida, chavales. Comida que camina. Y ahora tengo postre."
+"Miren bien. Llévense la imagen. ¿A quién le van a llorar mañana? ¿A la policía? Son comida, pibes. Comida que camina. Y ahora tengo postre."
 :::
 
 ### Acorralándolos en el muelle de carga (Acto 1)
@@ -53,7 +53,7 @@ Se incorpora lentamente, acomodándose el hábito, su voz es seca, antigua y apl
 Mirándolos desde la penumbra, absoluta e invencible.
 
 :::leer
-"Guarden eso, criaturas. No tienen con qué lastimarme. Se van a llevar a su amigo, porque la eternidad me enseñó a ser paciente, y van a subir por esa escalera ahora mismo. Nadie más viene a 'donar' este año. Pero si me obligan a dar un solo paso fuera de esta cama, no va a quedar sangre en sus venas ni para manchar la piedra."
+"Guarden eso, criaturas. No tienen con qué lastimarme. Se van a llevar a los que desataron, porque la eternidad me enseñó a ser paciente, y van a subir por esa escalera ahora mismo. Nadie más viene a 'donar' este año. Pero si me obligan a dar un solo paso fuera de esta cama, no va a quedar sangre en sus venas ni para manchar la piedra."
 :::
 
 ### Al apartar a Elías Roca (Acto 3)

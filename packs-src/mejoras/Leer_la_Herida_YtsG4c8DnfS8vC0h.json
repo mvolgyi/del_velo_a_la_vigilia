@@ -7,7 +7,7 @@
   "folder": "V5MBsMZ65ACU9A1P",
   "sort": 0,
   "system": {
-    "description": "<p><em>Mejora de Segunda Vista.</em></p><p>Con un turno de observación y una tirada de Inteligencia + Ocultismo (dif. 3), el Imbuido intuye una vulnerabilidad general de la criatura (el fuego, el sol, la plata, su ancla). La cronista da una pista, no una ficha técnica.</p>",
+    "description": "<p><em>Mejora de Segunda Vista.</em></p><p>Con un turno de observación y una tirada de Inteligencia + Ocultismo (dif. 3), el Imbuido intuye una vulnerabilidad general de la criatura (el fuego, el sol, la plata, su ancla). El Narrador da una pista, no una ficha técnica. Con fallo, no saca nada en limpio.</p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

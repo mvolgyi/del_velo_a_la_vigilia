@@ -1,0 +1,90 @@
+{
+  "_id": "tdPn51DUUAKd3rOL",
+  "_key": "!actors!tdPn51DUUAKd3rOL",
+  "name": "Black Somnia Sedan (Huelin)",
+  "type": "spc",
+  "img": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/sedan-somnia-1.webp",
+  "folder": "SBb8tzJiywySVLxM",
+  "sort": 0,
+  "prototypeToken": {
+    "name": "Black Somnia Sedan (Huelin)",
+    "actorLink": false,
+    "disposition": 0,
+    "width": 2,
+    "height": 4,
+    "texture": {
+      "src": "modules/del-velo-a-la-vigilia/assets/tokens/vehiculos/sedan-somnia-1.webp",
+      "fit": "contain"
+    },
+    "displayName": 30,
+    "lockRotation": false
+  },
+  "system": {
+    "spcType": "mortal",
+    "headers": {
+      "concept": "Vehicle · 5 seats"
+    },
+    "standarddicepools": {
+      "physical": {
+        "value": 0
+      },
+      "social": {
+        "value": 0
+      },
+      "mental": {
+        "value": 0
+      }
+    },
+    "exceptionaldicepools": {},
+    "health": {
+      "max": 8,
+      "value": 8,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "willpower": {
+      "max": 0,
+      "value": 0,
+      "aggravated": 0,
+      "superficial": 0
+    },
+    "power": {
+      "value": 0
+    },
+    "generaldifficulty": {
+      "normal": 0,
+      "strongest": 0
+    },
+    "description": "<p>A black fleet Škoda Superb, tinted windows, rims without a scratch, and one short antenna too many on the roof. It's parked in front of Elías's building, on the plaza in Huelin, not hiding: they want it to be seen. Inside, two @UUID[Actor.9iZfEE32ZgK1g9mi]{thugs} with gas-station coffee and the engine running for the heat.</p><p><strong>Glove compartment:</strong> a @UUID[Compendium.del-velo-a-la-vigilia.arsenal-en.Item.u0aSGOOp7pCJDisy]{Taser}, a folder of printed photos of the cell taken in Act 1, and a notebook logging the comings and goings at the building's front door.</p><p><strong>Trunk:</strong> plastic zip ties, two black cloth hoods, duct tape, and a company first-aid kit.</p><table class=\"dvv-ficha\"><tbody><tr><th>Seats</th><td>5</td></tr><tr><th>Structure</th><td>8</td></tr><tr><th>Handling</th><td>+0</td></tr><tr><th>Armor</th><td>1</td></tr><tr><th>Speed</th><td>fast</td></tr></tbody></table>",
+    "privatenotes": "<p><strong>Keys:</strong> a proximity key in the pocket of the thug who drives. Without it, hot-wiring it is hard (see “Stealing a Car”).</p><p><strong>Armor 1:</strong> reinforced door panels and laminated glass, the kind you order from an executive-protection firm.</p><p><strong>Fleet GPS:</strong> a tracker wired under the dashboard reports its position every minute to Somnia's guardhouse. If it's stolen and the tracker isn't ripped out (<a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.wits skills.technology\" data-dificultad=\"2\" data-label=\"Wits + Technology\"><i class=\"fa-solid fa-dice-d10\"></i> Wits + Technology</a>), another sedan is on its tail within twenty minutes. It's also a clue: the GPS route history shows the front doors of every Touchstone they're watching.</p><p>If the thugs spot the cell, one makes a call and the other follows on foot or in the car. They don't shoot in the plaza: they intimidate.</p>",
+    "settings": {
+      "enableDisciplines": false
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "vehiculo",
+      "vehiculo": {
+        "id": "sedan-somnia-1",
+        "tipo": "sedan",
+        "plazas": 5,
+        "estructura": 8,
+        "maniobra": 0,
+        "blindaje": 1,
+        "velocidad": "rapida",
+        "ancho": 2,
+        "largo": 4
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

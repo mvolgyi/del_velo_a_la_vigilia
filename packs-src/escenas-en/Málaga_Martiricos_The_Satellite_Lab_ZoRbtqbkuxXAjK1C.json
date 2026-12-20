@@ -1,0 +1,1458 @@
+{
+  "_id": "ZoRbtqbkuxXAjK1C",
+  "_key": "!scenes!ZoRbtqbkuxXAjK1C",
+  "name": "Málaga · Martiricos · The Satellite Lab",
+  "folder": "3juiA14H0J18xQ4h",
+  "navigation": false,
+  "navOrder": 250,
+  "width": 4000,
+  "height": 3000,
+  "padding": 0,
+  "playlist": "snnFlU2hqHvbR946",
+  "playlistSound": "SabfcP7Y04b8Lzcr",
+  "grid": {
+    "type": 1,
+    "size": 50,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 1,
+    "units": "m"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true
+  },
+  "environment": {
+    "darknessLevel": 0.8,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "levels": [
+    {
+      "_id": "gJLkKFxF9SH0RoBt",
+      "name": "Street",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "modules/del-velo-a-la-vigilia/assets/mapas/sectores/martiricos-laboratorio.webp",
+        "color": "#0b0d10"
+      },
+      "sort": 0,
+      "_key": "!scenes.levels!ZoRbtqbkuxXAjK1C.gJLkKFxF9SH0RoBt"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "0xtwWlAJ71sGA8Gs",
+      "c": [
+        2817,
+        595,
+        3185,
+        616
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.0xtwWlAJ71sGA8Gs"
+    },
+    {
+      "_id": "uL4YYKfw9kFaqfTY",
+      "c": [
+        3185,
+        616,
+        3179,
+        677
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.uL4YYKfw9kFaqfTY"
+    },
+    {
+      "_id": "FdILeGqKnmcTgKew",
+      "c": [
+        3179,
+        677,
+        3234,
+        682
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.FdILeGqKnmcTgKew"
+    },
+    {
+      "_id": "A5UkCOlRV3TAinPK",
+      "c": [
+        3234,
+        682,
+        3240,
+        621
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.A5UkCOlRV3TAinPK"
+    },
+    {
+      "_id": "lGw2vqnCDmkPs1RT",
+      "c": [
+        3240,
+        621,
+        3599,
+        650
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.lGw2vqnCDmkPs1RT"
+    },
+    {
+      "_id": "TGE4D4OvGmH4Q8wc",
+      "c": [
+        3599,
+        650,
+        3549,
+        1614
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.TGE4D4OvGmH4Q8wc"
+    },
+    {
+      "_id": "gZvXFhzrN7fazhoA",
+      "c": [
+        3549,
+        1614,
+        3527,
+        1615
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.gZvXFhzrN7fazhoA"
+    },
+    {
+      "_id": "khUJizUeJuigsQ1L",
+      "c": [
+        3527,
+        1615,
+        3553,
+        1661
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.khUJizUeJuigsQ1L"
+    },
+    {
+      "_id": "I02nMvIlJLzbILtV",
+      "c": [
+        3553,
+        1661,
+        3565,
+        1645
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.I02nMvIlJLzbILtV"
+    },
+    {
+      "_id": "rYA7adlqLbZx8Gik",
+      "c": [
+        3565,
+        1645,
+        4000,
+        1936
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.rYA7adlqLbZx8Gik"
+    },
+    {
+      "_id": "oHX6o9Z9z93IGSP4",
+      "c": [
+        4000,
+        2557,
+        3826,
+        2644
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.oHX6o9Z9z93IGSP4"
+    },
+    {
+      "_id": "uBgH8rtdUeNnMtp1",
+      "c": [
+        3826,
+        2644,
+        3774,
+        2609
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.uBgH8rtdUeNnMtp1"
+    },
+    {
+      "_id": "5xzDRyjIiStn0YmO",
+      "c": [
+        3774,
+        2609,
+        3719,
+        2684
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.5xzDRyjIiStn0YmO"
+    },
+    {
+      "_id": "5D7j7ArFOCvcCZa2",
+      "c": [
+        3719,
+        2684,
+        3120,
+        2274
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.5D7j7ArFOCvcCZa2"
+    },
+    {
+      "_id": "5KufvBGg0bzPeNK5",
+      "c": [
+        3120,
+        2274,
+        3171,
+        2165
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.5KufvBGg0bzPeNK5"
+    },
+    {
+      "_id": "bYNN47ronDLsLOGA",
+      "c": [
+        3171,
+        2165,
+        3047,
+        2158
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.bYNN47ronDLsLOGA"
+    },
+    {
+      "_id": "xHrcUflPRGQ4plYa",
+      "c": [
+        3047,
+        2158,
+        3100,
+        2274
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.xHrcUflPRGQ4plYa"
+    },
+    {
+      "_id": "emGcIDs7KAAlACnB",
+      "c": [
+        3100,
+        2274,
+        2441,
+        2598
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.emGcIDs7KAAlACnB"
+    },
+    {
+      "_id": "4NCO46J4sAncHDcs",
+      "c": [
+        2441,
+        2598,
+        2437,
+        2595
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.4NCO46J4sAncHDcs"
+    },
+    {
+      "_id": "YuitHGgV3eCF0Z2d",
+      "c": [
+        2437,
+        2595,
+        2354,
+        2540
+      ],
+      "door": 1,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.YuitHGgV3eCF0Z2d"
+    },
+    {
+      "_id": "Ib1c9dO7YfH1Jx8n",
+      "c": [
+        2354,
+        2540,
+        2113,
+        2378
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.Ib1c9dO7YfH1Jx8n"
+    },
+    {
+      "_id": "FBw5I4Nc8OzzrAvw",
+      "c": [
+        2113,
+        2378,
+        2075,
+        2371
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.FBw5I4Nc8OzzrAvw"
+    },
+    {
+      "_id": "SeJIksqEsEUoHoXh",
+      "c": [
+        2075,
+        2371,
+        2193,
+        2314
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.SeJIksqEsEUoHoXh"
+    },
+    {
+      "_id": "DsemLXDiWrSuocIW",
+      "c": [
+        2193,
+        2314,
+        2174,
+        2264
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.DsemLXDiWrSuocIW"
+    },
+    {
+      "_id": "tz3cUwJZ8SjdACSm",
+      "c": [
+        2174,
+        2264,
+        2046,
+        2328
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.tz3cUwJZ8SjdACSm"
+    },
+    {
+      "_id": "iWWtlNpoaXTGxc9g",
+      "c": [
+        2046,
+        2328,
+        2076,
+        2277
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.iWWtlNpoaXTGxc9g"
+    },
+    {
+      "_id": "hDC35mOepHCe7lHB",
+      "c": [
+        2076,
+        2277,
+        2082,
+        2122
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.hDC35mOepHCe7lHB"
+    },
+    {
+      "_id": "pw7NZiDKWqbpmS56",
+      "c": [
+        2082,
+        2122,
+        2086,
+        2022
+      ],
+      "door": 1,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.pw7NZiDKWqbpmS56"
+    },
+    {
+      "_id": "P9pwyWCUL5F07Gle",
+      "c": [
+        2086,
+        2022,
+        2086,
+        2016
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.P9pwyWCUL5F07Gle"
+    },
+    {
+      "_id": "nxt4rsodQX1bilR0",
+      "c": [
+        2086,
+        2016,
+        2142,
+        1995
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.nxt4rsodQX1bilR0"
+    },
+    {
+      "_id": "miJYzk1rgDkYaDRA",
+      "c": [
+        2142,
+        1995,
+        2093,
+        1900
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.miJYzk1rgDkYaDRA"
+    },
+    {
+      "_id": "bZVqyaODf8DD5h3I",
+      "c": [
+        2093,
+        1900,
+        2709,
+        1595
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.bZVqyaODf8DD5h3I"
+    },
+    {
+      "_id": "YNmfBJkLj7iC9Zxf",
+      "c": [
+        2709,
+        1595,
+        2734,
+        1635
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.YNmfBJkLj7iC9Zxf"
+    },
+    {
+      "_id": "TOvPRXJapxPXRgCf",
+      "c": [
+        2734,
+        1635,
+        2778,
+        1559
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.TOvPRXJapxPXRgCf"
+    },
+    {
+      "_id": "Lirmef4NlUdgiVwF",
+      "c": [
+        2778,
+        1559,
+        2742,
+        1566
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.Lirmef4NlUdgiVwF"
+    },
+    {
+      "_id": "3qQ6rwvM60QlPo0T",
+      "c": [
+        2742,
+        1566,
+        2786,
+        852
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.3qQ6rwvM60QlPo0T"
+    },
+    {
+      "_id": "zRA47GiDZoNmNIdW",
+      "c": [
+        2786,
+        852,
+        2812,
+        859
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.zRA47GiDZoNmNIdW"
+    },
+    {
+      "_id": "UsvWkhKIKBMMYXE7",
+      "c": [
+        2812,
+        859,
+        2817,
+        595
+      ],
+      "door": 0,
+      "ds": 0,
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "flags": {},
+      "_key": "!scenes.walls!ZoRbtqbkuxXAjK1C.UsvWkhKIKBMMYXE7"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "pLBzpCV5osVEPlc1",
+      "x": 1898,
+      "y": 44,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!ZoRbtqbkuxXAjK1C.pLBzpCV5osVEPlc1"
+    },
+    {
+      "_id": "IbySqFedre2jtUG5",
+      "x": 1817,
+      "y": 1284,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!ZoRbtqbkuxXAjK1C.IbySqFedre2jtUG5"
+    },
+    {
+      "_id": "gGtRGywZ8qmMUp75",
+      "x": 835,
+      "y": 2479,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!ZoRbtqbkuxXAjK1C.gGtRGywZ8qmMUp75"
+    },
+    {
+      "_id": "yZlmWpWnUKmcdbIm",
+      "x": 2312,
+      "y": 1834,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!ZoRbtqbkuxXAjK1C.yZlmWpWnUKmcdbIm"
+    },
+    {
+      "_id": "IgaWYuQTqggiDN8e",
+      "x": 2535,
+      "y": 554,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!ZoRbtqbkuxXAjK1C.IgaWYuQTqggiDN8e"
+    },
+    {
+      "_id": "1bOlh6uqanwOMqIj",
+      "x": 3428,
+      "y": 2502,
+      "rotation": 0,
+      "elevation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 12,
+        "bright": 4,
+        "angle": 360,
+        "color": "#ffb46b",
+        "alpha": 0.45,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "coloration": 1,
+        "attenuation": 0.6,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "flags": {},
+      "_key": "!scenes.lights!ZoRbtqbkuxXAjK1C.1bOlh6uqanwOMqIj"
+    }
+  ],
+  "regions": [
+    {
+      "_id": "MbuLdOzT7vCioMoB",
+      "name": "Back to the city (north)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "martiricos-laboratorio",
+          "region": "borde-n"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "Zh8mW6KPgN1jwmGf",
+          "name": "Back to the city (north)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.tvfA78g97VoL5b8n"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!ZoRbtqbkuxXAjK1C.MbuLdOzT7vCioMoB.Zh8mW6KPgN1jwmGf"
+        }
+      ],
+      "_key": "!scenes.regions!ZoRbtqbkuxXAjK1C.MbuLdOzT7vCioMoB"
+    },
+    {
+      "_id": "R65lj6hIQPgF4b2o",
+      "name": "Back to the city (south)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 2850,
+          "width": 4000,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "martiricos-laboratorio",
+          "region": "borde-s"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "7CdwbqJRZ0p8x7h0",
+          "name": "Back to the city (south)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.tvfA78g97VoL5b8n"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!ZoRbtqbkuxXAjK1C.R65lj6hIQPgF4b2o.7CdwbqJRZ0p8x7h0"
+        }
+      ],
+      "_key": "!scenes.regions!ZoRbtqbkuxXAjK1C.R65lj6hIQPgF4b2o"
+    },
+    {
+      "_id": "6qsl1uA7LZ00rtOs",
+      "name": "Back to the city (west)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 0,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "martiricos-laboratorio",
+          "region": "borde-o"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "EdGTAC8wbr3PHrfm",
+          "name": "Back to the city (west)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.tvfA78g97VoL5b8n"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!ZoRbtqbkuxXAjK1C.6qsl1uA7LZ00rtOs.EdGTAC8wbr3PHrfm"
+        }
+      ],
+      "_key": "!scenes.regions!ZoRbtqbkuxXAjK1C.6qsl1uA7LZ00rtOs"
+    },
+    {
+      "_id": "UePi72PJi1trRGra",
+      "name": "Back to the city (east)",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 3850,
+          "y": 150,
+          "width": 150,
+          "height": 2700,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "martiricos-laboratorio",
+          "region": "borde-e"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "g6353DMEwcZuIyzn",
+          "name": "Back to the city (east)",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.n2z0loJi3vcGR6r7.Region.tvfA78g97VoL5b8n"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!ZoRbtqbkuxXAjK1C.UePi72PJi1trRGra.g6353DMEwcZuIyzn"
+        }
+      ],
+      "_key": "!scenes.regions!ZoRbtqbkuxXAjK1C.UePi72PJi1trRGra"
+    },
+    {
+      "_id": "ECyU0kJV59himIq7",
+      "name": "Arrival from the city",
+      "color": "#2f7f8c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1275,
+          "y": 1387,
+          "width": 150,
+          "height": 150,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "martiricos-laboratorio",
+          "region": "llegada"
+        }
+      },
+      "behaviors": [],
+      "_key": "!scenes.regions!ZoRbtqbkuxXAjK1C.ECyU0kJV59himIq7"
+    },
+    {
+      "_id": "A5gStK5qJIahTRnm",
+      "name": "Tower lobby → laboratorio-satelite",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1969,
+          "y": 2020,
+          "width": 100,
+          "height": 100,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "martiricos-laboratorio",
+          "region": "entrada-1"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "KFSI1IjYGD9TMnzg",
+          "name": "Tower lobby → laboratorio-satelite",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.31m6soUGWtB8S2vB.Region.yZexNUQhJHpCDKXc"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!ZoRbtqbkuxXAjK1C.A5gStK5qJIahTRnm.KFSI1IjYGD9TMnzg"
+        }
+      ],
+      "_key": "!scenes.regions!ZoRbtqbkuxXAjK1C.A5gStK5qJIahTRnm"
+    },
+    {
+      "_id": "Vxs1OPDusItjmpxr",
+      "name": "Emergency exit (to the river) → laboratorio-satelite",
+      "color": "#8c2f5c",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 2309,
+          "y": 2571,
+          "width": 100,
+          "height": 100,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": null,
+        "top": null
+      },
+      "visibility": 0,
+      "locked": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "region",
+          "sector": "martiricos-laboratorio",
+          "region": "entrada-2"
+        }
+      },
+      "behaviors": [
+        {
+          "_id": "b7MtpX3qXRMkj3Xr",
+          "name": "Emergency exit (to the river) → laboratorio-satelite",
+          "type": "teleportToken",
+          "disabled": false,
+          "flags": {},
+          "system": {
+            "destinations": [
+              "Scene.31m6soUGWtB8S2vB.Region.0Ta12sHd7l3jv7h8"
+            ],
+            "placement": "center",
+            "snap": true,
+            "choice": false
+          },
+          "_key": "!scenes.regions.behaviors!ZoRbtqbkuxXAjK1C.Vxs1OPDusItjmpxr.b7MtpX3qXRMkj3Xr"
+        }
+      ],
+      "_key": "!scenes.regions!ZoRbtqbkuxXAjK1C.Vxs1OPDusItjmpxr"
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "rWS7h9qd4XQNu5AO",
+      "name": "Somnia Thug",
+      "displayName": 30,
+      "actorId": "9iZfEE32ZgK1g9mi",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/maton-somnia.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1950,
+      "y": 2200,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "gJLkKFxF9SH0RoBt",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": false,
+      "disposition": -1,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "martiricos-laboratorio",
+          "pnj": "maton-somnia"
+        }
+      },
+      "_key": "!scenes.tokens!ZoRbtqbkuxXAjK1C.rWS7h9qd4XQNu5AO"
+    },
+    {
+      "_id": "IBgRtAUnMUcggFy5",
+      "name": "Dr. Irene Salas",
+      "displayName": 30,
+      "actorId": "kWQNBnBz3V9gvlnP",
+      "actorLink": false,
+      "texture": {
+        "src": "modules/del-velo-a-la-vigilia/assets/tokens/dra-salas.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 2100,
+      "y": 2200,
+      "width": 1,
+      "height": 1,
+      "elevation": 0,
+      "level": "gJLkKFxF9SH0RoBt",
+      "rotation": 0,
+      "alpha": 1,
+      "lockRotation": true,
+      "locked": false,
+      "sort": 0,
+      "hidden": true,
+      "disposition": -1,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "token",
+          "sector": "martiricos-laboratorio",
+          "pnj": "dra-salas"
+        }
+      },
+      "_key": "!scenes.tokens!ZoRbtqbkuxXAjK1C.IBgRtAUnMUcggFy5"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "KuR5Lkagpa56NOLW",
+      "entryId": "hoj1rJUeaTvA06gq",
+      "pageId": "xy4SCQ2glwrDCkGb",
+      "x": 2000,
+      "y": 120,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Martiricos · The Satellite Lab",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "martiricos-laboratorio"
+        }
+      },
+      "_key": "!scenes.notes!ZoRbtqbkuxXAjK1C.KuR5Lkagpa56NOLW"
+    },
+    {
+      "_id": "IcalfQxAjjqbAxAU",
+      "entryId": "9ypDcVGaJFr0RcLE",
+      "pageId": "5pgA3PZAb8wsp59B",
+      "x": 2084,
+      "y": 2072,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "texture": {
+        "src": "icons/svg/city.svg",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "iconSize": 48,
+      "text": "Salas's Satellite Lab",
+      "fontFamily": "Signika",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {
+        "del-velo-a-la-vigilia": {
+          "origen": "pin",
+          "sector": "martiricos-laboratorio",
+          "poi": "laboratorio-salas"
+        }
+      },
+      "_key": "!scenes.notes!ZoRbtqbkuxXAjK1C.IcalfQxAjjqbAxAU"
+    }
+  ],
+  "sounds": [],
+  "tiles": [],
+  "drawings": [],
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "escena",
+      "escena": "sector:martiricos-laboratorio",
+      "sector": "martiricos-laboratorio",
+      "nota": "An office park by the river. Salas visits twice a week; the Act 2 infiltration. OpenStreetMap data (© OpenStreetMap contributors, ODbL).",
+      "provisional": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

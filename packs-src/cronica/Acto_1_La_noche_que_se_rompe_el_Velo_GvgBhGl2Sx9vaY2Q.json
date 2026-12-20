@@ -25,7 +25,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>El apagón parcial fuerza a estos cuatro personajes a abandonar sus rutinas aisladas y converger en un mismo punto ciego de la clínica.</p>\n"
+        "content": "<p><strong>Dónde y cuándo.</strong> Somnia Biotech, planta nueva, en la calle Carretería. Poco después de las dos de la madrugada se corta la luz de todo el edificio menos la planta vieja. <strong>Qué se juega.</strong> Una sesión: cuatro aperturas cortas, la Escena del Velo en el pasillo de cristal, una persecución por la planta a oscuras y la entrada de Elías en el muelle de carga. Las salas (A1–A14) están en la escena del mapa; esta página es el motor que las ordena.</p>\n<p>Al final de la noche tiene que quedar esto: vieron algo que nadie les va a creer, el monstruo jugó con ellos y el viejo de la bengala es el único que sabe lo que pasa.</p>\n"
       },
       "sort": 0,
       "ownership": {
@@ -36,7 +36,7 @@
     {
       "_id": "fjipQRGDX5wzFPX1",
       "_key": "!journal.pages!GvgBhGl2Sx9vaY2Q.fjipQRGDX5wzFPX1",
-      "name": "1. La Convergencia (El Apagón)",
+      "name": "1. La convergencia",
       "type": "text",
       "title": {
         "show": true,
@@ -44,7 +44,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>El apagón parcial es el detonante que rompe la normalidad y empuja a los cuatro personajes hacia el mismo pasillo oscuro de la clínica:</p>\n<ul>\n<li><strong>El Guardia:</strong> Al fallar las cámaras de seguridad por el corte de energía, se ve obligado a doblar turno y hacer una ronda a pie por el nivel inferior para verificar las puertas.</li>\n<li><strong>El Informático:</strong> Es convocado de urgencia para levantar los servidores críticos. Al bajar, nota que mientras la red general está muerta, el consumo eléctrico del rack prohibido de la planta vieja sigue al máximo.</li>\n<li><strong>El Doctorando:</strong> Estaba trabajando hasta tarde, consumido por el dataset prohibido. Cuando su monitor se apaga, sale al pasillo buscando al personal de mantenimiento o al guardia.</li>\n<li><strong>El Limpiador:</strong> Las cerraduras magnéticas fallan por la falta de energía. Al pasar el trapeador cerca de la frontera entre edificios, descubre que la pesada puerta de la planta vieja —esa que tiene estrictamente prohibida— está abierta de par en par.</li>\n</ul>\n<p>Los cuatro terminan encontrándose de frente en el pasillo de cristal que separa la planta nueva del ala de ensayos clínicos.</p>\n"
+        "content": "<p>Arrancá con cuatro escenas de un par de minutos, una por jugador, en el orden que quieras. Cada una tiene algo que tocar y una razón para ir al pasillo de cristal (A11). Cortala cuando el jugador decide moverse. Llegan en cualquier orden; el Velo empieza cuando están los cuatro.</p>\n<ul>\n<li><strong>El Guardia, en Seguridad (A3).</strong> Los monitores se apagan de golpe. El piloto naranja del grabador sigue encendido: en los últimos minutos grabados, la puerta del ala de ensayos se abre sola. La ronda a pie es su trabajo, y el ala está en la ronda.</li>\n<li><strong>El Informático, en la sala de servidores (A6).</strong> Lo llamaron para levantar los racks. La consola, con batería, muestra la planta nueva a cero y un circuito, <em>PV-07</em>, consumiendo al máximo. En el mismo panel, el lector de la puerta del ala de ensayos sigue con carga. Alguien tiene que ir a ver.</li>\n<li><strong>El Doctorando, en las oficinas (A5).</strong> El monitor se apaga con el dataset abierto. Sus datos son los de los durmientes del ala, y los monitores de las camillas no tienen batería: desde ahora, lo que les pase esta noche no lo registra nadie. Sale al pasillo buscando a alguien.</li>\n<li><strong>El Limpiador, en el muelle (A13 y A14).</strong> Empujó el carro hasta el muelle antes del corte. Ahora la pesada puerta de la planta vieja, la que tiene prohibida, está abierta de par en par, y del otro lado alguien reza. La puerta de servicio a la calle tiene cadena: para volver, solo queda la puerta de emergencia que sube al pasillo de cristal.</li>\n</ul>\n<p>Los celulares no tienen señal adentro y la radio del Guardia solo da estática; una sola vez, entre la estática, la voz de Marcos dice su nombre. Si alguien insiste, mirá «Si llaman a la policía», en «Después».</p>\n<p>¿Y si alguno no quiere ir? Dale otra razón: la luz roja del ala que parpadea al fondo, un compañero que lo llama por su nombre. Si igual se queda, que vea la escena desde la puerta del pasillo central, que da al vidrio.</p>\n"
       },
       "sort": 100000,
       "ownership": {
@@ -63,7 +63,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>Diseñada como un solo plano ininterrumpido a través del grueso vidrio insonorizado del ala de ensayos.</p>\n<section class=\"dvv-leer\"><p>Iluminado solo por el parpadeo rojizo de las luces de emergencia, ven a @UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} inclinado sobre la camilla de uno de los @UUID[Actor.62xFjZPXiec7OFTE]{&quot;durmientes&quot;}. No hay jeringas. No hay vías intravenosas. Marcos está succionando la sangre del paciente directamente con la boca. El sonido húmedo llega amortiguado a través del cristal.</p>\n<p>Cuando termina, Marcos se endereza lentamente. Se limpia la sangre de la barbilla con la lengua y gira la cabeza clavando los ojos exactamente en el grupo al otro lado del vidrio. Les sonríe. Es una sonrisa gélida y absoluta; la certeza de un monstruo que sabe que nadie en el mundo le va a creer a un becario, un pasante de IT, un empleado de limpieza y un guardia de tres semanas.</p>\n</section>"
+        "content": "<p>Los cuatro están en el pasillo de cristal (A11), frente al ala de ensayos. Leé:</p>\n<section class=\"dvv-leer\"><p>La luz de emergencia del ala parpadea en rojo. Detrás del vidrio, Marcos, el jefe de seguridad de la noche, está inclinado sobre la camilla de uno de los pacientes dormidos. No hay jeringa ni vía. Tiene la boca pegada al cuello del paciente, y la manta sube y baja cada vez más despacio. No se oye nada: el vidrio no deja pasar ni un ruido.</p>\n<p>Marcos se endereza. Se pasa la lengua por la barbilla, sin apuro, y gira la cabeza hacia ustedes. Sonríe con los dientes manchados. Después apoya los dedos en el vidrio, a la altura de sus caras.</p>\n</section><p>Dejá un silencio. Si alguien actúa antes de la tirada (grita, golpea el vidrio, sale corriendo), que lo haga: el vidrio no cede y Marcos no se mueve, solo lo mira a él.</p>\n"
       },
       "sort": 200000,
       "ownership": {
@@ -74,7 +74,7 @@
     {
       "_id": "aMiAfG9vu4njrFhb",
       "_key": "!journal.pages!GvgBhGl2Sx9vaY2Q.aMiAfG9vu4njrFhb",
-      "name": "3. Momento de Encrucijada I — Mirar",
+      "name": "3. Mirar",
       "type": "text",
       "title": {
         "show": true,
@@ -82,7 +82,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>Esta es la primera tirada dramática de la campaña. Cada jugador debe tirar <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.composure attributes.resolve\" data-dificultad=\"2\" data-label=\"Compostura + Resolución (Dificultad 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Compostura + Resolución (Dificultad 2)</a> para procesar lo que acaba de ver.</p>\n<ul>\n<li><strong>Crítico:</strong> El personaje ve momentáneamente más allá de la realidad material. Percibe letras de fuego en los bordes de su visión o escucha un susurro sin origen claro; los Heraldos han notado su presencia. Gana +1 Fe (baliza oculta). <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"Crítico al mirar a Marcos\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">Crítico al mirar a Marcos</span></button></li>\n<li><strong>Éxito:</strong> El personaje aguanta el impacto, registra la amenaza y se prepara para actuar sin entrar en pánico. No recibe marca.</li>\n<li><strong>Fallo:</strong> El pánico lo domina. Se queda paralizado, ahoga un grito o retrocede tropezando ruidosamente. Marcos memoriza su rostro. El personaje gana +1 Carne (el terror se asienta físicamente en su cuerpo) <button type=\"button\" class=\"dvv-baliza carne\" data-dvv-baliza=\"carne\" data-delta=\"1\" data-motivo=\"Fallo al mirar a Marcos\"><span class=\"dvv-baliza-delta\">+1 Carne</span><span class=\"dvv-baliza-motivo\">Fallo al mirar a Marcos</span></button> y esa misma noche la @UUID[Actor.kWQNBnBz3V9gvlnP]{Dra. Salas} anota su nombre en la lista de &quot;candidatos de interés&quot; para sus experimentos.</li>\n</ul>\n"
+        "content": "<p>La tirada del Velo está solo en esta página; la sala A11 remite acá. Cada jugador tira <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.composure attributes.resolve\" data-dificultad=\"2\" data-label=\"Compostura + Resolución (dif. 2)\"><i class=\"fa-solid fa-dice-d10\"></i> Compostura + Resolución (dif. 2)</a>.</p>\n<ul>\n<li><strong>Crítico.</strong> Por un instante ve más de lo que hay: letras de fuego en el borde de la vista, un susurro sin dueño. Los Heraldos lo notaron. <button type=\"button\" class=\"dvv-baliza fe\" data-dvv-baliza=\"fe\" data-delta=\"1\" data-motivo=\"Crítico al mirar a Marcos\"><span class=\"dvv-baliza-delta\">+1 Fe</span><span class=\"dvv-baliza-motivo\">Crítico al mirar a Marcos</span></button></li>\n<li><strong>Éxito.</strong> Aguanta. Si nadie de la mesa falló, el primer turno de la persecución no baja la ventaja: la célula reacciona a tiempo.</li>\n<li><strong>Fallo.</strong> El cuerpo le gana, y el jugador elige cómo: un grito ahogado, un paso atrás que tira algo, las piernas que no responden. Marcos lo mira a él y lo memoriza. Esa noche la @UUID[Actor.kWQNBnBz3V9gvlnP]{Dra. Salas} anota su nombre entre sus candidatos. <button type=\"button\" class=\"dvv-baliza carne\" data-dvv-baliza=\"carne\" data-delta=\"1\" data-motivo=\"Fallo al mirar a Marcos\"><span class=\"dvv-baliza-delta\">+1 Carne</span><span class=\"dvv-baliza-motivo\">Fallo al mirar a Marcos</span></button></li>\n</ul>\n<p>Después, Marcos les habla. El vidrio no deja pasar el sonido, pero la voz les llega igual, un murmullo dentro de la cabeza (<em>Dramatis personae</em>, «En el pasillo, a través del vidrio»). Termina, deja al paciente (que sigue respirando) y sale por la puerta del ala, al fondo sur del pasillo; el lector se abre para él sin tarjeta. Queda parado entre ellos y la puerta de emergencia que baja al muelle, a dos pasos de la del ala. Empieza la persecución.</p>\n"
       },
       "sort": 300000,
       "ownership": {
@@ -93,7 +93,7 @@
     {
       "_id": "i7mKwr9hIEwxLjhg",
       "_key": "!journal.pages!GvgBhGl2Sx9vaY2Q.i7mKwr9hIEwxLjhg",
-      "name": "4. La Huida y el Fuego",
+      "name": "4. La persecución",
       "type": "text",
       "title": {
         "show": true,
@@ -101,9 +101,47 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>A partir del cruce de miradas, arranca una persecución mundana, caótica y desesperante. Marcos no corre; camina tras ellos como un depredador jugando con su comida.</p>\n<p>El terror recae en la infraestructura tecnológica que ahora les juega en contra: corren por pasillos a oscuras golpeando sus tarjetas de identificación contra lectores apagados que solo emiten un pitido rojo denegando el acceso. El Guardia no tiene llaves físicas maestras, el Informático no puede hackear puertas sin energía, y el Limpiador ve cerradas sus rutas de escape habituales.</p>\n<p>Finalmente, quedan acorralados contra la pesada puerta de servicio del muelle de carga. Marcos dobla la esquina, listo para terminar el juego. En ese instante exacto, la puerta de servicio se abre de una patada desde la calle. @UUID[Actor.O2GuehcZV88rKsKt]{Un hombre mayor} irrumpe sosteniendo un bidón de gasoil abierto y una bengala de emergencia encendida al rojo vivo. Les grita de forma áspera que corran hacia afuera. Ante el fuego y la luz repentina, Marcos se detiene, sisea y retrocede hacia las sombras de Somnia Biotech.</p>\n<p><strong>Fin del Acto 1.</strong></p>\n"
+        "content": "<p>@UUID[Actor.yWZmWOJ2RbCdY4Dq]{Marcos} no corre: camina. Esta noche juega, no mata. Cuatro empleados muertos en su turno traen policía y prensa, la Dra. Salas quiere candidatos vivos y a él le divierte más el miedo que el final. No lo expliques en la mesa: mostralo.</p>\n<p><strong>Dónde está Marcos.</strong> Siempre detrás, a la distancia que marca la ventaja: con 3, al fondo del pasillo; con 1, en la puerta de la sala donde están. Cuando la célula entra al pasillo de servicio (A9), él deja de seguirla, baja por la puerta de emergencia y los espera en el muelle.</p>\n<p><strong>La ventaja.</strong> Llevá un contador de 0 a 4: cuántos pasos le llevan a Marcos. Arranca en <strong>3</strong> cuando sale del ala.</p>\n<ul>\n<li><strong>Correr no cuesta.</strong> Ir de una sala a otra es gratis: ellos corren y él camina. Lo que cuesta es pararse.</li>\n<li><strong>Un turno</strong> es una ronda en la que la célula se detiene: cada jugador hace una cosa (forzar una puerta, buscar algo, sacar el disco del grabador, armar un molotov, esconderse). Al final del turno, la ventaja baja 1.</li>\n<li><strong>Cada tirada fallada</strong> en ese turno hace ruido: la ventaja baja 1 más.</li>\n<li><strong>Turnos que suman en vez de restar.</strong> Si en el turno alguien se escondió con éxito y Marcos pasó de largo (A4, A10), si le vaciaron el extintor en la cara (A9) o si Marcos se entretuvo jugando (golpea la puerta y saluda, abre los casilleros uno por uno, se apoya en un marco a charlar; una vez por sala), el turno suma 1 en vez de restar. Una llama en la cara, con aerosol o molotov (A8), suma 2: Marcos retrocede, mira el fuego y sonríe. No lo quema; eso queda para la bengala.</li>\n<li><strong>Si lo golpean</strong> (el hacha, la tonfa, la llave cruz), el golpe entra y no pasa nada. No tires daño. Marcos dice el nombre de quien le pegó y la ventaja baja 1 más.</li>\n</ul>\n<p><strong>Si la ventaja llega a 0</strong>, Marcos alcanza al último de la fila o al que acaba de fallar. Lo agarra de la nuca, lo huele, le dice algo al oído y lo suelta: «Shh. Respirá. Todavía no», o «Tenés olor a miedo, ¿sabías? Dale, corré». Sin daño. <strong>+1 Peligro</strong>, y la ventaja vuelve a 2. Quien está en su mano puede intentar sacarle la llave que lleva colgada del cinturón con <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.dexterity skills.larceny\" data-dificultad=\"3\" data-label=\"Destreza + Latrocinio (dif. 3)\"><i class=\"fa-solid fa-dice-d10\"></i> Destreza + Latrocinio (dif. 3)</a>: abre el cilindro de desbloqueo del control de acceso (A2), de los dos lados, sin tirada y sin gastar el turno.</p>\n<p><strong>La ruta.</strong> Desde el pasillo de cristal solo queda libre el oeste: el pasillo central (A4), con puertas a cuartos sin salida y el control de acceso a recepción trabado (A2; forzarlo es un turno). De recepción salen dos caminos: el vidrio del hall (A1), que casi no se rompe, y la puerta de servicio, sin lector, al pasillo de servicio (A9), que lleva al muelle.</p>\n<p><strong>El tope.</strong> La persecución termina de una de tres maneras:</p>\n<ul>\n<li><strong>Llegan al muelle.</strong> Pasá a «El muelle y el fuego».</li>\n<li><strong>Marcos alcanza a alguien por segunda vez.</strong> Esta vez no lo suelta: se lo lleva de la nuca hacia el muelle por el pasillo de servicio, sin apuro, y deja que los demás los sigan. Si lo siguen, la escena del muelle empieza con Marcos dándose vuelta para mirarlos, el rehén todavía en la mano. Si no lo siguen, oyen desde lejos el golpe de la puerta de servicio y ven el resplandor rojo: Elías quemó a Marcos y vuelve con el rehén a buscarlos.</li>\n<li><strong>Se atrinchera la célula</strong> (en servidores, en un casillero) y pasan tres turnos sin que nadie salga. Mientras están encerrados la ventaja no se mueve: Marcos espera del otro lado de la puerta, golpea, habla. Al tercer turno se aburre y se aleja silbando hacia el muelle. Desde allá llegan el golpe de la puerta de servicio, un siseo y el resplandor rojo de la bengala: Elías se cruzó con Marcos en el muelle y le quemó la cara. Un minuto después, Elías golpea la puerta donde están: «Soy yo. Ya se fue. Salgan».</li>\n</ul>\n"
       },
       "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "9qDQihQnjLbbWtj0",
+      "_key": "!journal.pages!GvgBhGl2Sx9vaY2Q.9qDQihQnjLbbWtj0",
+      "name": "5. El muelle y el fuego",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>La célula llega al muelle (A13) y lo encuentra cerrado: la persiana está trabada, la barra de la puerta de servicio tiene una cadena con candado y la puerta de la planta vieja está abierta, sin luz detrás. Marcos sale de la puerta de emergencia pateando una tarjeta inútil y dice su texto (<em>Dramatis personae</em>, «Acorralándolos en el muelle de carga»).</p>\n<ul>\n<li><strong>La cadena.</strong> Romperla es <a class=\"dvv-tirada\" data-dvv-tirada=\"attributes.strength skills.athletics\" data-dificultad=\"4\" data-label=\"Fuerza + Atletismo (dif. 4)\"><i class=\"fa-solid fa-dice-d10\"></i> Fuerza + Atletismo (dif. 4)</a>, un turno por intento. Si alguien lo logra, la puerta se abre a la lluvia antes de que Marcos llegue a tocar a nadie: del otro lado está Elías, con el pie levantado para patearla. Nadie suma Peligro en el muelle.</li>\n<li><strong>Si no la rompen,</strong> Marcos agarra al primero de la nuca (<strong>+1 Peligro</strong>, como en «Si la ventaja llega a 0») y en ese momento la puerta salta desde afuera: el candado, viejo, cede a la primera patada.</li>\n</ul>\n<p>Revelá el token de @UUID[Actor.O2GuehcZV88rKsKt]{Elías}. Un hombre mayor y rengo entra con un bidón de gasoil abierto en una mano y una @UUID[Compendium.del-velo-a-la-vigilia.arsenal.Item.OJh3OkqAWt9hopa1]{bengala} encendida en la otra, y les grita con acento argentino que salgan. Tira un chorro de gasoil sobre el hormigón, entre Marcos y la célula, y le acerca la bengala: una línea de fuego baja se levanta de pared a pared. La luz le da a Marcos en la cara; sisea, se cubre, suelta a quien tenga y retrocede hacia la oscuridad. La quemadura le queda para el Acto 3. Elías los hace salir por la puerta de servicio, de a uno, por detrás de la línea de fuego, y sale último, de espaldas.</p>\n<p>¿Y si huyen por la planta vieja? Marcos los sigue sin apuro. Describí dos turnos de oscuridad: el terrazo, el olor a cera, el rezo que se corta de golpe. Elías cruza el muelle con la bengala y los saca por donde entraron.</p>\n<p>¿Y si alguno ya salió por el vidrio del hall? Está en la calle, mojado y solo; los matones lo miran desde el auto sin bajar (sector <em>Carretería</em>). Desde la esquina del callejón ve llegar el coche de Elías.</p>\n<p>¿Y si salen todos por el vidrio? Marcos no los deja ir tan fácil: sale detrás de ellos, por el vidrio roto, a la acera. Ahí, bajo las farolas, lo recibe Elías, que llega corriendo desde el callejón con el bidón y la bengala. Mismo fuego, misma quemadura; el coche está a la vuelta.</p>\n"
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {}
+    },
+    {
+      "_id": "qPb9HSvG8gd8RnPw",
+      "_key": "!journal.pages!GvgBhGl2Sx9vaY2Q.qPb9HSvG8gd8RnPw",
+      "name": "6. Después",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>En el callejón, junto al contenedor, el coche de Elías espera con el motor en marcha: un utilitario viejo con el baúl lleno de trapos. Elías no da discursos. Abre las puertas y les dice: «Suban. El de adentro se llama Marcos y mañana sabe dónde viven. Yo sé lo que es». Si le preguntan cómo sabía: «Hace nueve años que miro esta puerta, pibes. Esta noche se apagó todo menos la planta vieja».</p>\n<ul>\n<li><strong>Si suben,</strong> el viaje a Huelin es en silencio. Un sedán negro de la acera de enfrente enciende las luces y los sigue dos calles; después se va: solo quería que lo vieran. El Interludio empieza en el piso de Elías.</li>\n<li><strong>Si no suben,</strong> Elías no insiste. Le da a cada uno un papel con una dirección de Huelin y una hora («mañana, a las ocho de la noche») y se va. Un matón camina detrás de los que se van a pie, sin apuro, hasta la esquina. Esa noche o la siguiente, un sedán aparece estacionado frente a la casa de alguno: el Interludio empieza cuando tocan el timbre de Elías.</li>\n<li><strong>Si se separan,</strong> el papel es el hilo. Al que no va al piso de Elías le llega primero la presión de Somnia (Interludio, «Después»), y eso lo empuja.</li>\n<li><strong>Si llaman a la policía.</strong> Adentro no hay señal. En el hall, pegado al vidrio, aparece una barra que va y viene: el 112 atiende y la llamada se corta a las dos frases. Si alguien alcanzó a decir la dirección, cuarenta minutos después pasa un patrullero de la Policía Local, habla con el ghoul de la garita («un apagón, empleados nerviosos») y se va. Somnia anota quién llamó: <strong>+1 Peligro</strong>. Desde la calle, con señal, la llamada entra entera; el resultado es el mismo patrullero.</li>\n</ul>\n"
+      },
+      "sort": 600000,
       "ownership": {
         "default": -1
       },

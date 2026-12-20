@@ -1,0 +1,112 @@
+{
+  "unidad": "EPI",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {"nota": 4, "motivo": "Se corre bien: reglas de juego al frente, cuadro de caminos, cada camino con dónde, caja, tirada y resultado por grado, y un tablero final. El Narrador tiene que improvisar poco, pero hay huecos puntuales: la escena de la Carne no tiene caja de lectura (la única sin ella, y la más teatral: llega Salas), el paso de Elías al cuaderno en el Método se mezcla con la escena de la mesa de trabajo, y el punto «Elías» del tablero (l. 143) no dice qué da Elías vivo. El efecto del Compuesto A del Interludio («hasta el Epílogo» en el canon) no se cierra en ninguna parte."},
+    "agencia": {"nota": 4, "motivo": "Muy buena: el jugador elige camino antes de jugar, la tirada decide el precio y no si cruza, hay ¿Y si? para cazador muerto, jugador ausente, cambio de camino y dos que eligen Carne, y las consecuencias de lo hecho en el Acto 3 se ven en la escena común (durmientes, esquela, entierro). Baja de 5 porque no se prevé que el jugador rechace la oferta de Salas o de los Heraldos en escena (qué pasa si el cazador dice que no), ni qué hace la Carne con un cazador que se inyectó el Compuesto A, y la Carne con fallo (agravado permanente) es mucho más cara que los otros fallos sin que la página lo advierta."},
+    "voz": {"nota": 4, "motivo": "Voseo directo y constante para el Narrador («Preguntale», «Anotala», «Cerrá», «juntalos»), cajas en plural y presente, sin decidir por la mesa, que terminan abiertas, y PNJ con voz (Elías: «Ponele su nombre… con eme mayúscula, que ella se enojaba»). Pierde un punto por prosa de novela en el texto para el Narrador: «culpable y brillante» (l. 138), «como faro o como recuerdo» (l. 143), «un Despertar luminoso… áspero; la voz suena a demanda» (l. 51–54), y por un guiño del texto en «y una historia para contar» (l. 89)."},
+    "tono": {"nota": 4, "motivo": "Lo cotidiano primero, con detalles propios y costo humano: la taza cachada que era de Mara, el nicho en la cuarta fila al que el empleado sube con escalera, la corona de Paco con una cinta que dice «Elías» y nada más, la esquela con foto de carnet, el «cerrado por reformas». El cambio de tono es a propósito. No llega a 5 porque la parte del tablero (l. 136–143) y la apertura por Piedra de Toque (l. 18) son genéricas, con adjetivos y sin los nombres de los afectados."},
+    "ritmo": {"nota": 3, "motivo": "La estructura sirve a la función (elegir, escena individual, escena común, tablero) y la escena común es el mejor momento. Pero cuatro escenas individuales seguidas con el mismo molde (dónde, caja, pregunta, tirada, crítico/éxito/fallo, qué gana) y las mismas tres líneas por resultado resultan repetitivas para la mesa que mira; sólo el Arsenal rompe el patrón. Todo el peso informativo está al frente (l. 11–38) antes de la primera escena, y la Carne, que debería ser la más intensa, es la única sin caja y la más larga en ramificaciones."},
+    "coherencia": {"nota": 4, "motivo": "Casi todo cierra con el canon (tiradas y precios por camino, orden de las escenas por escalón, Paco y el nicho vacío, escalera de presión que vuelve a 1, financistas de Gibraltar, Quimeras con apellido). Inconsistencias menores salvables: la esquela de un durmiente con «nadie en la mesa sabe cómo se llamaba» (l. 129), Gálvez que «lo archiva» (l. 126) frente al «expediente que no cierra» (l. 140), «los seis» durmientes cuando el reloj de la Vigilia pudo dejar cinco (l. 127), y una Quimera que opera «porque se lo hicieron» (l. 84)."}
+  },
+  "nota_global": 7.4,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [76, 91],
+      "descripcion": "La escena de la Carne Templada es la única sin caja de lectura: abre con «Dónde» y «Quién opera» y pasa directo a las tiradas. Es justo donde llega Salas con el maletín y la bata manchada (l. 82), la escena con más para mostrar, y el Narrador tiene que inventar lo que ve la mesa.",
+      "arreglo": "Agregar una caja de 60–100 palabras, genérica en el lugar (trastero, cocina) y con el detalle de quien opera (maletín, olor a antiséptico, luz de una lámpara de obra, una mesa cubierta con una sábana), sin decir qué siente el cazador y terminando con la oferta o el primer gesto de quien opera."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [129, 129],
+      "descripcion": "«El diario trae su esquela, con una foto de carnet. Nadie en la mesa sabe cómo se llamaba; el cazador que lo desconectó lo reconoce igual.» Una esquela lleva el nombre: la mesa lo lee. La frase se contradice a sí misma y el Narrador no sabe si dar o no un nombre.",
+      "arreglo": "Decidir: «La esquela trae un nombre y apellido que ninguno había oído; el cazador que lo desconectó reconoce la cara de la foto». Si hace falta un nombre, tomarlo de los pacientes del Acto 3 o darle uno de reserva."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [83, 83],
+      "descripcion": "«salió a la semana (Gálvez perdió los papeles)» y, en el tablero, «en la comisaría, Gálvez pierde los papeles» (l. 138). «Perder los papeles» es perder los estribos; el sentido que hace falta es otro (los papeles se pierden o Gálvez la suelta). El Narrador no sabe por qué sale Salas ni qué papel tiene Somnia.",
+      "arreglo": "Decirlo: «Gálvez deja que el expediente se pierda y la suelta a la semana: Somnia la necesita». Misma redacción en las dos líneas."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [84, 84],
+      "descripcion": "«opera una de las Quimeras sueltas (Carmen Fajardo, Antonio Ruiz o Iván Sotelo), que conoce el procedimiento porque se lo hicieron». Un paciente no sabe operar. Además las Quimeras son criaturas sueltas y sin cuidador (l. 138): no se dice cómo se las trata en la escena ni qué quiere quien opera.",
+      "arreglo": "Escribir qué quiere esa Quimera (compañía, que alguien más pase por lo mismo, un trato) y cómo sabe hacerlo («repite lo que vio en los cuadernos y en la mesa de Salas»), o dejar sólo el caso del propio cazador con los cuadernos y poner una tirada con dificultad más alta."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [25, 30],
+      "descripcion": "En el cuadro de caminos, «Después compra Bordes; los de su Virtud (Celo, Misericordia o Visión), al precio normal» y luego «Cada Borde… nuevo cuesta lo mismo en los tres caminos: 3 puntos de Ventaja, o 6 PX». No se dice qué cuesta un Borde que no es de su Virtud, y la Virtud sólo se define en la escena de la Fe (l. 48), después de que el jugador ya eligió «con el cuadro a la vista».",
+      "arreglo": "Poner en el cuadro una línea: «Su Virtud la fija la respuesta que dé en su escena» y decir qué pasa con un Borde de otra Virtud (más caro, o no se compra)."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [58, 74],
+      "descripcion": "Escena del Método: «Dónde» describe un cuarto con mesa; luego el cuaderno pasa por Elías en su cocina o por Paco en el bar; después el cazador «lo abre sobre su mesa». Son dos momentos en dos lugares y el texto no los separa ni dice cuál se juega. La condición de Elías («Ponele su nombre…») aparece suelta, sin saber quién la dice cuando entrega Paco.",
+      "arreglo": "Dividir en dos beats: «Entrega» (Elías en la cocina o Paco con el sobre, con la frase de Elías dicha o escrita en una nota) y «El banco» (la caja y la tirada)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [143, 143],
+      "descripcion": "«Elías, como faro o como recuerdo. La caza recién empieza.» Es el cierre del tablero y es una frase de clima: no dice qué le da Elías vivo a la célula (reglas, contactos, techo) ni qué deja muerto (el piso, el corcho, la seña de la puerta). El Narrador se queda sin el gancho que la página promete.",
+      "arreglo": "Dos líneas concretas: vivo, qué ofrece y qué le cuesta seguir (Somnia lo busca a él también; de día no sale); muerto, qué queda de él (el piso, el corcho, la caja de zapatos con los cinco rostros) y quién lo hereda."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [138, 143],
+      "descripcion": "El tablero mezcla datos con adjetivos y estilo literario para el Narrador: «culpable y brillante», «un problema que come, duerme y negocia», «como faro o como recuerdo». La voz del módulo pide que esto sea información.",
+      "arreglo": "Reemplazar por lo que hace cada uno («Salas, libre: retoma las transferencias desde un piso de alquiler y busca a los cuatro como candidatos»)."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [89, 89],
+      "descripcion": "«una cicatriz… y una historia para contar»: el cierre del fallo en la Carne es un guiño del texto sobre una pérdida permanente (1 casilla de daño agravado que no se cura).",
+      "arreglo": "Cambiar por un detalle concreto y serio: «la cicatriz de la costura sigue abierta bajo el vendaje»."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [126, 140],
+      "descripcion": "En la escena común, Gálvez «lo archiva» (el expediente de pacientes desaparecidos); en el tablero tiene «un expediente que no cierra». Parecen cosas distintas pero el Narrador puede leerlas como contradicción.",
+      "arreglo": "Aclarar: «archiva el de los pacientes y guarda aparte el que le interesa: el de los matones»."
+    },
+    {
+      "categoria": "COHERENCIA",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [127, 127],
+      "descripcion": "«Los seis: …» da por hecho seis durmientes, pero el reloj de la Vigilia, si se cumplió, deja cinco (l. 139; canon). El Narrador tiene que reinterpretar el escalón superior.",
+      "arreglo": "Cambiar «Los seis» por «Todos los que quedaban conectados al relicario (seis, o cinco si se cumplió el reloj)»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [11, 38],
+      "descripcion": "El canon del Interludio dice que quien se inyectó el Compuesto A oye de más y cierra sus heridas el doble «hasta el Epílogo», pero la página no dice qué pasa con ese efecto (si termina, si pasa a la Carne, qué hace el cazador que se inyectó y elige otro camino).",
+      "arreglo": "Una línea en «Cómo se juega» o en el camino de la Carne: «El efecto del Compuesto A termina con esta escena; si el cazador elige la Carne, el injerto lo recoge y no se acumula»."
+    }
+  ],
+  "lo_mejor": "La escena común: Elías que esta vez abre sin mirar por la mirilla, la taza cachada que era de Mara y el sedán que ya no está afuera, o el nicho de la cuarta fila con la corona de Paco y la cinta que dice «Elías» y nada más. Y el diseño: la elección es del jugador, la tirada decide el precio, el cuadro de caminos y los ¿Y si? (cazador muerto, jugador ausente, cambio de opinión) dejan correr media sesión sin improvisar la estructura."
+}

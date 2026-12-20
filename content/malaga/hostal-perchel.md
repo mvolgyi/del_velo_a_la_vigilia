@@ -14,7 +14,7 @@ Doña Concha, la dueña, que fuma en la recepción: "Aquí no se pregunta, cari�
 
 ## Qué se consigue
 
-- Habitación sin preguntas: 1 Recurso por semana. Piden DNI; dar uno falso o "olvidarlo": @tirada{attributes.manipulation+skills.subterfuge|2|Manipulación + Subterfugio}.
+- Habitación sin preguntas: 1 Recurso por semana. Piden DNI; dar uno falso u «olvidarlo»: @tirada{attributes.manipulation+skills.subterfuge|2|Manipulación + Subterfugio}.
 - Celulares descartables con tarjeta prepago: 1 Recurso por tres. En España la tarjeta exige DNI; Karim tiene "unas cuantas ya registradas".
 - @item{espejo-camara-grabadora|Grabadoras y cámaras de segunda mano}: 1 Recurso.
 - Ruta de huida: tren o autobús a otra ciudad en minutos.

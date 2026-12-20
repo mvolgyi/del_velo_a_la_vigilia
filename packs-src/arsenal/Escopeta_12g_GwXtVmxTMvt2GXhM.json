@@ -7,7 +7,7 @@
   "folder": "aWbs3Zkyb7u1gkto",
   "sort": 0,
   "system": {
-    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Fuerza + Armas de fuego</td></tr><tr><th>Daño</th><td>+4</td></tr><tr><th>Dif. / regla</th><td>A quemarropa/corta; −1 Daño a media distancia</td></tr><tr><th>Ocultamiento</th><td>Abrigo (recortada: Campera, ilegal)</td></tr><tr><th>Recursos</th><td>2</td></tr></tbody></table><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
+    "description": "<table class=\"dvv-ficha\"><tbody><tr><th>Reserva</th><td>Compostura + Armas de fuego</td></tr><tr><th>Daño</th><td>+4</td></tr><tr><th>Dif. / regla</th><td>—</td></tr><tr><th>Ocultamiento</th><td>Abrigo (recortada: Campera, ilegal)</td></tr><tr><th>Recursos</th><td>2</td></tr></tbody></table><p>A quemarropa o a corta; −1 Daño a media distancia</p><p><em>Las armas comunes infligen daño superficial a vampiros y criaturas resistentes (y lo dividen a la mitad). Para agravado hace falta fuego, sol o equipamiento especial.</em></p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",
@@ -25,7 +25,7 @@
     "quantity": 1,
     "dicepool": {
       "d1": {
-        "path": "attributes.strength"
+        "path": "attributes.composure"
       },
       "d2": {
         "path": "skills.firearms"

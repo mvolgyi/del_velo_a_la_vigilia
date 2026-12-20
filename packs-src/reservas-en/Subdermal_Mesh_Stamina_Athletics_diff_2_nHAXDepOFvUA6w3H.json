@@ -1,0 +1,46 @@
+{
+  "_id": "nHAXDepOFvUA6w3H",
+  "_key": "!items!nHAXDepOFvUA6w3H",
+  "name": "Subdermal Mesh — Stamina + Athletics (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "IUJmQ8f7T6tgqp7i",
+  "sort": 200,
+  "system": {
+    "description": "<p><em>Fortitude 1-2 · emulates Fortitude 1-2</em></p>\n<p>A web of biological fiber woven between dermis and muscle, cultured from the tissue of something bullets didn't stop. The skin is left with a fine-leather texture and doesn't react to the cold. The tissue arrives kept on ice, from a nameless clinic in the Perchel.</p>\n<p><strong>System.</strong></p><p>Activated with Stamina + Athletics (Diff. 2), demanding the flesh. For the scene, each turn the mesh converts up to 2 points of incoming damage in total (both types added together), from Aggravated to Superficial or from Superficial to nothing. It adds to a vest: the mesh converts its 2 points first and the vest applies its value to the rest.</p>\n<p><strong>Its own price.</strong></p><p>The mesh doesn't discriminate: while it's active, pain arrives dulled and the Modified suffers −1 die to fine-touch rolls and to Medicine on themselves. The wounds it swallows build up as deep bruising: if by the end of the scene it converted 4 or more points, 1 Superficial damage from internal trauma (it helps to keep the count on the sheet).</p>\n<p><strong>The mark:</strong> Skin with the texture of fine leather; doesn’t mark in the cold</p>\n<p><em>Activation — pushing the flesh: add the Desperation dice. It takes up 2 Modifications against the Stamina limit.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "edge": "dvv-gen2-malla-subdermica",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.stamina"
+      },
+      "d2": {
+        "path": "skills.athletics"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-gen2-malla-subdermica",
+      "camino": "gen2",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

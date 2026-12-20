@@ -1,0 +1,122 @@
+{
+  "unidad": "EPI",
+  "juez": "j1",
+  "criterios": {
+    "mesa": {
+      "nota": 3,
+      "motivo": "Se puede correr, pero el Narrador improvisa varias cosas que la página promete o que sólo ella puede dar: no hay un resumen de lo que da y cuesta cada camino para que el jugador elija antes de empezar (línea 14; el «Defecto de 1 punto» de la línea 18 no se explica en ningún lado de la página), no queda claro qué significa «Empezá por la Piedra de Toque…» (línea 15), la escena común es un esqueleto sin caja ni beats (79-90), y no hay nada para un PJ que murió en el Acto 3. Las tiradas de Fe y Carne sí traen resultado por grado; Método y Arsenal no tienen tirada ni cierre."
+    },
+    "agencia": {
+      "nota": 3,
+      "motivo": "La elección del camino es real y está bien blindada («Ninguna tirada decide… varios pueden elegir lo mismo», 14), y el tablero de la sección 6 depende del Acto 3 sin dar nada por hecho. Pero dentro de cada escena el jugador casi sólo narra; faltan los «¿Y si…?» de las salidas probables (cambiar de idea en la escena, camino elegido sin el PNJ que lo da, dos jugadores en la Carne, personaje muerto) y la vuelta a las «tres puertas» (77) no tiene regla."
+    },
+    "voz": {
+      "nota": 4,
+      "motivo": "Voseo constante y directo para el Narrador («Empezá», «Leé», «Preguntale», «Usalas», «Terminá», «juntalos», «No des nada por hecho»); texto de información, sin prosa de novela. Elías suena a Elías («Ponele su nombre… que ella se enojaba», 42). Las dos cajas son cortas (unas 55 palabras) y terminan abiertas, pero están en impersonal/singular y no en 2.ª del plural, y la segunda (71) fija lo que el PJ juntó. La escena común no tiene caja."
+    },
+    "tono": {
+      "nota": 3,
+      "motivo": "Hay detalles buenos y propios: el cartel de «cerrado por reformas» y que nadie hable del incendio (11), la corona que pagó Paco (83), el durmiente que da las gracias sin saber por qué (87). Pero Método, Carne y Arsenal casi no tienen Málaga de día ni cotidianidad (luz, ruido, gente); y el costo humano no tiene nombres: las tres Quimeras tienen nombre en el canon (Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos) y acá son «tres Quimeras sueltas» (97), y los durmientes que se quedaron abajo, que no sobreviven al día, no aparecen."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "Las cuatro escenas siguen la misma plantilla (dónde / lectura o pregunta / tirada / qué gana) y están desparejas: Fe y Carne desarrolladas, Método (36-47) y Arsenal (64-77) finas, sin tirada ni consecuencia. La escena que cierra la crónica (79-90) es la más corta y la menos escrita justo donde tiene que mostrar que lo que eligieron es suyo y que la caza empieza. El tablero (92-99) es útil pero es una lista."
+    },
+    "coherencia": {
+      "nota": 3,
+      "motivo": "Casi todo cierra con el canon (balizas como color, elección libre, set del Credo, cartel, Paco, corcho, ramas del Acto 3). Una contradicción real entre las dos apariciones de Salas «presa» (55 vs 97), el «incendio del sótano» y «quemó la principal fuente» (11, 98) se da por hecho aunque en la rama del trato no hay incendio, y «Las tres puertas» (77) nombra tres cuando la página ofrece cuatro caminos."
+    }
+  },
+  "nota_global": 6,
+  "defectos": [
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [14, 18],
+      "descripcion": "El jugador elige «antes de empezar» (línea 14) pero la página no le da al Narrador un resumen de lo que gana y de lo que cuesta cada camino para presentárselo. El «Defecto de 1 punto» que el botón otorga (18) no se explica en ninguna parte, y el costo de la Carne (cicatriz de Salud agravado, 61) sólo aparece dentro de la escena, cuando ya eligió. Sin eso, la elección es a ciegas o el Narrador tiene que abrir los capítulos de reglas en mitad de la mesa.",
+      "arreglo": "Agregar antes de la sección 1 un cuadro de cuatro filas («Qué te da / Qué te cuesta / Con quién te cruzás»): Marca = Segunda Vista + primer Borde, Defecto 1 (cuál); Ciencia = Lente Espectral, Artefactos forzados con Desesperación; Carne = Sentido Vestigial, riesgo de la Operación; Mortal = set del Credo + repetir una tirada, sin Defecto. Una línea por camino."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [15, 15],
+      "descripcion": "«Empezá por la Piedra de Toque que más presión tuvo en el Acto 2 (el escalón más alto): esa escena abre con ella.» No se entiende si es el orden de las escenas (empieza el jugador cuya Piedra sufrió más) o si cada escena abre con su Piedra de Toque. Ninguna de las cuatro escenas usa la Piedra de Toque ni el escalón de presión, así que la instrucción no tiene nada a qué anclarse y el costo de la cripta (lo que la brief pide que siga con ellos) no entra en la escena individual.",
+      "arreglo": "Decidirlo y escribirlo en dos frases: «Empezá por el cazador cuya Piedra de Toque llegó más alto en la escalera de presión del Acto 2.» Y sumar en cada escena una línea de Narrador: dónde está su Piedra de Toque hoy y qué cambió (viene en la puerta, llama, aparece con una curita en el brazo) para que la escena abra con una persona, no con el trámite."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [55, 97],
+      "descripcion": "Con la Dra. Salas en manos de la célula o entregada, la Carne dice «Salas pide verlo. Opera donde la tengan, con las manos que le dejen libres» (55), dos semanas después de la cripta. El tablero dice «Presa, sale en una semana: en la comisaría, Gálvez pierde los papeles» (97): a las dos semanas ya está afuera. Las dos ramas no pueden valer a la vez; además, «presa» no dice presa de quién (la célula o la Policía).",
+      "arreglo": "Separar los casos en las dos páginas: «Si la célula la tiene (en un trastero, atada o negociando)…» frente a «Si la entregaron a la Policía, salió a la semana: lo opera como si hubiera escapado». Hacer que el tablero y la Carne usen las mismas tres ramas: escapó, la tiene la célula, muerta (la entregada a la Policía cuenta como escapó)."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [14, 16],
+      "descripcion": "No hay ningún «¿Y si…?». Faltan las salidas probables de un epílogo: un PJ murió en el Acto 3 (la brief habla de «los que quedaron»; el Acto 3 deja caer a todos y dice «El Epílogo se juega igual»), un jugador quiere cambiar de camino en mitad de su escena, dos eligen la Carne con tres viales para cuatro y una sola Salas, o el camino elegido se queda sin su PNJ (Método sin Elías ni cuaderno).",
+      "arreglo": "Cerrar con un bloque «¿Y si la mesa hace otra cosa?» de 4 líneas: el jugador del PJ muerto juega al Heredero de su Piedra de Toque o a una Quimera; cambiar de idea antes del botón es gratis, después cuesta una escena más; la Carne múltiple se resuelve en una sola Operación con tiradas separadas; el cuaderno que falta lo trae la Piedra de Toque o el conserje del piso."
+    },
+    {
+      "categoria": "RITMO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [79, 90],
+      "descripcion": "La escena que cierra la crónica es un esqueleto: no tiene caja de lectura, ni beat, ni voz de PNJ, ni un momento donde se vea lo que cada uno eligió. «Es en su piso, con mate» y «un nicho del cementerio municipal, un martes a las once» son un decorado; lo que pasa en la escena (qué se dicen, qué ve cada camino en el otro) lo inventa el Narrador. Es la escena que tiene que dar el «lo elegí yo» y «la caza recién empieza», y es la más corta de la página.",
+      "arreglo": "Escribir una caja de lectura de 60-80 palabras para cada rama (piso con mate / entierro) y una instrucción de Narrador de tres líneas: pedir a cada jugador un gesto de su camino a la vista de los otros (la Segunda Vista que ve el aura del durmiente, la Lente en la mesa, el injerto bajo la manga, el set del Credo en el baúl) antes de la pregunta final."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [36, 47],
+      "descripcion": "La escena del Método es la más delgada: sin caja, sin tirada, sin cierre. «El jugador cuenta qué arma primero y cómo lo prueba. No hay tirada: el Avance es haber llegado hasta acá» deja al Narrador con una mesa y un cuaderno y nada que preguntar ni que pase; «Avance» no se define. Si Elías vive, no dice qué hace cuando entrega el cuaderno; si murió, «llega en un sobre con su letra» no da el texto de lo que dice la carta aunque la condición sea una sola.",
+      "arreglo": "Agregar una caja corta (la mesa, el cuaderno abierto, la letra de Mara y la de Elías en los márgenes), una pregunta al jugador («¿qué es lo primero que funciona y qué hace?») y un resultado mínimo (el aparato funciona; el nombre queda en la ficha). Definir «Avance» o cambiarlo por el término de la ficha."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [85, 98],
+      "descripcion": "El costo humano no tiene nombre. Las tres Quimeras existen con nombre en el canon (Carmen Fajardo Gil, Antonio Ruiz Medina, Iván Sotelo Ramos) y acá son «tres Quimeras» y «las Quimeras sueltas» (56, 97). Los durmientes se cuentan por número («Ninguno / Uno o dos / Tres o más»), «Tres o más» junta tres con seis, y los que quedaron abajo y «no sobreviven al día» no se mencionan en ninguna rama: es el costo más grande de la cripta y el epílogo no lo muestra.",
+      "arreglo": "Nombrar a las tres Quimeras en 97 y 56. Cambiar la escala por «los que salieron / los que no» y sumar una línea para los que quedaron: familias que hacen preguntas, camas vacías en la clínica, una pulsera con un código en el cajón del cazador. Dividir «Tres o más» en «Tres o cuatro / Los seis»."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [94, 99],
+      "descripcion": "El tablero deja afuera ganchos que la propia crónica fijó: el reloj de la Vigilia (si se cumplió, queda una Quimera nueva y el ciclo reinicia), qué pasa con la presión de Somnia sobre las Piedras de Toque y con el Peligro/Desesperación de la célula tras la cripta, y Gálvez con la lista de matrículas y el Seat de Elías. «Los financistas… buscan a quien les quemó la principal fuente del Compuesto A» da por hecho un incendio que no existe en la rama del trato, y «No tienen cara todavía» no da al Narrador una primera pista o un contacto.",
+      "arreglo": "Sumar tres viñetas: reloj de la Vigilia (cumplido o no); Gálvez y la lista; Peligro/Desesperación al cerrar la crónica (cuánto se reinicia). Condicionar la frase de los financistas («si hubo incendio… si no, buscan el motivo del silencio») y dar un primer contacto con nombre (un correo, un bufete, un coche)."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [30, 34],
+      "descripcion": "La tirada de Fe (Resolución + Ocultismo, dif. 2) tiene crítico, éxito y fallo, pero ninguno cambia nada en la ficha: «el poder es el mismo, pero la relación con los Heraldos va a ser un pleito» es sólo tono. En la Carne el fallo cuesta una casilla de Salud agravado (61). La Fe es la única con una tirada sin apuesta mecánica, y el Narrador no sabe qué hacer con el «pleito» en las sesiones siguientes.",
+      "arreglo": "Darle al fallo un efecto concreto y chico (un dado menos en la primera tirada de Borde de la próxima sesión, o +1 Peligro si los Heraldos «reclaman») o decir expresamente «es sólo color; no hay efecto en reglas»."
+    },
+    {
+      "categoria": "LEER",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [70, 72],
+      "descripcion": "La caja del Arsenal cuenta lo que el PJ «juntó en dos semanas» y enumera un bidón, cuatro botellas, bengalas y una estaca: decide por el jugador qué equipo preparó y no remite a lo que da el set del Credo. Además es impersonal, no 2.ª del plural. La caja de la Fe (24-26) también es impersonal y termina en «Alguien, o algo, espera una respuesta», que sirve, pero ninguna de las dos usa «ven/oyen».",
+      "arreglo": "Cambiar el inventario por lo que hay a la vista sin atribuirlo («Sobre la mesa hay… Al lado, una lista escrita a mano») o pedir al jugador que lo diga, y poner el verbo en plural («Ven, sobre la mesa…»)."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "C",
+      "archivo": "content/cronica/06-epilogo.md",
+      "lineas": [77, 77],
+      "descripcion": "«Las tres puertas siguen ahí, por si alguna vez cambia de opinión»: la página ofrece cuatro caminos, «las Tres Puertas» es el nombre de las balizas del Interludio, y no se dice cómo ni cuándo puede el cazador mortal pasar a otro camino (costo, escena, Narrador).",
+      "arreglo": "Reemplazar por «Los otros tres caminos siguen ahí.» y agregar una línea con la regla: cambiar cuesta una escena propia y el mismo trato que la elección de hoy, o decir que no se puede."
+    }
+  ],
+  "lo_mejor": "El modo de plantear la elección: sin tirada que decida, sin final asignado, con las balizas como color de la escena («llega como a algo que lo venía buscando… llega de sorpresa»). El durmiente que mira largo a los cazadores y les da las gracias sin saber por qué (87), la corona que pagó Paco y «nadie más» en el entierro (83), la frase de Elías sobre Mara con eme mayúscula (42) y el tablero que dice «No des nada por hecho» y abre ramas por cada hilo del Acto 3 (94-99) son detalles precisos y propios, que hacen un epílogo cotidiano sin explicar nada."
+}

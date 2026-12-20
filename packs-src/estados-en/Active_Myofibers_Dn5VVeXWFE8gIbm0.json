@@ -1,0 +1,51 @@
+{
+  "_id": "Dn5VVeXWFE8gIbm0",
+  "_key": "!items!Dn5VVeXWFE8gIbm0",
+  "name": "Active Myofibers",
+  "type": "condition",
+  "img": "icons/svg/upgrade.svg",
+  "folder": "6usSnsq06I0UhvAh",
+  "sort": 0,
+  "system": {
+    "description": "<p>For the scene: <strong>+2 dice to all Strength-based pools</strong>, and feats without a roll that a trained human can't pull off (jumping and grabbing onto a balcony, kicking a door off its hinges, carrying a wounded adult at a steady jog). Its own price: each total failure on a Strength roll is 1 Superficial damage to themselves (unless they have <em>Anchors</em>).</p>",
+    "macroid": "",
+    "bonuses": [
+      {
+        "source": "Myofibers",
+        "value": "2",
+        "paths": [
+          "attributes.strength"
+        ],
+        "displayWhenInactive": false,
+        "activeWhen": {
+          "check": "always",
+          "path": "",
+          "value": ""
+        }
+      }
+    ],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "miofibras-activas",
+      "camino": "gen2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

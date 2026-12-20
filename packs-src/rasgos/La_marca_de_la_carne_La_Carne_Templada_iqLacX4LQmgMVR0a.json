@@ -7,7 +7,7 @@
   "folder": null,
   "sort": 0,
   "system": {
-    "description": "<p>Cada Modificación (incluido el Sentido Vestigial) deja una marca física permanente que un examen médico detectaría al instante y que a simple vista se nota como algo raro: cicatrices que no cierran del todo, una vena oscura, un olor tenue a hospital. Con la primera Modificación el personaje gana un Defecto de 1 punto que refleja esto (no puede sacarse la remera en público, los perros le ladran, los controles médicos son un problema). No se acumulan Defectos por cada mod, pero las marcas sí.</p>",
+    "description": "<p>Con la Operación el personaje gana el Defecto de 1 punto <em>La marca de la carne</em>: cada Modificación (incluido el Sentido Vestigial) deja una marca física permanente que un examen médico detectaría al instante y que a simple vista se nota como algo raro (cicatrices que no cierran del todo, una vena oscura, un olor tenue a hospital). El jugador elige el rasgo (no puede sacarse la remera en público, los perros le ladran, los controles médicos son un problema) con el visto bueno del Narrador, que lo hace pesar una vez por sesión como cualquier Defecto. Hay un solo Defecto, sin importar cuántas Modificaciones se tengan; cada Modificación nueva suma una marca visible que el Narrador describe, sin efecto mecánico propio.</p>",
     "macroid": "",
     "bonuses": [],
     "dataItemId": "",

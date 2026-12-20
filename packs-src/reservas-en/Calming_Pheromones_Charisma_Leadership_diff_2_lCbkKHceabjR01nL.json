@@ -1,0 +1,46 @@
+{
+  "_id": "lCbkKHceabjR01nL",
+  "_key": "!items!lCbkKHceabjR01nL",
+  "name": "Calming Pheromones — Charisma + Leadership (diff. 2)",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "gM7zNnMGuvCgflb9",
+  "sort": 400,
+  "system": {
+    "description": "<p><em>≈ Illuminate</em></p>\n<p>Modified glands that saturate the nearby air with something the mammalian brain reads as “we're safe, follow this one.”</p>\n<p><strong>System.</strong></p><p>Charisma + Leadership (Diff. 2) while demanding the flesh. Mortals present (up to successes × 2 people) become immune to mass panic and supernatural terror for the scene, and follow the Modified's reasonable instructions to evacuate without arguing. It doesn't affect the cell or control minds.</p>\n<p><em>Activation — Demand the Flesh: add the Cell's Desperation dice to the roll.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Tempered Flesh"
+    },
+    "edge": "dvv-mod-feromonas-de-calma",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.charisma"
+      },
+      "d2": {
+        "path": "skills.leadership"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-mod-feromonas-de-calma",
+      "camino": "modificado",
+      "dificultad": 2,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

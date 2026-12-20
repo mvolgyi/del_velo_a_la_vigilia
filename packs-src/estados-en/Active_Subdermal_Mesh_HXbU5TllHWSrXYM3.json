@@ -1,0 +1,51 @@
+{
+  "_id": "HXbU5TllHWSrXYM3",
+  "_key": "!items!HXbU5TllHWSrXYM3",
+  "name": "Active Subdermal Mesh",
+  "type": "condition",
+  "img": "icons/svg/shield.svg",
+  "folder": "6usSnsq06I0UhvAh",
+  "sort": 0,
+  "system": {
+    "description": "<p>For the scene: <strong>Armor 2</strong>. Each turn, it converts up to 2 points of incoming damage from Aggravated to Superficial, or from Superficial to nothing. It stacks with a vest (Storyteller permitting). Its own price: dulled pain, <strong>−1 die to fine touch and to Medicine on themselves</strong>; if the mesh converted 4+ points in the scene, 1 Superficial damage when it ends (unless they have <em>Deadened Tissue</em>).</p>",
+    "macroid": "",
+    "bonuses": [
+      {
+        "source": "Subdermal Mesh",
+        "value": "-1",
+        "paths": [
+          "skills.medicine"
+        ],
+        "displayWhenInactive": false,
+        "activeWhen": {
+          "check": "always",
+          "path": "",
+          "value": ""
+        }
+      }
+    ],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "Second-Generation Grafts"
+    },
+    "suppressed": false,
+    "effects": {}
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "estado",
+      "estado": "malla-subdermica-activa",
+      "camino": "gen2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

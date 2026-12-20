@@ -1,0 +1,46 @@
+{
+  "_id": "NBsr8TpktI2JC7dS",
+  "_key": "!items!NBsr8TpktI2JC7dS",
+  "name": "Designator — Resolve + Technology",
+  "type": "edgepool",
+  "img": "systems/wod5e/assets/icons/items/item-default.svg",
+  "folder": "INScTYsqQGcEdcCX",
+  "sort": 300,
+  "system": {
+    "description": "<p><em>≈ Pierce</em></p>\n<p>A pointer, a light, a frequency. The Designator marks the creature and rips off its mask in front of everyone.</p>\n<p><strong>System.</strong></p><p>Contest: the Enlightened's Resolve + Technology (prototype pushed) against the target's Composure + Subterfuge. If the Enlightened loses, the beam doesn't catch and the target knows it was marked. If they win, for the scene the target can't maintain supernatural disguises in front of the Enlightened and their Cell, and suffers +1 Difficulty on Social rolls against them. The creature feels the beam on it like a laser sight on its chest.</p>\n<p><em>Activation — Push the Prototype: add the Cell's Desperation dice to the roll.</em></p><p><em>Contest against the target's Composure + Subterfuge; if it loses, the beam doesn't catch and the target knows it was marked.</em></p>",
+    "macroid": "",
+    "bonuses": [],
+    "dataItemId": "",
+    "source": {
+      "book": "From Veil to Vigil",
+      "page": "The Science of the Threshold"
+    },
+    "edge": "dvv-ilu-designador",
+    "dicepool": {
+      "d1": {
+        "path": "attributes.resolve"
+      },
+      "d2": {
+        "path": "skills.technology"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "del-velo-a-la-vigilia": {
+      "origen": "reserva",
+      "poder": "dvv-ilu-designador",
+      "camino": "iluminado",
+      "dificultad": 0,
+      "indice": 0
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "wod5e",
+    "systemVersion": "5.3.28"
+  }
+}

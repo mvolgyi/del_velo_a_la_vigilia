@@ -1,0 +1,154 @@
+{
+  "unidad": "REG5",
+  "juez": "j2",
+  "criterios": {
+    "mesa": {
+      "nota": 3,
+      "motivo": "Las tablas se consultan rápido (reserva, daño, ocultamiento, Rec.), pero el Narrador tiene que improvisar justo donde la crónica más pesa: el terror al fuego (§5) no tiene tirada, dificultad ni resultado; «Rec.» no dice si se gasta, se tira o sólo se tiene; «equipo del Arsenal» (lo que habilita la repetición del Epílogo) no se define; «fallo total», «Dif. base» y «convierte 2 superficial por escena» son opacos; no hay nada de Desesperación ni de cómo se registra un set en la hoja."
+    },
+    "agencia": {
+      "nota": 3,
+      "motivo": "Los cinco sets por Credo son estilos de juego distintos, con debilidades dichas («Débil si lo agarran sin tiempo de preparar», «el set que más Peligro genera»), y la tabla 4 premia elegir el arma justa. Pero el Financista y El Cuerpo casi no dan nada con qué jugar («mejorado en un nivel»), el Profesional domina en números, no hay forma de armar o ajustar un set con un presupuesto, y varias salidas (agua bendita, sal) quedan en «si en tu crónica funciona»."
+    },
+    "voz": {
+      "nota": 3,
+      "motivo": "Voseo y frases cortas casi siempre («Recordá», «Mantené», «Sumale»), sin novela. Pero usa «cronista» (el proyecto dice Narrador) y «H5», dice «balística horrible» y «facilidad espantosa» (adjetivos que la guía prohíbe), y la página es para jugadores («jugadores: si») pero la última sección habla sólo al Narrador."
+    },
+    "tono": {
+      "nota": 3,
+      "motivo": "Hay frases con costo humano y criterio propio («es quién de la célula lo hace y cómo duerme después», «H5 castiga al cazador descuidado») y la fricción de legalidad ayuda. Pero el conjunto suena a suplemento genérico de World of Darkness: lupinos, plata, agua bendita, «crónica 20», «en España o donde ambientes», sin una sola referencia a Málaga, Somnia ni a lo que la crónica dice de fuego y sol; el mortal de Málaga con «pistola pesada legal a su nombre» no cierra con la legislación española."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "Orden lógico (cómo leer, cuerpo a cuerpo, fuego, arsenal, reglas, sets, notas) y sets bien separados. Pero la regla que la crónica usa en el Acto 3 (fuego, sol, estaca) está en una lista detrás de tres tablas; estaca aparece en tabla 2, tabla 4 y §5; los sets de Taller y Cuerpo son apéndices de dos líneas que remiten a documentos que esta página no tiene; la sección 7 repite lo que la tabla ya dice sobre la munición."
+    },
+    "coherencia": {
+      "nota": 2,
+      "motivo": "Contradice el canon en cómo se destruye a un vampiro (la estaca sólo paraliza; el canon la usa para destruir a Marcos con margen 5+) y abre la vía «decapitar: no se tira» que el canon no tiene. El Epílogo dice que el set es gratis y esta página lo cuesta en Recursos; los costes de los sets no suman con las filas de las tablas; el nombre de la habilidad cuerpo a cuerpo no es el de la hoja (Pelea con Armas); la escopeta usa Fuerza donde todo el resto de armas de fuego usa Compostura; la sal «barrera» choca con el canon («no lastima a nada, frena si alguien detrás cree»)."
+    }
+  },
+  "nota_global": 5.1,
+  "defectos": [
+    {
+      "categoria": "CANON",
+      "severidad": "A",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [72, 73],
+      "descripcion": "«Estacar: una estaca en el corazón paraliza a un vampiro, no lo mata… margen de 3+ en el daño» y «Decapitar / destruir: contra un sobrenatural incapacitado, no se tira: se describe». El canon dice que a Marcos se lo destruye con «fuego, sol o una estaca (margen 5+)» y que el Acto 3 se resuelve así. Esta página, la que el Narrador abre para esa tirada, dice que la estaca no mata y ofrece una destrucción automática por decapitación que el canon no prevé (queda un camino sin fuego, sin sol y sin margen 5+ para liquidar a Marcos incapacitado).",
+      "arreglo": "Reescribir §5: estacar paraliza (margen 3+) y, si el objetivo es un vampiro joven como Marcos o está en el supuesto del Acto 3, margen 5+ lo destruye (o remitir a la regla del Acto 3). Aclarar que decapitar requiere un vampiro ya paralizado por estaca y que su efecto lo fija el Narrador según el canon; quitar la destrucción automática."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "A",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [56, 69],
+      "descripcion": "El terror al fuego es el arma central de la crónica («Fuego y sol. Es lo único que los lastima»; Marcos «le teme al fuego») y la página sólo dice «debe resistir el terror (frenesí de miedo); huir es su reacción más probable» y «Los vampiros chequean terror al fuego (§5)». No hay tirada, dificultad, qué pasa si falla (¿cuántas rondas huye?) ni si el chequeo se repite cada vez que ve la llama; el Narrador inventa la regla más importante en vivo.",
+      "arreglo": "Agregar una línea de regla: tirada del vampiro (por ejemplo Resolución + Compostura, dif. 2, sumada a la Desesperación del vampiro si corresponde), con «fallo: huye o se cubre N rondas y no ataca al que lleva el fuego; éxito: aguanta pero con −2 dados mientras la llama esté cerca» y un modo de que las bengalas y los molotovs lo activen."
+    },
+    {
+      "categoria": "CONTRADICCION",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [77, 120],
+      "descripcion": "«Coste orientativo en Recursos del personaje» y cada set lleva «Rec. 1», «Rec. 3», «Rec. 3+». El Epílogo (que usa el set) dice «el set de su Credo, gratis, en la ficha». Además los costes no suman con las tablas: el Profesional es «Rec. 3» pero incluye pistola pesada (2), escopeta (2), táser (1) y munición incendiaria (3); el Peregrino es «Rec. 1» con una ballesta de Rec. 2.",
+      "arreglo": "Decir que los sets del Epílogo son gratis y que el coste en Recursos sólo vale para armar o reponer un set durante la crónica. Recalcular cada Rec. como la suma de sus filas, o declarar que el Rec. de un set es el nivel de acceso y no una suma, y explicar qué pasa si se pierde el equipo."
+    },
+    {
+      "categoria": "VOZ",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [57, 122],
+      "descripcion": "«cronista» aparece al menos seis veces («la cronista lo va a usar», «la cronista decide contra qué aplica», «cronista mediante», «la cronista debería cobrárselo», título «7. Notas para la cronista»). El proyecto llama Narrador a quien dirige y no usa «cronista»; además el uso en femenino genérico no lo hace nadie más en el módulo.",
+      "arreglo": "Reemplazar por «el Narrador» o por el voseo directo («decidí vos contra qué aplica»); título: «7. Notas para el Narrador»."
+    },
+    {
+      "categoria": "CLARIDAD",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [6, 126],
+      "descripcion": "La página es para jugadores («jugadores: si») pero §7 y varias celdas son consejos exclusivos del Narrador («Mantené las recompensas en información y acceso, no en armas más grandes», «a tu criterio dramático», «la cronista debería cobrárselo en paranoia ajena»): los jugadores leen cómo se les va a tratar.",
+      "arreglo": "Mover §7 y las decisiones del Narrador (agua bendita, sal, «última bala») a una página de Narrador o marcarlas como bloque aparte de la página «jugadores: no»; dejar para jugadores sólo las tablas y los sets."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [28, 34],
+      "descripcion": "Todo lo cuerpo a cuerpo se tira con «Fuerza + Cuerpo a cuerpo» (y la estaca, y la antorcha). La hoja de Foundry (y la guía de estilo) llaman a la habilidad «Pelea con Armas»; el jugador no la encuentra en la ficha y la etiqueta de la tirada no coincide.",
+      "arreglo": "Cambiar «Cuerpo a cuerpo» por «Pelea con Armas» en las tablas 2 y 4 y en los sets; igualar mayúsculas de «Armas de Fuego»."
+    },
+    {
+      "categoria": "MECANICA",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [43],
+      "descripcion": "La escopeta se tira con «Fuerza + Armas de fuego», cuando todas las demás armas de fuego usan «Compostura + Armas de fuego». Parece un error y, si no lo es, no hay explicación (¿por qué cuenta la Fuerza y no la puntería?).",
+      "arreglo": "Unificar con «Compostura + Armas de Fuego», o justificar con una nota («retroceso») si es regla casera."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [19, 45, 124],
+      "descripcion": "«Rec.: puntos de Recursos aproximados para conseguirla»: no dice si se gasta, se tira o es un requisito, ni qué hacer si el personaje no tiene Recursos (la ficha de Cazador 5ª no los trae de serie). «Munición ×3 / ×5» tampoco se explica (cuánto cuesta una ráfaga) y choca con §7: «No lleves inventario grano a grano». «Fallo total» se usa en seis filas sin definirse (¿cero éxitos? ¿con dados de Desesperación?).",
+      "arreglo": "Un párrafo en §1: Recursos como requisito, no como gasto (o cuánto baja), y una definición de «fallo total» y de «munición ×N» (cargadores). Decir qué hace la Desesperación de la célula en una tirada de arma."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [60, 61],
+      "descripcion": "Agua bendita: «*Solo si en tu crónica funciona; la fe del portador puede importar (cronista)». Sal: «la cronista decide contra qué aplica. Línea de sal: como Custodia sin tirada contra espíritus menores». Son decisiones que el proyecto ya tomó (el canon: «la sal no lastima a nada: frena a Marcos en el umbral si alguien detrás cree») y dos sets (Mártir, Peregrino) llevan sal como objeto central. «Custodia» es un poder de otro documento que el lector de esta página no tiene.",
+      "arreglo": "Fijar la regla de la crónica: agua bendita sin efecto mecánico (o la que decida el proyecto) y sal que frena sólo si alguien detrás cree, según el canon; quitar la referencia a Custodia o explicarla."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [96, 107, 112],
+      "descripcion": "Frases de reglas que no se pueden usar: «chaleco (convierte 2 superficial por escena, cronista mediante)» (¿absorbe 2 de daño?), «Equipamiento del resto de la célula mejorado en un nivel (él paga)» (¿qué es un «nivel»?), «Dif. base: arrancarla cuesta 1 turno» (motosierra), «un contacto … con 24-48h de aviso» (¿tirada?).",
+      "arreglo": "Reescribir cada una con número: chaleco absorbe 2 de daño superficial por escena; el Financista sube +1 dado o +1 Daño al equipo de la célula; motosierra: arrancarla ocupa la primera acción."
+    },
+    {
+      "categoria": "HUECO",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [64, 114, 120],
+      "descripcion": "El Epílogo promete «una vez por sesión, repetir una tirada hecha con equipo del Arsenal» y la macro «Equipar set del Credo», pero esta página no define qué es «equipo del Arsenal» ni lo que hace la macro. Además hay sets para Iluminado y Modificado («Set de Taller», «El Cuerpo») que sólo valen para quien ya eligió otro camino, cuando el Epílogo dice que el mortal es quien recibe el set; los dos son apéndices que remiten a los otros documentos.",
+      "arreglo": "Agregar una línea: «equipo del Arsenal: toda arma o ítem de las tablas 2–4 y de un set». Decir que la macro equipa los ítems con @item del set. Aclarar que Taller y Cuerpo son complementos de quienes mantienen un arma de su camino, no sets del mortal."
+    },
+    {
+      "categoria": "CANON",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [62, 70, 71],
+      "descripcion": "Tres referencias a lupinos y una fila de plata («agravado contra lupinos») en una crónica de vampiros de empresa en Málaga donde no aparece ningún lupino; ocupan lugar que la crónica necesita para Marcos, Sor Anunciación y los ghouls. «Plata… con mala balística» es una regla para un enemigo que no está.",
+      "arreglo": "Reducir la plata a una nota o retirarla; dedicar el espacio a lo que sí hay en el módulo (fuego, sol, estaca, ghouls, durmientes)."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "B",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [62, 74],
+      "descripcion": "«balística horrible de la plata» y «mata gente común con una facilidad espantosa»: adjetivos de la lista que la guía prohíbe, en una frase que podría mostrar el costo (nombres, un bar de la calle Larios).",
+      "arreglo": "Mostrar: «la plata se deforma y la bala sale torcida (−1 dado)» y «Un molotov en un bar de la calle Larios a las diez: quince personas, una puerta»."
+    },
+    {
+      "categoria": "TONO",
+      "severidad": "C",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [12, 125, 126],
+      "descripcion": "«En España o donde ambientes», «la crónica 20», «H5 castiga…» y «Compañero de los tres documentos de poderes» salen de un suplemento genérico; ninguna regla de legalidad, de cacheo o de Peligro nombra a Málaga, la Policía Local ni a Somnia.",
+      "arreglo": "Reemplazar por detalles de la crónica (Gálvez, la Policía Local, el sedán de Somnia); «H5» por «Cazador»."
+    },
+    {
+      "categoria": "REDUNDANCIA",
+      "severidad": "C",
+      "archivo": "content/reglas/05-el-arsenal-de-la-vigilia.md",
+      "lineas": [33, 65, 72],
+      "descripcion": "La estaca está en la tabla 2, en la tabla 4 («Estaca + martillo») y en §5, con dos de ellas remitiendo a la tercera. El bono del martillo (+1 dado «si inmovilizado») queda dicho sólo en la fila y la regla del estacado exige inmovilizado de todos modos.",
+      "arreglo": "Una fila de estaca en la tabla 2 que remita a §5, y poner el bono del martillo adentro de §5."
+    }
+  ],
+  "lo_mejor": "Las dos o tres frases que dan costo humano y criterio de mesa («La pregunta de la mesa nunca es si el hacha corta, es quién de la célula lo hace y cómo duerme después»; «Un cargador entero molesta, no mata»; «Conseguir el fierro es una escena») y los cinco sets con estilo de juego y debilidad dichos, más la tabla de ocultamiento (Bolsillo/Campera/Abrigo) que se usa tal cual en la mesa."
+}
